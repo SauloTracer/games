@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bate o Sino Pequenino - Coral Infantil</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    /* Cartão principal estilo pergaminho limpo para leitura fácil */
+    .folha-coral {
+      background-color: #fffdf7;
+      border: 6px solid #d62828;
+      outline: 4px dashed #fcbf49;
+      outline-offset: -12px;
+      border-radius: 24px;
+      width: 100%;
+      max-width: 1200px;
+      height: 100%;
+      max-height: 92vh;
+      padding: 28px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      position: relative;
+    }
+
+    /* Enfeites nos cantos (fora da área de texto) */
+    .canto {
+      position: absolute;
+      font-size: 2.2rem;
+      user-select: none;
+    }
+    .topo-esq { top: 12px; left: 16px; }
+    .topo-dir { top: 12px; right: 16px; }
+    .base-esq { bottom: 12px; left: 16px; }
+    .base-dir { bottom: 12px; right: 16px; }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid #f4a261;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    header h1 {
+      color: #b51717;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      color: #2b593f;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    /* Grade em duas colunas sem scroll */
+    .colunas-letra {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      flex: 1;
+      align-items: center;
+    }
+
+    .coluna {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      height: 100%;
+    }
+
+    .estrofe {
+      background-color: #ffffff;
+      border-left: 5px solid #2d6a4f;
+      padding: 14px 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .estrofe.refrao {
+      background-color: #fff6e5;
+      border-left: 5px solid #d62828;
+    }
+
+    .etiqueta {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #d62828;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+    }
+
+    .estrofe p {
+      color: #1f2937;
+      font-size: clamp(1.15rem, 1.85vw, 1.55rem);
+      line-height: 1.55;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #6b7280;
+      padding-top: 8px;
+    }
+
+    /* Ajuste para telas menores */
+    @media (max-width: 768px) {
+      .colunas-letra {
+        gap: 16px;
+      }
+      .folha-coral {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="folha-coral">
+    <!-- Decoração nos cantos -->
+    <span class="canto topo-esq">🎄</span>
+    <span class="canto topo-dir">🔔</span>
+    <span class="canto base-esq">⭐</span>
+    <span class="canto base-dir">🎁</span>
+
+    <header>
+      <h1>🔔 Bate o Sino Pequenino 🔔</h1>
+      <p>Apresentação do Coral Infantil</p>
+    </header>
+
+    <section class="colunas-letra">
+      <!-- COLUNA 1 -->
+      <div class="coluna">
+        <div class="estrofe">
+          <p>
+Bate o sino pequenino<br/>
+Sino de Belém
+</p>
+<br/>
+<p>Já nasceu Jesus menino<br/>
+Para o nosso bem
+</p>
+</div>
+<div class="estrofe">
+<p>
+Paz na Terra pede o sino<br/>
+Alegre a cantar
+</p>
+<br/>
+<p>
+Abençoe Jesus menino<br/>
+Este nosso lar
+</p>
+</div>
+</div>
+<!-- COLUNA 2 -->
+<div class="coluna">
+  <div class="estrofe">
+    <p>Hoje a noite é bela<br/>
+      Juntos eu e ela
+      </p>
+    <br/>
+    <p>
+      Vamos à capela<br/>
+      Felizes a rezar
+    </p>
+    </div>
+<div class="estrofe">
+    <p>
+      Ao soar o sino<br/>
+      Sino pequenino
+      </p>
+<br/>
+<p>
+      Vai Jesus menino<br/>
+      Nos abençoar</p>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      🎶 Feliz Natal! 🎶
+    </footer>
+  </main>
+
+</body>
+</html>

@@ -127,12 +127,50 @@
     }
 
     /* Ajuste para telas menores */
+    /* Celular: uma coluna, com rolagem */
     @media (max-width: 768px) {
-      .colunas-letra {
-        gap: 16px;
+      body {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: auto;
+        padding: 12px;
+        align-items: flex-start;
       }
       .folha-coral {
-        padding: 20px;
+        height: auto;
+        max-height: none;
+        padding: 28px 18px 44px;
+        border-width: 4px;
+        outline-offset: -10px;
+        border-radius: 18px;
+      }
+      .canto {
+        font-size: 1.4rem;
+      }
+      .topo-esq { top: 10px; left: 12px; }
+      .topo-dir { top: 10px; right: 12px; }
+      .base-esq { bottom: 10px; left: 12px; }
+      .base-dir { bottom: 10px; right: 12px; }
+      header {
+        padding: 0 24px 10px;
+      }
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .colunas-letra {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .coluna {
+        gap: 16px;
+      }
+      .estrofe {
+        padding: 12px 16px;
+      }
+      .estrofe p {
+        font-size: 1.25rem;
+        line-height: 1.5;
       }
     }
   </style>

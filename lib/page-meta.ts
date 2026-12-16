@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  minesweeper: "/minesweeper",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  minesweeper: {
+    pt: {
+      title: "Campo minado online | Jogo de lógica grátis | Puzzled",
+      description:
+        "Jogue Campo minado online grátis, nos níveis Fácil, Médio e Difícil. Use os números para deduzir onde estão as minas, marque bandeiras e bata seu recorde de tempo.",
+      ogDescription: "O clássico Campo minado no navegador e no celular: deduza as minas pelos números e limpe o campo.",
+    },
+    en: {
+      title: "Minesweeper online | Free logic game | Puzzled",
+      description:
+        "Play Minesweeper online for free on Easy, Medium and Hard. Use the numbers to deduce where the mines are, place flags and beat your best time.",
+      ogDescription: "Classic Minesweeper in your browser and on your phone: read the numbers, find the mines, clear the field.",
+    },
+    es: {
+      title: "Buscaminas online | Juego de lógica gratis | Puzzled",
+      description:
+        "Juega Buscaminas online gratis en Fácil, Medio y Difícil. Usa los números para deducir dónde están las minas, coloca banderas y supera tu mejor tiempo.",
+      ogDescription: "El clásico Buscaminas en el navegador y en el móvil: lee los números, encuentra las minas y despeja el campo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

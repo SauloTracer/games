@@ -189,6 +189,60 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-campo-minado",
+    title: "A história do Campo minado: das minas do Windows à lógica pura",
+    description:
+      "Saiba como o Campo minado nasceu, por que virou um clássico dos computadores e quais padrões ajudam a limpar o campo sem depender da sorte.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história do campo minado", "campo minado", "minesweeper", "estratégia campo minado", "jogo de lógica", "jogos clássicos"],
+    callToAction: {
+      href: "/minesweeper",
+      label: "Jogar Campo minado",
+    },
+    sections: [
+      {
+        heading: "Antes do Windows",
+        paragraphs: [
+          "A ideia de atravessar um terreno com minas escondidas apareceu em vários jogos de computador no começo dos anos 1980. Em Mined-Out, lançado para o ZX Spectrum em 1983, o jogador cruzava um campo e o jogo dizia quantas minas havia ao lado de cada passo. Pouco depois, Relentless Logic levou a mesma premissa para os PCs, com um soldado que precisava chegar ao outro lado do mapa.",
+          "Esses jogos já tinham a semente do que viria depois: a informação é parcial, mas nunca inútil. Cada número revelado diminui o espaço de dúvida, e o desafio está em transformar pistas pequenas em certezas.",
+        ],
+      },
+      {
+        heading: "O clássico dos escritórios",
+        paragraphs: [
+          "A versão que ficou famosa foi escrita por Robert Donner e Curt Johnson e chegou ao público no Microsoft Entertainment Pack, em 1990. Com o Windows 3.1, em 1992, o Campo minado passou a vir instalado em milhões de computadores. Dizia-se que ele ajudava as pessoas a se acostumarem com o mouse, porque o jogo pede precisão no clique e usa o botão direito para marcar bandeiras.",
+          "Os três níveis que conhecemos até hoje vêm dessa época: Iniciante com 9x9 casas e 10 minas, Intermediário com 16x16 e 40 minas e Especialista com 30x16 e 99 minas. Durante décadas, bater o próprio tempo no nível Especialista virou um passatempo de intervalo, e uma comunidade de jogadores competitivos passou a registrar partidas resolvidas em poucos segundos.",
+          "O jogo também gerou discussão. No início dos anos 2000, uma campanha bem-humorada pediu a troca das minas por algo menos bélico, e algumas versões do Windows passaram a oferecer um tema com flores. A partir do Windows 8, o Campo minado deixou de vir instalado e passou a ser baixado à parte.",
+        ],
+      },
+      {
+        heading: "Um problema que intriga matemáticos",
+        paragraphs: [
+          "Por trás da aparência simples existe um problema difícil. Em 2000, o matemático Richard Kaye mostrou que decidir se um tabuleiro de Campo minado parcialmente aberto é consistente pertence à família dos problemas NP-completos, a mesma de questões famosas da ciência da computação. Na prática, isso quer dizer que não se conhece um atalho rápido para resolver qualquer tabuleiro, por maior que ele seja.",
+          "Para o jogador, a boa notícia é que a maior parte das situações se resolve com alguns padrões que se repetem. Reconhecê-los é o que separa quem chuta de quem deduz.",
+        ],
+      },
+      {
+        heading: "Padrões para jogar sem chutar",
+        paragraphs: [
+          "Comece pelo mais simples: se um número já tem em volta a mesma quantidade de casas fechadas, todas elas são minas. Se ele já tem todas as bandeiras de que precisa, as outras vizinhas são seguras. No Puzzled, clicar num número completo abre essas vizinhas de uma vez, o que economiza muito tempo.",
+          "Depois, aprenda os padrões de borda. No 1-1 encostado numa parede, a mina do primeiro 1 é compartilhada com o segundo, então a terceira casa ao lado do segundo 1 é segura. No 1-2-1, as minas ficam embaixo dos dois 1, e a casa do meio é livre. No 1-2-2-1, as minas ficam embaixo dos dois 2. Esses três casos resolvem boa parte das fronteiras do nível Médio.",
+          "Quando nada mais funciona, conte. O contador de minas restantes ajuda no fim da partida: às vezes só existe uma forma de distribuir as últimas minas. Se mesmo assim sobrar um impasse de 50%, não há dedução possível. Escolha logo e siga em frente, porque esse chute faz parte do jogo.",
+        ],
+      },
+      {
+        heading: "Como o Puzzled monta o campo",
+        paragraphs: [
+          "No Campo minado do Puzzled, as minas só são sorteadas depois do seu primeiro clique, e nunca na casa clicada nem nas vizinhas dela. Assim, toda partida começa abrindo uma área. Os três níveis seguem os tamanhos clássicos e, no celular, o nível Difícil fica em pé para caber melhor na tela.",
+          "No toque, segure o dedo sobre uma casa para marcar a bandeira, ou troque a ação para Bandeira logo acima do campo. Seu melhor tempo e o número de vitórias ficam guardados no próprio navegador, separados por nível.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

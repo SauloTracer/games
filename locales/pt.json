@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Racha Cuca",
     "tetris": "Tetris",
+    "minesweeper": "Campo minado",
     "articles": "Artigos",
     "about": "Sobre",
     "contact": "Contato",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
     "playTetris": "Tetris",
+    "playMinesweeper": "Campo minado",
     "articles": "Artigos",
     "contact": "Contato",
     "featuredArticlesKicker": "Leitura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "minesweeperDescription": "Leia os números, deduza onde estão as minas e limpe o campo sem explodir.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -646,12 +649,103 @@
       "settings": "Ajustes"
     }
   },
+    "minesweeper": {
+      "title": "Campo minado",
+      "menu": {
+        "subtitle": "Cada número conta quantas minas estão escondidas em volta dele.\nLeia as pistas, marque as bandeiras e abra o campo inteiro sem pisar em nenhuma mina.",
+        "tagline": "Use os números para achar as minas e limpe o campo.",
+        "play": "Jogar",
+        "settings": "Configurações",
+        "share": "Compartilhar resultado",
+        "bestTime": "Melhor tempo {value}",
+        "wins": "Vitórias {wins} de {played}"
+      },
+      "difficulty": {
+        "easy": "Fácil",
+        "medium": "Médio",
+        "hard": "Difícil",
+        "detail": "{size} · {mines} minas"
+      },
+      "tool": {
+        "label": "Ação do toque",
+        "reveal": "Abrir",
+        "flag": "Bandeira"
+      },
+      "settings": {
+        "title": "Configurações",
+        "back": "Voltar",
+        "difficulty": "Nível",
+        "sound": "Sons",
+        "vibration": "Vibração no celular",
+        "soundOn": "Som ligado",
+        "soundOff": "Som desligado"
+      },
+      "hud": {
+        "time": "Tempo {value}"
+      },
+      "records": {
+        "title": "Recordes",
+        "none": "--"
+      },
+      "board": {
+        "label": "Campo minado",
+        "cell": "Linha {row}, coluna {col}: {state}",
+        "hidden": "fechada",
+        "flagged": "bandeira",
+        "mine": "mina",
+        "empty": "vazia",
+        "wrongFlag": "bandeira errada"
+      },
+      "help": {
+        "desktop": "Clique para abrir uma casa e use o botão direito (ou a tecla F) para marcar uma bandeira. As setas do teclado também andam pelo campo.",
+        "mobile": "Toque para abrir uma casa e segure o dedo para marcar uma bandeira. Se preferir, troque a ação do toque para Bandeira acima do campo.",
+        "numbers": "O número de uma casa diz quantas minas existem nas 8 casas ao redor. O primeiro clique nunca cai numa mina.",
+        "chord": "Quando um número já tem todas as bandeiras em volta, clique nele para abrir de uma vez as outras casas vizinhas."
+      },
+      "victory": {
+        "title": "Campo limpo!",
+        "description": "Você encontrou todas as minas sem explodir nenhuma.",
+        "newRecord": "Novo recorde neste nível!",
+        "retry": "Jogar novamente",
+        "viewBoard": "Ver o campo",
+        "menu": "Voltar ao menu"
+      },
+      "defeat": {
+        "title": "Boom!",
+        "description": "Você pisou numa mina. Veja onde elas estavam e tente de novo."
+      },
+      "share": {
+        "won": "Limpei o Campo minado no nível {difficulty} em {time}!",
+        "lost": "Encarei o Campo minado no nível {difficulty}. Topa o desafio?",
+        "copied": "Texto de compartilhamento copiado para a área de transferência; use Ctrl + V para compartilhar."
+      },
+      "layout": {
+        "games": "Jogos",
+        "breadcrumb": "Trilha de navegação",
+        "howToPlay": "Como jogar",
+        "nextStep": "Próximo passo",
+        "minutes": "{count} min",
+        "readArticle": "Ler o artigo",
+        "nextStepTitle": "A história do Campo minado e como jogar sem chutar",
+        "time": "Tempo",
+        "mines": "Minas",
+        "newGame": "Novo jogo",
+        "menu": "Menu",
+        "keyClick": "Clique",
+        "keyRightClick": "Botão direito",
+        "keyTap": "Toque",
+        "keyLongPress": "Segurar",
+        "share": "Compartilhar",
+        "settings": "Ajustes"
+      }
+    },
   "pageTitles": {
     "home": "Puzzled | Jogos online de lógica, sudoku e clássicos",
     "sudoku": "Sudoku online grátis | Puzzled",
     "snake": "Snake online grátis | Jogo da cobrinha | Puzzled",
     "slide": "Racha Cuca online | Slide Puzzle grátis | Puzzled",
     "tetris": "Tetris online | Puzzle de ação grátis | Puzzled",
+    "minesweeper": "Campo minado online | Jogo de lógica grátis | Puzzled",
     "articles": "Puzzled | Artigos | Histórias de jogos e tutoriais",
     "about": "Sobre o Puzzled | Jogos online, lógica e estratégia",
     "contact": "Contato | Puzzled",

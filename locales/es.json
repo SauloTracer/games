@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "minesweeper": "Buscaminas",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playMinesweeper": "Buscaminas",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "minesweeperDescription": "Lee los números, deduce dónde están las minas y despeja el campo sin explotar.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -646,12 +649,103 @@
       "settings": "Ajustes"
     }
   },
+    "minesweeper": {
+      "title": "Buscaminas",
+      "menu": {
+        "subtitle": "Cada número indica cuántas minas hay escondidas a su alrededor.\nLee las pistas, coloca las banderas y abre todo el campo sin pisar ninguna mina.",
+        "tagline": "Usa los números para encontrar las minas y despeja el campo.",
+        "play": "Jugar",
+        "settings": "Ajustes",
+        "share": "Compartir resultado",
+        "bestTime": "Mejor tiempo {value}",
+        "wins": "Victorias {wins} de {played}"
+      },
+      "difficulty": {
+        "easy": "Fácil",
+        "medium": "Medio",
+        "hard": "Difícil",
+        "detail": "{size} · {mines} minas"
+      },
+      "tool": {
+        "label": "Acción del toque",
+        "reveal": "Abrir",
+        "flag": "Bandera"
+      },
+      "settings": {
+        "title": "Ajustes",
+        "back": "Volver",
+        "difficulty": "Nivel",
+        "sound": "Sonidos",
+        "vibration": "Vibración en el móvil",
+        "soundOn": "Sonido activado",
+        "soundOff": "Sonido desactivado"
+      },
+      "hud": {
+        "time": "Tiempo {value}"
+      },
+      "records": {
+        "title": "Récords",
+        "none": "--"
+      },
+      "board": {
+        "label": "Buscaminas",
+        "cell": "Fila {row}, columna {col}: {state}",
+        "hidden": "cerrada",
+        "flagged": "bandera",
+        "mine": "mina",
+        "empty": "vacía",
+        "wrongFlag": "bandera equivocada"
+      },
+      "help": {
+        "desktop": "Haz clic para abrir una casilla y usa el botón derecho (o la tecla F) para poner una bandera. Las flechas del teclado también recorren el campo.",
+        "mobile": "Toca para abrir una casilla y mantén pulsado para poner una bandera. Si lo prefieres, cambia la acción del toque a Bandera encima del campo.",
+        "numbers": "El número de una casilla indica cuántas minas hay en las 8 casillas que la rodean. El primer clic nunca cae en una mina.",
+        "chord": "Cuando un número ya tiene todas sus banderas alrededor, haz clic en él para abrir de una vez las demás casillas vecinas."
+      },
+      "victory": {
+        "title": "¡Campo despejado!",
+        "description": "Encontraste todas las minas sin hacer explotar ninguna.",
+        "newRecord": "¡Nuevo récord en este nivel!",
+        "retry": "Jugar de nuevo",
+        "viewBoard": "Ver el campo",
+        "menu": "Volver al menú"
+      },
+      "defeat": {
+        "title": "¡Bum!",
+        "description": "Pisaste una mina. Mira dónde estaban y vuelve a intentarlo."
+      },
+      "share": {
+        "won": "¡Despejé el Buscaminas en {difficulty} en {time}!",
+        "lost": "Me enfrenté al Buscaminas en {difficulty}. ¿Aceptas el reto?",
+        "copied": "Texto copiado al portapapeles; usa Ctrl + V para compartirlo."
+      },
+      "layout": {
+        "games": "Juegos",
+        "breadcrumb": "Ruta de navegación",
+        "howToPlay": "Cómo jugar",
+        "nextStep": "Siguiente paso",
+        "minutes": "{count} min",
+        "readArticle": "Leer el artículo",
+        "nextStepTitle": "La historia del Buscaminas y cómo jugar sin adivinar",
+        "time": "Tiempo",
+        "mines": "Minas",
+        "newGame": "Nueva partida",
+        "menu": "Menú",
+        "keyClick": "Clic",
+        "keyRightClick": "Botón derecho",
+        "keyTap": "Toque",
+        "keyLongPress": "Mantener",
+        "share": "Compartir",
+        "settings": "Ajustes"
+      }
+    },
   "pageTitles": {
     "home": "Puzzled | Juegos de lógica online, sudoku y clásicos",
     "sudoku": "Sudoku online gratis | Puzzled",
     "snake": "Snake online gratis | Juego de la serpiente | Puzzled",
     "slide": "Rompecabezas deslizante online | Slide Puzzle gratis | Puzzled",
     "tetris": "Tetris online | Puzzle de acción gratis | Puzzled",
+    "minesweeper": "Buscaminas online | Juego de lógica gratis | Puzzled",
     "articles": "Puzzled | Artículos | Historias de juegos y tutoriales",
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",

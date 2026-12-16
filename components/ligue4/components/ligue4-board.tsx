@@ -75,7 +75,7 @@ export function Ligue4Board({ board, turn, interactive, winSet, lastMoveIndex, a
       <div
         role="grid"
         aria-label={t("ligue4.board.label")}
-        className="relative grid grid-cols-7 gap-1.5 overflow-hidden rounded-2xl bg-ligue4 p-2 shadow-[0_6px_0_#3B2A86] sm:gap-2 sm:p-3"
+        className="relative grid grid-cols-7 gap-1.5 overflow-hidden rounded-2xl bg-ligue4 p-2 shadow-[0_6px_0_#18337F] sm:gap-2 sm:p-3"
         onMouseLeave={() => setHover(null)}
       >
         {Array.from({ length: COLUMNS }, (_, column) => {
@@ -104,7 +104,7 @@ export function Ligue4Board({ board, turn, interactive, winSet, lastMoveIndex, a
                 return (
                   <span
                     key={row}
-                    className="relative block aspect-square w-full rounded-full bg-[#F6F4FD] shadow-[inset_0_3px_0_rgba(22,35,63,0.18)]"
+                    className="relative block aspect-square w-full rounded-full bg-[#F4F6FD] shadow-[inset_0_3px_0_rgba(22,35,63,0.18)]"
                   >
                     {cell !== 0 ? (
                       <span

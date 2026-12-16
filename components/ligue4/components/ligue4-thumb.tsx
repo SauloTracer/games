@@ -14,7 +14,7 @@ export function Ligue4Thumb() {
   };
   return (
     <svg aria-hidden="true" className="h-16 w-auto sm:h-auto" width="128" height="112" viewBox="0 0 128 112">
-      <rect x="2" y="2" width="124" height="104" rx="10" fill="#FFFFFF" stroke="#2A1D63" strokeWidth="3" />
+      <rect x="2" y="2" width="124" height="104" rx="10" fill="#FFFFFF" stroke="#18337F" strokeWidth="3" />
       {Array.from({ length: 4 }, (_, row) =>
         Array.from({ length: 5 }, (_, column) => (
           <circle
@@ -22,8 +22,8 @@ export function Ligue4Thumb() {
             cx={18 + column * 23}
             cy={19 + row * 23.5}
             r="9"
-            fill={pieces[`${row}-${column}`] ?? "#ECE8FB"}
-            stroke="#2A1D63"
+            fill={pieces[`${row}-${column}`] ?? "#E1E8FB"}
+            stroke="#18337F"
             strokeWidth="2"
           />
         )),

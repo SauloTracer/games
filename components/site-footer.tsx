@@ -15,6 +15,7 @@ export function SiteFooter() {
         { href: "/snake", label: t("chrome.snake") },
         { href: "/slide", label: t("chrome.slide") },
         { href: "/tetris", label: t("chrome.tetris") },
+        { href: "/2048", label: t("chrome.2048") },
       ],
     },
     {

@@ -9,11 +9,12 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "2048", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
   tetris: { pt: "Tetris", en: "Tetris", es: "Tetris" },
+  "2048": { pt: "2048", en: "2048", es: "2048" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

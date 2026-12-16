@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  "2048": "/2048",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  "2048": {
+    pt: {
+      title: "2048 online grátis | Jogo de juntar números | Puzzled",
+      description:
+        "Jogue 2048 online grátis. Deslize as peças, junte números iguais, chegue ao bloco 2048 e bata seu recorde no teclado ou no toque do celular.",
+      ogDescription: "O puzzle de deslizar e somar números no navegador, com recorde local, tabuleiros de 3x3 a 6x6 e controles por toque e teclado.",
+    },
+    en: {
+      title: "Free online 2048 | Number merging puzzle | Puzzled",
+      description:
+        "Play 2048 online for free. Slide the tiles, merge equal numbers, reach the 2048 tile and beat your record with the keyboard or by swiping on your phone.",
+      ogDescription: "The slide-and-merge number puzzle in your browser, with a local record, 3x3 to 6x6 boards and touch and keyboard controls.",
+    },
+    es: {
+      title: "2048 online gratis | Juego de unir números | Puzzled",
+      description:
+        "Juega 2048 online gratis. Desliza las fichas, une números iguales, llega a la ficha 2048 y supera tu récord con el teclado o deslizando en el móvil.",
+      ogDescription: "El puzzle de deslizar y sumar números en el navegador, con récord local, tableros de 3x3 a 6x6 y controles táctiles y de teclado.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  "2048": ["2048", "2048 online", "jogo 2048", "jogo de juntar números", "puzzle de números", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

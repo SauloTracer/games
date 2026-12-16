@@ -189,6 +189,51 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-2048",
+    title: "A história do 2048: o puzzle de fim de semana que virou febre (e como chegar lá)",
+    description:
+      "Saiba como o 2048 nasceu de um projeto de fim de semana em 2014, por que somar potências de dois prende tanto e quais estratégias ajudam a formar a peça 2048.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do 2048", "como ganhar no 2048", "estratégia 2048", "jogo de juntar números", "puzzle de números"],
+    callToAction: {
+      href: "/2048",
+      label: "Jogar 2048",
+    },
+    sections: [
+      {
+        heading: "Um projeto de fim de semana",
+        paragraphs: [
+          "O 2048 foi publicado em março de 2014 pelo desenvolvedor italiano Gabriele Cirulli, então com 19 anos, como um experimento feito em poucos dias. O código foi aberto desde o início, e a página simples, com um tabuleiro 4x4 e algumas peças numeradas, se espalhou pelas redes sociais em questão de dias.",
+          "A ideia não surgiu do nada. Cirulli se inspirou em jogos parecidos que circulavam na época, como o 1024 e, por tabela, o Threes!, lançado semanas antes para celulares. O mérito do 2048 foi simplificar a regra ao máximo: toda junção dobra o valor, e o objetivo cabe no próprio nome do jogo.",
+        ],
+      },
+      {
+        heading: "Por que ele prende tanto",
+        paragraphs: [
+          "Cada jogada move todas as peças de uma vez para um lado. Peças iguais que se encontram viram uma só, com o dobro do valor, e uma nova peça (quase sempre um 2, às vezes um 4) aparece numa casa vazia. A regra é aprendida em segundos, mas cada movimento muda o tabuleiro inteiro.",
+          "Como 2048 é 2 elevado a 11, chegar lá exige somar, aos poucos, peças que valem 2048 no total. Na prática são quase mil jogadas, e um único movimento descuidado pode prender uma peça grande longe do lugar certo. Esse equilíbrio entre regra simples e consequência longa é o que faz o jogador apertar \"mais uma\" partida.",
+        ],
+      },
+      {
+        heading: "A estratégia do canto",
+        paragraphs: [
+          "A técnica mais conhecida é escolher um canto e manter a maior peça sempre nele. A partir daí, a linha encostada nesse canto deve ficar em ordem decrescente, como uma escada: 1024, 512, 256, 128. Quando a linha se completa, as junções acontecem em cadeia na direção do canto.",
+          "Para proteger esse canto, use quase só duas direções, por exemplo esquerda e baixo, e a terceira quando não houver alternativa. A quarta direção é a mais perigosa: ela costuma tirar a peça grande do canto e abrir espaço para um 2 cair exatamente onde não deveria.",
+        ],
+      },
+      {
+        heading: "Hábitos que fazem diferença",
+        paragraphs: [
+          "Mantenha a linha do canto cheia, para que ela não se mova sem querer quando você deslizar para o lado. Junte as peças pequenas perto das grandes que vão precisar delas, em vez de deixá-las espalhadas pelo lado oposto. E antes de cada jogada, olhe onde a nova peça pode surgir: às vezes vale mais manter espaço livre do que fazer a maior junção possível.",
+          "No Puzzled, o 2048 tem tabuleiros de 3x3 a 6x6, guarda seu recorde e a maior peça no navegador e salva a partida em andamento. Depois de chegar ao 2048, dá para continuar jogando: no tabuleiro 4x4, a maior peça teoricamente possível é 131072.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

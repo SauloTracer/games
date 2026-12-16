@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Racha Cuca",
     "tetris": "Tetris",
+    "2048": "2048",
     "articles": "Artigos",
     "about": "Sobre",
     "contact": "Contato",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
     "playTetris": "Tetris",
+    "play2048": "2048",
     "articles": "Artigos",
     "contact": "Contato",
     "featuredArticlesKicker": "Leitura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "game2048Description": "Deslize as peças, junte números iguais e chegue ao 2048.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -644,6 +647,74 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "2048": {
+    "title": "2048",
+    "menu": {
+      "subtitle": "Deslize, junte e multiplique!\nCada par de números iguais vira um só, com o dobro do valor. Planeje as jogadas e chegue ao bloco 2048.",
+      "tagline": "Junte números iguais até chegar ao 2048.",
+      "play": "Jogar",
+      "continue": "Continuar partida",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestScore": "Recorde {value}",
+      "bestTile": "Maior peça {value}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "boardSize": "Tamanho do tabuleiro",
+      "sound": "Sons",
+      "animations": "Animações",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "score": "Pontos {value}",
+      "tile": "Maior peça {value}",
+      "size": "Tabuleiro {size}"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--"
+    },
+    "help": {
+      "desktop": "Use as setas ou W, A, S, D para deslizar todas as peças de uma vez para um lado.",
+      "mobile": "Deslize o dedo sobre o tabuleiro para mover todas as peças de uma vez para um lado.",
+      "goal": "Duas peças iguais que se encontram viram uma só, com a soma dos valores, e o valor entra na sua pontuação. A cada jogada surge um 2 ou um 4. Chegue ao 2048 antes de o tabuleiro encher."
+    },
+    "victory": {
+      "title": "Você chegou a 2048!",
+      "description": "Você formou o bloco 2048. Dá para continuar jogando e buscar peças ainda maiores.",
+      "keepPlaying": "Continuar jogando",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "gameOver": {
+      "title": "Fim de jogo",
+      "description": "O tabuleiro encheu e não há mais jogadas possíveis."
+    },
+    "share": {
+      "message": "Fiz {score} pontos no 2048 ({size}) e cheguei à peça {tile}.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do 2048 e como chegar lá",
+      "score": "Pontos",
+      "best": "Recorde",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keySwipe": "Deslizar",
+      "share": "Compartilhar",
+      "settings": "Ajustes",
+      "boardLabel": "Tabuleiro do 2048"
     }
   },
   "pageTitles": {

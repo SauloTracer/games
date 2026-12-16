@@ -1,0 +1,115 @@
+{
+  "title": "Ligue 4",
+  "card": {
+    "description": "Alinhe 4 peças antes do adversário. Contra o computador ou com um amigo."
+  },
+  "menu": {
+    "subtitle": "Solte as peças, feche as linhas do adversário e alinhe quatro na horizontal, na vertical ou na diagonal.\nEnfrente o computador em três níveis ou chame alguém para jogar no mesmo aparelho.",
+    "tagline": "Alinhe quatro peças antes do adversário.",
+    "play": "Jogar",
+    "settings": "Configurações",
+    "share": "Compartilhar resultado"
+  },
+  "mode": {
+    "cpu": "Contra o computador",
+    "local": "2 jogadores"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil"
+  },
+  "starter": {
+    "player": "Eu começo",
+    "cpu": "Computador começa",
+    "alternate": "Alternar"
+  },
+  "settings": {
+    "title": "Configurações",
+    "back": "Voltar",
+    "mode": "Modo de jogo",
+    "difficulty": "Dificuldade",
+    "starter": "Quem começa",
+    "sound": "Som das peças",
+    "animations": "Animação de queda",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado"
+  },
+  "board": {
+    "label": "Tabuleiro do Ligue 4, 7 colunas e 6 linhas",
+    "column": "Soltar peça na coluna {n}"
+  },
+  "hud": {
+    "vsCpu": "Computador · {difficulty}",
+    "wins": "{name} venceu!",
+    "draw": "Empate: o tabuleiro encheu",
+    "thinking": "O computador está pensando…",
+    "yourTurn": "Sua vez",
+    "turnOf": "Vez do {name}",
+    "ready": "Escolha o modo e comece",
+    "moves": "{value} peças no tabuleiro"
+  },
+  "players": {
+    "p1": "Jogador 1",
+    "p2": "Jogador 2",
+    "you": "Você",
+    "cpu": "Computador"
+  },
+  "records": {
+    "title": "Recordes · {difficulty}",
+    "wins": "Vitórias {value}",
+    "bestStreak": "Melhor sequência {value}",
+    "summary": "{wins} vitórias · {losses} derrotas · {draws} empates",
+    "summaryWithLevel": "{difficulty}: {wins} V · {losses} D · {draws} E",
+    "fastestWin": "Vitória mais rápida {value}",
+    "pieces": "{count} peças",
+    "none": "--",
+    "session": "Placar desta sessão",
+    "playerWins": "{name}: {value}",
+    "draws": "Empates: {value}"
+  },
+  "share": {
+    "invite": "Vem jogar Ligue 4 comigo no Puzzled!",
+    "win": "Venci o computador no Ligue 4 ({difficulty}) com {moves} peças no tabuleiro.",
+    "loss": "O computador me venceu no Ligue 4 ({difficulty}). Quer tentar?",
+    "draw": "Empatei com o computador no Ligue 4 ({difficulty}).",
+    "p1": "Partida de Ligue 4 decidida em {moves} jogadas. Quem encara a revanche?",
+    "p2": "Partida de Ligue 4 decidida em {moves} jogadas. Quem encara a revanche?",
+    "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+  },
+  "help": {
+    "line1": "Clique ou toque em uma coluna para soltar sua peça. Ela cai até a casa livre mais baixa.",
+    "keyboard": "No teclado, escolha a coluna com as setas e solte com ↓ ou Enter; as teclas 1 a 7 soltam direto.",
+    "line2": "Vence quem alinhar quatro peças da mesma cor na horizontal, na vertical ou na diagonal. Se o tabuleiro encher, é empate.",
+    "line3": "Contra o computador, escolha Fácil, Médio ou Difícil. No modo 2 jogadores, vocês se revezam no mesmo aparelho e o placar da sessão fica no painel."
+  },
+  "result": {
+    "win": { "title": "Você venceu!", "description": "Quatro em linha. O computador não viu essa chegando." },
+    "loss": { "title": "O computador venceu", "description": "Veja onde a linha se formou e tente de novo. Bloquear cedo faz diferença." },
+    "draw": { "title": "Empate", "description": "O tabuleiro encheu sem ninguém alinhar quatro peças." },
+    "p1": { "title": "", "description": "Boa partida! O placar da sessão foi atualizado." },
+    "p2": { "title": "", "description": "Boa partida! O placar da sessão foi atualizado." },
+    "retry": "Jogar novamente",
+    "viewBoard": "Ver tabuleiro",
+    "menu": "Voltar ao menu"
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história e a estratégia do Ligue 4",
+    "moves": "Jogadas",
+    "streak": "Sequência",
+    "score": "Placar",
+    "undo": "Desfazer",
+    "settings": "Ajustes",
+    "share": "Compartilhar",
+    "menu": "Menu",
+    "newGame": "Novo jogo",
+    "keyClick": "Clique",
+    "keyTap": "Toque"
+  }
+}

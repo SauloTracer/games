@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  ligue4: "/ligue4",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  ligue4: {
+    pt: {
+      title: "Ligue 4 online grátis | Contra o computador ou 2 jogadores | Puzzled",
+      description:
+        "Jogue Ligue 4 online grátis. Alinhe quatro peças contra o computador em três níveis de dificuldade ou desafie um amigo no mesmo aparelho.",
+      ogDescription: "O clássico de alinhar quatro peças no navegador, com computador em três níveis, modo 2 jogadores e recordes.",
+    },
+    en: {
+      title: "Free online Four in a Row | Vs computer or 2 players | Puzzled",
+      description:
+        "Play Four in a Row online for free. Connect four pieces against the computer at three difficulty levels or challenge a friend on the same device.",
+      ogDescription: "The classic connect-four-pieces game in your browser, with a three-level computer, 2-player mode and records.",
+    },
+    es: {
+      title: "Cuatro en raya online gratis | Contra la computadora o 2 jugadores | Puzzled",
+      description:
+        "Juega Cuatro en raya online gratis. Alinea cuatro fichas contra la computadora en tres niveles de dificultad o reta a un amigo en el mismo dispositivo.",
+      ogDescription: "El clásico de alinear cuatro fichas en el navegador, con computadora en tres niveles, modo 2 jugadores y récords.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  ligue4: ["ligue 4", "ligue 4 online", "jogo de alinhar 4", "quatro em linha", "jogo contra o computador", "jogo para 2 jogadores"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

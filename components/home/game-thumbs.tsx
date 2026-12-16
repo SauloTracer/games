@@ -68,8 +68,8 @@ export function NonogramThumb() {
   const top = 19;
   return (
     <svg aria-hidden="true" className={svgClass} width="120" height="120" viewBox="0 0 96 96">
-      <rect x={left} y={top} width={cell * 5} height={cell * 5} rx="3" fill="#FFFFFF" stroke="#2A1660" strokeWidth="2.5" />
-      <g fill="#2A1660">
+      <rect x={left} y={top} width={cell * 5} height={cell * 5} rx="3" fill="#FFFFFF" stroke="#2E3D0B" strokeWidth="2.5" />
+      <g fill="#2E3D0B">
         {picture.flatMap((line, row) =>
           [...line].map((value, col) =>
             value === "1" ? (
@@ -78,7 +78,7 @@ export function NonogramThumb() {
           ),
         )}
       </g>
-      <g fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="9" fill="#2A1660" textAnchor="middle">
+      <g fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="9" fill="#2E3D0B" textAnchor="middle">
         {["2", "4", "4", "4", "2"].map((clue, col) => (
           <text key={`c${col}`} x={left + col * cell + cell / 2} y={top - 6}>{clue}</text>
         ))}

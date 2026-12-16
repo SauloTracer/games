@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  senha: "/senha",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  senha: {
+    pt: {
+      title: "Senha online | Jogo de adivinhar cores grátis | Puzzled",
+      description:
+        "Jogue Senha online grátis. Descubra a combinação secreta de cores usando as dicas de cada tentativa, em três níveis, com recorde local e sem instalar nada.",
+      ogDescription: "Um jogo de dedução com cores: teste combinações, leia as dicas e quebre a senha em menos tentativas.",
+    },
+    en: {
+      title: "Color Code online | Free code-breaking game | Puzzled",
+      description:
+        "Play Color Code online for free. Crack the secret color combination using the clues from each guess, across three levels, with a local record and nothing to install.",
+      ogDescription: "A deduction game with colors: try combinations, read the clues and crack the code in fewer guesses.",
+    },
+    es: {
+      title: "Código de colores online | Juego de descifrar gratis | Puzzled",
+      description:
+        "Juega Código de colores online gratis. Descubre la combinación secreta de colores con las pistas de cada intento, en tres niveles, con récord local y sin instalar nada.",
+      ogDescription: "Un juego de deducción con colores: prueba combinaciones, lee las pistas y descifra el código en menos intentos.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

@@ -189,6 +189,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-jogo-da-senha",
+    title: "A história do jogo da Senha: de lápis e papel à dedução com cores",
+    description:
+      "Conheça a origem dos jogos de adivinhar códigos, dos números escritos no papel aos pinos coloridos, e aprenda estratégias para descobrir a senha em menos tentativas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["jogo da senha", "história do jogo da senha", "touros e vacas", "jogo de dedução", "estratégia senha de cores"],
+    callToAction: {
+      href: "/senha",
+      label: "Jogar Senha",
+    },
+    sections: [
+      {
+        heading: "Touros e vacas no papel",
+        paragraphs: [
+          "Muito antes dos tabuleiros de plástico, já se jogava uma versão com lápis e papel conhecida em inglês como Bulls and Cows, algo como touros e vacas. Um jogador pensa em um número de quatro dígitos diferentes; o outro tenta adivinhar. A cada palpite, a resposta diz quantos dígitos estão no lugar certo (os touros) e quantos existem no número, mas em outra posição (as vacas).",
+          "A origem exata desse passatempo se perdeu, mas a ideia é a mesma que move o jogo até hoje: uma resposta curta e parcial vale muito quando é combinada com as anteriores. Nenhuma dica resolve o problema sozinha; juntas, elas apertam o cerco até sobrar uma única possibilidade.",
+        ],
+      },
+      {
+        heading: "Dos computadores aos pinos coloridos",
+        paragraphs: [
+          "No fim dos anos 1960, a versão com números virou programa de computador em universidades, com nomes como MOO. Era um teste perfeito para as máquinas da época: regras simples, entrada por teclado e uma resposta calculada na hora, sem precisar de um segundo jogador.",
+          "Em 1970, o israelense Mordecai Meirowitz trocou os dígitos por pinos coloridos. A versão de tabuleiro chegou às lojas no começo da década seguinte, com um jogador escondendo a combinação atrás de uma tampa e o outro marcando as tentativas em fileiras. Os pinos pretos e brancos das dicas tornaram a leitura visual e rápida, e o formato virou um dos jogos de dedução mais conhecidos do mundo.",
+        ],
+      },
+      {
+        heading: "Quando a matemática entrou no jogo",
+        paragraphs: [
+          "Com quatro posições e seis cores que podem se repetir, existem 6 × 6 × 6 × 6 = 1.296 senhas possíveis. Parece muito, mas cada dica corta esse número drasticamente. Em 1977, o cientista da computação Donald Knuth mostrou que é sempre possível descobrir a senha em no máximo cinco tentativas, desde que cada palpite seja escolhido com cuidado.",
+          "Depois dele, outros pesquisadores buscaram estratégias que reduzissem a média de tentativas, e o jogo virou um exemplo clássico em cursos de algoritmos e teoria da informação. A mesma lógica reaparece em jogos recentes de adivinhar palavras, em que cada letra colorida funciona como uma dica de posição.",
+        ],
+      },
+      {
+        heading: "Estratégias para descobrir a senha",
+        paragraphs: [
+          "Comece com um palpite que traga informação, não com um chute caprichado. No nível Médio do Puzzled, um bom começo é usar duas cores, cada uma repetida duas vezes, como vermelho, vermelho, amarelo, amarelo. A resposta mostra de uma vez se essas cores aparecem e em que quantidade.",
+          "Daí em diante, só faça palpites que ainda poderiam ser a senha. Antes de conferir, pergunte: se esta fosse a resposta, as dicas anteriores teriam sido as mesmas? Se não, o palpite desperdiça uma linha. O contador de senhas que ainda combinam com as dicas, no painel ao lado do tabuleiro, ajuda a medir quanto cada tentativa rendeu.",
+          "Preste atenção nas linhas sem nenhuma dica: elas eliminam todas as cores usadas de uma vez. E lembre que a ordem dos pinos de dica não diz qual casa está certa. Para descobrir a posição, mude uma cor de lugar por vez e compare as respostas.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "A Senha do Puzzled tem três níveis. No Fácil, quatro cores entre seis, sem repetição, em até dez tentativas. No Médio, as cores podem se repetir. No Difícil, são cinco casas, oito cores e doze tentativas. Os recordes de menos tentativas, melhor tempo e vitórias ficam guardados no seu navegador.",
+          "Os pinos podem mostrar números, para quem prefere não depender só das cores, e no computador o teclado funciona como atalho: números escolhem a cor, Backspace apaga e Enter confere. Quando terminar, compartilhe o resultado com as dicas de cada linha e desafie alguém a fazer melhor.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

@@ -23,6 +23,7 @@ const config: Config = {
         snake: { DEFAULT: "#2FB37A", soft: "#DDF5EA", ink: "#0F5236" },
         slide: { DEFAULT: "#EE6A6A", soft: "#FDE2E2", ink: "#7A1E24" },
         tetris: { DEFAULT: "#3BA7D9", soft: "#DCEFF8", ink: "#0B4560" },
+        senha: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#46288F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

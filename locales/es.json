@@ -72,7 +72,9 @@
     "readArticle": "Leer artículo",
     "minutes": "{minutes} min",
     "findsTitle": "Hallazgos para quienes aman los juegos",
-    "affiliateNote": "Enlaces de afiliado · Mercado Libre"
+    "affiliateNote": "Enlaces de afiliado · Mercado Libre",
+    "playSenha": "Código de colores",
+    "senhaDescription": "Descubre la combinación secreta de colores con las pistas de cada intento."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -643,6 +645,110 @@
       "keySpace": "Espacio",
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
+      "settings": "Ajustes"
+    }
+  },
+  "senha": {
+    "title": "Código de colores",
+    "menu": {
+      "subtitle": "Hay una combinación de colores escondida.\nPrueba combinaciones, lee las pistas y descifra el código antes de que se acaben los intentos.",
+      "tagline": "Descifra el código de colores en el menor número de intentos.",
+      "play": "Jugar",
+      "newGame": "Nueva partida",
+      "resume": "Continuar partida ({difficulty})",
+      "settings": "Configuración",
+      "share": "Compartir resultado"
+    },
+    "difficulty": {
+      "label": "Nivel",
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "hintUnique": "{length} fichas, {colors} colores sin repetir, {attempts} intentos",
+      "hintRepeats": "{length} fichas, {colors} colores que pueden repetirse, {attempts} intentos"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "sound": "Sonidos",
+      "numbers": "Mostrar números en los colores",
+      "numbersHint": "Ayuda a distinguir los colores sin depender solo de la visión del color. Las teclas 1 a 8 eligen el color con ese número.",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "colors": {
+      "0": "Rojo",
+      "1": "Amarillo",
+      "2": "Verde",
+      "3": "Azul",
+      "4": "Naranja",
+      "5": "Morado",
+      "6": "Rosa",
+      "7": "Cian"
+    },
+    "board": {
+      "secret": "Código",
+      "attempt": "Intento {row}",
+      "slot": "Casilla {index}: {color}",
+      "empty": "vacía",
+      "feedback": "{exact} en la posición correcta, {partial} con el color correcto en otra posición",
+      "palette": "Colores",
+      "erase": "Borrar",
+      "submit": "Comprobar"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "attempts": "Intentos {value}"
+    },
+    "records": {
+      "title": "Récords · {difficulty}",
+      "none": "--",
+      "bestAttempts": "Menos intentos {value}",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {wins} de {played}"
+    },
+    "help": {
+      "line1": "Toca un color para ponerlo en la casilla marcada. Toca una casilla para elegirla; tócala otra vez para vaciarla. Con todas las casillas llenas, comprueba el intento.",
+      "line2": "Las pistas dicen cuántos colores son correctos, pero no cuáles. Usa cada intento para descartar posibilidades.",
+      "exact": "color y posición correctos",
+      "partial": "color correcto en otra posición",
+      "miss": "color que no está en el código",
+      "keyboard": "Con teclado, los números eligen colores, las flechas cambian de casilla, Backspace borra y Enter comprueba."
+    },
+    "victory": {
+      "title": "¡Código descifrado!",
+      "description": "Descifraste el código en {attempts} intentos.",
+      "descriptionOne": "¡Al primer intento! Eso es intuición.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "defeat": {
+      "title": "Esta vez no",
+      "description": "Se acabaron los intentos. Este era el código:"
+    },
+    "share": {
+      "won": "Descifré el Código de colores ({difficulty}) en {attempts}/{max} intentos en Puzzled.",
+      "lost": "El Código de colores ({difficulty}) me ganó en {max} intentos en Puzzled.",
+      "invite": "¿Puedes descifrar el código de colores? Juega en Puzzled.",
+      "copied": "Resultado copiado. Pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de los juegos de descifrar códigos y cómo jugar mejor",
+      "time": "Tiempo",
+      "attempts": "Intentos",
+      "remaining": "{count} códigos aún coinciden con las pistas.",
+      "remainingOne": "Solo 1 código coincide con las pistas. ¡Ya sabes cuál es!",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
       "settings": "Ajustes"
     }
   },

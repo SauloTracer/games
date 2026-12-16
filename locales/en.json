@@ -72,7 +72,9 @@
     "readArticle": "Read article",
     "minutes": "{minutes} min",
     "findsTitle": "Finds for people who love games",
-    "affiliateNote": "Affiliate links · Mercado Livre"
+    "affiliateNote": "Affiliate links · Mercado Livre",
+    "playSenha": "Color Code",
+    "senhaDescription": "Crack the secret color combination using the clues from each guess."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -643,6 +645,110 @@
       "keySpace": "Space",
       "keySwipe": "Swipe",
       "keyTap": "Tap",
+      "settings": "Settings"
+    }
+  },
+  "senha": {
+    "title": "Color Code",
+    "menu": {
+      "subtitle": "A color combination is hidden.\nMake guesses, read the clues and crack the code before you run out of tries.",
+      "tagline": "Crack the color code in as few guesses as you can.",
+      "play": "Play",
+      "newGame": "New game",
+      "resume": "Resume game ({difficulty})",
+      "settings": "Settings",
+      "share": "Share result"
+    },
+    "difficulty": {
+      "label": "Level",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "hintUnique": "{length} pegs, {colors} colors with no repeats, {attempts} guesses",
+      "hintRepeats": "{length} pegs, {colors} colors that may repeat, {attempts} guesses"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "sound": "Sounds",
+      "numbers": "Show numbers on colors",
+      "numbersHint": "Helps tell the colors apart without relying on color vision alone. Keys 1 to 8 pick the color with that number.",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "colors": {
+      "0": "Red",
+      "1": "Yellow",
+      "2": "Green",
+      "3": "Blue",
+      "4": "Orange",
+      "5": "Purple",
+      "6": "Pink",
+      "7": "Cyan"
+    },
+    "board": {
+      "secret": "Code",
+      "attempt": "Guess {row}",
+      "slot": "Slot {index}: {color}",
+      "empty": "empty",
+      "feedback": "{exact} in the right place, {partial} right color in another place",
+      "palette": "Colors",
+      "erase": "Erase",
+      "submit": "Check"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "attempts": "Guesses {value}"
+    },
+    "records": {
+      "title": "Records · {difficulty}",
+      "none": "--",
+      "bestAttempts": "Fewest guesses {value}",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {wins} of {played}"
+    },
+    "help": {
+      "line1": "Tap a color to place it in the marked slot. Tap a slot to select it; tap it again to clear it. When every slot is filled, check your guess.",
+      "line2": "The clues tell you how many colors are right, but not which ones. Use each guess to rule out possibilities.",
+      "exact": "right color, right place",
+      "partial": "right color, other place",
+      "miss": "color not in the code",
+      "keyboard": "On a keyboard, numbers pick colors, arrows move between slots, Backspace erases and Enter checks."
+    },
+    "victory": {
+      "title": "Code cracked!",
+      "description": "You cracked the code in {attempts} guesses.",
+      "descriptionOne": "On the very first guess! Now that is intuition.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Not this time",
+      "description": "You ran out of guesses. This was the code:"
+    },
+    "share": {
+      "won": "I cracked Color Code ({difficulty}) in {attempts}/{max} guesses on Puzzled.",
+      "lost": "Color Code ({difficulty}) beat me in {max} guesses on Puzzled.",
+      "invite": "Can you crack the color code? Play on Puzzled.",
+      "copied": "Result copied. Paste it wherever you want to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of code-breaking games and how to play better",
+      "time": "Time",
+      "attempts": "Guesses",
+      "remaining": "{count} codes still match the clues.",
+      "remainingOne": "Only 1 code matches the clues. You already know which one!",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
       "settings": "Settings"
     }
   },

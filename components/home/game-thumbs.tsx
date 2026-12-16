@@ -63,7 +63,7 @@ export function TetrisThumb() {
 export function SolitaireThumb() {
   return (
     <svg aria-hidden="true" className={svgClass} width="130" height="110" viewBox="0 0 130 110">
-      <g stroke="#2A1C5C" strokeWidth="2.5">
+      <g stroke="#4A1F06" strokeWidth="2.5">
         <rect x="14" y="22" width="46" height="66" rx="6" fill="#FFFFFF" transform="rotate(-10 37 55)" />
         <rect x="70" y="22" width="46" height="66" rx="6" fill="#FFFFFF" transform="rotate(10 93 55)" />
         <rect x="42" y="14" width="46" height="66" rx="6" fill="#FFFFFF" />

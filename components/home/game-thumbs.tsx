@@ -59,3 +59,37 @@ export function TetrisThumb() {
     </svg>
   );
 }
+
+export function NonogramThumb() {
+  // Um coração 5x5 com as pistas em cima e à esquerda.
+  const picture = ["01010", "11111", "11111", "01110", "00100"];
+  const cell = 15;
+  const left = 19;
+  const top = 19;
+  return (
+    <svg aria-hidden="true" className={svgClass} width="120" height="120" viewBox="0 0 96 96">
+      <rect x={left} y={top} width={cell * 5} height={cell * 5} rx="3" fill="#FFFFFF" stroke="#2A1660" strokeWidth="2.5" />
+      <g fill="#2A1660">
+        {picture.flatMap((line, row) =>
+          [...line].map((value, col) =>
+            value === "1" ? (
+              <rect key={`${row}-${col}`} x={left + col * cell + 1.5} y={top + row * cell + 1.5} width={cell - 3} height={cell - 3} rx="2" />
+            ) : null,
+          ),
+        )}
+      </g>
+      <g fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="9" fill="#2A1660" textAnchor="middle">
+        {["2", "4", "4", "4", "2"].map((clue, col) => (
+          <text key={`c${col}`} x={left + col * cell + cell / 2} y={top - 6}>{clue}</text>
+        ))}
+        {[["1", "1"], ["5"], ["5"], ["3"], ["1"]].map((clues, row) =>
+          clues.map((clue, part) => (
+            <text key={`r${row}-${part}`} x={left - 6 - (clues.length - 1 - part) * 7} y={top + row * cell + cell / 2 + 3}>
+              {clue}
+            </text>
+          )),
+        )}
+      </g>
+    </svg>
+  );
+}

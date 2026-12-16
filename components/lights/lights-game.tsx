@@ -156,7 +156,7 @@ export function LightsGame() {
                           <span
                             data-lights-hint
                             aria-hidden="true"
-                            className="pointer-events-none absolute -inset-1.5 animate-pulse rounded-[14px] border-4 border-[#C9B6FF]"
+                            className="pointer-events-none absolute -inset-1.5 animate-pulse rounded-[14px] border-4 border-[#F4A9CF]"
                           />
                         ) : null}
                       </button>

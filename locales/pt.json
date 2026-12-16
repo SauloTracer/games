@@ -646,6 +646,96 @@
       "settings": "Ajustes"
     }
   },
+  "takuzu": {
+    "title": "Binário",
+    "home": {
+      "name": "Binário",
+      "description": "Preencha a grade com 0 e 1, sem três iguais seguidos e sem linhas repetidas."
+    },
+    "menu": {
+      "subtitle": "Um puzzle de lógica com só dois símbolos.\nComplete a grade com 0 e 1: metade de cada em toda linha e coluna, nunca três iguais seguidos e nenhuma linha ou coluna repetida.",
+      "tagline": "Complete a grade com 0 e 1 seguindo três regras simples.",
+      "play": "Novo jogo",
+      "continue": "Continuar partida",
+      "generating": "Gerando puzzle...",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestTime": "Melhor tempo {value}",
+      "solved": "Resolvidos {value}"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "boardSize": "Tamanho do tabuleiro",
+      "difficulty": "Dificuldade",
+      "easyHint": "Sai só com as regras básicas: evitar trios e completar a contagem de 0 e 1.",
+      "mediumHint": "Também pede a regra de que linhas e colunas não podem se repetir.",
+      "hardHint": "Pede para testar um valor e perceber que ele quebra alguma regra mais adiante.",
+      "sound": "Som ao marcar",
+      "showErrors": "Destacar casas que quebram uma regra",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "board": {
+      "label": "Tabuleiro do Binário",
+      "cell": "Linha {row}, coluna {col}: {value}",
+      "givenCell": "Linha {row}, coluna {col}: {value} (fixa)",
+      "empty": "vazia"
+    },
+    "hud": {
+      "time": "Tempo {value}",
+      "hints": "Dicas usadas {value}"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--"
+    },
+    "hint": {
+      "wrong": "Esta casa estava errada e foi apagada.",
+      "filled": "Esta casa dava para deduzir agora e foi preenchida."
+    },
+    "help": {
+      "line1": "Clique ou toque numa casa vazia para marcar 0, de novo para 1 e mais uma vez para apagar. No mouse, o botão direito faz o caminho inverso.",
+      "line2": "Cada linha e cada coluna precisa ter a mesma quantidade de 0 e 1, sem três símbolos iguais seguidos.",
+      "line3": "Duas linhas não podem ser iguais, nem duas colunas. Todo puzzle tem uma única solução e sai sem chutar.",
+      "keyboard": "No teclado, use as setas para andar pela grade, 0 e 1 para marcar e Delete para apagar."
+    },
+    "victory": {
+      "title": "Puzzle resolvido",
+      "description": "Todas as linhas e colunas estão equilibradas e diferentes entre si.",
+      "retry": "Jogar outro",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Resolvi o Binário {size} ({difficulty}) em {time}.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história e as estratégias do Binário",
+      "time": "Tempo",
+      "filled": "Preenchidas",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "undo": "Desfazer",
+      "hint": "Dica",
+      "clear": "Limpar",
+      "keyClick": "Clique",
+      "keyTap": "Toque",
+      "share": "Compartilhar",
+      "settings": "Ajustes"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Jogos online de lógica, sudoku e clássicos",
     "sudoku": "Sudoku online grátis | Puzzled",

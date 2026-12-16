@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  takuzu: "/takuzu",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  takuzu: {
+    pt: {
+      title: "Binário online | Takuzu grátis | Puzzled",
+      description:
+        "Jogue Binário (Takuzu) online grátis. Preencha a grade com 0 e 1 sem três iguais seguidos, com linhas equilibradas e sem repetição, em 4 tamanhos e 3 níveis.",
+      ogDescription: "O puzzle de lógica com 0 e 1: puzzles de solução única, do 6x6 fácil ao 12x12 difícil.",
+    },
+    en: {
+      title: "Online binary puzzle | Free Takuzu | Puzzled",
+      description:
+        "Play the binary puzzle (Takuzu) online for free. Fill the grid with 0s and 1s, no three in a row, balanced lines and no repeats, in 4 sizes and 3 levels.",
+      ogDescription: "The logic puzzle of 0s and 1s: unique-solution puzzles from an easy 6x6 to a hard 12x12.",
+    },
+    es: {
+      title: "Binario online | Takuzu gratis | Puzzled",
+      description:
+        "Juega al Binario (Takuzu) online gratis. Llena la cuadrícula con 0 y 1 sin tres iguales seguidos, con líneas equilibradas y sin repetir, en 4 tamaños y 3 niveles.",
+      ogDescription: "El puzzle de lógica de 0 y 1: puzzles de solución única, del 6x6 fácil al 12x12 difícil.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

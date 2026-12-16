@@ -5,11 +5,14 @@ import { createContext, useCallback, useContext, useMemo, type ReactNode } from 
 import en from "@/locales/en.json";
 import es from "@/locales/es.json";
 import pt from "@/locales/pt.json";
+import memoryEn from "@/locales/memory/en.json";
+import memoryEs from "@/locales/memory/es.json";
+import memoryPt from "@/locales/memory/pt.json";
 import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 
 export type { Language } from "@/lib/i18n";
 
-type Messages = typeof en;
+type Messages = typeof en & { memory: typeof memoryPt };
 
 type LanguageContextValue = {
   language: Language;
@@ -22,7 +25,12 @@ type LanguageContextValue = {
 };
 
 const STORAGE_KEY = "puzzled-language";
-const dictionaries: Record<Language, Messages> = { en, pt, es };
+// Textos de jogos em arquivo próprio (locales/<jogo>/), mesclados aqui sob o namespace do jogo.
+const dictionaries: Record<Language, Messages> = {
+  en: { ...en, memory: memoryEn },
+  pt: { ...pt, memory: memoryPt },
+  es: { ...es, memory: memoryEs },
+};
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 

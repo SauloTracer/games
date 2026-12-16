@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  memory: "/memory",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  memory: {
+    pt: {
+      title: "Jogo da memória online grátis | Encontre os pares | Puzzled",
+      description:
+        "Jogue o Jogo da memória online grátis. Vire as cartas, encontre todos os pares em 4 níveis de tabuleiro e bata seus recordes de tempo e de jogadas.",
+      ogDescription: "Vire as cartas, encontre os pares e bata seus recordes de tempo e jogadas em 4 tamanhos de tabuleiro.",
+    },
+    en: {
+      title: "Free online Memory Game | Match the pairs | Puzzled",
+      description:
+        "Play the Memory Game online for free. Flip the cards, find every pair on 4 board sizes and beat your best time and fewest moves.",
+      ogDescription: "Flip the cards, match the pairs and beat your best time and moves on 4 board sizes.",
+    },
+    es: {
+      title: "Juego de memoria online gratis | Encuentra las parejas | Puzzled",
+      description:
+        "Juega al Juego de memoria online gratis. Voltea las cartas, encuentra todas las parejas en 4 tamaños de tablero y supera tus récords de tiempo y jugadas.",
+      ogDescription: "Voltea las cartas, encuentra las parejas y supera tus récords de tiempo y jugadas en 4 tamaños de tablero.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  memory: ["jogo da memória", "jogo da memória online", "jogo de pares", "memória", "concentração", "jogo de cartas"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

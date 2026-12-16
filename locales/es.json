@@ -656,5 +656,84 @@
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",
     "privacy": "Privacidad | Puzzled"
+  },
+  "meteoros": {
+    "title": "Meteoros",
+    "homeDescription": "Pilota la nave, rompe rocas espaciales y sobrevive a las oleadas. Funciona en pantallas táctiles.",
+    "menu": {
+      "subtitle": "Gira, acelera y dispara para despejar el cielo.\nCada roca grande se parte en dos más pequeñas, y el espacio se llena cada vez más.\n¿Cuántas oleadas aguantas?",
+      "tagline": "Rompe las rocas antes de que te golpeen.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir puntuación"
+    },
+    "hud": {
+      "bestScore": "Récord {score}",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "fireMode": "Disparo",
+      "autoFire": "Automático",
+      "singleFire": "Tiro a tiro",
+      "fireModeHint": "En automático, mantener el botón de disparo dispara sin parar. En tiro a tiro, cada toque o tecla dispara una vez.",
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "rocks": {
+      "title": "Rocas",
+      "large": "Grande",
+      "medium": "Mediana",
+      "small": "Pequeña",
+      "extraLife": "Vida extra cada {points} puntos."
+    },
+    "controls": {
+      "left": "Girar a la izquierda",
+      "right": "Girar a la derecha",
+      "thrust": "Acelerar",
+      "fire": "Disparar"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "Las rocas te esperan. Reanuda cuando estés listo.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "title": "Fin del juego",
+      "newRecord": "¡Nuevo récord!",
+      "description": "Hiciste {score} puntos y llegaste a la oleada {wave}.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "help": {
+      "desktop": "Teclado: ← y → (o A y D) giran la nave, ↑ (o W) acelera, la barra espaciadora dispara y P pausa.",
+      "mobile": "Táctil: usa los botones debajo del juego. A la izquierda giras la nave; a la derecha aceleras y disparas. Puedes mantener más de un botón a la vez.",
+      "goal": "Destruye todas las rocas para empezar la siguiente oleada. Las rocas grandes se parten en dos medianas, y las medianas en dos pequeñas. La nave conserva el impulso y cruza los bordes de la pantalla, así que acelera de a poco."
+    },
+    "share": {
+      "message": "¡Hice {score} puntos en Meteoros! ☄️🚀",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de los juegos de nave contra meteoros",
+      "score": "Puntos",
+      "best": "Récord",
+      "lives": "Vidas",
+      "wave": "Oleada",
+      "waveTag": "Oleada {wave}",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "boardLabel": "Área de juego: la nave en el centro y rocas espaciales alrededor"
+    }
   }
 }

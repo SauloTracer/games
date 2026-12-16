@@ -189,6 +189,53 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-dos-jogos-de-meteoros",
+    title: "A história dos jogos de nave contra meteoros: inércia, vetores e sobrevivência",
+    description:
+      "De Spacewar! aos fliperamas de 1979, veja como nasceu o jogo de pilotar uma nave entre rochas espaciais e aprenda estratégias para sobreviver mais ondas no Meteoros.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["jogo de nave", "jogo de asteroides", "história dos fliperamas", "gráficos vetoriais", "meteoros online", "estratégia"],
+    callToAction: {
+      href: "/meteoros",
+      label: "Jogar Meteoros",
+    },
+    sections: [
+      {
+        heading: "Uma nave, um computador e muita física",
+        paragraphs: [
+          "Em 1962, estudantes do MIT criaram Spacewar! em um computador PDP-1. Duas naves giravam ao redor de uma estrela, disparavam torpedos e precisavam lidar com gravidade e inércia. Não havia lojas de jogos nem fliperamas; havia uma máquina do tamanho de uma sala e a vontade de ver o que ela conseguia fazer.",
+          "A ideia central de Spacewar! atravessou décadas: a nave não para quando você solta o acelerador. Ela continua deslizando na direção em que estava indo, e girar não muda o movimento, só a mira. Controlar uma nave assim é aprender a pensar em velocidade, não apenas em posição.",
+        ],
+      },
+      {
+        heading: "O fliperama de 1979",
+        paragraphs: [
+          "Em 1979, a Atari lançou Asteroids, criado por Lyle Rains e Ed Logg. O jogador pilotava uma nave triangular no meio de um campo de rochas que se partiam em pedaços menores a cada tiro. O monitor vetorial desenhava linhas finas e brilhantes em vez de pixels, o que dava ao espaço um visual limpo e marcante.",
+          "O jogo virou um dos maiores sucessos da Atari nos fliperamas e ajudou a popularizar a disputa por recordes, com iniciais gravadas na tela de pontuação. A fórmula era simples de entender e difícil de dominar: rochas grandes são lentas, mas cada acerto cria rochas menores e mais rápidas.",
+        ],
+      },
+      {
+        heading: "Um gênero que nunca saiu de moda",
+        paragraphs: [
+          "Depois dos fliperamas, os jogos de nave contra meteoros chegaram a consoles, computadores pessoais, celulares e navegadores. Cada versão mudou algo, como cores, inimigos extras, escudos ou trilha sonora, mas manteve o essencial: uma tela que se emenda nas bordas, uma nave com inércia e um céu que fica mais perigoso a cada onda.",
+          "O Meteoros do Puzzled segue essa tradição com visual próprio. A nave gira, acelera e atira; rochas grandes se dividem em médias, e as médias em pequenas. Cada onda traz mais rochas e um pouco mais de velocidade, e a cada 10.000 pontos você ganha uma vida extra.",
+        ],
+      },
+      {
+        heading: "Estratégias para sobreviver mais ondas",
+        paragraphs: [
+          "Acelere pouco. A tentação é sair voando pela tela, mas a inércia cobra caro: quanto mais rápido você está, mais tempo leva para corrigir o rumo. Jogadores experientes ficam perto do centro, giram para mirar e usam toques curtos no acelerador só para desviar.",
+          "Não quebre tudo ao mesmo tempo. Cada rocha grande vira duas médias, e cada média vira duas pequenas. Se você parte várias rochas grandes de uma vez, a tela enche de fragmentos rápidos. Prefira limpar os pedaços de uma rocha antes de atacar a próxima.",
+          "Lembre que as bordas se emendam. Uma rocha que sai pela direita volta pela esquerda, e seus tiros também. Olhe para os lados da tela antes de se mexer, e use isso a seu favor para acertar rochas que estão do outro lado.",
+          "Por fim, aproveite os segundos de proteção depois de perder uma vida, quando a nave pisca. Use esse tempo para se posicionar, não para atacar sem pensar. Sobreviver é o que mantém a pontuação crescendo.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

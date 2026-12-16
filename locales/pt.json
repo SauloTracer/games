@@ -656,5 +656,84 @@
     "about": "Sobre o Puzzled | Jogos online, lógica e estratégia",
     "contact": "Contato | Puzzled",
     "privacy": "Privacidade | Puzzled"
+  },
+  "meteoros": {
+    "title": "Meteoros",
+    "homeDescription": "Pilote a nave, quebre rochas espaciais e sobreviva às ondas. Funciona no toque.",
+    "menu": {
+      "subtitle": "Gire, acelere e atire para limpar o céu.\nCada rocha grande vira duas menores, e o espaço fica cada vez mais cheio.\nQuantas ondas você aguenta?",
+      "tagline": "Quebre as rochas antes que elas te acertem.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar pontuação"
+    },
+    "hud": {
+      "bestScore": "Recorde {score}",
+      "pause": "Pausar",
+      "resume": "Retomar",
+      "share": "Compartilhar"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "fireMode": "Disparo",
+      "autoFire": "Automático",
+      "singleFire": "Tiro a tiro",
+      "fireModeHint": "No automático, segurar o botão de tiro dispara sem parar. No tiro a tiro, cada toque ou tecla dispara uma vez.",
+      "volume": "Volume",
+      "mute": "Mutar"
+    },
+    "rocks": {
+      "title": "Rochas",
+      "large": "Grande",
+      "medium": "Média",
+      "small": "Pequena",
+      "extraLife": "Vida extra a cada {points} pontos."
+    },
+    "controls": {
+      "left": "Girar para a esquerda",
+      "right": "Girar para a direita",
+      "thrust": "Acelerar",
+      "fire": "Atirar"
+    },
+    "pause": {
+      "title": "Jogo pausado",
+      "description": "As rochas esperam por você. Retome quando estiver pronto.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "title": "Fim de jogo",
+      "newRecord": "Novo recorde!",
+      "description": "Você fez {score} pontos e chegou à onda {wave}.",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "help": {
+      "desktop": "Teclado: ← e → (ou A e D) giram a nave, ↑ (ou W) acelera, a barra de espaço atira e P pausa.",
+      "mobile": "Toque: use os botões abaixo do jogo. À esquerda você gira a nave; à direita, acelera e atira. Dá para segurar mais de um botão ao mesmo tempo.",
+      "goal": "Destrua todas as rochas para começar a próxima onda. Rochas grandes se partem em duas médias, e as médias em duas pequenas. A nave mantém o embalo e atravessa as bordas da tela, então acelere aos poucos."
+    },
+    "share": {
+      "message": "Fiz {score} pontos no Meteoros! ☄️🚀",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história dos jogos de nave contra meteoros",
+      "score": "Pontos",
+      "best": "Recorde",
+      "lives": "Vidas",
+      "wave": "Onda",
+      "waveTag": "Onda {wave}",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keySpace": "Espaço",
+      "boardLabel": "Área do jogo: a nave no centro e rochas espaciais ao redor"
+    }
   }
 }

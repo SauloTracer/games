@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  meteoros: "/meteoros",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  meteoros: {
+    pt: {
+      title: "Meteoros online | Jogo de nave grátis | Puzzled",
+      description:
+        "Jogue Meteoros online grátis. Pilote a nave, destrua rochas espaciais, sobreviva a ondas cada vez mais rápidas e bata seu recorde no teclado ou no toque.",
+      ogDescription: "Um jogo de nave no espaço: gire, acelere, atire e quebre meteoros em pedaços cada vez menores.",
+    },
+    en: {
+      title: "Meteors online | Free space shooter | Puzzled",
+      description:
+        "Play Meteors online for free. Pilot the ship, blast space rocks, survive ever faster waves and beat your record with keyboard or touch controls.",
+      ogDescription: "A space ship game: rotate, thrust, shoot and break meteors into smaller and smaller pieces.",
+    },
+    es: {
+      title: "Meteoros online | Juego de nave gratis | Puzzled",
+      description:
+        "Juega Meteoros online gratis. Pilota la nave, destruye rocas espaciales, sobrevive a oleadas cada vez más rápidas y supera tu récord con teclado o pantalla táctil.",
+      ogDescription: "Un juego de nave en el espacio: gira, acelera, dispara y rompe meteoros en pedazos cada vez más pequeños.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  meteoros: ["jogo de nave", "jogo de asteroides", "meteoros online", "nave espacial", "jogo de tiro no espaço", "arcade online"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

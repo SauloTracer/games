@@ -656,5 +656,84 @@
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",
     "privacy": "Privacy | Puzzled"
+  },
+  "meteoros": {
+    "title": "Meteors",
+    "homeDescription": "Pilot the ship, break space rocks and survive the waves. Works on touch screens.",
+    "menu": {
+      "subtitle": "Rotate, thrust and shoot to clear the sky.\nEvery big rock splits into two smaller ones, and space keeps getting crowded.\nHow many waves can you last?",
+      "tagline": "Break the rocks before they hit you.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share score"
+    },
+    "hud": {
+      "bestScore": "Best {score}",
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "fireMode": "Firing",
+      "autoFire": "Automatic",
+      "singleFire": "Single shot",
+      "fireModeHint": "In automatic mode, holding the fire button keeps shooting. In single shot, each tap or key press fires once.",
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "rocks": {
+      "title": "Rocks",
+      "large": "Large",
+      "medium": "Medium",
+      "small": "Small",
+      "extraLife": "Extra life every {points} points."
+    },
+    "controls": {
+      "left": "Rotate left",
+      "right": "Rotate right",
+      "thrust": "Thrust",
+      "fire": "Fire"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "The rocks will wait for you. Resume when you are ready.",
+      "resume": "Continue"
+    },
+    "gameOver": {
+      "title": "Game over",
+      "newRecord": "New record!",
+      "description": "You scored {score} points and reached wave {wave}.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "help": {
+      "desktop": "Keyboard: ← and → (or A and D) rotate the ship, ↑ (or W) thrusts, the space bar fires and P pauses.",
+      "mobile": "Touch: use the buttons below the game. On the left you rotate the ship; on the right you thrust and fire. You can hold more than one button at a time.",
+      "goal": "Destroy every rock to start the next wave. Large rocks split into two medium ones, and medium ones into two small ones. The ship keeps its momentum and wraps around the screen edges, so thrust in short bursts."
+    },
+    "share": {
+      "message": "I scored {score} points in Meteors! ☄️🚀",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of ship-versus-meteor games",
+      "score": "Score",
+      "best": "Best",
+      "lives": "Lives",
+      "wave": "Wave",
+      "waveTag": "Wave {wave}",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "boardLabel": "Game area: the ship in the middle with space rocks around it"
+    }
   }
 }

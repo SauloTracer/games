@@ -23,6 +23,7 @@ export function PrivacyPageContent() {
           <li>{t("privacy.localItemSnake")}</li>
           <li>{t("privacy.localItemSlide")}</li>
           <li>{t("privacy.localItemTetris")}</li>
+          <li>{t("privacy.localItemSolitaire")}</li>
         </ul>
       </section>
 

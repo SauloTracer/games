@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  solitaire: "/solitaire",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  solitaire: {
+    pt: {
+      title: "Paciência online grátis | Klondike | Puzzled",
+      description:
+        "Jogue Paciência (Klondike) online grátis. Arraste ou toque nas cartas, vire 1 ou 3 do monte, desfaça jogadas, peça dicas e bata seus recordes sem instalar nada.",
+      ogDescription: "O clássico jogo de cartas no navegador, feito para mouse e toque, com dicas, desfazer e recordes locais.",
+    },
+    en: {
+      title: "Free online Solitaire | Klondike | Puzzled",
+      description:
+        "Play Klondike Solitaire online for free. Drag or tap the cards, draw 1 or 3 from the stock, undo moves, ask for hints and beat your records without installing anything.",
+      ogDescription: "The classic card game in your browser, built for mouse and touch, with hints, undo and local records.",
+    },
+    es: {
+      title: "Solitario online gratis | Klondike | Puzzled",
+      description:
+        "Juega al Solitario (Klondike) online gratis. Arrastra o toca las cartas, saca 1 o 3 del mazo, deshaz jugadas, pide pistas y supera tus récords sin instalar nada.",
+      ogDescription: "El clásico juego de cartas en el navegador, pensado para ratón y pantalla táctil, con pistas, deshacer y récords locales.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

@@ -59,3 +59,17 @@ export function TetrisThumb() {
     </svg>
   );
 }
+
+export function SolitaireThumb() {
+  return (
+    <svg aria-hidden="true" className={svgClass} width="130" height="110" viewBox="0 0 130 110">
+      <g stroke="#2A1C5C" strokeWidth="2.5">
+        <rect x="14" y="22" width="46" height="66" rx="6" fill="#FFFFFF" transform="rotate(-10 37 55)" />
+        <rect x="70" y="22" width="46" height="66" rx="6" fill="#FFFFFF" transform="rotate(10 93 55)" />
+        <rect x="42" y="14" width="46" height="66" rx="6" fill="#FFFFFF" />
+      </g>
+      <text x="48" y="32" fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="16" fill="#D23C3C">A</text>
+      <path d="M65 64 56.6 55.7c-2.3-2.3-2.2-6 .3-8 2.2-1.8 5.4-1.4 7.2.7l.9 1.1.9-1.1c1.8-2.1 5-2.5 7.2-.7 2.5 2 2.6 5.7.3 8z" fill="#D23C3C" />
+    </svg>
+  );
+}

@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "solitaire": "Solitario",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playSolitaire": "Solitario",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "solitaireDescription": "El clásico de cartas: arma las cuatro pilas del As al Rey, arrastrando o tocando.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -236,6 +239,7 @@
     "localItemSnake": "Configuración de Snake y mejor puntuación local.",
     "localItemSlide": "Configuración, récords y resultado reciente de Slide Puzzle.",
     "localItemTetris": "Configuración, récord, ranking local y preferencias de Tetris.",
+    "localItemSolitaire": "Configuración, récords, último resultado y partida en curso del Solitario.",
     "noAccountTitle": "Sin cuenta en Puzzled",
     "noAccountBody": "Puzzled no pide iniciar sesión para jugar. En el estado actual del sitio, el progreso de los juegos no se sincroniza entre teléfonos, computadoras o navegadores diferentes.",
     "controlTitle": "Cómo borrar estos datos",
@@ -644,6 +648,110 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "solitaire": {
+    "title": "Solitario",
+    "menu": {
+      "subtitle": "El clásico juego de cartas, tal como lo recuerdas.\nLleva las 52 cartas a las cuatro fundaciones, del As al Rey, alternando colores en el tablero.",
+      "tagline": "Arma las cuatro pilas, del As al Rey.",
+      "play": "Nueva partida",
+      "continue": "Continuar partida",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "wins": "Victorias {wins} de {played}",
+      "bestTime": "Mejor tiempo {value}",
+      "bestMoves": "Menos jugadas {value}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "draw": "Cartas que se sacan del mazo",
+      "draw1": "Sacar 1",
+      "draw3": "Sacar 3",
+      "drawHint": "Sacar 3 es el modo tradicional y mucho más difícil. El cambio vale desde la próxima partida.",
+      "sound": "Sonidos",
+      "tapToMove": "Tocar una carta la mueve al mejor lugar",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "moves": "{value} jugadas"
+    },
+    "records": {
+      "title": "Récords · {mode}",
+      "none": "--"
+    },
+    "board": {
+      "stock": "Mazo: sacar cartas",
+      "recycle": "Devolver el descarte al mazo",
+      "waste": "Descarte",
+      "foundation": "Fundación",
+      "column": "Columna {n}"
+    },
+    "cards": {
+      "label": "{rank} de {suit}",
+      "hidden": "Carta boca abajo",
+      "ranks": {
+        "1": "As",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "Jota",
+        "12": "Reina",
+        "13": "Rey"
+      },
+      "suits": {
+        "spades": "picas",
+        "hearts": "corazones",
+        "diamonds": "diamantes",
+        "clubs": "tréboles"
+      }
+    },
+    "status": {
+      "noMoves": "No hay jugadas a la vista. Prueba a deshacer algunas jugadas o empieza una nueva partida."
+    },
+    "help": {
+      "line1": "Arrastra una carta (o una secuencia) a otra columna o a las fundaciones. Si prefieres, toca la carta y irá sola al mejor lugar.",
+      "line2": "En el tablero, las cartas bajan en orden y alternan colores: un 7 negro va sobre un 8 rojo. Solo un Rey puede ocupar una columna vacía.",
+      "line3": "Toca el mazo para sacar cartas. Cuando todo esté boca arriba, las cartas suben solas a las fundaciones."
+    },
+    "victory": {
+      "title": "¡Solitario resuelto!",
+      "description": "Las 52 cartas están en las fundaciones.",
+      "retry": "Jugar otra vez",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví el Solitario (sacando {draw}) en {time} con {moves} jugadas.",
+      "copied": "Texto copiado al portapapeles. ¡Pégalo donde quieras compartirlo!"
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Solitario y cómo ganar más partidas",
+      "time": "Tiempo",
+      "moves": "Jugadas",
+      "progress": "Progreso",
+      "cardsHome": "{count} de 52 cartas en las fundaciones",
+      "newGame": "Nueva partida",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "menu": "Menú",
+      "settings": "Ajustes",
+      "keyDrag": "Arrastra",
+      "keyTap": "Toca"
     }
   },
   "pageTitles": {

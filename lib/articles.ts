@@ -189,6 +189,52 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-da-paciencia",
+    title: "A história da Paciência: do baralho de salão ao clique do mouse",
+    description:
+      "Conheça a origem da Paciência, por que a versão Klondike virou o padrão nos computadores e quais estratégias ajudam a ganhar mais partidas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história da paciência", "paciência klondike", "como ganhar paciência", "jogo de cartas", "solitaire"],
+    callToAction: {
+      href: "/solitaire",
+      label: "Jogar Paciência",
+    },
+    sections: [
+      {
+        heading: "Um jogo para uma pessoa só",
+        paragraphs: [
+          "A Paciência é uma família de jogos de cartas feitos para jogar sozinho. A ideia aparece na Europa por volta do fim do século XVIII, e os primeiros registros vêm de países como Alemanha e regiões nórdicas. O nome já diz muito: em alemão, Geduld; em francês e inglês, patience. Não há adversário, apenas o baralho embaralhado e a vontade de colocá-lo em ordem.",
+          "Ao longo do século XIX, as paciências viraram passatempo de salão e ganharam livros dedicados só a elas, com dezenas de variações e regras diferentes. Uma lenda famosa diz que Napoleão passava o tempo com paciências durante o exílio. Não há prova firme disso, mas alguns jogos levam o nome dele até hoje, sinal de como o passatempo se espalhou.",
+        ],
+      },
+      {
+        heading: "Klondike: a versão que todo mundo conhece",
+        paragraphs: [
+          "Entre tantas variações, a mais conhecida é a Klondike: sete colunas com uma carta virada no topo de cada uma, um monte de onde se viram cartas e quatro fundações que precisam ser montadas do Ás ao Rei, uma para cada naipe. O nome costuma ser associado à corrida do ouro de Klondike, no Canadá, no fim do século XIX, época em que o jogo ficou popular na América do Norte.",
+          "O que torna a Klondike tão boa é o equilíbrio entre sorte e decisão. A distribuição das cartas é aleatória, mas quase toda jogada tem uma alternativa: mover esta carta ou aquela, virar o monte agora ou esperar, liberar uma coluna ou guardar a carta para depois. É simples de aprender e difícil de dominar.",
+        ],
+      },
+      {
+        heading: "Do baralho para a tela",
+        paragraphs: [
+          "A Paciência ganhou uma segunda vida com os computadores pessoais. Em 1990, uma versão da Klondike passou a vir instalada no Windows 3.0, criada por um estagiário da Microsoft, com cartas desenhadas pela designer Susan Kare. Conta-se que ela também servia para ensinar as pessoas a usar o mouse: arrastar uma carta e soltá-la no lugar certo era o treino perfeito para clicar e arrastar.",
+          "Daí em diante, a Paciência virou um dos jogos mais jogados do mundo, presente em escritórios, casas e, mais tarde, celulares. O toque na tela trouxe outra facilidade: tocar em uma carta para que ela vá sozinha para o melhor lugar. No Puzzled, dá para jogar dos dois jeitos, arrastando ou tocando, e ainda desfazer jogadas e pedir dicas.",
+        ],
+      },
+      {
+        heading: "Estratégias para ganhar mais partidas",
+        paragraphs: [
+          "Nem toda partida tem solução, mas estudos feitos com computador indicam que a maioria das distribuições da Klondike pode ser vencida quando se joga sem errar. A diferença entre ganhar e perder costuma estar em poucas decisões. A primeira regra é priorizar as cartas viradas para baixo: sempre que puder, faça a jogada que revela uma carta nova, de preferência nas colunas que escondem mais cartas.",
+          "Ases e dois podem subir para as fundações sem medo. Já as cartas médias, como um 5 ou um 6, às vezes são mais úteis no tabuleiro, servindo de base para outra sequência. Antes de esvaziar uma coluna, confira se há um Rei pronto para ocupá-la; uma coluna vazia sem Rei não ajuda em nada. E prefira jogadas do tabuleiro às do monte: o monte continua lá, mas uma carta escondida no tabuleiro só aparece se você abrir caminho.",
+          "No modo virar 3, a ordem do monte importa muito. Tirar uma carta do descarte muda quais cartas vão aparecer na próxima volta, então pense antes de usar a carta de cima só porque ela encaixa. Por fim, use o botão Desfazer para explorar: na Paciência, testar um caminho e voltar atrás é a melhor forma de aprender a ler o tabuleiro.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

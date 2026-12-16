@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "solitaire": "Solitaire",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playSolitaire": "Solitaire",
     "articles": "Articles",
     "contact": "Contact",
     "featuredArticlesKicker": "Reading",
@@ -67,6 +69,7 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "solitaireDescription": "The card classic: build the four piles from Ace to King, by dragging or tapping.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -236,6 +239,7 @@
     "localItemSnake": "Snake settings and local best score.",
     "localItemSlide": "Slide Puzzle settings, records, and recent result.",
     "localItemTetris": "Tetris settings, high score, local ranking, and preferences.",
+    "localItemSolitaire": "Solitaire settings, records, latest result and game in progress.",
     "noAccountTitle": "No Puzzled account",
     "noAccountBody": "Puzzled does not ask you to log in before playing. In the current state of the site, game progress is not synchronized across different phones, computers, or browsers.",
     "controlTitle": "How to delete this data",
@@ -644,6 +648,110 @@
       "keySwipe": "Swipe",
       "keyTap": "Tap",
       "settings": "Settings"
+    }
+  },
+  "solitaire": {
+    "title": "Solitaire",
+    "menu": {
+      "subtitle": "The classic card game, just the way you remember it.\nMove all 52 cards to the four foundations, Ace to King, alternating colors on the tableau.",
+      "tagline": "Build the four piles, from Ace to King.",
+      "play": "New game",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "wins": "Wins {wins} of {played}",
+      "bestTime": "Best time {value}",
+      "bestMoves": "Fewest moves {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "draw": "Cards drawn from the stock",
+      "draw1": "Draw 1",
+      "draw3": "Draw 3",
+      "drawHint": "Draw 3 is the traditional and much harder mode. The change applies from the next game.",
+      "sound": "Sounds",
+      "tapToMove": "Tapping a card moves it to the best spot",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "moves": "{value} moves"
+    },
+    "records": {
+      "title": "Records · {mode}",
+      "none": "--"
+    },
+    "board": {
+      "stock": "Stock: draw cards",
+      "recycle": "Return the waste to the stock",
+      "waste": "Waste",
+      "foundation": "Foundation",
+      "column": "Column {n}"
+    },
+    "cards": {
+      "label": "{rank} of {suit}",
+      "hidden": "Face-down card",
+      "ranks": {
+        "1": "Ace",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "Jack",
+        "12": "Queen",
+        "13": "King"
+      },
+      "suits": {
+        "spades": "spades",
+        "hearts": "hearts",
+        "diamonds": "diamonds",
+        "clubs": "clubs"
+      }
+    },
+    "status": {
+      "noMoves": "No moves in sight. Try undoing a few moves or start a new game."
+    },
+    "help": {
+      "line1": "Drag a card (or a run of cards) to another column or to the foundations. If you prefer, tap the card and it goes to the best spot on its own.",
+      "line2": "On the tableau, cards go down in order and alternate colors: a black 7 goes on a red 8. Only a King can fill an empty column.",
+      "line3": "Tap the stock to draw cards. Once everything is face up, the cards climb to the foundations by themselves."
+    },
+    "victory": {
+      "title": "Solitaire solved!",
+      "description": "All 52 cards are on the foundations.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved Solitaire (draw {draw}) in {time} with {moves} moves.",
+      "copied": "Text copied to the clipboard. Paste it wherever you want to share!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Solitaire and how to win more games",
+      "time": "Time",
+      "moves": "Moves",
+      "progress": "Progress",
+      "cardsHome": "{count} of 52 cards on the foundations",
+      "newGame": "New game",
+      "undo": "Undo",
+      "hint": "Hint",
+      "menu": "Menu",
+      "settings": "Settings",
+      "keyDrag": "Drag",
+      "keyTap": "Tap"
     }
   },
   "pageTitles": {

@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  breakout: "/breakout",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  breakout: {
+    pt: {
+      title: "Quebra-blocos online grátis | Jogo de arcade | Puzzled",
+      description:
+        "Jogue Quebra-blocos online grátis. Rebata a bolinha com a raquete, quebre todos os tijolos de 12 fases, pegue itens e bata seu recorde no navegador ou no celular.",
+      ogDescription: "Raquete, bolinha e 12 fases de tijolos para quebrar, com itens, recorde local e controle por toque.",
+    },
+    en: {
+      title: "Free online Brick Breaker | Arcade game | Puzzled",
+      description:
+        "Play Brick Breaker online for free. Bounce the ball off your paddle, smash every brick across 12 levels, catch power-ups and beat your record on desktop or mobile.",
+      ogDescription: "A paddle, a ball and 12 levels of bricks to smash, with power-ups, a local record and touch controls.",
+    },
+    es: {
+      title: "Rompebloques online gratis | Juego arcade | Puzzled",
+      description:
+        "Juega Rompebloques online gratis. Rebota la pelota con la paleta, rompe todos los ladrillos de 12 niveles, atrapa potenciadores y supera tu récord en el navegador o el móvil.",
+      ogDescription: "Una paleta, una pelota y 12 niveles de ladrillos para romper, con potenciadores, récord local y control táctil.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

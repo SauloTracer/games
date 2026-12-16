@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "reversi": "Reversi",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playReversi": "Reversi",
     "articles": "Articles",
     "contact": "Contact",
     "featuredArticlesKicker": "Reading",
@@ -67,6 +69,7 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "reversiDescription": "Outflank your opponent's discs and flip the board, against the computer or with a friend.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -646,12 +649,107 @@
       "settings": "Settings"
     }
   },
+  "reversi": {
+    "title": "Reversi",
+    "menu": {
+      "subtitle": "Outflank, flip and take over the board!\nEvery move flips the opponent's discs trapped between yours. Finish with more discs of your colour to win.",
+      "tagline": "Flip your opponent's discs and finish with more of your colour.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "modeCpu": "Against the computer · {difficulty}",
+      "modeLocal": "2 players on one device",
+      "record": "Wins {wins} · Losses {losses} · Draws {draws}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "mode": "Game mode",
+      "modeCpu": "Against the computer",
+      "modeLocal": "2 players",
+      "difficulty": "Difficulty",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "color": "Your discs",
+      "colorBlack": "Black (moves first)",
+      "colorWhite": "White",
+      "colorRandom": "Random",
+      "hints": "Show possible moves",
+      "sound": "Move sound",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "black": "Black",
+      "white": "White",
+      "you": "You",
+      "cpu": "Computer",
+      "turnYou": "Your turn.",
+      "turnCpu": "The computer is thinking…",
+      "turnBlack": "Black to move.",
+      "turnWhite": "White to move.",
+      "passed": "{player} had no move and passed.",
+      "moves": "Moves: {value}"
+    },
+    "records": {
+      "title": "Records · {difficulty}",
+      "bestMargin": "Biggest win {value}",
+      "none": "--",
+      "localNote": "Two-player games don't count towards records."
+    },
+    "board": {
+      "label": "Reversi board",
+      "black": "black disc",
+      "white": "white disc",
+      "empty": "empty",
+      "playHere": "possible move"
+    },
+    "help": {
+      "line1": "Click or tap an empty square that traps one or more of your opponent's discs in a straight line between the new disc and another of yours. The trapped discs flip to your colour.",
+      "line2": "Lines count horizontally, vertically and diagonally, in several directions at once. If you have no legal move, you pass.",
+      "line3": "The game ends when nobody can move. Whoever has more discs wins. The light dots on the board show where you can play."
+    },
+    "result": {
+      "win": "You won!",
+      "lose": "The computer won",
+      "draw": "Draw",
+      "blackWins": "Black wins!",
+      "whiteWins": "White wins!",
+      "score": "Black {black} × {white} White",
+      "level": "{difficulty} level",
+      "retry": "Play again",
+      "review": "View board",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I finished a game of Reversi on Puzzled: black {black} × {white} white.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Reversi",
+      "newGame": "New game",
+      "menu": "Menu",
+      "undo": "Undo",
+      "settings": "Settings",
+      "share": "Share",
+      "keyClick": "Click",
+      "keyTap": "Tap"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Online logic games, sudoku and classics",
     "sudoku": "Free online Sudoku | Puzzled",
     "snake": "Free online Snake | Classic snake game | Puzzled",
     "slide": "Online sliding puzzle | Free 15 puzzle | Puzzled",
     "tetris": "Online Tetris | Free action puzzle | Puzzled",
+    "reversi": "Free online Reversi | Play against the computer | Puzzled",
     "articles": "Puzzled | Articles | Game stories and tutorials",
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",

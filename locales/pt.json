@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Racha Cuca",
     "tetris": "Tetris",
+    "reversi": "Reversi",
     "articles": "Artigos",
     "about": "Sobre",
     "contact": "Contato",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
     "playTetris": "Tetris",
+    "playReversi": "Reversi",
     "articles": "Artigos",
     "contact": "Contato",
     "featuredArticlesKicker": "Leitura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "reversiDescription": "Cerque as peças do adversário e vire o tabuleiro, contra o computador ou a dois.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -646,12 +649,107 @@
       "settings": "Ajustes"
     }
   },
+  "reversi": {
+    "title": "Reversi",
+    "menu": {
+      "subtitle": "Cerque, vire e domine o tabuleiro!\nCada jogada vira as peças do adversário presas entre as suas. Termine com mais peças da sua cor para vencer.",
+      "tagline": "Vire as peças do adversário e termine com mais peças da sua cor.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "modeCpu": "Contra o computador · {difficulty}",
+      "modeLocal": "2 jogadores no mesmo aparelho",
+      "record": "Vitórias {wins} · Derrotas {losses} · Empates {draws}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "mode": "Modo de jogo",
+      "modeCpu": "Contra o computador",
+      "modeLocal": "2 jogadores",
+      "difficulty": "Dificuldade",
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil",
+      "color": "Suas peças",
+      "colorBlack": "Pretas (começam)",
+      "colorWhite": "Brancas",
+      "colorRandom": "Sorteio",
+      "hints": "Mostrar jogadas possíveis",
+      "sound": "Som das jogadas",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "black": "Pretas",
+      "white": "Brancas",
+      "you": "Você",
+      "cpu": "Computador",
+      "turnYou": "Sua vez.",
+      "turnCpu": "O computador está pensando…",
+      "turnBlack": "Vez das pretas.",
+      "turnWhite": "Vez das brancas.",
+      "passed": "{player} não tinha jogada e passou a vez.",
+      "moves": "Jogadas: {value}"
+    },
+    "records": {
+      "title": "Recordes · {difficulty}",
+      "bestMargin": "Maior vitória {value}",
+      "none": "--",
+      "localNote": "Partidas a 2 jogadores não contam para os recordes."
+    },
+    "board": {
+      "label": "Tabuleiro do Reversi",
+      "black": "peça preta",
+      "white": "peça branca",
+      "empty": "vazia",
+      "playHere": "jogada possível"
+    },
+    "help": {
+      "line1": "Clique ou toque numa casa vazia que prenda uma ou mais peças do adversário em linha reta, entre a peça nova e outra sua. As peças presas viram para a sua cor.",
+      "line2": "Vale prender na horizontal, na vertical e na diagonal, em várias direções ao mesmo tempo. Se você não tiver jogada, passa a vez.",
+      "line3": "A partida acaba quando ninguém consegue jogar. Vence quem tiver mais peças. Os pontos claros no tabuleiro mostram onde dá para jogar."
+    },
+    "result": {
+      "win": "Você venceu!",
+      "lose": "O computador venceu",
+      "draw": "Empate",
+      "blackWins": "As pretas venceram!",
+      "whiteWins": "As brancas venceram!",
+      "score": "Pretas {black} × {white} Brancas",
+      "level": "Nível {difficulty}",
+      "retry": "Jogar novamente",
+      "review": "Ver tabuleiro",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Terminei uma partida de Reversi no Puzzled: pretas {black} × {white} brancas.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história e a estratégia do Reversi",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "undo": "Desfazer",
+      "settings": "Ajustes",
+      "share": "Compartilhar",
+      "keyClick": "Clique",
+      "keyTap": "Toque"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Jogos online de lógica, sudoku e clássicos",
     "sudoku": "Sudoku online grátis | Puzzled",
     "snake": "Snake online grátis | Jogo da cobrinha | Puzzled",
     "slide": "Racha Cuca online | Slide Puzzle grátis | Puzzled",
     "tetris": "Tetris online | Puzzle de ação grátis | Puzzled",
+    "reversi": "Reversi online grátis | Jogue contra o computador | Puzzled",
     "articles": "Puzzled | Artigos | Histórias de jogos e tutoriais",
     "about": "Sobre o Puzzled | Jogos online, lógica e estratégia",
     "contact": "Contato | Puzzled",

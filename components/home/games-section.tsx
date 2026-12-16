@@ -4,6 +4,7 @@ import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb } from "@/components/home/game-thumbs";
+import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -24,6 +25,7 @@ const GAMES: Game[] = [
   { id: "snake", href: "/snake", nameKey: "home.playSnake", descriptionKey: "home.snakeDescription", category: "reflex", Thumb: SnakeThumb, thumbClass: "bg-snake", tagClass: "sm:bg-snake-soft sm:text-snake-ink" },
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", category: "logic", Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
   { id: "tetris", href: "/tetris", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", category: "reflex", Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
+  { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", category: "logic", Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

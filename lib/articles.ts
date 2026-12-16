@@ -189,6 +189,65 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-reversi",
+    title: "A história do Reversi: da Inglaterra vitoriana à estratégia dos cantos",
+    description:
+      "Conheça a origem do Reversi, como uma regra simples de cercar e virar peças virou um clássico de tabuleiro e quais ideias de estratégia ajudam a vencer.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história do reversi", "estratégia de reversi", "como jogar reversi", "jogo de tabuleiro", "cantos e mobilidade"],
+    callToAction: {
+      href: "/reversi",
+      label: "Jogar Reversi",
+    },
+    sections: [
+      {
+        heading: "Uma rivalidade na Inglaterra do século XIX",
+        paragraphs: [
+          "O Reversi nasceu na Inglaterra, por volta de 1883, e começou cercado de disputa. Dois ingleses, Lewis Waterman e John W. Mollett, afirmavam ter inventado o jogo, e a briga sobre quem chegou primeiro foi parar nas revistas da época. O nome Reversi vem justamente do gesto central da partida: reverter as peças do adversário para a sua cor.",
+          "A versão vitoriana já tinha a ideia que define o jogo até hoje. Uma peça colocada no tabuleiro prende, em linha reta, as peças inimigas que ficam entre ela e outra peça da mesma cor, e todas as peças presas mudam de lado. Os detalhes, porém, eram diferentes: cada jogador tinha um estoque limitado de peças e a abertura no centro não era fixa. O jogo fez sucesso como passatempo de salão e chegou a outros países europeus ainda no fim do século XIX.",
+        ],
+      },
+      {
+        heading: "O renascimento japonês e as regras modernas",
+        paragraphs: [
+          "No começo dos anos 1970, o japonês Goro Hasegawa popularizou uma versão com regras padronizadas: tabuleiro de 8 por 8, 64 peças de duas faces, quatro peças cruzadas no centro e as pretas começando. Lançada comercialmente no Japão com o nome Othello, essa versão virou febre e fixou as regras que quase todo mundo usa hoje, inclusive o Puzzled.",
+          "A partir de 1977, campeonatos mundiais passaram a reunir jogadores de vários países, e o Japão dominou boa parte dos títulos. O jogo também ganhou fama pelo slogan de que se aprende em um minuto e se domina numa vida inteira. É uma descrição honesta: as regras cabem em três frases, mas a estratégia contradiz a intuição de quem está começando.",
+        ],
+      },
+      {
+        heading: "Computadores e um jogo quase resolvido",
+        paragraphs: [
+          "O Reversi sempre foi um campo de testes para a inteligência artificial. O número de jogadas possíveis em cada lance é pequeno e o fim da partida é fácil de calcular, o que permite que programas pesquisem muitos lances à frente. Em 1997, o programa Logistello venceu o campeão mundial Takeshi Murakami por 6 a 0, poucos meses depois de outro marco famoso dos computadores contra humanos, no xadrez.",
+          "Em 2023, um pesquisador japonês publicou um estudo afirmando ter resolvido o Reversi 8 por 8 de forma fraca: com jogo perfeito dos dois lados, a partida termina empatada. Isso não tira a graça do jogo para pessoas, já que nenhum humano consegue memorizar essa perfeição, mas confirma o quanto o equilíbrio entre os dois lados é delicado.",
+        ],
+      },
+      {
+        heading: "Primeira lição: mais peças nem sempre é melhor",
+        paragraphs: [
+          "O erro mais comum de quem começa é escolher sempre a jogada que vira mais peças. No meio da partida, ter muitas peças costuma ser um problema: cada peça sua é uma ponte que o adversário pode usar para jogar, e um tabuleiro cheio da sua cor deixa você com poucas opções. Jogadores fortes muitas vezes passam o meio do jogo com menos peças e viram o placar só nos últimos lances.",
+          "A ideia que substitui a contagem é a mobilidade. Prefira jogadas que deixem você com muitas opções no próximo lance e o adversário com poucas. Jogadas silenciosas, que viram uma ou duas peças no interior do tabuleiro sem abrir caminhos novos, costumam ser as melhores. Quando o adversário fica sem boas jogadas, ele é obrigado a entregar posições importantes.",
+        ],
+      },
+      {
+        heading: "Cantos, casas X e bordas",
+        paragraphs: [
+          "Os quatro cantos são as casas mais valiosas do tabuleiro, porque uma peça no canto nunca pode ser virada. A partir de um canto, o jogador consegue construir bordas e blocos estáveis que ficam com ele até o fim. Por isso, boa parte da estratégia gira em torno de conquistar cantos e de não oferecê-los ao adversário.",
+          "As casas diagonais vizinhas a cada canto, chamadas de casas X, são as mais perigosas. Jogar nelas com o canto vazio quase sempre abre caminho para o adversário tomar o canto. As casas laterais ao lado do canto, chamadas de casas C, também pedem cuidado. Já as bordas, longe dos cantos, são boas quando formam linhas que o adversário não consegue atacar.",
+        ],
+      },
+      {
+        heading: "Como treinar no Puzzled",
+        paragraphs: [
+          "O Reversi do Puzzled tem três níveis contra o computador. O Fácil prefere virar muitas peças e não presta atenção nos cantos, o que é ótimo para testar a ideia da mobilidade. O Médio pensa dois lances à frente e conhece o valor das casas. O Difícil pesquisa mais fundo e calcula o fim da partida com exatidão nas últimas casas, então qualquer canto entregue costuma custar a vitória.",
+          "Também dá para jogar a dois no mesmo aparelho, passando o celular ou dividindo o teclado e o mouse. Use os pontos de ajuda para ver as jogadas possíveis, o botão Desfazer para testar alternativas e o recorde por nível para acompanhar sua evolução. Comece pelos cantos e pela mobilidade, e o placar final vai mudar mais rápido do que parece.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

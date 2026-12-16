@@ -646,6 +646,94 @@
       "settings": "Ajustes"
     }
   },
+  "mahjong": {
+    "title": "Mahjong Paciência",
+    "homeDescription": "Forme pares de peças livres e desmonte a pilha até limpar a mesa.",
+    "menu": {
+      "subtitle": "Encontre pares de peças iguais e tire-as da mesa.\nSó vale tirar peças livres: sem nada em cima e com um dos lados aberto. Toda partida tem solução.",
+      "tagline": "Forme pares de peças livres até limpar a mesa.",
+      "layout": "Montagem",
+      "tiles": "{count} peças",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestTime": "Melhor tempo {value}",
+      "wins": "Vitórias {value}"
+    },
+    "layouts": {
+      "piramide": "Pirâmide",
+      "fortaleza": "Fortaleza",
+      "muralha": "Muralha"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "sound": "Sons das peças",
+      "highlight": "Destacar peças livres",
+      "highlightHelp": "Esmaece as peças presas para você enxergar só as que podem sair. Desligue para um desafio maior.",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "suits": {
+      "dots": "pontos",
+      "bars": "barras",
+      "glyphs": "círculo",
+      "winds": "vento",
+      "gems": "gema"
+    },
+    "board": {
+      "label": "Mesa de Mahjong",
+      "blocked": "presa"
+    },
+    "records": {
+      "title": "Recordes desta montagem",
+      "none": "--"
+    },
+    "notice": {
+      "blocked": "Essa peça está presa: tire antes as peças de cima ou de um dos lados.",
+      "noMoves": "Não há mais pares livres. Use Desfazer ou Embaralhar.",
+      "noSolution": "Daqui a mesa não fecha mais. Desfaça algumas jogadas ou embaralhe as peças.",
+      "stuck": "As peças que sobraram estão empilhadas sem saída. Use Desfazer ou comece de novo.",
+      "shuffled": "Peças embaralhadas. Ainda há um caminho até o fim.",
+      "copied": "Texto de compartilhamento pronto. Se não abriu a janela de compartilhar, ele foi copiado: é só colar."
+    },
+    "help": {
+      "line1": "Clique ou toque em duas peças livres com o mesmo desenho para tirá-las da mesa.",
+      "line2": "Uma peça está livre quando não tem nenhuma peça em cima e o lado esquerdo ou o direito está aberto. Peças presas ficam mais apagadas.",
+      "line3": "Sem pares à vista? Peça uma dica, desfaça a última jogada ou embaralhe as peças que restam. Toda montagem é distribuída com solução garantida."
+    },
+    "victory": {
+      "title": "Mesa limpa!",
+      "description": "Você tirou todas as peças da montagem.",
+      "time": "Tempo {value}",
+      "shuffles": "Embaralhadas {value}",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Limpei a mesa do Mahjong Paciência ({layout}) em {time} no Puzzled.",
+      "invite": "Venha jogar Mahjong Paciência no Puzzled."
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do Mahjong Paciência e como jogar melhor",
+      "time": "Tempo",
+      "tilesLeft": "Peças",
+      "movesAvailable": "Pares livres agora: {count}",
+      "hint": "Dica",
+      "undo": "Desfazer",
+      "shuffle": "Embaralhar",
+      "menu": "Menu",
+      "newGame": "Novo jogo",
+      "keyClick": "Clique",
+      "keyTap": "Toque"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Jogos online de lógica, sudoku e clássicos",
     "sudoku": "Sudoku online grátis | Puzzled",

@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  mahjong: "/mahjong",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  mahjong: {
+    pt: {
+      title: "Mahjong Paciência online grátis | Puzzled",
+      description:
+        "Jogue Mahjong Paciência online grátis. Forme pares de peças livres, limpe a mesa em três montagens com solução garantida e bata seu melhor tempo.",
+      ogDescription: "Peças em camadas, pares iguais e montagens que sempre têm solução, com dica, desfazer e embaralhar.",
+    },
+    en: {
+      title: "Free online Mahjong Solitaire | Puzzled",
+      description:
+        "Play Mahjong Solitaire online for free. Match pairs of free tiles, clear the table in three layouts that always have a solution and beat your best time.",
+      ogDescription: "Layered tiles, matching pairs and layouts that can always be solved, with hint, undo and shuffle.",
+    },
+    es: {
+      title: "Mahjong Solitario online gratis | Puzzled",
+      description:
+        "Juega Mahjong Solitario online gratis. Forma parejas de fichas libres, limpia la mesa en tres montajes con solución garantizada y supera tu mejor tiempo.",
+      ogDescription: "Fichas en capas, parejas iguales y montajes que siempre tienen solución, con pista, deshacer y barajar.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

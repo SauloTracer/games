@@ -17,7 +17,7 @@ export function PaddleHud({ leftName, rightName, left, right }: PaddleHudProps) 
         label={leftName}
         value={
           <span className="inline-flex items-center gap-2">
-            <span aria-hidden="true" className="h-6 w-1.5 rounded-full bg-[#B49CFF]" />
+            <span aria-hidden="true" className="h-6 w-1.5 rounded-full bg-[#FF8FC0]" />
             {left}
           </span>
         }

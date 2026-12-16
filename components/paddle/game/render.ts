@@ -12,7 +12,7 @@ import type { PaddleSession } from "@/components/paddle/game/types";
 export const paddleColors = {
   field: "#16233F",
   line: "rgba(255,255,255,0.14)",
-  left: "#B49CFF",
+  left: "#FF8FC0",
   right: "#FFE27A",
   ball: "#FFFFFF",
   score: "rgba(255,255,255,0.16)",

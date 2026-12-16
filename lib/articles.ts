@@ -415,6 +415,52 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "historia-dos-jogos-de-raquete",
+    title: "Dos osciloscópios aos fliperamas: a história dos jogos de raquete",
+    description:
+      "Como uma bolinha quicando em uma tela de laboratório virou o primeiro grande sucesso dos videogames, e o que separa uma rebatida segura de um ponto vencedor.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história dos videogames", "jogo de raquete", "tennis for two", "magnavox odyssey", "jogos de fliperama", "estratégia"],
+    callToAction: {
+      href: "/paddle",
+      label: "Jogar Rebatida",
+    },
+    sections: [
+      {
+        heading: "Uma bola em um laboratório",
+        paragraphs: [
+          "Em 1958, o físico William Higinbotham queria deixar mais interessante o dia de visitação do Laboratório Nacional de Brookhaven, nos Estados Unidos. Com um computador analógico e a tela redonda de um osciloscópio, ele montou o Tennis for Two: uma quadra vista de lado, uma rede no meio e uma bola que obedecia à gravidade. Cada visitante girava um botão para escolher o ângulo e apertava outro para rebater.",
+          "O aparelho foi desmontado pouco depois, e a ideia ficou anos esquecida. Mesmo assim, ele já tinha o essencial do gênero: dois lados, um objeto que vai e volta e a tensão de reagir a tempo. Não havia placar nem tela de vitória; bastava não deixar a bola cair.",
+        ],
+      },
+      {
+        heading: "A raquete chega à sala de casa",
+        paragraphs: [
+          "No fim dos anos 1960, o engenheiro Ralph Baer construiu protótipos de um aparelho que ligava na televisão da sala. Um dos jogos era justamente uma partida de tênis de mesa: dois blocos verticais e um ponto luminoso. O projeto virou o Magnavox Odyssey, lançado em 1972 e considerado o primeiro console doméstico.",
+          "No mesmo ano, um jogo de raquetes em gabinete de fliperama colocado em um bar da Califórnia fez tanto sucesso que, segundo a história contada pelos criadores, a máquina parou porque a caixa de moedas encheu. Aquilo mostrou que videogame podia ser negócio, e a década seguinte encheu bares, shoppings e salas de estar de versões e imitações.",
+        ],
+      },
+      {
+        heading: "Por que a ideia nunca envelheceu",
+        paragraphs: [
+          "Jogos de raquete se explicam em segundos. Não há menus complicados nem regras escondidas: a bola vem, você rebate. Essa clareza fez deles a porta de entrada de uma geração inteira e explica por que o formato continua sendo usado para ensinar programação de jogos até hoje.",
+          "Outro motivo é o duelo. Jogar contra outra pessoa ao lado, no mesmo aparelho, cria uma conversa que nenhum placar online substitui. A Rebatida do Puzzled mantém esse espírito com o modo para 2 jogadores no mesmo teclado ou celular, além de um computador com três níveis para quem joga sozinho.",
+        ],
+      },
+      {
+        heading: "Estratégia: onde a bola bate importa",
+        paragraphs: [
+          "Na Rebatida, o ponto da raquete que toca a bola decide o ângulo de volta. No centro, a bola volta quase reta e fácil de defender. Nas pontas, ela sai inclinada, bate na parede e chega ao outro lado por um caminho mais difícil de prever. Rebater com a ponta é arriscado, mas é assim que se ganha ponto.",
+          "A bola também acelera a cada rebatida. Em trocas longas, quem volta para o meio do campo depois de cada jogada tem mais tempo para reagir do que quem fica parado no canto. Mover a raquete no momento da batida dá um pouco de efeito, o que ajuda a surpreender o computador no nível difícil.",
+          "Por fim, observe o adversário. O computador nos níveis fácil e médio demora a reagir e erra mais quando a bola chega rápida e inclinada. Contra uma pessoa, vale variar: algumas bolas retas e calmas deixam o rival confortável antes da rebatida de ponta que decide a partida.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getArticle(slug: string) {

@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  paddle: "/paddle",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  paddle: {
+    pt: {
+      title: "Rebatida online | Jogo de raquete e bola grátis | Puzzled",
+      description:
+        "Jogue Rebatida online grátis: um jogo de raquetes no estilo dos clássicos de fliperama. Enfrente o computador em três níveis ou jogue com um amigo no mesmo teclado ou celular.",
+      ogDescription: "Raquetes, bola e reflexo: desafie o computador ou um amigo no mesmo aparelho.",
+    },
+    en: {
+      title: "Paddle Rally online | Free paddle and ball game | Puzzled",
+      description:
+        "Play Paddle Rally online for free: a paddle game in the style of the arcade classics. Take on the computer at three levels or play a friend on the same keyboard or phone.",
+      ogDescription: "Paddles, a ball and quick reflexes: challenge the computer or a friend on the same device.",
+    },
+    es: {
+      title: "Rebote online | Juego de paletas y pelota gratis | Puzzled",
+      description:
+        "Juega Rebote online gratis: un juego de paletas al estilo de los clásicos de arcade. Enfrenta a la computadora en tres niveles o juega con un amigo en el mismo teclado o celular.",
+      ogDescription: "Paletas, pelota y reflejos: desafía a la computadora o a un amigo en el mismo dispositivo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

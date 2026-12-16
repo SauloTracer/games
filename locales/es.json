@@ -39,6 +39,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playPaddle": "Rebote",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -67,6 +68,7 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "paddleDescription": "Devuelve la pelota, vence a la computadora o reta a un amigo en el mismo dispositivo.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -644,6 +646,87 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "paddle": {
+    "title": "Rebote",
+    "menu": {
+      "subtitle": "Dos paletas, una pelota y ningún lugar donde esconderse.\nEnfrenta a la computadora o llama a alguien para jugar en el mismo dispositivo.\n¡Quien deje pasar la pelota pierde el punto!",
+      "tagline": "Devuélvela, acelérala y no la dejes pasar.",
+      "record": "{wins} victorias · mejor racha {streak}",
+      "cpu": "Jugar contra la computadora",
+      "versus": "2 jugadores",
+      "settings": "Configuración"
+    },
+    "mode": {
+      "versus": "2 jugadores"
+    },
+    "players": {
+      "you": "Tú",
+      "cpu": "Computadora",
+      "p1": "Jugador 1",
+      "p2": "Jugador 2"
+    },
+    "hud": {
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "difficulty": "Nivel de la computadora",
+      "easy": "Fácil",
+      "normal": "Medio",
+      "hard": "Difícil",
+      "target": "Partida a",
+      "targetValue": "{count} puntos",
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "La pelota te espera. Reanuda cuando estés listo.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "won": "¡Ganaste!",
+      "lost": "Ganó la computadora",
+      "playerWins": "¡{player} gana!",
+      "description": "Marcador final: {left} a {right}. Peloteo más largo: {rally} golpes.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "records": {
+      "title": "Tus récords",
+      "wins": "Victorias en {difficulty}",
+      "streak": "Mejor racha",
+      "rally": "Peloteo más largo"
+    },
+    "help": {
+      "goal": "Golpea la pelota con tu paleta y haz que pase la paleta del rival. La pelota acelera con cada golpe, y el punto donde toca la paleta cambia el ángulo: en el centro vuelve recta y en las puntas sale inclinada. Gana quien llegue primero a los puntos de la partida.",
+      "desktop": "Teclado: contra la computadora, usa W y S o las flechas. En 2 jugadores, el Jugador 1 usa W y S y el Jugador 2 usa las flechas. También puedes mover la paleta pasando el ratón sobre el campo. P, Esc o espacio pausan.",
+      "mobile": "Táctil: arrastra el dedo sobre el campo para mover tu paleta. En 2 jugadores, cada uno usa su mitad de la pantalla; con el teléfono en horizontal es más cómodo."
+    },
+    "share": {
+      "won": "¡Le gané a la computadora en nivel {difficulty} en Rebote, {left} a {right}! 🏓",
+      "lost": "Perdí contra la computadora en nivel {difficulty} en Rebote, {left} a {right}. ¿Quién puede ganarle? 🏓",
+      "versus": "¡Nuestra partida de Rebote terminó {left} a {right}, con un peloteo de {rally} golpes! 🏓",
+      "record": "Ya le gané {wins} veces a la computadora en Rebote, con una racha de {streak}. ¿Aceptas el reto? 🏓",
+      "copied": "Texto copiado; pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "De los osciloscopios a los arcades: la historia de los juegos de paletas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "keyDrag": "Arrastrar"
     }
   },
   "pageTitles": {

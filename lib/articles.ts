@@ -189,6 +189,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-sokoban",
+    title: "A história do Sokoban: o guarda do armazém e a arte de pensar antes de empurrar",
+    description:
+      "Conheça a origem do Sokoban, por que um jogo de empurrar caixas é tão difícil para pessoas e computadores e quais estratégias evitam caixas presas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do sokoban", "sokoban", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "deadlock"],
+    callToAction: {
+      href: "/boxes",
+      label: "Jogar Empurra Caixas",
+    },
+    sections: [
+      {
+        heading: "Um armazém no Japão dos anos 1980",
+        paragraphs: [
+          "Sokoban quer dizer algo como \"guarda do armazém\" em japonês. O jogo foi criado por Hiroyuki Imabayashi e lançado em 1982 pela Thinking Rabbit, uma pequena empresa japonesa, para os computadores pessoais da época. A premissa cabe em uma linha: um funcionário precisa levar caixas até os lugares marcados dentro de um depósito apertado.",
+          "A regra que faz tudo funcionar é uma limitação: o personagem só empurra, nunca puxa, e só consegue empurrar uma caixa por vez. Encostou uma caixa num canto sem alvo e ela ficou ali para sempre. Essa assimetria transforma um labirinto simples em um problema de planejamento, porque cada empurrão pode ser irreversível.",
+        ],
+      },
+      {
+        heading: "De um jogo a um gênero",
+        paragraphs: [
+          "Nas décadas seguintes, o Sokoban ganhou versões para praticamente todo computador, console e celular, além de milhares de fases criadas por fãs. O formato de texto usado para descrever as fases, com símbolos como # para parede, $ para caixa e . para alvo, virou um padrão informal que permite trocar coleções inteiras de desafios.",
+          "Muitos jogos pegaram a mesma ideia e acrescentaram regras: blocos que deslizam no gelo, botões que abrem passagens, ímãs, pedras que atrapalham o caminho. O núcleo continua o mesmo: mover objetos num espaço limitado sem criar uma situação sem volta.",
+        ],
+      },
+      {
+        heading: "Difícil até para computadores",
+        paragraphs: [
+          "Pesquisadores de ciência da computação estudaram o Sokoban a sério. Em 1997, Joseph Culberson mostrou que decidir se uma fase genérica tem solução é um problema PSPACE-completo, uma das classes mais difíceis da teoria da complexidade. Na prática, isso significa que não existe atalho conhecido para resolver qualquer fase rapidamente: o número de posições possíveis cresce de forma explosiva a cada caixa a mais.",
+          "Por isso o Sokoban virou campo de testes para algoritmos de busca e de inteligência artificial. Os programas que resolvem fases difíceis usam muitas das mesmas ideias que bons jogadores humanos aprendem sozinhos, como reconhecer posições mortas e pensar de trás para frente.",
+        ],
+      },
+      {
+        heading: "Estratégias para não travar",
+        paragraphs: [
+          "A primeira lição é reconhecer os becos sem saída. Uma caixa num canto que não é alvo nunca mais sai de lá. Uma caixa encostada numa parede só anda ao longo dela, então só serve se houver um alvo nessa mesma parede. Quatro caixas formando um quadrado 2x2 também travam juntas.",
+          "A segunda é pensar na ordem. Alvos no fundo de corredores devem ser preenchidos primeiro, porque uma caixa já colocada na entrada bloqueia o caminho das outras. Antes de empurrar, vale perguntar de onde o personagem vai precisar empurrar a caixa no próximo passo e se esse lugar continuará acessível.",
+          "A terceira é olhar a fase ao contrário: imagine as caixas já nos alvos e pergunte como elas poderiam ter chegado ali. Esse raciocínio mostra quais caixas precisam entrar por qual lado e evita muita tentativa e erro.",
+        ],
+      },
+      {
+        heading: "O Empurra Caixas do Puzzled",
+        paragraphs: [
+          "As fases do Empurra Caixas vêm do SokoboX, um jogo feito pelo criador do Puzzled. São 53 fases divididas em seis mundos. Na floresta estão as regras clássicas; na indústria aparecem ímãs que puxam ou empurram caixas pela linha inteira; no deserto, botões que abrem paredes; no gelo, caixas que deslizam até bater; na caverna, pedras que só atrapalham; e na masmorra tudo se mistura.",
+          "Diferente do armazém original, aqui você pode desfazer quantas jogadas quiser. Use isso para explorar: tente uma ideia, veja onde ela trava e volte. O contador de movimentos e empurrões fica para depois, quando der vontade de achar uma solução mais curta.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

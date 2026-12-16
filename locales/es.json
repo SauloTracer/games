@@ -67,6 +67,8 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "playBoxes": "Empuja Cajas",
+    "boxesDescription": "Empuja las cajas hasta los objetivos en 53 niveles con hielo, piedras, imanes y puertas.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -236,6 +238,7 @@
     "localItemSnake": "Configuración de Snake y mejor puntuación local.",
     "localItemSlide": "Configuración, récords y resultado reciente de Slide Puzzle.",
     "localItemTetris": "Configuración, récord, ranking local y preferencias de Tetris.",
+    "localItemBoxes": "Configuración, récords y nivel actual de Empuja Cajas.",
     "noAccountTitle": "Sin cuenta en Puzzled",
     "noAccountBody": "Puzzled no pide iniciar sesión para jugar. En el estado actual del sitio, el progreso de los juegos no se sincroniza entre teléfonos, computadoras o navegadores diferentes.",
     "controlTitle": "Cómo borrar estos datos",
@@ -646,12 +649,107 @@
       "settings": "Ajustes"
     }
   },
+  "boxes": {
+    "title": "Empuja Cajas",
+    "menu": {
+      "subtitle": "Empuja cada caja hasta un objetivo. Solo puedes empujar, nunca tirar, ¡así que piensa antes de tocar una caja!\n53 niveles en seis mundos, con hielo, piedras, imanes y puertas secretas.",
+      "tagline": "Lleva todas las cajas a los objetivos sin atrapar ninguna en una esquina.",
+      "play": "Jugar nivel {level}",
+      "progress": "{count} de {total} niveles completados",
+      "levelLabel": "Nivel {level}",
+      "locked": "Nivel bloqueado: completa los anteriores para abrirlo",
+      "solved": "Completado",
+      "pickTitle": "Elige un nivel",
+      "unlockHint": "Completar un nivel abre los tres siguientes."
+    },
+    "worlds": {
+      "forest": "Bosque",
+      "industry": "Fábrica",
+      "desert": "Desierto",
+      "ice": "Hielo",
+      "cave": "Cueva",
+      "dungeon": "Mazmorra"
+    },
+    "tips": {
+      "forest": "Las cajas solo avanzan: si una queda en una esquina sin objetivo, deshaz la jugada.",
+      "industry": "Los imanes de las paredes actúan en toda su fila o columna, incluso a través de paredes. Los rojos atraen y los azules empujan.",
+      "desert": "Una caja sobre el botón abre las paredes rayadas del mismo color. Si sale del botón, la pared vuelve.",
+      "ice": "Las cajas de hielo se deslizan hasta chocar con una pared u otra caja.",
+      "cave": "Las piedras se empujan como cajas, pero no necesitan ir a los objetivos. Quítalas del camino.",
+      "dungeon": "En la mazmorra se mezcla todo: hielo, piedras, imanes y botones."
+    },
+    "hud": {
+      "level": "{world} {number}",
+      "moves": "Movimientos",
+      "pushes": "Empujes",
+      "time": "Tiempo",
+      "boxes": "{done} de {total} cajas en el objetivo"
+    },
+    "records": {
+      "title": "Récords de este nivel",
+      "bestMoves": "Menos movimientos: {value}",
+      "bestPushes": "Menos empujes: {value}",
+      "none": "--"
+    },
+    "controls": {
+      "up": "Arriba",
+      "down": "Abajo",
+      "left": "Izquierda",
+      "right": "Derecha",
+      "undo": "Deshacer",
+      "restart": "Reiniciar",
+      "board": "Tablero de Empuja Cajas. Usa las flechas para caminar."
+    },
+    "victory": {
+      "title": "¡Nivel completado!",
+      "description": "Todas las cajas están en los objetivos.",
+      "lastDescription": "Completaste el último nivel de Empuja Cajas. ¿Qué tal mejorar tus récords?",
+      "next": "Siguiente nivel",
+      "retry": "Jugar de nuevo",
+      "menu": "Elegir nivel",
+      "moves": "Movimientos: {value}",
+      "pushes": "Empujes: {value}",
+      "time": "Tiempo: {value}",
+      "newRecord": "¡Nuevo récord!"
+    },
+    "share": {
+      "message": "Completé el nivel {level} de Empuja Cajas con {moves} movimientos y {pushes} empujes.",
+      "copied": "Texto copiado. ¡Pégalo donde quieras compartirlo!"
+    },
+    "help": {
+      "line1": "Camina con las flechas o W, A, S, D. En el móvil, desliza el dedo sobre el tablero o usa los botones. Tocar una casilla te lleva hasta ella.",
+      "line2": "¿Te equivocaste? Deshaz con Z o Retroceso todas las veces que quieras. R reinicia el nivel.",
+      "line3": "Ganas cuando todas las cajas están en los objetivos. Las piedras no cuentan y el hielo se desliza hasta chocar."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Sokoban y cómo pensar antes de empujar",
+      "undo": "Deshacer",
+      "restart": "Reiniciar",
+      "levels": "Niveles",
+      "share": "Compartir",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado",
+      "sound": "Sonido",
+      "keyArrows": "Flechas / WASD",
+      "keyUndo": "Z deshace",
+      "keyRestart": "R reinicia",
+      "keySwipe": "Desliza",
+      "keyTap": "Toca"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Juegos de lógica online, sudoku y clásicos",
     "sudoku": "Sudoku online gratis | Puzzled",
     "snake": "Snake online gratis | Juego de la serpiente | Puzzled",
     "slide": "Rompecabezas deslizante online | Slide Puzzle gratis | Puzzled",
     "tetris": "Tetris online | Puzzle de acción gratis | Puzzled",
+    "boxes": "Empuja Cajas online | Juego tipo Sokoban gratis | Puzzled",
     "articles": "Puzzled | Artículos | Historias de juegos y tutoriales",
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",

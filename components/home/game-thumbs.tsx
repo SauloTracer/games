@@ -59,3 +59,20 @@ export function TetrisThumb() {
     </svg>
   );
 }
+
+export function BoxesThumb() {
+  return (
+    <svg aria-hidden="true" className={svgClass} width="120" height="100" viewBox="0 0 120 100" strokeWidth="2.5">
+      <circle cx="96" cy="70" r="9" fill="none" stroke="#2A1A5E" strokeDasharray="4 3" />
+      <g stroke="#2A1A5E">
+        <rect x="52" y="54" width="32" height="32" rx="5" fill="#FFE27A" />
+        <path d="M58 60l20 20M78 60L58 80" />
+        <rect x="70" y="14" width="32" height="32" rx="5" fill="#FFFFFF" />
+        <path d="M76 20l20 20M96 20L76 40" />
+      </g>
+      <circle cx="30" cy="70" r="14" fill="#16233F" />
+      <circle cx="35" cy="66" r="2.5" fill="#FFFFFF" />
+      <circle cx="35" cy="74" r="2.5" fill="#FFFFFF" />
+    </svg>
+  );
+}

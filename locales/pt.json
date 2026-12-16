@@ -67,6 +67,8 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "playBoxes": "Empurra Caixas",
+    "boxesDescription": "Empurre as caixas até os alvos em 53 fases com gelo, pedras, ímãs e portas.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -236,6 +238,7 @@
     "localItemSnake": "Configurações do Snake e melhor pontuação local.",
     "localItemSlide": "Configurações, recordes e resultado recente do Racha Cuca.",
     "localItemTetris": "Configurações, recorde, ranking local e preferências do Tetris.",
+    "localItemBoxes": "Configurações, recordes e fase atual do Empurra Caixas.",
     "noAccountTitle": "Sem cadastro no Puzzled",
     "noAccountBody": "O Puzzled não pede login para jogar. No estado atual do site, o progresso dos jogos não é sincronizado entre celulares, computadores ou navegadores diferentes.",
     "controlTitle": "Como apagar esses dados",
@@ -646,12 +649,107 @@
       "settings": "Ajustes"
     }
   },
+  "boxes": {
+    "title": "Empurra Caixas",
+    "menu": {
+      "subtitle": "Empurre cada caixa até um alvo. Você só empurra, nunca puxa, então pense antes de encostar numa caixa!\n53 fases em seis mundos, com gelo, pedras, ímãs e portas secretas.",
+      "tagline": "Leve todas as caixas aos alvos, sem prender nenhuma num canto.",
+      "play": "Jogar fase {level}",
+      "progress": "{count} de {total} fases concluídas",
+      "levelLabel": "Fase {level}",
+      "locked": "Fase bloqueada: conclua as anteriores para abrir",
+      "solved": "Concluída",
+      "pickTitle": "Escolha a fase",
+      "unlockHint": "Concluir uma fase abre as próximas três."
+    },
+    "worlds": {
+      "forest": "Floresta",
+      "industry": "Indústria",
+      "desert": "Deserto",
+      "ice": "Gelo",
+      "cave": "Caverna",
+      "dungeon": "Masmorra"
+    },
+    "tips": {
+      "forest": "Caixas só andam para frente: se uma encostar num canto sem alvo, desfaça a jogada.",
+      "industry": "Ímãs nas paredes agem na linha ou coluna toda, até atrás de paredes. Vermelhos puxam, azuis empurram.",
+      "desert": "Uma caixa sobre o botão abre as paredes listradas da mesma cor. Saiu do botão, a parede volta.",
+      "ice": "Caixas de gelo deslizam até bater numa parede ou em outra caixa.",
+      "cave": "Pedras se empurram como caixas, mas não precisam ir para os alvos. Tire-as do caminho.",
+      "dungeon": "Na masmorra tudo se mistura: gelo, pedras, ímãs e botões."
+    },
+    "hud": {
+      "level": "{world} {number}",
+      "moves": "Movimentos",
+      "pushes": "Empurrões",
+      "time": "Tempo",
+      "boxes": "{done} de {total} caixas no alvo"
+    },
+    "records": {
+      "title": "Recordes desta fase",
+      "bestMoves": "Menos movimentos: {value}",
+      "bestPushes": "Menos empurrões: {value}",
+      "none": "--"
+    },
+    "controls": {
+      "up": "Para cima",
+      "down": "Para baixo",
+      "left": "Para a esquerda",
+      "right": "Para a direita",
+      "undo": "Desfazer",
+      "restart": "Reiniciar",
+      "board": "Tabuleiro do Empurra Caixas. Use as setas para andar."
+    },
+    "victory": {
+      "title": "Fase concluída!",
+      "description": "Todas as caixas estão nos alvos.",
+      "lastDescription": "Você concluiu a última fase do Empurra Caixas. Que tal melhorar seus recordes?",
+      "next": "Próxima fase",
+      "retry": "Jogar de novo",
+      "menu": "Escolher fase",
+      "moves": "Movimentos: {value}",
+      "pushes": "Empurrões: {value}",
+      "time": "Tempo: {value}",
+      "newRecord": "Novo recorde!"
+    },
+    "share": {
+      "message": "Concluí a fase {level} do Empurra Caixas com {moves} movimentos e {pushes} empurrões.",
+      "copied": "Texto copiado. Cole onde quiser compartilhar!"
+    },
+    "help": {
+      "line1": "Ande com as setas ou W, A, S, D. No celular, deslize o dedo no tabuleiro ou use os botões. Tocar numa casa leva o boneco até ela.",
+      "line2": "Errou? Desfaça com Z ou Backspace, quantas vezes quiser. R reinicia a fase.",
+      "line3": "Vence quem levar todas as caixas aos alvos. Pedras não contam, e o gelo desliza até bater."
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do Sokoban e como pensar antes de empurrar",
+      "undo": "Desfazer",
+      "restart": "Reiniciar",
+      "levels": "Fases",
+      "share": "Compartilhar",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado",
+      "sound": "Som",
+      "keyArrows": "Setas / WASD",
+      "keyUndo": "Z desfaz",
+      "keyRestart": "R reinicia",
+      "keySwipe": "Deslize",
+      "keyTap": "Toque"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Jogos online de lógica, sudoku e clássicos",
     "sudoku": "Sudoku online grátis | Puzzled",
     "snake": "Snake online grátis | Jogo da cobrinha | Puzzled",
     "slide": "Racha Cuca online | Slide Puzzle grátis | Puzzled",
     "tetris": "Tetris online | Puzzle de ação grátis | Puzzled",
+    "boxes": "Empurra Caixas online | Jogo de Sokoban grátis | Puzzled",
     "articles": "Puzzled | Artigos | Histórias de jogos e tutoriais",
     "about": "Sobre o Puzzled | Jogos online, lógica e estratégia",
     "contact": "Contato | Puzzled",

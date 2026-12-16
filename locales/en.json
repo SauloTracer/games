@@ -67,6 +67,8 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "playBoxes": "Box Pusher",
+    "boxesDescription": "Push the boxes onto the targets across 53 levels with ice, rocks, magnets and doors.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -236,6 +238,7 @@
     "localItemSnake": "Snake settings and local best score.",
     "localItemSlide": "Slide Puzzle settings, records, and recent result.",
     "localItemTetris": "Tetris settings, high score, local ranking, and preferences.",
+    "localItemBoxes": "Box Pusher settings, records and current level.",
     "noAccountTitle": "No Puzzled account",
     "noAccountBody": "Puzzled does not ask you to log in before playing. In the current state of the site, game progress is not synchronized across different phones, computers, or browsers.",
     "controlTitle": "How to delete this data",
@@ -646,12 +649,107 @@
       "settings": "Settings"
     }
   },
+  "boxes": {
+    "title": "Box Pusher",
+    "menu": {
+      "subtitle": "Push every box onto a target. You can only push, never pull, so think before you touch a box!\n53 levels across six worlds, with ice, rocks, magnets and secret doors.",
+      "tagline": "Get every box onto a target without trapping one in a corner.",
+      "play": "Play level {level}",
+      "progress": "{count} of {total} levels solved",
+      "levelLabel": "Level {level}",
+      "locked": "Locked level: solve the previous ones to open it",
+      "solved": "Solved",
+      "pickTitle": "Choose a level",
+      "unlockHint": "Solving a level opens the next three."
+    },
+    "worlds": {
+      "forest": "Forest",
+      "industry": "Factory",
+      "desert": "Desert",
+      "ice": "Ice",
+      "cave": "Cave",
+      "dungeon": "Dungeon"
+    },
+    "tips": {
+      "forest": "Boxes only move forward: if one gets stuck in a corner without a target, undo the move.",
+      "industry": "Wall magnets act on their whole row or column, even through walls. Red ones pull, blue ones push.",
+      "desert": "A box on a button opens the striped walls of the same color. Move it off and the wall comes back.",
+      "ice": "Ice boxes slide until they hit a wall or another box.",
+      "cave": "Rocks push like boxes but never need to reach a target. Get them out of the way.",
+      "dungeon": "In the dungeon everything mixes: ice, rocks, magnets and buttons."
+    },
+    "hud": {
+      "level": "{world} {number}",
+      "moves": "Moves",
+      "pushes": "Pushes",
+      "time": "Time",
+      "boxes": "{done} of {total} boxes on target"
+    },
+    "records": {
+      "title": "Records for this level",
+      "bestMoves": "Fewest moves: {value}",
+      "bestPushes": "Fewest pushes: {value}",
+      "none": "--"
+    },
+    "controls": {
+      "up": "Up",
+      "down": "Down",
+      "left": "Left",
+      "right": "Right",
+      "undo": "Undo",
+      "restart": "Restart",
+      "board": "Box Pusher board. Use the arrow keys to walk."
+    },
+    "victory": {
+      "title": "Level solved!",
+      "description": "Every box is on a target.",
+      "lastDescription": "You solved the last Box Pusher level. How about beating your records?",
+      "next": "Next level",
+      "retry": "Play again",
+      "menu": "Choose level",
+      "moves": "Moves: {value}",
+      "pushes": "Pushes: {value}",
+      "time": "Time: {value}",
+      "newRecord": "New record!"
+    },
+    "share": {
+      "message": "I solved Box Pusher level {level} with {moves} moves and {pushes} pushes.",
+      "copied": "Text copied. Paste it wherever you want to share!"
+    },
+    "help": {
+      "line1": "Walk with the arrow keys or W, A, S, D. On a phone, swipe on the board or use the buttons. Tapping a square walks you there.",
+      "line2": "Made a mistake? Undo with Z or Backspace as many times as you like. R restarts the level.",
+      "line3": "You win when every box is on a target. Rocks don't count, and ice slides until it hits something."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The story of Sokoban and how to think before you push",
+      "undo": "Undo",
+      "restart": "Restart",
+      "levels": "Levels",
+      "share": "Share",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off",
+      "sound": "Sound",
+      "keyArrows": "Arrows / WASD",
+      "keyUndo": "Z undoes",
+      "keyRestart": "R restarts",
+      "keySwipe": "Swipe",
+      "keyTap": "Tap"
+    }
+  },
   "pageTitles": {
     "home": "Puzzled | Online logic games, sudoku and classics",
     "sudoku": "Free online Sudoku | Puzzled",
     "snake": "Free online Snake | Classic snake game | Puzzled",
     "slide": "Online sliding puzzle | Free 15 puzzle | Puzzled",
     "tetris": "Online Tetris | Free action puzzle | Puzzled",
+    "boxes": "Box Pusher online | Free Sokoban-style game | Puzzled",
     "articles": "Puzzled | Articles | Game stories and tutorials",
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",

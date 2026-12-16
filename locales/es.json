@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "wordsearch": "Sopa de letras",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playWordsearch": "Sopa de letras",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "wordsearchDescription": "Encuentra las palabras escondidas por tema, en filas, columnas y diagonales.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -644,6 +647,91 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "wordsearch": {
+    "title": "Sopa de letras",
+    "menu": {
+      "subtitle": "¡Encuentra todas las palabras escondidas en la cuadrícula!\nPueden estar en horizontal, en vertical, en diagonal y, en difícil, incluso al revés.",
+      "tagline": "Encuentra todas las palabras del tema en el menor tiempo.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "completed": "Cuadrículas completas {value}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "difficulty": "Dificultad",
+      "theme": "Tema",
+      "sound": "Sonidos del juego"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "difficultyHint": {
+      "easy": "Cuadrícula de 10x10 con 8 palabras, solo en horizontal y vertical.",
+      "medium": "Cuadrícula de 12x12 con 10 palabras, incluidas las diagonales.",
+      "hard": "Cuadrícula de 14x14 con 12 palabras en todas las direcciones, también al revés."
+    },
+    "themes": {
+      "random": "Tema sorpresa",
+      "animals": "Animales",
+      "fruits": "Frutas",
+      "countries": "Países",
+      "sports": "Deportes",
+      "professions": "Profesiones",
+      "body": "Cuerpo humano",
+      "home": "Casa",
+      "nature": "Naturaleza"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Arrastra desde la primera hasta la última letra de una palabra, o toca la primera letra y después la última.",
+      "line2": "Las palabras aparecen sin tildes en la cuadrícula. Una pista muestra la primera letra de una palabra que falta, pero suma 10 segundos a tu tiempo.",
+      "line3": "Usa las flechas para moverte por la cuadrícula y Enter para marcar la primera y la última letra."
+    },
+    "victory": {
+      "title": "¡Cuadrícula completa!",
+      "description": "Encontraste todas las palabras.",
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}",
+      "retry": "Nueva cuadrícula",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Completé una sopa de letras {difficulty} de {theme} en {time} en Puzzled.",
+      "invite": "¡Ven a jugar a la sopa de letras conmigo en Puzzled!",
+      "copied": "Texto copiado al portapapeles. ¡Pégalo donde quieras compartirlo!"
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de la sopa de letras y cómo encontrar palabras más rápido",
+      "time": "Tiempo",
+      "found": "Halladas",
+      "wordsTitle": "Palabras · {found} de {total}",
+      "foundWord": "encontrada",
+      "boardLabel": "Cuadrícula de la sopa de letras",
+      "newGame": "Nueva cuadrícula",
+      "menu": "Menú",
+      "hint": "Pista",
+      "hintTitle": "Muestra la primera letra de una palabra (+{seconds} s)",
+      "hintsUsed": "Pistas usadas: {count}",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "keyDrag": "Arrastra",
+      "keyTap": "Toca inicio y fin"
     }
   },
   "pageTitles": {

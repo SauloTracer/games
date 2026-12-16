@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "wordsearch": "Word Search",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playWordsearch": "Word Search",
     "articles": "Articles",
     "contact": "Contact",
     "featuredArticlesKicker": "Reading",
@@ -67,6 +69,7 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "wordsearchDescription": "Find the hidden words by theme, across rows, columns and diagonals.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -644,6 +647,91 @@
       "keySwipe": "Swipe",
       "keyTap": "Tap",
       "settings": "Settings"
+    }
+  },
+  "wordsearch": {
+    "title": "Word Search",
+    "menu": {
+      "subtitle": "Find every word hidden in the grid!\nThey can run across, down, diagonally and, on hard, even backwards.",
+      "tagline": "Find all the words of the theme as fast as you can.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "completed": "Grids completed {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Difficulty",
+      "theme": "Theme",
+      "sound": "Game sounds"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "difficultyHint": {
+      "easy": "10x10 grid with 8 words, across and down only.",
+      "medium": "12x12 grid with 10 words, including diagonals.",
+      "hard": "14x14 grid with 12 words in every direction, backwards included."
+    },
+    "themes": {
+      "random": "Surprise theme",
+      "animals": "Animals",
+      "fruits": "Fruits",
+      "countries": "Countries",
+      "sports": "Sports",
+      "professions": "Jobs",
+      "body": "Human body",
+      "home": "Home",
+      "nature": "Nature"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Drag from the first to the last letter of a word, or tap the first letter and then the last one.",
+      "line2": "Words appear without accents in the grid. A hint shows the first letter of a missing word, but adds 10 seconds to your time.",
+      "line3": "Use the arrow keys to move around the grid and Enter to mark the first and last letter."
+    },
+    "victory": {
+      "title": "Grid complete!",
+      "description": "You found every word.",
+      "time": "Time {value}",
+      "hints": "Hints used {value}",
+      "retry": "New grid",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I finished a {difficulty} {theme} word search in {time} on Puzzled.",
+      "invite": "Come play word search with me on Puzzled!",
+      "copied": "Text copied to the clipboard. Paste it wherever you want to share!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of word search and how to find words faster",
+      "time": "Time",
+      "found": "Found",
+      "wordsTitle": "Words · {found} of {total}",
+      "foundWord": "found",
+      "boardLabel": "Word search grid",
+      "newGame": "New grid",
+      "menu": "Menu",
+      "hint": "Hint",
+      "hintTitle": "Shows the first letter of a word (+{seconds} s)",
+      "hintsUsed": "Hints used: {count}",
+      "share": "Share",
+      "settings": "Settings",
+      "keyDrag": "Drag",
+      "keyTap": "Tap start and end"
     }
   },
   "pageTitles": {

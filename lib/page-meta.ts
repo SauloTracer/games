@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  wordsearch: "/wordsearch",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  wordsearch: {
+    pt: {
+      title: "Caça-palavras online grátis | Puzzled",
+      description:
+        "Jogue caça-palavras online grátis com temas como animais, frutas, países e esportes. Três níveis de dificuldade, dicas, recorde de tempo e controle por toque.",
+      ogDescription: "Encontre as palavras escondidas na grade, em linhas, colunas e diagonais, e bata seu melhor tempo.",
+    },
+    en: {
+      title: "Free online Word Search | Puzzled",
+      description:
+        "Play word search online for free with themes like animals, fruits, countries and sports. Three difficulty levels, hints, best-time records and touch controls.",
+      ogDescription: "Find the words hidden in the grid, across rows, columns and diagonals, and beat your best time.",
+    },
+    es: {
+      title: "Sopa de letras online gratis | Puzzled",
+      description:
+        "Juega a la sopa de letras online gratis con temas como animales, frutas, países y deportes. Tres niveles de dificultad, pistas, récord de tiempo y control táctil.",
+      ogDescription: "Encuentra las palabras escondidas en la cuadrícula, en filas, columnas y diagonales, y supera tu mejor tiempo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  wordsearch: ["caça-palavras", "caça palavras online", "jogo de palavras", "sopa de letras", "passatempo", "caça-palavras grátis"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

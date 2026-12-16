@@ -189,6 +189,45 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-caca-palavras",
+    title: "A história do caça-palavras e como achar palavras mais rápido",
+    description:
+      "Conheça a origem do caça-palavras, de um pequeno jornal de Oklahoma às revistas de banca, e veja estratégias simples para encontrar palavras escondidas em menos tempo.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["história do caça-palavras", "caça-palavras", "sopa de letras", "word search", "estratégia caça-palavras"],
+    callToAction: {
+      href: "/wordsearch",
+      label: "Jogar Caça-palavras",
+    },
+    sections: [
+      {
+        heading: "Uma grade de letras em um jornal pequeno",
+        paragraphs: [
+          "O caça-palavras como conhecemos costuma ter sua origem atribuída ao americano Norman E. Gibat, que publicou uma grade de palavras escondidas no Selenby Digest, um pequeno jornal de anúncios da cidade de Norman, em Oklahoma, em 1968. A ideia era simples: uma lista de palavras e um quadrado cheio de letras em que elas estavam escondidas em linha reta.",
+          "Na Espanha, o criador de passatempos Pedro Ocón de Oro é lembrado por publicar grades parecidas, as sopas de letras, e há quem aponte versões anteriores à de Gibat. Seja qual for o primeiro, o formato se espalhou depressa porque não precisava de instruções longas: quem sabe ler já sabe jogar.",
+        ],
+      },
+      {
+        heading: "Das revistas de banca à tela do celular",
+        paragraphs: [
+          "Nos anos seguintes, professores passaram a usar o caça-palavras para fixar vocabulário, e editoras lançaram revistas inteiras com grades por tema. No Brasil, ele virou presença certa nas bancas, ao lado de cruzadas e diagramas. Em espanhol ganhou o nome de sopa de letras; em inglês, word search ou word find.",
+          "A versão digital manteve a regra e mudou o gesto: em vez de circular com a caneta, o jogador arrasta o dedo sobre as letras. Isso permite gerar grades novas a cada partida, misturar temas e medir o tempo, que é o que fazemos no Puzzled.",
+        ],
+      },
+      {
+        heading: "Estratégias para achar palavras mais rápido",
+        paragraphs: [
+          "Comece pelas palavras com letras raras. Um K, um Z, um J ou um X aparecem poucas vezes na grade, então procurar por eles reduz muito os lugares possíveis. Palavras com letras dobradas, como CACHORRO ou CORRIDA, também se destacam quando você passa os olhos pelas linhas.",
+          "Procure a primeira letra e confira a segunda em volta dela. Em vez de ler a grade inteira, encontre cada ocorrência da letra inicial e olhe as oito casas vizinhas atrás da segunda letra. Só siga em frente na direção que bater. Nos níveis mais altos, lembre que a palavra pode estar de trás para frente, então a última letra também serve de ponto de partida.",
+          "Varra a grade com método: primeiro todas as linhas, depois as colunas e por último as diagonais. Palavras longas são mais fáceis de achar no começo, porque ocupam muito espaço e cruzam várias outras. E use a lista a seu favor: as palavras de um mesmo tema costumam ter terminações parecidas, como -EIRO em profissões, e reconhecer o padrão ajuda o olho a encontrar o resto.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

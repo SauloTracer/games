@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Racha Cuca",
     "tetris": "Tetris",
+    "wordsearch": "Caça-palavras",
     "articles": "Artigos",
     "about": "Sobre",
     "contact": "Contato",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
     "playTetris": "Tetris",
+    "playWordsearch": "Caça-palavras",
     "articles": "Artigos",
     "contact": "Contato",
     "featuredArticlesKicker": "Leitura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "wordsearchDescription": "Ache as palavras escondidas por tema, em linhas, colunas e diagonais.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -644,6 +647,91 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "wordsearch": {
+    "title": "Caça-palavras",
+    "menu": {
+      "subtitle": "Encontre todas as palavras escondidas na grade!\nElas podem estar na horizontal, na vertical, na diagonal e, no difícil, até de trás para frente.",
+      "tagline": "Ache todas as palavras do tema no menor tempo.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestTime": "Melhor tempo {value}",
+      "completed": "Grades completas {value}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "difficulty": "Dificuldade",
+      "theme": "Tema",
+      "sound": "Sons do jogo"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil"
+    },
+    "difficultyHint": {
+      "easy": "Grade 10x10 com 8 palavras, só na horizontal e na vertical.",
+      "medium": "Grade 12x12 com 10 palavras, incluindo diagonais.",
+      "hard": "Grade 14x14 com 12 palavras em todas as direções, inclusive de trás para frente."
+    },
+    "themes": {
+      "random": "Tema surpresa",
+      "animals": "Animais",
+      "fruits": "Frutas",
+      "countries": "Países",
+      "sports": "Esportes",
+      "professions": "Profissões",
+      "body": "Corpo humano",
+      "home": "Casa",
+      "nature": "Natureza"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Arraste da primeira até a última letra de uma palavra, ou toque na primeira letra e depois na última.",
+      "line2": "As palavras aparecem sem acentos na grade. Uma dica mostra a primeira letra de uma palavra que falta, mas soma 10 segundos ao seu tempo.",
+      "line3": "Use as setas para andar pela grade e Enter para marcar a primeira e a última letra."
+    },
+    "victory": {
+      "title": "Grade completa!",
+      "description": "Você encontrou todas as palavras.",
+      "time": "Tempo {value}",
+      "hints": "Dicas usadas {value}",
+      "retry": "Nova grade",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Completei um caça-palavras {difficulty} de {theme} em {time} no Puzzled.",
+      "invite": "Vem jogar caça-palavras comigo no Puzzled!",
+      "copied": "Texto copiado para a área de transferência. Cole onde quiser compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do caça-palavras e como achar palavras mais rápido",
+      "time": "Tempo",
+      "found": "Achadas",
+      "wordsTitle": "Palavras · {found} de {total}",
+      "foundWord": "encontrada",
+      "boardLabel": "Grade do caça-palavras",
+      "newGame": "Nova grade",
+      "menu": "Menu",
+      "hint": "Dica",
+      "hintTitle": "Mostra a primeira letra de uma palavra (+{seconds} s)",
+      "hintsUsed": "Dicas usadas: {count}",
+      "share": "Compartilhar",
+      "settings": "Ajustes",
+      "keyDrag": "Arraste",
+      "keyTap": "Toque início e fim"
     }
   },
   "pageTitles": {

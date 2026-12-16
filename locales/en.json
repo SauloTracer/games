@@ -67,6 +67,8 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "playCalcudoku": "Calcudoku",
+    "calcudokuDescription": "Fill the grid without repeating numbers and make every cage add up.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -643,6 +645,88 @@
       "keySpace": "Space",
       "keySwipe": "Swipe",
       "keyTap": "Tap",
+      "settings": "Settings"
+    }
+  },
+  "calcudoku": {
+    "title": "Calcudoku",
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "expert": "Expert"
+    },
+    "menu": {
+      "subtitle": "Numbers, arithmetic and pure logic.\nFill the grid without repeating numbers in any row or column and make each cage hit the target shown in its corner.",
+      "tagline": "Make every cage hit its target without repeating numbers.",
+      "difficulty": "Difficulty",
+      "play": "New game",
+      "resume": "Resume game",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "conflicts": "Highlight conflicts",
+      "conflictsHint": "Marks in red any number repeated in a row or column and any full cage whose math doesn't work out.",
+      "sound": "Sounds",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "hints": "Hints used {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "board": {
+      "cell": "Row {row}, column {col}: {value}. Cage {cage}",
+      "empty": "empty"
+    },
+    "pad": {
+      "erase": "Erase",
+      "notes": "Notes",
+      "undo": "Undo",
+      "hint": "Hint",
+      "number": "Place {value}"
+    },
+    "help": {
+      "line1": "Place the numbers from 1 up to the grid size, never repeating one in the same row or column.",
+      "line2": "Each thick-bordered cage shows a target and an operation: its numbers must reach that target. Subtraction and division always go from the larger number to the smaller.",
+      "line3": "Pick a cell and tap a number. Use Notes to jot down candidates and Hint when you get stuck (games with hints don't count toward the best time).",
+      "keyboard": "Type the number, move with the arrows, N toggles notes and Delete erases. Ctrl+Z undoes."
+    },
+    "victory": {
+      "title": "Grid solved!",
+      "description": "Every cage adds up and no number repeats.",
+      "withHints": "Solved with some help. Try the next one without hints to set a record.",
+      "retry": "Play another",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved a {difficulty} Calcudoku ({size}) in {time} on Puzzled.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Calcudoku",
+      "time": "Time",
+      "hints": "Hints",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
       "settings": "Settings"
     }
   },

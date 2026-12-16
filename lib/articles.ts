@@ -189,6 +189,58 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-calcudoku",
+    title: "A história do Calcudoku: o puzzle que junta Sudoku e contas",
+    description:
+      "Conheça a origem do Calcudoku, criado por um professor japonês para ensinar matemática, e aprenda as estratégias que destravam regiões, somas e produtos.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do calcudoku", "calcudoku", "como jogar calcudoku", "estratégia calcudoku", "puzzle de contas"],
+    callToAction: {
+      href: "/calcudoku",
+      label: "Jogar Calcudoku",
+    },
+    sections: [
+      {
+        heading: "Uma sala de aula no Japão",
+        paragraphs: [
+          "O Calcudoku nasceu em 2004, nas aulas do professor de matemática japonês Tetsuya Miyamoto. Ele procurava um jeito de fazer os alunos treinarem contas e raciocínio sem depender de explicações longas: o próprio puzzle deveria ensinar. A ideia era que o estudante descobrisse sozinho, tentando, errando e ajustando, por que uma combinação funciona e outra não.",
+          "A estrutura pega emprestada a regra mais famosa do Sudoku, a de não repetir números em linhas e colunas, e troca os blocos fixos por regiões de formatos variados. Cada região traz um resultado e uma operação. Assim, o jogador precisa pensar ao mesmo tempo em lógica de posição e em aritmética.",
+        ],
+      },
+      {
+        heading: "Dos jornais para as telas",
+        paragraphs: [
+          "No fim dos anos 2000 o puzzle chegou aos jornais do Reino Unido e dos Estados Unidos, ao lado das palavras cruzadas e do Sudoku. A versão comercial ganhou um nome de marca, mas o formato se espalhou com nomes genéricos como Calcudoku, Mathdoku e KenDoku, usados por sites e aplicativos de todo o mundo.",
+          "A migração para a tela foi natural. Grades geradas por computador permitem partidas infinitas, vários tamanhos e a garantia de que cada puzzle tem uma solução só. É essa garantia que torna o jogo justo: todo número pode ser deduzido, sem precisar chutar.",
+        ],
+      },
+      {
+        heading: "Por onde começar uma grade",
+        paragraphs: [
+          "Comece pelas casas soltas, que já trazem o número, e pelas regiões com poucas combinações possíveis. Em uma grade 6x6, uma região de duas casas com 11+ só pode ser 5 e 6; uma com 5− só pode ser 1 e 6; uma com 3+ só pode ser 1 e 2. Anote essas duplas nas duas casas: mesmo sem saber a ordem, elas já eliminam esses números do resto da linha ou da coluna.",
+          "Na multiplicação, pense em fatores primos. Em uma grade 7x7, uma região de duas casas com 35× precisa conter 5 e 7. Se uma região de três casas pede 60× em uma grade 5x5, a única saída é 3, 4 e 5, porque 2 × 5 × 6 exigiria um 6, que não existe. Quanto maior o número primo envolvido, mais rápido a região se resolve.",
+        ],
+      },
+      {
+        heading: "A conta da linha inteira",
+        paragraphs: [
+          "Toda linha e toda coluna usa cada número uma vez, então a soma de uma linha é sempre a mesma: 10 em uma grade 4x4, 15 em 5x5, 21 em 6x6 e 28 em 7x7. Quando quase todas as regiões de uma linha ficam dentro dela, essa soma revela o valor da casa que sobra. A mesma ideia vale para duas ou três linhas juntas, e é uma das ferramentas mais fortes das grades difíceis.",
+          "Outra pista vem da paridade. Uma soma ímpar em duas casas exige um número par e um ímpar; um produto ímpar proíbe qualquer número par na região. Pequenas observações assim cortam metade das anotações de uma casa.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "No Puzzled, o Calcudoku tem quatro níveis, do 4x4 com somas e subtrações ao 7x7 com as quatro operações. Toque em uma casa e escolha o número, use Notas para anotar candidatos e ative o destaque de conflitos para ver em vermelho repetições e contas que não fecham.",
+          "Cada partida é gerada na hora e tem solução única. O melhor tempo de cada nível fica guardado no seu navegador, e partidas em que você pediu dica contam como resolvidas, mas não valem recorde. O desafio é chegar ao fim só com dedução.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

@@ -17,13 +17,14 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "calcudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
   snake: "bg-snake text-ink",
   slide: "bg-slide text-ink",
   tetris: "bg-tetris text-ink",
+  calcudoku: "bg-calcudoku text-ink",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -100,6 +101,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     snake: "bg-snake-soft text-snake-ink",
     slide: "bg-slide-soft text-slide-ink",
     tetris: "bg-tetris-soft text-tetris-ink",
+    calcudoku: "bg-calcudoku-soft text-calcudoku-ink",
   };
   return (
     <span

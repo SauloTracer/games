@@ -59,3 +59,25 @@ export function TetrisThumb() {
     </svg>
   );
 }
+
+export function CalcudokuThumb() {
+  // Grade 3x3 com quatro regiões (bordas grossas) e suas contas.
+  return (
+    <svg aria-hidden="true" className={svgClass} width="112" height="112" viewBox="0 0 90 90" fill="none" stroke="#16233F">
+      <rect x="2" y="2" width="86" height="86" rx="4" strokeWidth="3" fill="#F7F4FF" />
+      <path d="M30.67 2v86M59.33 2v86M2 30.67h86M2 59.33h86" strokeWidth="1" opacity="0.3" />
+      <path d="M59.33 2v57.33M2 30.67h57.33M30.67 30.67v57.33M59.33 59.33h28.67" strokeWidth="3" strokeLinecap="square" />
+      <g fontFamily="Inter, sans-serif" fontWeight="800" fontSize="8.5" fill="#40278F" stroke="none">
+        <text x="5.5" y="11.5">3+</text>
+        <text x="62.5" y="11.5">6×</text>
+        <text x="5.5" y="40">1−</text>
+        <text x="34" y="40">5+</text>
+      </g>
+      <g fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="16" fill="#16233F" stroke="none" textAnchor="middle">
+        <text x="16.33" y="25.5">1</text>
+        <text x="73.67" y="52">2</text>
+        <text x="45" y="80.5">3</text>
+      </g>
+    </svg>
+  );
+}

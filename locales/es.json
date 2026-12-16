@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "flood": "Marea de Colores",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -67,6 +68,8 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "playFlood": "Marea de Colores",
+    "floodDescription": "Elige un color a la vez y extiende la marea hasta pintar todo el tablero.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -248,6 +251,98 @@
     "recommendation": "Recomendación",
     "close": "Cerrar anuncio",
     "affiliate": "Recomendación · afiliado"
+  },
+  "flood": {
+    "title": "Marea de Colores",
+    "menu": {
+      "subtitle": "La marea empieza en la esquina superior izquierda.\nEn cada jugada cambia de color y se traga las casillas vecinas de ese color. ¡Pinta todo el tablero antes de quedarte sin jugadas!",
+      "tagline": "Extiende un color por todo el tablero en pocas jugadas.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestMoves": "Menos jugadas {value}",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {value}"
+    },
+    "levels": {
+      "small": "Pequeño",
+      "medium": "Mediano",
+      "large": "Grande",
+      "huge": "Gigante",
+      "detail": "{size} · {colors} colores"
+    },
+    "colors": {
+      "red": "Coral",
+      "yellow": "Amarillo",
+      "green": "Verde",
+      "blue": "Azul",
+      "purple": "Morado",
+      "navy": "Marino",
+      "pink": "Rosa"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "level": "Tamaño del tablero",
+      "sound": "Sonido de las jugadas",
+      "animations": "Animación de la marea",
+      "symbols": "Mostrar símbolos en los colores",
+      "symbolsHint": "Cada color tiene su propio símbolo, para jugar sin depender solo del tono."
+    },
+    "hud": {
+      "level": "{level} · {size}",
+      "colors": "{count} colores",
+      "moves": "Jugadas {value}/{limit}",
+      "time": "Tiempo {value}"
+    },
+    "records": {
+      "title": "Récords {size}",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Toca un color de la paleta (o cualquier casilla del tablero) para pintar la marea de ese color. Las casillas vecinas del mismo color pasan a formar parte de ella.",
+      "keys": "Con teclado, las teclas numéricas eligen el color correspondiente de la paleta.",
+      "line2": "Ganas cuando todo el tablero queda de un solo color sin pasar el límite de jugadas. El límite cambia en cada tablero y siempre se puede cumplir.",
+      "line3": "Consejo: mira dos jugadas por delante. A veces vale más abrir camino hacia un gran bloque de color que tomar las pocas casillas más cercanas."
+    },
+    "victory": {
+      "title": "¡Tablero inundado!",
+      "description": "Pintaste todo el tablero {size} y te sobraron {left} jugadas.",
+      "descriptionExact": "¡Pintaste todo el tablero {size} con la última jugada!",
+      "next": "Nuevo tablero",
+      "retry": "Repetir este tablero",
+      "menu": "Volver al menú"
+    },
+    "defeat": {
+      "title": "Se acabaron las jugadas",
+      "description": "La marea cubrió el {percent}% del tablero. Intenta de nuevo el mismo tablero o sortea otro."
+    },
+    "share": {
+      "message": "Inundé el tablero {size} de Marea de Colores en {moves} de {limit} jugadas.",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia de los juegos de inundar colores",
+      "moves": "Jugadas",
+      "time": "Tiempo",
+      "progress": "Tablero dominado",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "retry": "Repetir",
+      "retryTitle": "Reiniciar este mismo tablero",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "palette": "Colores",
+      "boardLabel": "Tablero {size}, {percent}% dominado"
+    }
   },
   "sudoku": {
     "title": "Sudoku",

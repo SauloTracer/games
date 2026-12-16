@@ -59,3 +59,24 @@ export function TetrisThumb() {
     </svg>
   );
 }
+
+export function FloodThumb() {
+  // Uma onda de uma só cor tomando o canto superior esquerdo de uma grade colorida.
+  const colors = ["#FFFFFF", "#FFE27A", "#2FB37A", "#3BA7D9", "#EE6A6A"];
+  const grid = [
+    [0, 0, 0, 0, 1],
+    [0, 0, 0, 3, 2],
+    [0, 0, 4, 1, 3],
+    [0, 2, 3, 4, 1],
+    [3, 1, 2, 2, 4],
+  ];
+  return (
+    <svg aria-hidden="true" className={svgClass} width="112" height="112" viewBox="0 0 90 90" stroke="#2A1866" strokeWidth="2">
+      {grid.flatMap((row, y) =>
+        row.map((color, x) => (
+          <rect key={`${x}-${y}`} x={3 + x * 17} y={3 + y * 17} width="16" height="16" rx="3" fill={colors[color]} />
+        )),
+      )}
+    </svg>
+  );
+}

@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "flood": "Color Tide",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -67,6 +68,8 @@
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
     "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "playFlood": "Color Tide",
+    "floodDescription": "Pick one color at a time and spread the tide until the whole board is painted.",
     "articlesTitle": "Learn to play better",
     "featuredBadge": "Featured · {minutes} min",
     "readArticle": "Read article",
@@ -248,6 +251,98 @@
     "recommendation": "Recommendation",
     "close": "Close ad",
     "affiliate": "Recommendation · affiliate"
+  },
+  "flood": {
+    "title": "Color Tide",
+    "menu": {
+      "subtitle": "The tide starts in the top-left corner.\nEach move changes its color and swallows the neighboring tiles of that color. Paint the whole board before you run out of moves!",
+      "tagline": "Spread one color across the whole board in a few moves.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestMoves": "Fewest moves {value}",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {value}"
+    },
+    "levels": {
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "huge": "Huge",
+      "detail": "{size} · {colors} colors"
+    },
+    "colors": {
+      "red": "Coral",
+      "yellow": "Yellow",
+      "green": "Green",
+      "blue": "Blue",
+      "purple": "Purple",
+      "navy": "Navy",
+      "pink": "Pink"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "level": "Board size",
+      "sound": "Move sounds",
+      "animations": "Tide animation",
+      "symbols": "Show symbols on colors",
+      "symbolsHint": "Each color gets its own symbol, so you don't have to rely on shade alone."
+    },
+    "hud": {
+      "level": "{level} · {size}",
+      "colors": "{count} colors",
+      "moves": "Moves {value}/{limit}",
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records {size}",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Tap a color in the palette (or any tile on the board) to paint the tide that color. Neighboring tiles of the same color join it.",
+      "keys": "On a keyboard, the number keys pick the matching color in the palette.",
+      "line2": "You win when the whole board is a single color without going over the move limit. The limit changes with each board and can always be met.",
+      "line3": "Tip: look two moves ahead. Sometimes opening a path to a big block of color is worth more than grabbing the few tiles closest to you."
+    },
+    "victory": {
+      "title": "Board flooded!",
+      "description": "You painted the whole {size} board with {left} moves to spare.",
+      "descriptionExact": "You painted the whole {size} board on your very last move!",
+      "next": "New board",
+      "retry": "Replay this board",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Out of moves",
+      "description": "The tide covered {percent}% of the board. Try the same board again or draw a new one."
+    },
+    "share": {
+      "message": "I flooded the {size} Color Tide board in {moves} of {limit} moves.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of color flood games",
+      "moves": "Moves",
+      "time": "Time",
+      "progress": "Board taken",
+      "newGame": "New game",
+      "menu": "Menu",
+      "retry": "Replay",
+      "retryTitle": "Restart this same board",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings",
+      "palette": "Colors",
+      "boardLabel": "{size} board, {percent}% taken"
+    }
   },
   "sudoku": {
     "title": "Sudoku",

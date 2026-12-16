@@ -189,6 +189,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-flood-it",
+    title: "Jogos de inundar cores: a história e a estratégia por trás da Maré de Cores",
+    description:
+      "De quebra-cabeças de navegador a problema estudado por cientistas da computação, veja de onde vêm os jogos de inundar o tabuleiro com cores e como jogar melhor.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["flood it", "jogo de inundar cores", "maré de cores", "estratégia flood it", "jogos de lógica", "NP-difícil"],
+    callToAction: {
+      href: "/flood",
+      label: "Jogar Maré de Cores",
+    },
+    sections: [
+      {
+        heading: "Uma regra que cabe em uma linha",
+        paragraphs: [
+          "Os jogos de inundar cores partem de uma grade preenchida ao acaso com poucas cores. O jogador controla uma única região, que começa em um canto. A cada jogada, escolhe uma cor: a região inteira passa a ter essa cor e, com isso, absorve todas as casas vizinhas que já tinham o mesmo tom. O objetivo é deixar o tabuleiro inteiro de uma cor só antes de acabar um limite de jogadas.",
+          "A ideia vem do preenchimento por inundação, o famoso balde de tinta dos programas de desenho. Clicar com o balde em uma área pinta todos os pontos ligados a ela que têm a mesma cor. O jogo transforma essa ferramenta em desafio: em vez de pintar um desenho, você usa o balde repetidas vezes para conquistar a grade.",
+        ],
+      },
+      {
+        heading: "Dos duelos de dois jogadores ao passatempo de bolso",
+        paragraphs: [
+          "Antes da versão solitária ficar conhecida, já existiam variantes competitivas: dois jogadores começam em cantos opostos e disputam casas trocando de cor, sem poder escolher a cor que o adversário está usando. Quem dominar mais da metade do tabuleiro vence. Essas versões mostram que a mesma regra serve tanto para corrida contra o relógio quanto para disputa territorial.",
+          "No fim dos anos 2000, uma versão para um jogador chamada Flood-It se espalhou por navegadores e pelos primeiros smartphones, com tabuleiro de 14x14, seis cores e 25 jogadas. O formato era ideal para o celular: partidas de um ou dois minutos, controles de um toque só e a vontade imediata de tentar de novo depois de perder por uma jogada.",
+        ],
+      },
+      {
+        heading: "Um jogo simples que os computadores acham difícil",
+        paragraphs: [
+          "Em 2010, pesquisadores da Universidade de Bristol mostraram que descobrir o menor número de jogadas para inundar um tabuleiro qualquer é um problema NP-difícil. Na prática, isso quer dizer que não se conhece um método rápido que garanta a solução ótima para tabuleiros grandes: o número de caminhos possíveis cresce depressa demais.",
+          "Por isso, programas que jogam bem costumam usar heurísticas, regras práticas que encontram boas soluções sem provar que são as melhores. Na Maré de Cores, o limite de cada tabuleiro vem justamente de um resolvedor desse tipo, que olha duas jogadas à frente. Somamos uma pequena folga ao resultado dele, então todo tabuleiro tem solução dentro do limite, e um jogador atento consegue terminar com jogadas sobrando.",
+        ],
+      },
+      {
+        heading: "Estratégias que fazem diferença",
+        paragraphs: [
+          "Avance pela diagonal. A região começa no canto e o caminho mais longo até o canto oposto é a diagonal. Puxar a maré em direção ao centro cedo aumenta a borda da região e, com ela, as opções de cada jogada seguinte. Quem só segue pelas bordas costuma terminar com um bolsão distante que custa várias jogadas.",
+          "Olhe para os grandes blocos, não só para os vizinhos. A jogada que pega mais casas agora nem sempre é a melhor. Muitas vezes vale escolher uma cor que abre caminho até um bloco grande do outro lado de uma faixa estreita. Pensar duas jogadas à frente já resolve boa parte dos tabuleiros.",
+          "Elimine cores por completo. Quando uma cor some do tabuleiro, todas as jogadas seguintes ficam mais eficientes, porque sobram menos tons para limpar. Perto do fim, conte quantas cores ainda faltam: se restam três cores fora da maré, você precisa de pelo menos três jogadas, e a ordem certa pode economizar mais uma.",
+        ],
+      },
+      {
+        heading: "A Maré de Cores no Puzzled",
+        paragraphs: [
+          "A versão do Puzzled tem quatro tamanhos, de 10x10 com cinco cores até 22x22 com sete cores. Você joga tocando na paleta, tocando direto em uma casa do tabuleiro ou usando as teclas numéricas. Um modo com símbolos ajuda quem tem dificuldade para distinguir cores, e o botão Repetir deixa tentar o mesmo tabuleiro até achar um caminho mais curto.",
+          "Seus recordes de menos jogadas, melhor tempo e vitórias ficam guardados no próprio navegador, separados por tamanho. Comece pelo Médio, que segue o formato clássico, e só depois encare o Gigante, em que cada jogada mal pensada pesa muito mais.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

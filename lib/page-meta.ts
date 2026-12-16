@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  flood: "/flood",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  flood: {
+    pt: {
+      title: "Maré de Cores online | Jogo de inundar cores grátis | Puzzled",
+      description:
+        "Jogue Maré de Cores online grátis. Escolha uma cor por vez, espalhe a maré a partir do canto e pinte o tabuleiro inteiro antes de acabarem as jogadas.",
+      ogDescription: "Um puzzle de cores para planejar jogadas: domine o tabuleiro inteiro com o menor número de trocas.",
+    },
+    en: {
+      title: "Color Tide online | Free color flood puzzle | Puzzled",
+      description:
+        "Play Color Tide online for free. Pick one color at a time, spread the tide from the corner and paint the whole board before you run out of moves.",
+      ogDescription: "A color puzzle about planning moves: take over the whole board in as few changes as possible.",
+    },
+    es: {
+      title: "Marea de Colores online | Juego de inundar colores gratis | Puzzled",
+      description:
+        "Juega Marea de Colores online gratis. Elige un color a la vez, extiende la marea desde la esquina y pinta todo el tablero antes de quedarte sin jugadas.",
+      ogDescription: "Un puzzle de colores para planear jugadas: domina todo el tablero con el menor número de cambios.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

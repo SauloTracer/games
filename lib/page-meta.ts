@@ -5,6 +5,8 @@ import { absoluteUrl, htmlLang, locales, ogLocale, SITE_URL, type Language } fro
 export const pagePaths = {
   home: "/",
   sudoku: "/sudoku",
+  "killer-sudoku": "/killer-sudoku",
+  "sudoku-diagonal": "/sudoku-diagonal",
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
@@ -59,6 +61,46 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       description:
         "Juega Sudoku online gratis con candidatos, marcas, impresión, opción de compartir y filtros para patrones como X-Wing y Swordfish.",
       ogDescription: "Un tablero de Sudoku online con candidatos, marcas, impresión y herramientas de estudio.",
+    },
+  },
+  "killer-sudoku": {
+    pt: {
+      title: "Killer Sudoku online grátis | Puzzled",
+      description:
+        "Jogue Killer Sudoku online grátis: some as gaiolas, use a regra dos 45 e preencha o tabuleiro sem repetir números. Quatro níveis, candidatos e recorde de tempo.",
+      ogDescription: "Sudoku com gaiolas de soma, candidatos automáticos, quatro dificuldades e recorde de tempo no navegador.",
+    },
+    en: {
+      title: "Free online Killer Sudoku | Puzzled",
+      description:
+        "Play Killer Sudoku online for free: add up the cages, use the rule of 45 and fill the grid without repeating numbers. Four levels, candidates and a best-time record.",
+      ogDescription: "Sudoku with sum cages, automatic candidates, four difficulty levels and a best-time record in your browser.",
+    },
+    es: {
+      title: "Killer Sudoku online gratis | Puzzled",
+      description:
+        "Juega Killer Sudoku online gratis: suma las jaulas, usa la regla del 45 y completa el tablero sin repetir números. Cuatro niveles, candidatos y récord de tiempo.",
+      ogDescription: "Sudoku con jaulas de suma, candidatos automáticos, cuatro dificultades y récord de tiempo en el navegador.",
+    },
+  },
+  "sudoku-diagonal": {
+    pt: {
+      title: "Sudoku Diagonal online grátis | Sudoku X | Puzzled",
+      description:
+        "Jogue Sudoku Diagonal (Sudoku X) online grátis: além de linhas, colunas e blocos, as duas diagonais também têm os números de 1 a 9. Quatro níveis e recorde de tempo.",
+      ogDescription: "O Sudoku com as duas diagonais como regra extra, com candidatos, marcações e recorde de tempo.",
+    },
+    en: {
+      title: "Free online Diagonal Sudoku | Sudoku X | Puzzled",
+      description:
+        "Play Diagonal Sudoku (Sudoku X) online for free: besides rows, columns and boxes, both diagonals also hold the numbers 1 to 9. Four levels and a best-time record.",
+      ogDescription: "Sudoku with both diagonals as an extra rule, with candidates, marks and a best-time record.",
+    },
+    es: {
+      title: "Sudoku Diagonal online gratis | Sudoku X | Puzzled",
+      description:
+        "Juega Sudoku Diagonal (Sudoku X) online gratis: además de filas, columnas y bloques, las dos diagonales también tienen los números del 1 al 9. Cuatro niveles y récord de tiempo.",
+      ogDescription: "El Sudoku con las dos diagonales como regla extra, con candidatos, marcas y récord de tiempo.",
     },
   },
   snake: {
@@ -203,6 +245,8 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
 const ptKeywords: Partial<Record<PageKey, string[]>> = {
   home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "tetris", "tutoriais de sudoku"],
   sudoku: ["sudoku", "free sudoku online", "math game", "numbers game", "organize os números", "técnicas de sudoku"],
+  "killer-sudoku": ["killer sudoku", "killer sudoku online", "sudoku de soma", "sudoku com gaiolas", "regra dos 45"],
+  "sudoku-diagonal": ["sudoku diagonal", "sudoku x", "sudoku diagonal online", "variante de sudoku"],
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],

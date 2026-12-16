@@ -75,6 +75,96 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-killer-sudoku",
+    title: "Killer Sudoku: história, combinações e a regra dos 45",
+    description:
+      "Conheça a origem japonesa do Killer Sudoku, como ele chegou aos jornais britânicos e as três ideias que resolvem quase toda gaiola: combinações, dígitos obrigatórios e a regra dos 45.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["killer sudoku", "história do killer sudoku", "regra dos 45", "sudoku de soma", "gaiolas sudoku"],
+    callToAction: {
+      href: "/killer-sudoku",
+      label: "Jogar Killer Sudoku",
+    },
+    sections: [
+      {
+        heading: "Um Sudoku que também é conta",
+        paragraphs: [
+          "O Killer Sudoku mantém a regra clássica: cada linha, coluna e bloco 3×3 recebe os números de 1 a 9 sem repetir. A diferença está nas gaiolas, grupos de casas contornados por uma linha tracejada com um número no canto. Os dígitos de cada gaiola precisam somar esse número e não podem se repetir dentro dela.",
+          "Na maioria dos puzzles não há nenhum número inicial. Toda a informação está nas somas, por isso o jogo mistura dois tipos de raciocínio: a eliminação típica do Sudoku e a aritmética das combinações, parecida com a do Kakuro.",
+        ],
+      },
+      {
+        heading: "Do Japão para os jornais",
+        paragraphs: [
+          "No Japão, a ideia circulava com o nome samunamupure, algo como \"sum number place\", o lugar dos números com soma. O autor de puzzles Tetsuya Nishio costuma ser apontado como quem desenvolveu o formato, a partir de uma ideia de uma estudante.",
+          "Fora do Japão, a estreia veio em 2005, no jornal britânico The Times, no auge da febre do Sudoku. O nome Killer, \"matador\", vendia a promessa de um Sudoku mais cruel, e a variante virou presença fixa em jornais, revistas e aplicativos.",
+        ],
+      },
+      {
+        heading: "Combinações que se resolvem sozinhas",
+        paragraphs: [
+          "Algumas gaiolas têm uma única combinação possível. Duas casas que somam 3 só podem ser 1 e 2; duas que somam 17 só podem ser 8 e 9. Três casas somando 6 são sempre 1, 2 e 3, e três somando 24 são sempre 7, 8 e 9. Vale decorar os extremos: são eles que abrem o tabuleiro.",
+          "Mesmo quando há mais de uma combinação, um número pode aparecer em todas. Uma gaiola de duas casas que soma 10 pode ser 1+9, 2+8, 3+7 ou 4+6, mas nunca 5+5. Se uma gaiola obrigatória fica inteira dentro de uma linha, coluna ou bloco, os dígitos dela saem das outras casas dessa região.",
+        ],
+      },
+      {
+        heading: "A regra dos 45",
+        paragraphs: [
+          "Cada linha, coluna e bloco soma 1+2+…+9 = 45. Quando as gaiolas que cabem inteiras num bloco somam, por exemplo, 38, e só uma casa do bloco fica de fora delas, essa casa vale 7. É o chamado innie. O raciocínio inverso também vale: se as gaiolas que tocam um bloco somam 52 e só uma casa delas fica do lado de fora, essa casa é 7, o outie.",
+          "A mesma conta funciona para duas linhas juntas (90) ou três (135). Nos níveis Difícil e Especialista do Puzzled, os puzzles foram gerados para exigir passos como esse, mas todos podem ser resolvidos sem chute. O botão de candidatos automáticos já descarta números que não fecham a soma da gaiola, o que ajuda a enxergar as combinações.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-sudoku-diagonal",
+    title: "Sudoku Diagonal: de onde veio e como usar as diagonais",
+    description:
+      "O Sudoku Diagonal, ou Sudoku X, acrescenta as duas diagonais às regras do Sudoku. Veja como a variante surgiu, por que ela pede menos pistas e quais técnicas mudam.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["sudoku diagonal", "sudoku x", "variantes de sudoku", "estratégia sudoku diagonal"],
+    callToAction: {
+      href: "/sudoku-diagonal",
+      label: "Jogar Sudoku Diagonal",
+    },
+    sections: [
+      {
+        heading: "Uma regra a mais",
+        paragraphs: [
+          "O Sudoku Diagonal, também chamado de Sudoku X, segue tudo o que o Sudoku clássico pede e acrescenta duas regiões: as diagonais que ligam os cantos opostos do tabuleiro. Cada uma delas também precisa ter os números de 1 a 9, sem repetir.",
+          "Parece pouco, mas são 17 casas com uma restrição extra. A casa do centro pertence às duas diagonais ao mesmo tempo, e cada casa diagonal passa a enxergar quatro regiões em vez de três.",
+        ],
+      },
+      {
+        heading: "Do quadrado latino às bancas",
+        paragraphs: [
+          "A ideia de diagonais sem repetição é antiga: quadrados mágicos e alguns quadrados latinos estudados por matemáticos já exigiam que as diagonais também fossem completas. Quando o Sudoku explodiu nos jornais em meados dos anos 2000, editores buscaram variações que mantivessem a regra fácil de explicar, e o X nas diagonais virou uma das mais populares.",
+          "Hoje ele aparece em revistas de passatempos, livros de variantes e aplicativos, quase sempre com as diagonais sombreadas, como no tabuleiro do Puzzled.",
+        ],
+      },
+      {
+        heading: "Menos pistas, mais conexões",
+        paragraphs: [
+          "Como há mais restrições, um Sudoku Diagonal precisa de menos números iniciais para ter solução única. Os puzzles de nível Especialista do Puzzled começam com cerca de 18 pistas, número que no Sudoku clássico já seria raríssimo.",
+          "Essa economia muda o ritmo: no começo parece não haver nada a fazer, até que uma diagonal quase completa entrega um single escondido. Por isso vale varrer as diagonais com a mesma atenção que se dá a linhas e colunas.",
+        ],
+      },
+      {
+        heading: "Técnicas que mudam",
+        paragraphs: [
+          "Os candidatos travados ganham novas combinações. Se, dentro de um bloco, um número só pode ficar nas casas da diagonal, ele sai do resto da diagonal; e se, na diagonal, ele só cabe dentro de um bloco, sai do resto daquele bloco.",
+          "Algumas técnicas avançadas precisam de cuidado: o Retângulo Único, por exemplo, não vale quando um dos cantos está numa diagonal, porque trocar os números quebraria a regra do X. No Puzzled, o botão de candidatos automáticos e o Promover singles já levam as diagonais em conta.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-snake",
     title: "A história do Snake: da sala de arcade ao jogo da cobrinha no bolso",
     description:

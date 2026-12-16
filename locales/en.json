@@ -392,6 +392,46 @@
       "customizeHint": "Choose what shows in the panel. Your choice is saved in this browser."
     }
   },
+  "killerSudoku": {
+    "title": "Killer Sudoku",
+    "homeDescription": "Sudoku with no starting numbers: add up the dashed cages to find every cell.",
+    "boardAriaLabel": "Killer Sudoku board",
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "Killer Sudoku: history, combinations and the rule of 45",
+      "rules": "Fill every row, column and 3×3 box with the numbers 1 to 9, without repeating. The numbers in each dashed cage add up to the value in its corner and don't repeat inside it either.",
+      "tip": "Tip: every row, column and box adds up to 45. If the cages in a box add up to 38 and only one cell is left outside them, that cell is 7. The Auto candidate button already takes the possible sums into account.",
+      "time": "Time",
+      "best": "Best",
+      "newBest": "New record!",
+      "assisted": "Assisted, no record"
+    }
+  },
+  "diagonalSudoku": {
+    "title": "Diagonal Sudoku",
+    "homeDescription": "Sudoku with one more rule: both diagonals also run from 1 to 9.",
+    "boardAriaLabel": "Diagonal Sudoku board",
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "Diagonal Sudoku: where it came from and how to use the diagonals",
+      "rules": "Fill every row, column and 3×3 box with the numbers 1 to 9, without repeating. The two highlighted diagonals must also hold the numbers 1 to 9, without repeating.",
+      "tip": "Tip: the center cell sits on both diagonals, and every box corner on a diagonal sees four regions at once. Start there.",
+      "time": "Time",
+      "best": "Best",
+      "newBest": "New record!",
+      "assisted": "Assisted, no record"
+    }
+  },
   "snake": {
     "title": "Snake",
     "menu": {

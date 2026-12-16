@@ -151,6 +151,51 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-kakuro",
+    title: "A história do Kakuro: as palavras cruzadas que trocaram letras por somas",
+    description:
+      "Conheça a origem do Kakuro, das Cross Sums das revistas americanas ao nome japonês, e aprenda as estratégias que resolvem o puzzle sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do kakuro", "kakuro", "cross sums", "como jogar kakuro", "estratégia de kakuro", "palavras cruzadas de números"],
+    callToAction: {
+      href: "/kakuro",
+      label: "Jogar Kakuro",
+    },
+    sections: [
+      {
+        heading: "Palavras cruzadas sem letras",
+        paragraphs: [
+          "O Kakuro tem a cara de uma palavra cruzada: uma grade com casas pretas e brancas e pistas que apontam para a direita e para baixo. A diferença é que, em vez de palavras, cada sequência de casas brancas recebe dígitos de 1 a 9. A pista diz quanto essa sequência precisa somar, e nenhum dígito pode se repetir dentro dela.",
+          "Essa regra curta esconde um puzzle de lógica pura. Não é preciso fazer contas difíceis: as somas vão no máximo até 45 (1+2+...+9). O desafio está em cruzar informações, porque cada casa branca pertence a uma sequência horizontal e a uma vertical ao mesmo tempo.",
+        ],
+      },
+      {
+        heading: "De Cross Sums a Kakuro",
+        paragraphs: [
+          "O jogo nasceu nas revistas de passatempo dos Estados Unidos com o nome Cross Sums, ou somas cruzadas. Em 1966, o canadense Jacob E. Funk, funcionário da editora Dell Magazines, deu esse nome em inglês ao puzzle, que também circulou como Cross Addition.",
+          "No Japão, o puzzle ganhou o nome kasan kurosu, algo como cruzadinha de adição, que foi encurtado para Kakuro. Por lá, ele foi o puzzle de lógica mais popular das publicações impressas até 1992, quando o Sudoku tomou o primeiro lugar. Quando o Sudoku virou febre no Ocidente, nos anos 2000, jornais britânicos como The Guardian, The Telegraph e Daily Mail passaram a publicar também o Kakuro, e o nome japonês acabou adotado no mundo todo.",
+        ],
+      },
+      {
+        heading: "As somas que só têm um jeito",
+        paragraphs: [
+          "A primeira estratégia é decorar as somas com uma combinação só. Em 2 casas: 3 é sempre 1+2, 4 é 1+3, 16 é 7+9 e 17 é 8+9. Em 3 casas: 6 é 1+2+3, 7 é 1+2+4, 23 é 6+8+9 e 24 é 7+8+9. Em 4 casas: 10 é 1+2+3+4 e 30 é 6+7+8+9. Essas sequências são as portas de entrada de quase todo puzzle.",
+          "Outra ideia útil é pensar nos limites. Uma sequência de 2 casas que soma 15 só aceita 6+9 ou 7+8, então 1, 2, 3, 4 e 5 ficam de fora. Uma sequência longa com soma baixa só aceita dígitos pequenos. No Puzzled, o quadro de Combinações mostra essas opções para a casa selecionada e risca as que não combinam com o que você já colocou.",
+        ],
+      },
+      {
+        heading: "Cruzando linhas e colunas",
+        paragraphs: [
+          "O passo seguinte é a interseção. Se a sequência horizontal de uma casa só aceita {1, 2} e a vertical só aceita {1, 3}, a casa só pode ser 1. Anotar candidatos com o modo Notas ajuda a enxergar essas interseções sem guardar tudo de cabeça.",
+          "Quando sobra uma casa numa sequência, ela é a diferença entre a pista e o que já está preenchido. E em regiões maiores vale somar pistas: se um bloco de casas é coberto por certas linhas e também por certas colunas, os dois totais precisam bater, o que às vezes revela uma casa isolada. Todo Kakuro do Puzzled tem solução única, então sempre existe um próximo passo lógico, sem precisar chutar.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-tetris",
     title: "A história do Tetris: peças, pressão e uma ideia que encaixou no mundo",
     description:

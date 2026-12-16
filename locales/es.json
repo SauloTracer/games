@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "kakuro": "Kakuro",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -643,6 +644,89 @@
       "keySpace": "Espacio",
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
+      "settings": "Ajustes"
+    }
+  },
+  "kakuro": {
+    "title": "Kakuro",
+    "homeDescription": "Un crucigrama de números: rellena las casillas para llegar a cada suma sin repetir dígitos.",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "menu": {
+      "subtitle": "Un crucigrama de números.\nCada secuencia de casillas blancas debe sumar la pista de su casilla negra, sin repetir dígitos. Cada puzzle tiene una única solución.",
+      "tagline": "Llega a cada suma sin repetir dígitos.",
+      "difficulty": "Dificultad",
+      "play": "Nuevo puzzle",
+      "continue": "Continuar partida",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "generating": "Generando puzzle…",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {count}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "showErrors": "Mostrar errores",
+      "showErrorsHint": "Marca en rojo los dígitos repetidos y las sumas que superaron el total.",
+      "sound": "Sonidos",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--",
+      "solvedShort": "{count} resueltos"
+    },
+    "board": {
+      "cell": "Fila {row}, columna {col}: {value}",
+      "empty": "vacía",
+      "clue": "Pista {value}"
+    },
+    "combos": {
+      "title": "Combinaciones",
+      "run": "{sum} en {count} casillas",
+      "hint": "Tachadas: combinaciones que no incluyen los dígitos ya colocados en la secuencia."
+    },
+    "help": {
+      "line1": "Toca una casilla blanca y elige un dígito del 1 al 9. El número de arriba de una casilla negra es la suma de la secuencia a su derecha; el de abajo, la suma de la secuencia de debajo.",
+      "line2": "Una secuencia no puede repetir dígitos. Usa Notas para anotar candidatos y el cuadro de Combinaciones para ver qué grupos de dígitos forman cada suma.",
+      "line3": "Empieza por las sumas que tienen una sola combinación, como 3 en 2 casillas (1+2) o 17 en 2 casillas (8+9), y cruza filas con columnas.",
+      "keys": "Escribe 1–9 para rellenar, usa las flechas para moverte, 0 o Retroceso para borrar, N para alternar las notas y Ctrl+Z para deshacer."
+    },
+    "victory": {
+      "title": "¡Kakuro resuelto!",
+      "description": "Todas las sumas cuadran sin repetir dígitos.",
+      "retry": "Siguiente puzzle",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví un Kakuro {difficulty} en {time} en Puzzled.",
+      "copied": "Texto copiado al portapapeles; pulsa Ctrl + V o usa \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Kakuro y cómo resolverlo",
+      "time": "Tiempo",
+      "difficulty": "Nivel",
+      "newGame": "Nuevo puzzle",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "erase": "Borrar",
+      "notes": "Notas",
+      "notesTitle": "Anotar candidatos (N)",
+      "share": "Compartir",
       "settings": "Ajustes"
     }
   },

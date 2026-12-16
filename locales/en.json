@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "kakuro": "Kakuro",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -643,6 +644,89 @@
       "keySpace": "Space",
       "keySwipe": "Swipe",
       "keyTap": "Tap",
+      "settings": "Settings"
+    }
+  },
+  "kakuro": {
+    "title": "Kakuro",
+    "homeDescription": "A crossword made of numbers: fill the cells to reach each sum without repeating digits.",
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "menu": {
+      "subtitle": "A crossword made of numbers.\nEvery run of white cells must add up to the clue in its black cell, with no repeated digits. Every puzzle has exactly one solution.",
+      "tagline": "Reach every sum without repeating digits.",
+      "difficulty": "Difficulty",
+      "play": "New puzzle",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "generating": "Generating puzzle…",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {count}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "showErrors": "Show mistakes",
+      "showErrorsHint": "Marks repeated digits and sums that went over the total in red.",
+      "sound": "Sounds",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--",
+      "solvedShort": "{count} solved"
+    },
+    "board": {
+      "cell": "Row {row}, column {col}: {value}",
+      "empty": "empty",
+      "clue": "Clue {value}"
+    },
+    "combos": {
+      "title": "Combinations",
+      "run": "{sum} in {count} cells",
+      "hint": "Crossed out: combinations that leave out digits already placed in the run."
+    },
+    "help": {
+      "line1": "Tap a white cell and pick a digit from 1 to 9. The number at the top of a black cell is the sum of the run to its right; the bottom one is the sum of the run below it.",
+      "line2": "A run can't repeat digits. Use Notes to pencil in candidates and the Combinations box to see which groups of digits make each sum.",
+      "line3": "Start with sums that have a single combination, such as 3 in 2 cells (1+2) or 17 in 2 cells (8+9), and cross rows with columns.",
+      "keys": "Type 1–9 to fill, use the arrows to move, 0 or Backspace to erase, N to toggle notes and Ctrl+Z to undo."
+    },
+    "victory": {
+      "title": "Kakuro solved!",
+      "description": "Every sum adds up with no repeated digits.",
+      "retry": "Next puzzle",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved a {difficulty} Kakuro in {time} on Puzzled.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use \"Paste\" wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Kakuro and how to solve it",
+      "time": "Time",
+      "difficulty": "Level",
+      "newGame": "New puzzle",
+      "menu": "Menu",
+      "undo": "Undo",
+      "erase": "Erase",
+      "notes": "Notes",
+      "notesTitle": "Pencil in candidates (N)",
+      "share": "Share",
       "settings": "Settings"
     }
   },

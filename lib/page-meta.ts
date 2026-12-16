@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  lights: "/lights",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  lights: {
+    pt: {
+      title: "Apague as luzes online | Lights Out grátis | Puzzled",
+      description:
+        "Jogue Apague as luzes online grátis. Toque em uma casa para inverter ela e as vizinhas, apague todas as luzes e tente resolver no menor número de toques.",
+      ogDescription: "O clássico Lights Out no navegador: toda fase tem solução, com dica, recordes e tabuleiros de 3x3 a 7x7.",
+    },
+    en: {
+      title: "Online Lights Out | Free logic puzzle | Puzzled",
+      description:
+        "Play Lights Out online for free. Tap a cell to flip it and its neighbors, switch every light off and try to finish in the fewest taps.",
+      ogDescription: "The classic Lights Out in your browser: every level is solvable, with hints, records and boards from 3x3 to 7x7.",
+    },
+    es: {
+      title: "Apaga las luces online | Lights Out gratis | Puzzled",
+      description:
+        "Juega Apaga las luces online gratis. Toca una casilla para invertirla junto con sus vecinas, apaga todas las luces e intenta terminar con la menor cantidad de toques.",
+      ogDescription: "El clásico Lights Out en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

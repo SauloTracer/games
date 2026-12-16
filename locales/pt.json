@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Racha Cuca",
     "tetris": "Tetris",
+    "lights": "Apague as luzes",
     "articles": "Artigos",
     "about": "Sobre",
     "contact": "Contato",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
     "playTetris": "Tetris",
+    "playLights": "Apague as luzes",
     "articles": "Artigos",
     "contact": "Contato",
     "featuredArticlesKicker": "Leitura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiais, boost e recorde local. Funciona no toque.",
     "slideDescription": "Deslize as peças até colocar tudo em ordem, no menor número de jogadas.",
     "tetrisDescription": "Encaixe as peças, limpe linhas e desafie amigos em uma sala.",
+    "lightsDescription": "Toque para inverter as luzes vizinhas e deixe o tabuleiro todo apagado.",
     "articlesTitle": "Aprenda a jogar melhor",
     "featuredBadge": "Destaque · {minutes} min",
     "readArticle": "Ler artigo",
@@ -644,6 +647,78 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "lights": {
+    "title": "Apague as luzes",
+    "menu": {
+      "subtitle": "Cada toque inverte a casa e as quatro vizinhas.\nApague todas as luzes do tabuleiro com o menor número de toques possível!",
+      "tagline": "Apague todas as luzes com o menor número de toques.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestTime": "Melhor tempo {value}",
+      "bestMoves": "Menos toques {value}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "boardSize": "Tamanho do tabuleiro",
+      "sound": "Som dos toques",
+      "animations": "Animações",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "time": "Tempo {value}",
+      "moves": "Toques {value}",
+      "size": "Tabuleiro {size}"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Clique ou toque em uma casa: ela e as vizinhas de cima, de baixo e dos lados trocam de estado, acesas viram apagadas e apagadas viram acesas.",
+      "line2": "Você vence quando todas as luzes estiverem apagadas. Toda fase tem solução, e a meta mostra o menor número de toques possível.",
+      "line3": "Tocar duas vezes na mesma casa desfaz o toque, e a ordem dos toques não muda o resultado. A dica marca uma casa da solução mais curta, mas a partida com dica não entra nos recordes."
+    },
+    "victory": {
+      "title": "Luzes apagadas!",
+      "perfect": "Solução perfeita: você usou o menor número de toques possível.",
+      "description": "Você apagou todas as luzes. Dá para resolver esta fase em {par} toques.",
+      "hintsUsed": "Dicas usadas: {count} (fora dos recordes)",
+      "retry": "Nova fase",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Apaguei todas as luzes do tabuleiro {size} em {time} com {moves} toques.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história e a estratégia do Apague as luzes",
+      "time": "Tempo",
+      "moves": "Toques",
+      "lit": "Acesas",
+      "par": "Meta: {value} toques",
+      "newGame": "Nova fase",
+      "menu": "Menu",
+      "keyClick": "Clique",
+      "keyTap": "Toque",
+      "settings": "Ajustes",
+      "hint": "Dica",
+      "hintTitle": "Marca uma casa da solução mais curta",
+      "reset": "Recomeçar",
+      "resetTitle": "Volta esta fase ao estado inicial",
+      "boardLabel": "Tabuleiro de luzes",
+      "cellOn": "Linha {row}, coluna {col}: acesa",
+      "cellOff": "Linha {row}, coluna {col}: apagada"
     }
   },
   "pageTitles": {

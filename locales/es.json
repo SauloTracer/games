@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "lights": "Apaga las luces",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -39,6 +40,7 @@
     "playSnake": "Snake",
     "playSlide": "Slide",
     "playTetris": "Tetris",
+    "playLights": "Apaga las luces",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -67,6 +69,7 @@
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
     "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "lightsDescription": "Toca para invertir las luces vecinas y deja todo el tablero apagado.",
     "articlesTitle": "Aprende a jugar mejor",
     "featuredBadge": "Destacado · {minutes} min",
     "readArticle": "Leer artículo",
@@ -644,6 +647,78 @@
       "keySwipe": "Deslizar",
       "keyTap": "Toque",
       "settings": "Ajustes"
+    }
+  },
+  "lights": {
+    "title": "Apaga las luces",
+    "menu": {
+      "subtitle": "Cada toque invierte la casilla y sus cuatro vecinas.\n¡Apaga todas las luces del tablero con la menor cantidad de toques posible!",
+      "tagline": "Apaga todas las luces con la menor cantidad de toques.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "bestMoves": "Menos toques {value}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "sound": "Sonido de los toques",
+      "animations": "Animaciones",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "moves": "Toques {value}",
+      "size": "Tablero {size}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla: ella y sus vecinas de arriba, abajo y los lados cambian de estado, las encendidas se apagan y las apagadas se encienden.",
+      "line2": "Ganas cuando todas las luces están apagadas. Todos los niveles tienen solución, y la meta muestra la menor cantidad de toques posible.",
+      "line3": "Tocar dos veces la misma casilla deshace el toque, y el orden de los toques no cambia el resultado. La pista marca una casilla de la solución más corta, pero las partidas con pista no cuentan para los récords."
+    },
+    "victory": {
+      "title": "¡Luces apagadas!",
+      "perfect": "Solución perfecta: usaste la menor cantidad de toques posible.",
+      "description": "Apagaste todas las luces. Este nivel se puede resolver en {par} toques.",
+      "hintsUsed": "Pistas usadas: {count} (no cuentan para los récords)",
+      "retry": "Nuevo nivel",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Apagué todas las luces del tablero {size} en {time} con {moves} toques.",
+      "copied": "Texto para compartir copiado al portapapeles (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia de Apaga las luces",
+      "time": "Tiempo",
+      "moves": "Toques",
+      "lit": "Encendidas",
+      "par": "Meta: {value} toques",
+      "newGame": "Nuevo nivel",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "settings": "Ajustes",
+      "hint": "Pista",
+      "hintTitle": "Marca una casilla de la solución más corta",
+      "reset": "Reiniciar",
+      "resetTitle": "Vuelve este nivel al estado inicial",
+      "boardLabel": "Tablero de luces",
+      "cellOn": "Fila {row}, columna {col}: encendida",
+      "cellOff": "Fila {row}, columna {col}: apagada"
     }
   },
   "pageTitles": {

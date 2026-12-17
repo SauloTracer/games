@@ -10,8 +10,7 @@ import { SiteFooter } from "@/components/site-footer";
 const LANGUAGES: Language[] = ["pt", "en", "es"];
 
 type GameId = "sudoku" | "snake" | "slide" | "tetris" | "2048" | "wordsearch";
-const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048"];
-const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "wordsearch"];
+const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch"];
 
 // Classes completas (o Tailwind precisa enxergar os nomes literalmente).
 const GAME_ACTIVE: Record<GameId, string> = {

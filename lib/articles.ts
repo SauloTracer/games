@@ -151,6 +151,52 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-jogo-da-memoria",
+    title: "A história do jogo da memória: das cartas viradas ao tabuleiro na tela",
+    description:
+      "Veja como o jogo da memória passou de brincadeira com baralho a clássico de mesa, por que ele treina atenção e quais estratégias ajudam a achar os pares com menos jogadas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["história do jogo da memória", "jogo da memória", "concentration", "jogo de pares", "memória de trabalho"],
+    callToAction: {
+      href: "/memory",
+      label: "Jogar Jogo da memória",
+    },
+    sections: [
+      {
+        heading: "Um jogo de baralho sem dono",
+        paragraphs: [
+          "Antes de virar caixa de brinquedo, o jogo da memória era uma brincadeira de baralho. As cartas eram espalhadas viradas para baixo e cada jogador virava duas por vez: se formassem um par, como dois reis ou dois setes, ficavam com ele; se não, voltavam para a mesa. Em inglês, a brincadeira ficou conhecida como Concentration, nome que resume bem o que ela exige.",
+          "Como muitos jogos de cartas tradicionais, ele não tem um inventor conhecido. A regra é tão simples que passa de uma geração para outra sem precisar de manual: virar, olhar, lembrar e tentar de novo.",
+        ],
+      },
+      {
+        heading: "Da televisão às caixas de figuras",
+        paragraphs: [
+          "Em 1958, a televisão americana estreou um programa de auditório chamado Concentration, em que os participantes viravam painéis de um grande quadro em busca de pares de prêmios. O formato durou anos no ar e ajudou a popularizar a ideia de procurar pares escondidos.",
+          "Em 1959, a editora alemã Ravensburger lançou o Memory, um jogo com cartas ilustradas no lugar do baralho. As figuras deixaram a brincadeira acessível para crianças que ainda não sabem ler e transformaram o jogo da memória em presença garantida em casas e escolas. Desde então surgiram versões com animais, letras, bandeiras, personagens e praticamente qualquer tema.",
+        ],
+      },
+      {
+        heading: "O que o jogo exercita",
+        paragraphs: [
+          "O jogo da memória trabalha a chamada memória de trabalho: a capacidade de guardar por alguns instantes onde cada figura apareceu enquanto você decide a próxima jogada. Ele também exige atenção, porque uma carta vista de relance no começo da partida pode ser exatamente a que fecha um par dez jogadas depois.",
+          "Por isso o jogo é usado em salas de aula e atividades de estímulo cognitivo. Não é uma fórmula mágica para melhorar a memória, mas é um exercício leve, divertido e fácil de repetir.",
+        ],
+      },
+      {
+        heading: "Estratégias para fazer menos jogadas",
+        paragraphs: [
+          "No começo, toda carta é novidade, então vale explorar: vire cartas que você ainda não viu em vez de repetir as conhecidas. Quando a primeira carta da jogada revelar uma figura que você já viu antes, use a segunda para fechar o par na hora.",
+          "Organizar o tabuleiro na cabeça também ajuda. Muitos jogadores varrem as cartas em ordem, linha por linha, e associam cada figura a uma posição com uma frase curta, como \"gato no canto\" ou \"sol no meio da segunda linha\". Dizer o nome em voz baixa ou criar pequenas histórias torna as lembranças mais firmes.",
+          "No Puzzled, o Jogo da memória tem quatro tamanhos de tabuleiro, do Fácil, com 6 pares, ao Expert, com 18. Cada nível guarda seu melhor tempo e o menor número de jogadas no seu navegador. Comece pelo tamanho que parecer confortável e aumente quando estiver fechando os pares sem esforço.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-tetris",
     title: "A história do Tetris: peças, pressão e uma ideia que encaixou no mundo",
     description:

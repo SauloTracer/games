@@ -4,6 +4,7 @@ import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { BoxesThumb, SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb } from "@/components/home/game-thumbs";
+import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -25,6 +26,7 @@ const GAMES: Game[] = [
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", category: "logic", Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
   { id: "tetris", href: "/tetris", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", category: "reflex", Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", category: "logic", Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },
+  { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", category: "logic", Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

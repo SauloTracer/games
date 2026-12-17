@@ -1,0 +1,79 @@
+{
+  "title": "Memory Game",
+  "card": {
+    "description": "Flip the cards and find every pair in as few moves as possible."
+  },
+  "privacyItem": "Memory Game settings, best time and moves, and most recent result.",
+  "menu": {
+    "subtitle": "Flip two cards at a time and remember where each picture is.\nFind every pair in the shortest time and with the fewest moves!",
+    "tagline": "Find every pair in as few moves as possible.",
+    "play": "Play",
+    "settings": "Settings",
+    "share": "Share result",
+    "bestTime": "Best time {value}",
+    "bestMoves": "Fewest moves {value}"
+  },
+  "levels": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "expert": "Expert"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "level": "Level (board size)",
+    "pairs": "{count} pairs",
+    "sound": "Sounds",
+    "animations": "Animations",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "board": {
+    "card": "Card {n}",
+    "hidden": "face down"
+  },
+  "symbols": ["apple", "anchor", "bell", "bird", "cake", "car", "cat", "cloud", "crown", "dog", "fish", "flower", "gem", "ghost", "heart", "key", "leaf", "moon", "music note", "plane", "rocket", "star", "sun", "umbrella"],
+  "hud": {
+    "time": "Time {value}",
+    "moves": "Moves {value}"
+  },
+  "records": {
+    "title": "Records",
+    "none": "--"
+  },
+  "help": {
+    "line1": "Click or tap a card to flip it. Flip two cards on each move.",
+    "line2": "If the pictures match, the pair stays face up. If they don't, both cards turn face down again.",
+    "line3": "Each pair of flipped cards counts as one move. The clock starts with the first card."
+  },
+  "victory": {
+    "title": "All pairs found!",
+    "description": "You found all {count} pairs on the board.",
+    "newRecord": "Record",
+    "retry": "Play again",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "message": "I finished the {size} Memory Game in {time} with {moves} moves.",
+    "copied": "Share text copied to the clipboard; press Ctrl + V or use \"Paste\" wherever you want to share it!"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of the memory game",
+    "time": "Time",
+    "moves": "Moves",
+    "pairs": "Pairs",
+    "newGame": "New game",
+    "menu": "Menu",
+    "keyClick": "Click",
+    "keyTap": "Tap",
+    "share": "Share",
+    "settings": "Settings"
+  }
+}

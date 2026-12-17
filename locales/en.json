@@ -1197,5 +1197,95 @@
       "share": "Share",
       "settings": "Settings"
     }
+  },
+  "takuzu": {
+    "title": "Binary Puzzle",
+    "home": {
+      "name": "Binary",
+      "description": "Fill the grid with 0s and 1s, with no three in a row and no repeated lines."
+    },
+    "menu": {
+      "subtitle": "A logic puzzle with only two symbols.\nComplete the grid with 0s and 1s: half of each in every row and column, never three alike in a row and no repeated row or column.",
+      "tagline": "Complete the grid with 0s and 1s following three simple rules.",
+      "play": "New game",
+      "continue": "Continue game",
+      "generating": "Generating puzzle...",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {value}"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "difficulty": "Difficulty",
+      "easyHint": "Solvable with the basic rules alone: avoid triples and complete the count of 0s and 1s.",
+      "mediumHint": "Also needs the rule that rows and columns cannot repeat.",
+      "hardHint": "Needs you to try a value and notice that it breaks a rule further along.",
+      "sound": "Sound when marking",
+      "showErrors": "Highlight cells that break a rule",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "board": {
+      "label": "Binary puzzle board",
+      "cell": "Row {row}, column {col}: {value}",
+      "givenCell": "Row {row}, column {col}: {value} (fixed)",
+      "empty": "empty"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "hints": "Hints used {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "hint": {
+      "wrong": "This cell was wrong and has been cleared.",
+      "filled": "This cell could be deduced now and has been filled."
+    },
+    "help": {
+      "line1": "Click or tap an empty cell to mark 0, again for 1 and once more to clear it. With a mouse, the right button goes the other way.",
+      "line2": "Every row and every column needs the same number of 0s and 1s, with no three identical symbols in a row.",
+      "line3": "No two rows can be the same, and no two columns either. Every puzzle has a single solution and can be solved without guessing.",
+      "keyboard": "On a keyboard, use the arrows to move around the grid, 0 and 1 to mark and Delete to clear."
+    },
+    "victory": {
+      "title": "Puzzle solved",
+      "description": "Every row and column is balanced and different from the others.",
+      "retry": "Play another",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved the {size} Binary Puzzle ({difficulty}) in {time}.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of the binary puzzle",
+      "time": "Time",
+      "filled": "Filled",
+      "newGame": "New game",
+      "menu": "Menu",
+      "undo": "Undo",
+      "hint": "Hint",
+      "clear": "Clear",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings"
+    }
   }
 }

@@ -539,6 +539,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-takuzu",
+    title: "A história do Binário (Takuzu): três regras, dois símbolos e muita dedução",
+    description:
+      "Conheça a origem do Binário, também chamado de Takuzu ou Binairo, entenda suas três regras e aprenda as técnicas que resolvem qualquer grade sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do takuzu", "binário", "binairo", "takuzu estratégia", "puzzle de 0 e 1", "jogo de lógica"],
+    callToAction: {
+      href: "/takuzu",
+      label: "Jogar Binário",
+    },
+    sections: [
+      {
+        heading: "Um puzzle com só dois símbolos",
+        paragraphs: [
+          "O Binário é um passatempo de lógica jogado numa grade quadrada, quase sempre de tamanho par, como 6x6, 8x8 ou 12x12. Algumas casas já vêm preenchidas com 0 ou 1, e o objetivo é completar o resto. Não há conta nenhuma: os números funcionam apenas como dois símbolos diferentes, e poderiam muito bem ser cores, círculos ou cruzes.",
+          "Três regras definem o jogo. Cada linha e cada coluna precisa ter a mesma quantidade de 0 e de 1. Nunca podem aparecer três símbolos iguais seguidos, nem na horizontal nem na vertical. E duas linhas não podem ser idênticas, assim como duas colunas. Um bom puzzle tem uma única solução, e ela pode ser encontrada só com raciocínio.",
+        ],
+      },
+      {
+        heading: "De onde veio e por que tem tantos nomes",
+        paragraphs: [
+          "O jogo surgiu na Bélgica: o Binairo foi criado em 2009 pelos belgas Peter De Schepper e Frank Coussement, autores de passatempos para jornais e revistas. Mais ou menos na mesma época, o italiano Adolfo Zanellati criou uma versão chamada Tohu wa Vohu, e outra linhagem do puzzle se apresentou como Tic-Tac-Logic, uma espécie de jogo da velha ao contrário, em que a meta é justamente não formar três iguais.",
+          "Por isso o mesmo puzzle circula com muitos nomes: Takuzu, Binairo, Binero, Binoxxo, Zernero, Eins und Zwei, Binary Puzzle e até Sudoku Binário. Alguns desses nomes são marcas registradas de editoras. No Puzzled usamos Binário, que descreve bem a ideia, e mantemos Takuzu ao lado porque é como muita gente procura o jogo.",
+          "A grade de 0 e 1 também chamou a atenção de pesquisadores. Como as regras são simples e bem definidas, o Binário aparece em trabalhos sobre resolução automática de problemas, que testam busca com retrocesso, solucionadores de satisfatibilidade e outras técnicas para descobrir a resposta sem ajuda humana.",
+        ],
+      },
+      {
+        heading: "As primeiras técnicas: pares, sanduíches e contagem",
+        paragraphs: [
+          "Quase toda partida começa pelos pares. Se duas casas vizinhas têm o mesmo símbolo, as casas logo antes e logo depois delas precisam ter o outro, senão formariam um trio. O mesmo vale para o sanduíche: quando dois símbolos iguais estão separados por uma casa vazia, o meio só pode ser o contrário. Essas duas leituras sozinhas já preenchem boa parte de uma grade fácil.",
+          "A segunda ferramenta é a contagem. Numa linha de 8 casas, cada símbolo aparece exatamente 4 vezes. Assim que uma linha tem quatro 1, todas as casas livres dela são 0. Vale prestar atenção também quando falta só um símbolo de um tipo: ele precisa ir para um lugar que não crie trio com os outros, o que muitas vezes deixa uma única posição possível.",
+        ],
+      },
+      {
+        heading: "Técnicas avançadas: linhas diferentes e testar um valor",
+        paragraphs: [
+          "A regra de que não pode haver linhas repetidas parece decorativa, mas resolve situações travadas. Imagine uma linha quase completa, com só duas casas vazias, uma para cada símbolo. Se o que já está escrito nela coincide com uma linha completa de outro lugar da grade, completar do mesmo jeito criaria uma cópia. Então as duas casas vazias ficam ao contrário daquela linha.",
+          "Nos puzzles difíceis, às vezes nenhuma regra direta avança. Aí entra o teste: escolha uma casa, suponha que ela é 0 e siga as consequências imediatas. Se em poucos passos surgir um trio, uma linha com símbolos demais ou duas linhas iguais, a suposição estava errada e a casa é 1. Isso não é chutar, porque a conclusão vem de uma contradição. No modo Difícil do Puzzled, todo puzzle sai com esse tipo de raciocínio, sem precisar adivinhar.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "Escolha o tamanho, de 6x6 a 12x12, e a dificuldade. No Fácil bastam pares, sanduíches e contagem; o Médio pede também a regra das linhas diferentes; o Difícil exige o teste de um valor. Cada puzzle é gerado na hora e tem uma única solução.",
+          "Toque numa casa para alternar entre 0, 1 e vazio. As casas que quebram uma regra ficam destacadas, o botão de dica mostra uma casa que dá para deduzir naquele momento e o seu melhor tempo fica salvo no navegador para cada combinação de tamanho e dificuldade.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

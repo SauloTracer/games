@@ -1197,5 +1197,95 @@
       "share": "Compartir",
       "settings": "Ajustes"
     }
+  },
+  "takuzu": {
+    "title": "Binario",
+    "home": {
+      "name": "Binario",
+      "description": "Llena la cuadrícula con 0 y 1, sin tres iguales seguidos y sin líneas repetidas."
+    },
+    "menu": {
+      "subtitle": "Un puzzle de lógica con solo dos símbolos.\nCompleta la cuadrícula con 0 y 1: la mitad de cada uno en cada fila y columna, nunca tres iguales seguidos y ninguna fila o columna repetida.",
+      "tagline": "Completa la cuadrícula con 0 y 1 siguiendo tres reglas simples.",
+      "play": "Nueva partida",
+      "continue": "Continuar partida",
+      "generating": "Generando puzzle...",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {value}"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "difficulty": "Dificultad",
+      "easyHint": "Se resuelve solo con las reglas básicas: evitar tríos y completar la cuenta de 0 y 1.",
+      "mediumHint": "También pide la regla de que filas y columnas no pueden repetirse.",
+      "hardHint": "Pide probar un valor y darse cuenta de que rompe alguna regla más adelante.",
+      "sound": "Sonido al marcar",
+      "showErrors": "Resaltar casillas que rompen una regla",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "board": {
+      "label": "Tablero del Binario",
+      "cell": "Fila {row}, columna {col}: {value}",
+      "givenCell": "Fila {row}, columna {col}: {value} (fija)",
+      "empty": "vacía"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "hint": {
+      "wrong": "Esta casilla estaba mal y se borró.",
+      "filled": "Esta casilla se podía deducir ahora y se completó."
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla vacía para marcar 0, otra vez para 1 y una vez más para borrarla. Con el ratón, el botón derecho hace el camino inverso.",
+      "line2": "Cada fila y cada columna necesita la misma cantidad de 0 y 1, sin tres símbolos iguales seguidos.",
+      "line3": "No puede haber dos filas iguales ni dos columnas iguales. Cada puzzle tiene una única solución y se resuelve sin adivinar.",
+      "keyboard": "Con el teclado, usa las flechas para moverte por la cuadrícula, 0 y 1 para marcar y Supr para borrar."
+    },
+    "victory": {
+      "title": "Puzzle resuelto",
+      "description": "Todas las filas y columnas están equilibradas y son distintas entre sí.",
+      "retry": "Jugar otro",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví el Binario {size} ({difficulty}) en {time}.",
+      "copied": "Texto para compartir copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y las estrategias del Binario",
+      "time": "Tiempo",
+      "filled": "Completas",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "clear": "Limpiar",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
   }
 }

@@ -31,6 +31,7 @@ const config: Config = {
         minesweeper: { DEFAULT: "#7C63D8", soft: "#ECE8FC", ink: "#3B2A8C" },
         paddle: { DEFAULT: "#E86BA0", soft: "#FCE4EF", ink: "#7A1747" },
         senha: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#46288F" },
+        takuzu: { DEFAULT: "#9C82EB", soft: "#EDE7FD", ink: "#43298F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

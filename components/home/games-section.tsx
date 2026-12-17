@@ -9,6 +9,7 @@ import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
+import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -37,6 +38,7 @@ const GAMES: Game[] = [
   { id: "minesweeper", href: "/minesweeper", nameKey: "home.playMinesweeper", descriptionKey: "home.minesweeperDescription", category: "logic", Thumb: MinesweeperThumb, thumbClass: "bg-minesweeper", tagClass: "sm:bg-minesweeper-soft sm:text-minesweeper-ink" },
   { id: "paddle", href: "/paddle", nameKey: "home.playPaddle", descriptionKey: "home.paddleDescription", category: "reflex", Thumb: PaddleThumb, thumbClass: "bg-paddle", tagClass: "sm:bg-paddle-soft sm:text-paddle-ink" },
   { id: "senha", href: "/senha", nameKey: "home.playSenha", descriptionKey: "home.senhaDescription", category: "logic", Thumb: SenhaThumb, thumbClass: "bg-senha", tagClass: "sm:bg-senha-soft sm:text-senha-ink" },
+  { id: "takuzu", href: "/takuzu", nameKey: "takuzu.home.name", descriptionKey: "takuzu.home.description", category: "logic", Thumb: TakuzuThumb, thumbClass: "bg-takuzu", tagClass: "sm:bg-takuzu-soft sm:text-takuzu-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

@@ -16,6 +16,7 @@ export const pagePaths = {
   minesweeper: "/minesweeper",
   paddle: "/paddle",
   senha: "/senha",
+  takuzu: "/takuzu",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -289,6 +290,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Un juego de deducción con colores: prueba combinaciones, lee las pistas y descifra el código en menos intentos.",
     },
   },
+  takuzu: {
+    pt: {
+      title: "Binário online | Takuzu grátis | Puzzled",
+      description:
+        "Jogue Binário (Takuzu) online grátis. Preencha a grade com 0 e 1 sem três iguais seguidos, com linhas equilibradas e sem repetição, em 4 tamanhos e 3 níveis.",
+      ogDescription: "O puzzle de lógica com 0 e 1: puzzles de solução única, do 6x6 fácil ao 12x12 difícil.",
+    },
+    en: {
+      title: "Online binary puzzle | Free Takuzu | Puzzled",
+      description:
+        "Play the binary puzzle (Takuzu) online for free. Fill the grid with 0s and 1s, no three in a row, balanced lines and no repeats, in 4 sizes and 3 levels.",
+      ogDescription: "The logic puzzle of 0s and 1s: unique-solution puzzles from an easy 6x6 to a hard 12x12.",
+    },
+    es: {
+      title: "Binario online | Takuzu gratis | Puzzled",
+      description:
+        "Juega al Binario (Takuzu) online gratis. Llena la cuadrícula con 0 y 1 sin tres iguales seguidos, con líneas equilibradas y sin repetir, en 4 tamaños y 3 niveles.",
+      ogDescription: "El puzzle de lógica de 0 y 1: puzzles de solución única, del 6x6 fácil al 12x12 difícil.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -382,6 +403,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
   paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
   senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
+  takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

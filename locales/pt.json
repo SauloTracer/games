@@ -84,7 +84,9 @@
     "playWordsearch": "Caça-palavras",
     "wordsearchDescription": "Ache as palavras escondidas por tema, em linhas, colunas e diagonais.",
     "playMinesweeper": "Campo minado",
-    "minesweeperDescription": "Leia os números, deduza onde estão as minas e limpe o campo sem explodir."
+    "minesweeperDescription": "Leia os números, deduza onde estão as minas e limpe o campo sem explodir.",
+    "playPaddle": "Rebatida",
+    "paddleDescription": "Rebata a bola, vença o computador ou desafie um amigo no mesmo aparelho."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -1007,6 +1009,87 @@
       "keyLongPress": "Segurar",
       "share": "Compartilhar",
       "settings": "Ajustes"
+    }
+  },
+  "paddle": {
+    "title": "Rebatida",
+    "menu": {
+      "subtitle": "Duas raquetes, uma bola e nenhum lugar para se esconder.\nEnfrente o computador ou chame alguém para jogar no mesmo aparelho.\nQuem deixar a bola passar perde o ponto!",
+      "tagline": "Rebata, acelere e não deixe a bola passar.",
+      "record": "{wins} vitórias · melhor sequência {streak}",
+      "cpu": "Jogar contra o computador",
+      "versus": "2 jogadores",
+      "settings": "Configurações"
+    },
+    "mode": {
+      "versus": "2 jogadores"
+    },
+    "players": {
+      "you": "Você",
+      "cpu": "Computador",
+      "p1": "Jogador 1",
+      "p2": "Jogador 2"
+    },
+    "hud": {
+      "pause": "Pausar",
+      "resume": "Retomar",
+      "share": "Compartilhar"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "difficulty": "Nível do computador",
+      "easy": "Fácil",
+      "normal": "Médio",
+      "hard": "Difícil",
+      "target": "Partida até",
+      "targetValue": "{count} pontos",
+      "volume": "Volume",
+      "mute": "Mutar"
+    },
+    "pause": {
+      "title": "Jogo pausado",
+      "description": "A bola espera por você. Retome quando estiver pronto.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "won": "Você venceu!",
+      "lost": "O computador venceu",
+      "playerWins": "{player} venceu!",
+      "description": "Placar final: {left} a {right}. Maior troca de bola: {rally} rebatidas.",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "records": {
+      "title": "Seus recordes",
+      "wins": "Vitórias no {difficulty}",
+      "streak": "Melhor sequência",
+      "rally": "Maior troca de bola"
+    },
+    "help": {
+      "goal": "Rebata a bola com a sua raquete e faça ela passar pela raquete do adversário. A bola acelera a cada rebatida, e o ponto onde ela bate na raquete muda o ângulo: no centro ela volta reta, nas pontas sai inclinada. Vence quem chegar primeiro ao número de pontos da partida.",
+      "desktop": "Teclado: contra o computador, use W e S ou as setas. Em 2 jogadores, o Jogador 1 usa W e S e o Jogador 2 usa as setas. Você também pode mover a raquete passando o mouse sobre o campo. P, Esc ou espaço pausam.",
+      "mobile": "Toque: arraste o dedo sobre o campo para mover a raquete. Em 2 jogadores, cada um usa a sua metade da tela; com o celular deitado fica mais confortável."
+    },
+    "share": {
+      "won": "Venci o computador no nível {difficulty} da Rebatida por {left} a {right}! 🏓",
+      "lost": "Perdi para o computador no nível {difficulty} da Rebatida por {left} a {right}. Quem consegue vencer? 🏓",
+      "versus": "Partida de Rebatida terminou {left} a {right}, com uma troca de {rally} rebatidas! 🏓",
+      "record": "Já venci o computador {wins} vezes na Rebatida, com sequência de {streak}. Topa o desafio? 🏓",
+      "copied": "Texto de compartilhamento copiado; cole onde quiser compartilhar."
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "Dos osciloscópios aos fliperamas: a história dos jogos de raquete",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keySpace": "Espaço",
+      "keyDrag": "Arrastar"
     }
   }
 }

@@ -84,7 +84,9 @@
     "playWordsearch": "Word Search",
     "wordsearchDescription": "Find the hidden words by theme, across rows, columns and diagonals.",
     "playMinesweeper": "Minesweeper",
-    "minesweeperDescription": "Read the numbers, work out where the mines are and clear the field without blowing up."
+    "minesweeperDescription": "Read the numbers, work out where the mines are and clear the field without blowing up.",
+    "playPaddle": "Paddle Rally",
+    "paddleDescription": "Return the ball, beat the computer or challenge a friend on the same device."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -1007,6 +1009,87 @@
       "keyLongPress": "Hold",
       "share": "Share",
       "settings": "Settings"
+    }
+  },
+  "paddle": {
+    "title": "Paddle Rally",
+    "menu": {
+      "subtitle": "Two paddles, one ball and nowhere to hide.\nTake on the computer or call someone over to play on the same device.\nLet the ball slip past and you lose the point!",
+      "tagline": "Hit it back, speed it up, don't let it pass.",
+      "record": "{wins} wins · best streak {streak}",
+      "cpu": "Play the computer",
+      "versus": "2 players",
+      "settings": "Settings"
+    },
+    "mode": {
+      "versus": "2 players"
+    },
+    "players": {
+      "you": "You",
+      "cpu": "Computer",
+      "p1": "Player 1",
+      "p2": "Player 2"
+    },
+    "hud": {
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Computer level",
+      "easy": "Easy",
+      "normal": "Medium",
+      "hard": "Hard",
+      "target": "Match to",
+      "targetValue": "{count} points",
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "The ball will wait for you. Resume when you are ready.",
+      "resume": "Continue"
+    },
+    "gameOver": {
+      "won": "You win!",
+      "lost": "The computer wins",
+      "playerWins": "{player} wins!",
+      "description": "Final score: {left} to {right}. Longest rally: {rally} hits.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "records": {
+      "title": "Your records",
+      "wins": "Wins on {difficulty}",
+      "streak": "Best streak",
+      "rally": "Longest rally"
+    },
+    "help": {
+      "goal": "Hit the ball with your paddle and get it past your opponent's. The ball speeds up with every hit, and where it meets the paddle sets the angle: the center sends it straight back, the edges send it out at a slant. The first to reach the match score wins.",
+      "desktop": "Keyboard: against the computer, use W and S or the arrow keys. In 2-player mode, Player 1 uses W and S and Player 2 uses the arrows. You can also move your paddle by hovering the mouse over the field. P, Esc or Space pause.",
+      "mobile": "Touch: drag your finger over the field to move your paddle. In 2-player mode, each player uses their half of the screen; holding the phone sideways is more comfortable."
+    },
+    "share": {
+      "won": "I beat the computer on {difficulty} in Paddle Rally, {left} to {right}! 🏓",
+      "lost": "I lost to the computer on {difficulty} in Paddle Rally, {left} to {right}. Who can beat it? 🏓",
+      "versus": "Our Paddle Rally match ended {left} to {right}, with a {rally}-hit rally! 🏓",
+      "record": "I've beaten the computer {wins} times in Paddle Rally, with a streak of {streak}. Up for the challenge? 🏓",
+      "copied": "Share text copied; paste it wherever you want to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "From oscilloscopes to arcades: the history of paddle games",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "keyDrag": "Drag"
     }
   }
 }

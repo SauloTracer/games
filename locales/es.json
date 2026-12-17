@@ -430,6 +430,46 @@
       "customizeHint": "Elige qué aparece en el panel. La elección se guarda en este navegador."
     }
   },
+  "killerSudoku": {
+    "title": "Killer Sudoku",
+    "homeDescription": "Sudoku sin números iniciales: suma las jaulas punteadas para descubrir cada casilla.",
+    "boardAriaLabel": "Tablero de Killer Sudoku",
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "Killer Sudoku: historia, combinaciones y la regla del 45",
+      "rules": "Completa cada fila, columna y bloque 3×3 con los números del 1 al 9, sin repetir. Los números de cada jaula punteada suman el valor de su esquina y tampoco se repiten dentro de ella.",
+      "tip": "Consejo: cada fila, columna y bloque suma 45. Si las jaulas de un bloque suman 38 y solo queda una casilla fuera de ellas, esa casilla vale 7. El botón Rellenar candidatos ya tiene en cuenta las sumas posibles.",
+      "time": "Tiempo",
+      "best": "Récord",
+      "newBest": "¡Nuevo récord!",
+      "assisted": "Con ayuda, no cuenta récord"
+    }
+  },
+  "diagonalSudoku": {
+    "title": "Sudoku Diagonal",
+    "homeDescription": "El Sudoku con una regla más: las dos diagonales también van del 1 al 9.",
+    "boardAriaLabel": "Tablero de Sudoku Diagonal",
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "Sudoku Diagonal: de dónde viene y cómo usar las diagonales",
+      "rules": "Completa cada fila, columna y bloque 3×3 con los números del 1 al 9, sin repetir. Las dos diagonales resaltadas también deben tener los números del 1 al 9, sin repetir.",
+      "tip": "Consejo: la casilla central está en las dos diagonales, y cada esquina de bloque en una diagonal ve cuatro regiones a la vez. Empieza por ahí.",
+      "time": "Tiempo",
+      "best": "Récord",
+      "newBest": "¡Nuevo récord!",
+      "assisted": "Con ayuda, no cuenta récord"
+    }
+  },
   "snake": {
     "title": "Snake",
     "menu": {

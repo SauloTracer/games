@@ -17,10 +17,12 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
+  killerSudoku: "bg-killerSudoku text-ink",
+  diagonalSudoku: "bg-diagonalSudoku text-ink",
   snake: "bg-snake text-ink",
   slide: "bg-slide text-ink",
   tetris: "bg-tetris text-ink",
@@ -116,6 +118,8 @@ export function Segmented({
 export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; children: ReactNode; muted?: boolean }) {
   const tone: Record<GameNamespace, string> = {
     sudoku: "bg-sudoku-soft text-sudoku-ink",
+    killerSudoku: "bg-killerSudoku-soft text-killerSudoku-ink",
+    diagonalSudoku: "bg-diagonalSudoku-soft text-diagonalSudoku-ink",
     snake: "bg-snake-soft text-snake-ink",
     slide: "bg-slide-soft text-slide-ink",
     tetris: "bg-tetris-soft text-tetris-ink",

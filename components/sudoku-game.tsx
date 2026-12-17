@@ -40,6 +40,10 @@ import {
   ToolButton,
 } from "@/components/game-layout";
 import { useLanguage } from "@/components/language-provider";
+import { CellDecorLayer } from "@/components/sudoku-variants/components/cell-decor";
+import { buildDecorGrid, decorPrintMarkup, EMPTY_DECOR, type CellDecor } from "@/components/sudoku-variants/game/decor";
+import type { SudokuVariantConfig, VariantPuzzle } from "@/components/sudoku-variants/game/types";
+import { formatDuration, readVariantRecords, saveVariantResult, type VariantRecords } from "@/components/sudoku-variants/services/storage";
 import { runBoardFilter } from "@/lib/sudoku-filter";
 import {
   autoFillCandidates,
@@ -52,6 +56,8 @@ import {
   promoteSingles,
   removeCandidateFromPeers,
   solveGrid,
+  type SudokuCage,
+  type SudokuRules,
 } from "@/lib/sudoku";
 import type { Cell, Difficulty, GameMode } from "@/lib/types";
 
@@ -78,6 +84,13 @@ type SavedGame = {
   autoCheck: boolean;
   errors: number;
   selectedCells: Coord[];
+  /** Só nas variantes: solução, gaiolas, posição do puzzle no conjunto, tempo e se já contou recorde. */
+  solution?: string;
+  cages?: SudokuCage[];
+  puzzleIndex?: number | null;
+  elapsedSeconds?: number;
+  assisted?: boolean;
+  recorded?: boolean;
 };
 
 type DragSelectionState = {
@@ -151,7 +164,7 @@ function isShareablePuzzle(puzzle: string) {
   return /^[1-9.]{81}$/.test(puzzle);
 }
 
-function InitialBoardPreview({ puzzle }: { puzzle: string }) {
+function InitialBoardPreview({ puzzle, decor }: { puzzle: string; decor: CellDecor[][] }) {
   const grid = parsePuzzle(puzzle);
 
   return (
@@ -164,7 +177,7 @@ function InitialBoardPreview({ puzzle }: { puzzle: string }) {
           return (
             <div
               key={`${rowIndex}-${colIndex}`}
-              className="flex items-center justify-center border border-stone-300 text-xl font-bold text-ink sm:text-2xl"
+              className="relative flex items-center justify-center border border-stone-300 text-xl font-bold text-ink sm:text-2xl"
               style={{
                 borderTopWidth: thickTop ? "2px" : undefined,
                 borderLeftWidth: thickLeft ? "2px" : undefined,
@@ -172,7 +185,8 @@ function InitialBoardPreview({ puzzle }: { puzzle: string }) {
                 borderLeftColor: thickLeft ? "#111827" : undefined,
               }}
             >
-              {value === 0 ? <span className="text-transparent">0</span> : value}
+              <CellDecorLayer decor={decor[rowIndex]?.[colIndex] ?? EMPTY_DECOR} compact />
+              <span className="relative z-[101]">{value === 0 ? <span className="text-transparent">0</span> : value}</span>
             </div>
           );
         }),
@@ -181,8 +195,25 @@ function InitialBoardPreview({ puzzle }: { puzzle: string }) {
   );
 }
 
-export function SudokuGame() {
+/**
+ * Tabuleiro de Sudoku. Sem `variant` é o Sudoku clássico; com `variant` (Diagonal, Killer)
+ * troca a origem dos puzzles, as regras de candidatos, o desenho das casas, o salvamento e
+ * ganha cronômetro com recorde por dificuldade.
+ */
+export function SudokuGame({ variant }: { variant?: SudokuVariantConfig } = {}) {
   const { t } = useLanguage();
+  const ns = variant?.ns ?? "sudoku";
+  const saveKey = variant?.storageKey ?? "sudoku-save";
+  const [solution, setSolution] = useState("");
+  const [cages, setCages] = useState<SudokuCage[] | undefined>(undefined);
+  const [puzzleIndex, setPuzzleIndex] = useState<number | null>(null);
+  const [elapsedSeconds, setElapsedSeconds] = useState(0);
+  const [assisted, setAssisted] = useState(false);
+  const [recorded, setRecorded] = useState(false);
+  const [records, setRecords] = useState<VariantRecords | null>(null);
+  const [newBest, setNewBest] = useState(false);
+  const rules = useMemo<SudokuRules | undefined>(() => (variant ? variant.rulesFor({ cages }) : undefined), [variant, cages]);
+  const decorGrid = useMemo(() => buildDecorGrid(rules), [rules]);
   const [board, setBoard] = useState<Cell[][]>([]);
   const [initialPuzzle, setInitialPuzzle] = useState("");
   const [difficulty, setDifficulty] = useState<Difficulty>("easy");
@@ -209,7 +240,15 @@ export function SudokuGame() {
     }
   }, []);
 
-  const isToolVisible = useCallback((id: SudokuToolId) => !hiddenTools.includes(id), [hiddenTools]);
+  // A busca de técnicas conhece só as regras do Sudoku clássico, então some nas variantes.
+  const availableTools = useMemo(
+    () => (variant ? sudokuToolIds.filter((id) => id !== "search") : [...sudokuToolIds]),
+    [variant],
+  );
+  const isToolVisible = useCallback(
+    (id: SudokuToolId) => availableTools.includes(id) && !hiddenTools.includes(id),
+    [availableTools, hiddenTools],
+  );
 
   const toggleTool = useCallback((id: SudokuToolId) => {
     setHiddenTools((current) => {
@@ -272,7 +311,7 @@ export function SudokuGame() {
     () => (initialPuzzle && isShareablePuzzle(initialPuzzle) ? initialPuzzle : ""),
     [initialPuzzle],
   );
-  const printTitle = useMemo(() => `Sudoku - ${difficultyLabel[difficulty]}`, [difficulty, difficultyLabel]);
+  const printTitle = useMemo(() => `${t(`${ns}.title`)} - ${difficultyLabel[difficulty]}`, [difficulty, difficultyLabel, ns, t]);
 
   useEffect(() => {
     boardRef.current = board;
@@ -282,8 +321,8 @@ export function SudokuGame() {
     setHistory((previous) => [...previous.slice(-59), cloneBoard(current)]);
   }, []);
 
-  const loadBoardFromPuzzle = useCallback((puzzle: string, nextDifficulty: Difficulty, nextMode: GameMode) => {
-    const solved = solveGrid(parsePuzzle(puzzle));
+  const loadBoardFromPuzzle = useCallback((puzzle: string, nextDifficulty: Difficulty, nextMode: GameMode, extra?: VariantPuzzle) => {
+    const solved = extra ? parsePuzzle(extra.solution) : solveGrid(parsePuzzle(puzzle));
     if (!solved) {
       setStatus(t("sudoku.status.unsolved"));
       return false;
@@ -303,6 +342,13 @@ export function SudokuGame() {
     setShowSuccessModal(false);
     setShowNewGameModal(false);
     setStatus("");
+    setSolution(extra?.solution ?? "");
+    setCages(extra?.cages);
+    setPuzzleIndex(extra?.index ?? null);
+    setElapsedSeconds(0);
+    setAssisted(false);
+    setRecorded(false);
+    setNewBest(false);
     return true;
   }, [t]);
 
@@ -311,6 +357,16 @@ export function SudokuGame() {
     setStatus("");
 
     try {
+      if (variant) {
+        const next = await variant.loadPuzzle(nextDifficulty).catch(() => null);
+        if (!next) {
+          setStatus(t("sudoku.status.loadFailed"));
+          return;
+        }
+        loadBoardFromPuzzle(next.puzzle, nextDifficulty, nextMode, next);
+        return;
+      }
+
       const response = await fetch(`/api/sudoku?difficulty=${nextDifficulty}`, { cache: "no-store" });
       if (!response.ok) {
         setStatus(t("sudoku.status.loadFailed"));
@@ -324,15 +380,49 @@ export function SudokuGame() {
     } finally {
       setLoading(false);
     }
-  }, [loadBoardFromPuzzle, t]);
+  }, [loadBoardFromPuzzle, t, variant]);
+
+  useEffect(() => {
+    setRecords(variant ? readVariantRecords(variant.id) : null);
+  }, [variant]);
 
   useEffect(() => {
     const searchParams = new URLSearchParams(window.location.search);
+
+    // Variantes: o link compartilhado leva a posição do puzzle no conjunto (?n=12&d=hard&m=zen).
+    const sharedIndex = searchParams.get("n");
+    const sharedVariantDifficulty = searchParams.get("d");
+    const sharedVariantMode = searchParams.get("m");
+    if (
+      variant &&
+      sharedIndex &&
+      /^\d+$/.test(sharedIndex) &&
+      sharedVariantDifficulty &&
+      shareableDifficulties.has(sharedVariantDifficulty as Difficulty) &&
+      sharedVariantMode &&
+      shareableModes.has(sharedVariantMode as GameMode)
+    ) {
+      const nextDifficulty = sharedVariantDifficulty as Difficulty;
+      const nextMode = sharedVariantMode as GameMode;
+      setPendingDifficulty(nextDifficulty);
+      setPendingMode(nextMode);
+      void variant
+        .loadPuzzle(nextDifficulty, Number(sharedIndex))
+        .catch(() => null)
+        .then((shared) => {
+          if (!shared || !loadBoardFromPuzzle(shared.puzzle, nextDifficulty, nextMode, shared)) {
+            setShowNewGameModal(true);
+          }
+        })
+        .finally(() => setLoading(false));
+      return;
+    }
     const sharedPuzzle = searchParams.get("p");
     const sharedDifficulty = searchParams.get("d");
     const sharedMode = searchParams.get("m");
 
     if (
+      !variant &&
       sharedPuzzle &&
       isShareablePuzzle(sharedPuzzle) &&
       sharedDifficulty &&
@@ -354,11 +444,11 @@ export function SudokuGame() {
       return;
     }
 
-    const raw = localStorage.getItem("sudoku-save");
+    const raw = localStorage.getItem(saveKey);
 
     // "Desafio do dia" (/sudoku?desafio=1): entra direto numa partida Média, sem o modal.
     // Se já houver uma partida Média em andamento, retoma essa em vez de descartá-la.
-    if (searchParams.has("desafio")) {
+    if (!variant && searchParams.has("desafio")) {
       window.history.replaceState(null, "", window.location.pathname);
       let savedMedium: SavedGame | null = null;
       try {
@@ -397,12 +487,18 @@ export function SudokuGame() {
       setSelectedCells(saved.selectedCells ?? []);
       setPendingDifficulty(saved.difficulty);
       setPendingMode(saved.gameMode);
+      setSolution(saved.solution ?? "");
+      setCages(saved.cages);
+      setPuzzleIndex(saved.puzzleIndex ?? null);
+      setElapsedSeconds(saved.elapsedSeconds ?? 0);
+      setAssisted(saved.assisted ?? false);
+      setRecorded(saved.recorded ?? false);
     } catch {
       setShowNewGameModal(true);
     } finally {
       setLoading(false);
     }
-  }, [loadBoardFromPuzzle, startNewGame]);
+  }, [loadBoardFromPuzzle, saveKey, startNewGame, variant]);
 
   useEffect(() => {
     if (!board.length || !initialPuzzle) {
@@ -418,9 +514,27 @@ export function SudokuGame() {
       autoCheck,
       errors,
       selectedCells,
+      ...(variant ? { solution, cages, puzzleIndex, elapsedSeconds, assisted, recorded } : {}),
     };
-    localStorage.setItem("sudoku-save", JSON.stringify(payload));
-  }, [autoCheck, board, candidateMode, difficulty, errors, gameMode, initialPuzzle, selectedCells]);
+    localStorage.setItem(saveKey, JSON.stringify(payload));
+  }, [
+    assisted,
+    autoCheck,
+    board,
+    cages,
+    candidateMode,
+    difficulty,
+    elapsedSeconds,
+    errors,
+    gameMode,
+    initialPuzzle,
+    puzzleIndex,
+    recorded,
+    saveKey,
+    selectedCells,
+    solution,
+    variant,
+  ]);
 
   const applyBoard = useCallback(
     (updater: (current: Cell[][]) => Cell[][]) => {
@@ -588,13 +702,13 @@ export function SudokuGame() {
             cell.status = correct ? "correct" : "wrong";
 
             if (correct) {
-              removeCandidateFromPeers(current, cell.row, cell.col, digit);
+              removeCandidateFromPeers(current, cell.row, cell.col, digit, rules);
             } else if (gameMode === "three-strikes" && !consumedStrike) {
               consumedStrike = true;
             }
           } else {
             cell.status = "idle";
-            removeCandidateFromPeers(current, cell.row, cell.col, digit);
+            removeCandidateFromPeers(current, cell.row, cell.col, digit, rules);
           }
         }
 
@@ -605,7 +719,7 @@ export function SudokuGame() {
         setErrors((value) => value + 1);
       }
     },
-    [applyBoard, autoCheck, candidateMode, gameMode, isGameOver, selectedBoardCells],
+    [applyBoard, autoCheck, candidateMode, gameMode, isGameOver, rules, selectedBoardCells],
   );
 
   const clearCell = useCallback(() => {
@@ -629,7 +743,7 @@ export function SudokuGame() {
   }, [applyBoard, selectedBoardCells]);
 
   const reset = useCallback(() => {
-    const solved = solveGrid(parsePuzzle(initialPuzzle));
+    const solved = solution ? parsePuzzle(solution) : solveGrid(parsePuzzle(initialPuzzle));
     if (!solved) {
       return;
     }
@@ -642,13 +756,18 @@ export function SudokuGame() {
     setHistory([]);
     setShowSuccessModal(false);
     setStatus("");
-  }, [initialPuzzle]);
+    setElapsedSeconds(0);
+    setAssisted(false);
+    setRecorded(false);
+    setNewBest(false);
+  }, [initialPuzzle, solution]);
 
   const revealCell = useCallback(() => {
     if (selectedBoardCells.length === 0) {
       return;
     }
 
+    setAssisted(true);
     applyBoard((current) => {
       for (const selectedCell of selectedBoardCells) {
         const cell = current[selectedCell.row][selectedCell.col];
@@ -659,13 +778,14 @@ export function SudokuGame() {
         cell.value = cell.answer;
         cell.candidates = [];
         cell.status = "correct";
-        removeCandidateFromPeers(current, cell.row, cell.col, cell.answer);
+        removeCandidateFromPeers(current, cell.row, cell.col, cell.answer, rules);
       }
       return current;
     });
-  }, [applyBoard, selectedBoardCells]);
+  }, [applyBoard, rules, selectedBoardCells]);
 
   const solve = useCallback(() => {
+    setAssisted(true);
     applyBoard((current) =>
       current.map((row) =>
         row.map((cell) => ({
@@ -683,20 +803,20 @@ export function SudokuGame() {
       setShowAutoCandidateDialog(false);
       applyBoard((current) => {
         if (scope === "all") {
-          return autoFillCandidates(current);
+          return autoFillCandidates(current, rules);
         }
 
         for (const selectedCell of selectedBoardCells) {
           const cell = current[selectedCell.row][selectedCell.col];
           if (!cell.given && !cell.value) {
-            cell.candidates = getCandidates(current, cell.row, cell.col);
+            cell.candidates = getCandidates(current, cell.row, cell.col, rules);
             cell.storedCandidates = [...cell.candidates];
           }
         }
         return current;
       });
     },
-    [applyBoard, selectedBoardCells],
+    [applyBoard, rules, selectedBoardCells],
   );
 
   const handleAutoCandidateClick = useCallback(() => {
@@ -708,8 +828,8 @@ export function SudokuGame() {
   }, [applyAutoCandidates, selectedBoardCells.length]);
 
   const singles = useCallback(() => {
-    applyBoard((current) => promoteSingles(current));
-  }, [applyBoard]);
+    applyBoard((current) => promoteSingles(current, rules));
+  }, [applyBoard, rules]);
 
   const undo = useCallback(() => {
     setHistory((previous) => {
@@ -776,37 +896,38 @@ export function SudokuGame() {
     setMultiselectMode(false);
   }, []);
 
-  const shareGame = useCallback(async () => {
-    if (!printableBoard) {
-      setStatus(t("sudoku.shareUnavailable"));
-      return;
-    }
-
-    try {
-      const url = new URL(window.location.href);
-      url.search = "";
-      url.searchParams.set("p", printableBoard);
-      url.searchParams.set("d", difficulty);
-      url.searchParams.set("m", gameMode);
-      await navigator.clipboard.writeText(url.toString());
-      setStatus(t("sudoku.shareCopied"));
-    } catch {
-      setStatus(t("sudoku.shareUnavailable"));
-    }
-  }, [difficulty, gameMode, printableBoard, t]);
-
   const buildShareUrl = useCallback(() => {
-    if (!printableBoard) {
+    if (!printableBoard || (variant && puzzleIndex === null)) {
       return "";
     }
 
     const url = new URL(window.location.href);
     url.search = "";
-    url.searchParams.set("p", printableBoard);
+    url.hash = "";
+    if (variant) {
+      url.searchParams.set("n", String(puzzleIndex));
+    } else {
+      url.searchParams.set("p", printableBoard);
+    }
     url.searchParams.set("d", difficulty);
     url.searchParams.set("m", gameMode);
     return url.toString();
-  }, [difficulty, gameMode, printableBoard]);
+  }, [difficulty, gameMode, printableBoard, puzzleIndex, variant]);
+
+  const shareGame = useCallback(async () => {
+    const shareUrl = buildShareUrl();
+    if (!shareUrl) {
+      setStatus(t("sudoku.shareUnavailable"));
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setStatus(t("sudoku.shareCopied"));
+    } catch {
+      setStatus(t("sudoku.shareUnavailable"));
+    }
+  }, [buildShareUrl, t]);
 
   const printGame = useCallback(() => {
     const shareUrl = buildShareUrl();
@@ -823,7 +944,7 @@ export function SudokuGame() {
           const thickTop = rowIndex > 0 && rowIndex % 3 === 0;
           const thickLeft = colIndex > 0 && colIndex % 3 === 0;
 
-          return `<div class="cell${thickTop ? " thick-top" : ""}${thickLeft ? " thick-left" : ""}">${value === 0 ? "&nbsp;" : value}</div>`;
+          return `<div class="cell${thickTop ? " thick-top" : ""}${thickLeft ? " thick-left" : ""}">${decorPrintMarkup(decorGrid[rowIndex][colIndex])}<span class="value">${value === 0 ? "&nbsp;" : value}</span></div>`;
         }),
       )
       .join("");
@@ -877,6 +998,7 @@ export function SudokuGame() {
         border: 3px solid #111827;
       }
       .cell {
+        position: relative;
         border: 1px solid #a8a29e;
         display: flex;
         align-items: center;
@@ -884,6 +1006,10 @@ export function SudokuGame() {
         font-size: 28px;
         font-weight: 700;
       }
+      .value { position: relative; z-index: 2; }
+      .diag { position: absolute; inset: 0; background: #ececec; }
+      .cage { position: absolute; z-index: 1; }
+      .sum { position: absolute; top: 2px; left: 3px; z-index: 3; font-size: 11px; font-weight: 700; background: #fff; padding: 0 2px; line-height: 1; }
       .thick-top { border-top: 3px solid #111827; }
       .thick-left { border-left: 3px solid #111827; }
       .footer {
@@ -974,7 +1100,7 @@ export function SudokuGame() {
       frameWindow.focus();
       frameWindow.print();
     }, 250);
-  }, [buildShareUrl, printTitle, printableBoard, t]);
+  }, [buildShareUrl, decorGrid, printTitle, printableBoard, t]);
 
   useEffect(() => {
     const stopDragSelection = () => {
@@ -1091,6 +1217,37 @@ export function SudokuGame() {
     }
   }, [errors, gameMode, t]);
 
+  const boardSolved = useMemo(() => board.length > 0 && isSolved(board), [board]);
+
+  // Cronômetro das variantes: corre só com a aba visível e a partida em andamento.
+  useEffect(() => {
+    if (!variant || !board.length || loading || boardSolved || isGameOver) {
+      return;
+    }
+    const timer = window.setInterval(() => {
+      if (document.visibilityState === "visible") {
+        setElapsedSeconds((value) => value + 1);
+      }
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [board.length, boardSolved, isGameOver, loading, variant]);
+
+  // Recorde: conta a partida resolvida uma vez, e só se não houve "Revelar" ou "Resolver".
+  useEffect(() => {
+    if (!variant || !boardSolved || recorded) {
+      return;
+    }
+    setRecorded(true);
+    if (assisted) {
+      return;
+    }
+    const result = saveVariantResult(variant.id, difficulty, elapsedSeconds);
+    setRecords(result.records);
+    setNewBest(result.isNewBest);
+  }, [assisted, boardSolved, difficulty, elapsedSeconds, recorded, variant]);
+
+  const bestSeconds = records?.[difficulty]?.bestSeconds ?? null;
+
   const boardCounts = useMemo(
     () => Array.from({ length: 9 }, (_, index) => countPlaced(board, index + 1)),
     [board],
@@ -1117,7 +1274,7 @@ export function SudokuGame() {
 
   return (
     <GamePage>
-      <GameHeader ns="sudoku" title={t("sudoku.title")}>
+      <GameHeader ns={ns} title={t(`${ns}.title`)}>
         <Segmented
           label={t("sudoku.layout.inputMode")}
           options={[
@@ -1134,7 +1291,7 @@ export function SudokuGame() {
               {loading ? t("sudoku.loadingPuzzle") : t("sudoku.emptyState")}
             </div>
           ) : (
-            <div className="sudoku-board !w-full !max-w-[640px]" role="grid" aria-label={t("sudoku.boardAriaLabel")}>
+            <div className="sudoku-board !w-full !max-w-[640px]" role="grid" aria-label={t(variant ? `${ns}.boardAriaLabel` : "sudoku.boardAriaLabel")}>
               {boardBlocks.map((blockCells, blockIndex) => (
                 <div key={blockIndex} className="sudoku-block">
                   {blockCells.map((cell) => {
@@ -1157,6 +1314,7 @@ export function SudokuGame() {
                           className="sudoku-cell-outer"
                         >
                           <div className="sudoku-cell-overlay" style={overlayStyle} />
+                          {variant ? <CellDecorLayer decor={decorGrid[cell.row][cell.col]} /> : null}
                           {cell.value ? (
                             <div
                               className={[
@@ -1194,6 +1352,15 @@ export function SudokuGame() {
                                 ]
                                   .filter(Boolean)
                                   .join(" ")}
+                                // No Killer a soma da gaiola ocupa o canto de cima à esquerda: os candidatos encolhem
+                                // e, na casa que mostra a soma, vão para baixo e para a direita.
+                                style={
+                                  cages
+                                    ? decorGrid[cell.row][cell.col].cage?.sum
+                                      ? { width: "72%", height: "72%", marginTop: "24%", marginLeft: "24%" }
+                                      : { width: "82%", height: "82%" }
+                                    : undefined
+                                }
                               >
                                 {Array.from({ length: 9 }, (_, index) => index + 1).map((digit) => {
                                   const candidateGroupIndex = filterCandidates.get(digit);
@@ -1252,6 +1419,18 @@ export function SudokuGame() {
                     <Stat label={t("sudoku.newGameModal.mode")} value={t("sudoku.mode.zen")} align="end" />
                   )}
                 </StatRow>
+                {variant ? (
+                  <div className="mt-4">
+                    <StatRow>
+                      <Stat label={t(`${ns}.layout.time`)} value={formatDuration(elapsedSeconds)} />
+                      <Stat
+                        label={t(`${ns}.layout.best`)}
+                        value={bestSeconds === null ? "—" : formatDuration(bestSeconds)}
+                        align="end"
+                      />
+                    </StatRow>
+                  </div>
+                ) : null}
               </div>
 
               {/* Celular: resumo em uma linha para o teclado caber na primeira tela. */}
@@ -1264,6 +1443,7 @@ export function SudokuGame() {
                     {t("sudoku.layout.errors")} {Math.min(errors, 3)}/3
                   </span>
                 ) : null}
+                {variant ? <span className="tabular-nums text-ink">{formatDuration(elapsedSeconds)}</span> : null}
               </div>
 
               {selectedCells.length > 1 ? (
@@ -1355,7 +1535,7 @@ export function SudokuGame() {
                 <div className="-mt-2 flex flex-col gap-2">
                   <p className="text-[13px] leading-5 text-muted">{t("sudoku.layout.customizeHint")}</p>
                   <div className="grid gap-1.5">
-                    {sudokuToolIds.map((id) => (
+                    {availableTools.map((id) => (
                       <label
                         key={id}
                         className="flex min-h-10 items-center justify-between gap-2 rounded-xl bg-chip px-3 text-[13px] font-semibold text-ink"
@@ -1504,8 +1684,9 @@ export function SudokuGame() {
               </div>
             </PanelCard>
             ) : null}
-            <GameFooter ns="sudoku" articleSlug="sudoku-candidatos-e-singles">
-              <p className="text-[15px] leading-relaxed text-muted">{t("sudoku.layout.rules")}</p>
+            <GameFooter ns={ns} articleSlug={variant?.articleSlug ?? "sudoku-candidatos-e-singles"}>
+              <p className="text-[15px] leading-relaxed text-muted">{t(`${ns}.layout.rules`)}</p>
+              {variant ? <p className="text-[15px] leading-relaxed text-muted">{t(`${ns}.layout.tip`)}</p> : null}
               <HowToRow
                 keys={
                   <>
@@ -1532,15 +1713,17 @@ export function SudokuGame() {
               />
               <HowToRow keys={<KeyChip>{t("sudoku.layout.keySpace")}</KeyChip>} text={t("sudoku.controlsModeSwitch")} device="pointer" />
               <HowToRow text={t("sudoku.controlsHoverHighlight")} device="pointer" />
-              <HowToRow
-                keys={
-                  <KeyChip>
-                    <Search size={14} aria-hidden="true" />
-                    {t("sudoku.layout.keySearch")}
-                  </KeyChip>
-                }
-                text={t("sudoku.controlsSearch")}
-              />
+              {!variant ? (
+                <HowToRow
+                  keys={
+                    <KeyChip>
+                      <Search size={14} aria-hidden="true" />
+                      {t("sudoku.layout.keySearch")}
+                    </KeyChip>
+                  }
+                  text={t("sudoku.controlsSearch")}
+                />
+              ) : null}
             </GameFooter>
           </>
         }
@@ -1583,6 +1766,18 @@ export function SudokuGame() {
               <p className="mt-4 text-center text-sm leading-6 text-muted">
                 {t("sudoku.success.description")}
               </p>
+              {variant ? (
+                <p className="mt-3 text-center text-sm font-semibold text-ink" role="status">
+                  {t(`${ns}.layout.time`)}: {formatDuration(elapsedSeconds)}
+                  {assisted
+                    ? ` · ${t(`${ns}.layout.assisted`)}`
+                    : newBest
+                      ? ` · ${t(`${ns}.layout.newBest`)}`
+                      : bestSeconds !== null
+                        ? ` · ${t(`${ns}.layout.best`)}: ${formatDuration(bestSeconds)}`
+                        : ""}
+                </p>
+              ) : null}
               <div className="mt-6 grid gap-2">
                 <button
                   type="button"
@@ -1739,7 +1934,7 @@ export function SudokuGame() {
 
               <div className="mt-6 rounded-[1.5rem] border border-line bg-ground p-4">
                 <div className="mx-auto max-w-2xl">
-                  {printableBoard ? <InitialBoardPreview puzzle={printableBoard} /> : null}
+                  {printableBoard ? <InitialBoardPreview puzzle={printableBoard} decor={decorGrid} /> : null}
                 </div>
 
                 <div className="mt-6 flex flex-col gap-6 border-t border-line pt-6 md:flex-row md:items-center md:justify-between">

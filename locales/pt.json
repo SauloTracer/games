@@ -430,6 +430,46 @@
       "customizeHint": "Escolha o que aparece no painel. A escolha fica salva neste navegador."
     }
   },
+  "killerSudoku": {
+    "title": "Killer Sudoku",
+    "homeDescription": "Sudoku sem números iniciais: some as gaiolas tracejadas para descobrir cada casa.",
+    "boardAriaLabel": "Tabuleiro de Killer Sudoku",
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "Killer Sudoku: história, combinações e a regra dos 45",
+      "rules": "Preencha cada linha, coluna e bloco 3×3 com os números de 1 a 9, sem repetir. Os números de cada gaiola tracejada somam o valor do canto e também não se repetem dentro dela.",
+      "tip": "Dica: cada linha, coluna e bloco soma 45. Se as gaiolas de um bloco somam 38 e só sobra uma casa fora delas, essa casa vale 7. O botão Preencher candidatos já considera as somas possíveis.",
+      "time": "Tempo",
+      "best": "Recorde",
+      "newBest": "Novo recorde!",
+      "assisted": "Com ajuda, não conta recorde"
+    }
+  },
+  "diagonalSudoku": {
+    "title": "Sudoku Diagonal",
+    "homeDescription": "O Sudoku com uma regra a mais: as duas diagonais também vão de 1 a 9.",
+    "boardAriaLabel": "Tabuleiro de Sudoku Diagonal",
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "Sudoku Diagonal: de onde veio e como usar as diagonais",
+      "rules": "Preencha cada linha, coluna e bloco 3×3 com os números de 1 a 9, sem repetir. As duas diagonais destacadas também precisam ter os números de 1 a 9, sem repetir.",
+      "tip": "Dica: a casa do centro está nas duas diagonais, e cada canto de bloco na diagonal enxerga quatro regiões ao mesmo tempo. Comece por elas.",
+      "time": "Tempo",
+      "best": "Recorde",
+      "newBest": "Novo recorde!",
+      "assisted": "Com ajuda, não conta recorde"
+    }
+  },
   "snake": {
     "title": "Snake",
     "menu": {

@@ -131,3 +131,28 @@ export function MinesweeperThumb() {
     </svg>
   );
 }
+
+export function LightsThumb() {
+  // 3x3 com algumas luzes acesas (1 = acesa).
+  const cells = [1, 0, 1, 0, 1, 1, 1, 0, 0];
+  return (
+    <svg aria-hidden="true" className={svgClass} width="112" height="112" viewBox="0 0 90 90" strokeWidth="2.5">
+      {cells.map((lit, index) => {
+        const x = 3 + (index % 3) * 29;
+        const y = 3 + Math.floor(index / 3) * 29;
+        return (
+          <rect
+            key={index}
+            x={x}
+            y={y}
+            width="26"
+            height="26"
+            rx="5"
+            fill={lit ? "#FFD84D" : "#22304F"}
+            stroke="#16233F"
+          />
+        );
+      })}
+    </svg>
+  );
+}

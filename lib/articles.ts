@@ -864,6 +864,60 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "historia-do-apague-as-luzes",
+    title: "Apague as luzes: a história do Lights Out e como resolver qualquer fase",
+    description:
+      "Conheça a origem do Lights Out, entenda por que nem todo tabuleiro tem solução e aprenda o método de perseguir as luzes, linha por linha, até o tabuleiro ficar escuro.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["apague as luzes", "lights out", "como resolver lights out", "jogo de lógica", "álgebra linear"],
+    callToAction: {
+      href: "/lights",
+      label: "Jogar Apague as luzes",
+    },
+    sections: [
+      {
+        heading: "Uma regra que cabe em uma frase",
+        paragraphs: [
+          "Apague as luzes é jogado em uma grade de casas que podem estar acesas ou apagadas. Ao tocar em uma casa, ela troca de estado, e as vizinhas de cima, de baixo e dos lados trocam junto. O objetivo é deixar o tabuleiro inteiro escuro.",
+          "A graça está no efeito colateral. Apagar uma luz quase sempre acende outra, então não adianta atacar as casas acesas uma por uma. É preciso pensar em grupos de toques que, somados, se anulam onde não devem mexer e apagam o que precisa ser apagado.",
+        ],
+      },
+      {
+        heading: "De brinquedo eletrônico a clássico de bolso",
+        paragraphs: [
+          "A ideia apareceu antes do nome que a deixou famosa. No fim dos anos 1970, brinquedos eletrônicos de botões luminosos, como o Merlin da Parker Brothers, já traziam um modo em que cada botão invertia um grupo de luzes. Nos anos 1980 surgiram outras versões portáteis com grades de luzes que seguiam a mesma lógica.",
+          "O nome Lights Out veio com o brinquedo lançado pela Tiger Electronics em 1995: uma grade de 5x5 botões, fases prontas na memória e um contador de jogadas. O aparelho fez sucesso, ganhou continuações com mais cores e tabuleiros maiores e virou referência para as versões digitais que vieram depois, em celulares, navegadores e coletâneas de quebra-cabeças.",
+        ],
+      },
+      {
+        heading: "A matemática por trás das luzes",
+        paragraphs: [
+          "O jogo esconde duas propriedades simples. A primeira: a ordem dos toques não importa, porque cada toque só inverte casas, e inverter é a mesma coisa em qualquer momento. A segunda: tocar duas vezes na mesma casa é igual a não tocar. Por isso toda solução se resume a escolher um conjunto de casas para tocar uma única vez.",
+          "Com isso, o tabuleiro vira um sistema de equações em que cada casa vale 0 ou 1 e a soma funciona como o ou-exclusivo: 1 mais 1 dá 0. Matemáticos usaram álgebra linear para estudar o jogo e mostraram que, no 5x5, só um quarto das combinações possíveis de luzes tem solução. Também existem padrões silenciosos, conjuntos de toques que não mudam nada no tabuleiro, e por isso uma mesma fase pode ter mais de uma resposta.",
+          "No Puzzled, cada fase nasce de um tabuleiro apagado em que aplicamos toques aleatórios. Como ela foi construída de trás para frente, sempre existe um caminho de volta. O jogo resolve o sistema na hora para mostrar a meta, que é o menor número de toques possível, e para a dica, que aponta uma casa da solução mais curta.",
+        ],
+      },
+      {
+        heading: "Estratégia: persiga as luzes",
+        paragraphs: [
+          "O método mais conhecido para resolver qualquer fase sem decorar nada se chama perseguir as luzes. Olhe a primeira linha. Para cada luz acesa nela, toque na casa logo abaixo, na segunda linha. Isso apaga a luz de cima sem mexer no resto da primeira linha. Depois repita com a segunda linha, tocando na terceira, e assim por diante até a penúltima linha.",
+          "No fim, todas as luzes acesas ficam concentradas na última linha. Em tabuleiros como o 3x3, o 6x6 e o 7x7, existe uma única forma de corrigir isso, e vale a pena descobri-la por tentativa: toque em algumas casas da primeira linha, persiga as luzes de novo e veja o que muda embaixo.",
+          "No 5x5 clássico, a última linha só pode terminar em sete padrões. Lendo da esquerda para a direita, com X para acesa e _ para apagada, o que tocar na primeira linha antes de perseguir de novo é: XXX__ pede _X___; XX_XX pede __X__; X_XX_ pede ____X; X___X pede XX___; _XX_X pede X____; _X_X_ pede X__X_; e __XXX pede ___X_. Depois do segundo ciclo de perseguição, o tabuleiro fica escuro.",
+        ],
+      },
+      {
+        heading: "Dicas para gastar menos toques",
+        paragraphs: [
+          "Perseguir as luzes sempre funciona, mas raramente é o caminho mais curto. Para chegar perto da meta, procure formas que se resolvem com um toque só: uma cruz de cinco luzes acesas some com um toque no centro, e um canto com três luzes some com um toque no próprio canto.",
+          "Também ajuda lembrar que tocar duas vezes na mesma casa desfaz o que foi feito. Se perceber que um toque piorou o tabuleiro, toque de novo na mesma casa em vez de tentar consertar em outro lugar. E, quando a contagem estiver longe da meta, use o botão Recomeçar para voltar ao início da fase e tentar outra ordem de raciocínio.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getArticle(slug: string) {

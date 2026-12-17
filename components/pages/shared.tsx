@@ -9,7 +9,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
@@ -23,6 +23,7 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   paddle: { pt: "Rebatida", en: "Paddle Rally", es: "Rebote" },
   senha: { pt: "Senha", en: "Color Code", es: "Código de colores" },
   takuzu: { pt: "Binário (Takuzu)", en: "Binary Puzzle (Takuzu)", es: "Binario (Takuzu)" },
+  lights: { pt: "Apague as luzes", en: "Lights Out", es: "Apaga las luces" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

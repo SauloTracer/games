@@ -32,6 +32,7 @@ const config: Config = {
         paddle: { DEFAULT: "#E86BA0", soft: "#FCE4EF", ink: "#7A1747" },
         senha: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#46288F" },
         takuzu: { DEFAULT: "#9C82EB", soft: "#EDE7FD", ink: "#43298F" },
+        lights: { DEFAULT: "#E879B0", soft: "#FCE4F1", ink: "#7A1D52" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

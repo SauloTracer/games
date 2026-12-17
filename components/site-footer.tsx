@@ -20,6 +20,7 @@ export function SiteFooter() {
         { href: "/wordsearch", label: t("chrome.wordsearch") },
         { href: "/ligue4", label: t("chrome.ligue4") },
         { href: "/minesweeper", label: t("chrome.minesweeper") },
+        { href: "/lights", label: t("chrome.lights") },
       ],
     },
     {

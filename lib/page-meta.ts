@@ -17,6 +17,7 @@ export const pagePaths = {
   paddle: "/paddle",
   senha: "/senha",
   takuzu: "/takuzu",
+  lights: "/lights",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -310,6 +311,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El puzzle de lógica de 0 y 1: puzzles de solución única, del 6x6 fácil al 12x12 difícil.",
     },
   },
+  lights: {
+    pt: {
+      title: "Apague as luzes online | Lights Out grátis | Puzzled",
+      description:
+        "Jogue Apague as luzes online grátis. Toque em uma casa para inverter ela e as vizinhas, apague todas as luzes e tente resolver no menor número de toques.",
+      ogDescription: "O clássico Lights Out no navegador: toda fase tem solução, com dica, recordes e tabuleiros de 3x3 a 7x7.",
+    },
+    en: {
+      title: "Online Lights Out | Free logic puzzle | Puzzled",
+      description:
+        "Play Lights Out online for free. Tap a cell to flip it and its neighbors, switch every light off and try to finish in the fewest taps.",
+      ogDescription: "The classic Lights Out in your browser: every level is solvable, with hints, records and boards from 3x3 to 7x7.",
+    },
+    es: {
+      title: "Apaga las luces online | Lights Out gratis | Puzzled",
+      description:
+        "Juega Apaga las luces online gratis. Toca una casilla para invertirla junto con sus vecinas, apaga todas las luces e intenta terminar con la menor cantidad de toques.",
+      ogDescription: "El clásico Lights Out en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -404,6 +425,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
   senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
   takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
+  lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

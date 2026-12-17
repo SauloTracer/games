@@ -34,7 +34,8 @@
     },
     "2048": "2048",
     "wordsearch": "Word Search",
-    "minesweeper": "Minesweeper"
+    "minesweeper": "Minesweeper",
+    "lights": "Lights Out"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
@@ -88,7 +89,9 @@
     "playPaddle": "Paddle Rally",
     "paddleDescription": "Return the ball, beat the computer or challenge a friend on the same device.",
     "playSenha": "Color Code",
-    "senhaDescription": "Crack the secret color combination using the clues from each guess."
+    "senhaDescription": "Crack the secret color combination using the clues from each guess.",
+    "playLights": "Lights Out",
+    "lightsDescription": "Tap to flip the neighboring lights and leave the whole board dark."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -1286,6 +1289,78 @@
       "keyTap": "Tap",
       "share": "Share",
       "settings": "Settings"
+    }
+  },
+  "lights": {
+    "title": "Lights Out",
+    "menu": {
+      "subtitle": "Each tap flips the cell and its four neighbors.\nSwitch off every light on the board in as few taps as possible!",
+      "tagline": "Switch off every light in as few taps as possible.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "bestMoves": "Fewest taps {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "sound": "Tap sound",
+      "animations": "Animations",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "moves": "Taps {value}",
+      "size": "Board {size}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Click or tap a cell: it and its neighbors above, below and to the sides flip, so lit cells go dark and dark cells light up.",
+      "line2": "You win when every light is off. Every level is solvable, and the target shows the fewest taps possible.",
+      "line3": "Tapping the same cell twice undoes it, and the order of taps does not change the result. A hint marks one cell of the shortest solution, but games with hints do not count for records."
+    },
+    "victory": {
+      "title": "Lights out!",
+      "perfect": "Perfect solution: you used the fewest taps possible.",
+      "description": "You switched off every light. This level can be solved in {par} taps.",
+      "hintsUsed": "Hints used: {count} (not counted for records)",
+      "retry": "New level",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I switched off every light on the {size} board in {time} with {moves} taps.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Lights Out",
+      "time": "Time",
+      "moves": "Taps",
+      "lit": "Lit",
+      "par": "Target: {value} taps",
+      "newGame": "New level",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "settings": "Settings",
+      "hint": "Hint",
+      "hintTitle": "Marks one cell of the shortest solution",
+      "reset": "Reset",
+      "resetTitle": "Puts this level back to the start",
+      "boardLabel": "Lights board",
+      "cellOn": "Row {row}, column {col}: on",
+      "cellOff": "Row {row}, column {col}: off"
     }
   }
 }

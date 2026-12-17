@@ -372,6 +372,66 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-ligue-4",
+    title: "A história do Ligue 4: quatro peças em linha e um jogo que a matemática resolveu",
+    description:
+      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Ligue 4 e as ideias de estratégia que fazem diferença em cada partida.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do ligue 4", "ligue 4", "estratégia ligue 4", "quatro em linha", "jogo resolvido"],
+    callToAction: {
+      href: "/ligue4",
+      label: "Jogar Ligue 4",
+    },
+    sections: [
+      {
+        heading: "Uma ideia antiga em uma grade vertical",
+        paragraphs: [
+          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Ligue 4 pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
+          "Essa gravidade reduz as escolhas a sete colunas por jogada, mas cria um problema novo. Não basta ver onde você quer jogar; é preciso pensar em qual casa ficará disponível depois. Uma jogada inocente pode abrir, logo acima, exatamente a casa de que o adversário precisava.",
+        ],
+      },
+      {
+        heading: "Do brinquedo de 1974 aos computadores",
+        paragraphs: [
+          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes diferentes. Em português, o jogo ficou conhecido como Ligue 4, Lig 4 ou simplesmente quatro em linha; em espanhol, é o Cuatro en raya.",
+          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Ligue 4 é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
+          "Isso não tira a graça do jogo. Saber que existe uma vitória perfeita é bem diferente de encontrá-la no meio da partida, quando o tabuleiro tem trilhões de posições possíveis e cada peça mexe com várias linhas ao mesmo tempo.",
+        ],
+      },
+      {
+        heading: "Ocupe o centro",
+        paragraphs: [
+          "A coluna do meio participa de mais linhas de quatro do que qualquer outra: horizontais, verticais e as duas diagonais passam por ela. Uma peça no centro ajuda em muitas combinações; uma peça na borda ajuda em poucas. Por isso, no começo da partida, as colunas centrais valem mais que as laterais.",
+          "O computador do Puzzled segue essa mesma ideia ao avaliar o tabuleiro, e você pode perceber que ele raramente desperdiça as primeiras jogadas nas bordas. Disputar o centro desde cedo é o primeiro passo para não ficar só se defendendo.",
+        ],
+      },
+      {
+        heading: "Ameaças, ameaças duplas e a casa de baixo",
+        paragraphs: [
+          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Ligue 4 é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
+          "Igualmente importante é olhar para baixo. Se o adversário tem uma ameaça esperando em uma casa que ainda está no ar, nunca jogue na casa logo abaixo dela, porque você estaria entregando o apoio da peça vencedora. Muitas partidas são decididas assim: o tabuleiro vai enchendo, e alguém é obrigado a jogar justamente embaixo da ameaça do outro.",
+        ],
+      },
+      {
+        heading: "Linhas pares e ímpares",
+        paragraphs: [
+          "Jogadores experientes contam as linhas de baixo para cima. Como as peças se alternam, quando o tabuleiro vai enchendo, quem começou tende a ocupar as casas das linhas ímpares (1ª, 3ª, 5ª) e quem joga em segundo, as das linhas pares. Por isso, uma ameaça de quem começou costuma valer mais em linha ímpar, e uma ameaça do segundo jogador, em linha par.",
+          "Essa ideia, chamada de zugzwang no xadrez, explica por que algumas ameaças parecem fortes e não dão em nada, enquanto outras ficam esperando quietas até o fim da partida. Ao jogar no modo Difícil, vale observar onde o computador monta suas ameaças: muitas vezes ele está preparando exatamente esse tipo de final.",
+        ],
+      },
+      {
+        heading: "Como treinar no Puzzled",
+        paragraphs: [
+          "Comece no Fácil para pegar o hábito de procurar ameaças e bloqueios, passe para o Médio quando as vitórias vierem com frequência e encare o Difícil quando quiser um adversário que enxerga várias jogadas à frente. Os recordes de vitórias, derrotas e sequência ficam salvos no seu navegador para cada nível.",
+          "Se houver alguém por perto, o modo 2 jogadores transforma o celular ou o computador em tabuleiro compartilhado, com placar da sessão. E, se errar, o botão Desfazer deixa você voltar a jogada e testar outra ideia.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

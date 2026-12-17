@@ -8,11 +8,16 @@ import pt from "@/locales/pt.json";
 import memoryEn from "@/locales/memory/en.json";
 import memoryEs from "@/locales/memory/es.json";
 import memoryPt from "@/locales/memory/pt.json";
+import ligue4En from "@/locales/ligue4/en.json";
+import ligue4Es from "@/locales/ligue4/es.json";
+import ligue4Pt from "@/locales/ligue4/pt.json";
 import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 
 export type { Language } from "@/lib/i18n";
 
 type Messages = typeof en & { memory: typeof memoryPt };
+// Jogos com textos em arquivo próprio (locales/<jogo>/) entram como mais um namespace.
+type Messages = typeof en & { ligue4: typeof ligue4En };
 
 type LanguageContextValue = {
   language: Language;
@@ -30,6 +35,11 @@ const dictionaries: Record<Language, Messages> = {
   en: { ...en, memory: memoryEn },
   pt: { ...pt, memory: memoryPt },
   es: { ...es, memory: memoryEs },
+};
+const dictionaries: Record<Language, Messages> = {
+  en: { ...en, ligue4: ligue4En },
+  pt: { ...pt, ligue4: ligue4Pt },
+  es: { ...es, ligue4: ligue4Es },
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);

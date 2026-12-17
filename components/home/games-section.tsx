@@ -6,6 +6,7 @@ import { useLanguage } from "@/components/language-provider";
 import { BoxesThumb, SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
+import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -30,6 +31,7 @@ const GAMES: Game[] = [
   { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", category: "logic", Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
   { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", category: "logic", Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", category: "logic", Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
+  { id: "ligue4", href: "/ligue4", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", category: "logic", Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

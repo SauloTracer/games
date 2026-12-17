@@ -33,7 +33,8 @@
       "es": "ES"
     },
     "2048": "2048",
-    "wordsearch": "Word Search"
+    "wordsearch": "Word Search",
+    "minesweeper": "Minesweeper"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
@@ -81,7 +82,9 @@
     "play2048": "2048",
     "game2048Description": "Slide the tiles, merge equal numbers and reach 2048.",
     "playWordsearch": "Word Search",
-    "wordsearchDescription": "Find the hidden words by theme, across rows, columns and diagonals."
+    "wordsearchDescription": "Find the hidden words by theme, across rows, columns and diagonals.",
+    "playMinesweeper": "Minesweeper",
+    "minesweeperDescription": "Read the numbers, work out where the mines are and clear the field without blowing up."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -760,7 +763,8 @@
     "articles": "Puzzled | Articles | Game stories and tutorials",
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",
-    "privacy": "Privacy | Puzzled"
+    "privacy": "Privacy | Puzzled",
+    "minesweeper": "Minesweeper online | Free logic game | Puzzled"
   },
   "2048": {
     "title": "2048",
@@ -913,6 +917,96 @@
       "settings": "Settings",
       "keyDrag": "Drag",
       "keyTap": "Tap start and end"
+    }
+  },
+  "minesweeper": {
+    "title": "Minesweeper",
+    "menu": {
+      "subtitle": "Every number tells you how many mines are hidden around it.\nRead the clues, plant your flags and open the whole field without stepping on a mine.",
+      "tagline": "Use the numbers to find the mines and clear the field.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {wins} of {played}"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "detail": "{size} · {mines} mines"
+    },
+    "tool": {
+      "label": "Tap action",
+      "reveal": "Open",
+      "flag": "Flag"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Level",
+      "sound": "Sounds",
+      "vibration": "Vibration on phones",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "board": {
+      "label": "Minefield",
+      "cell": "Row {row}, column {col}: {state}",
+      "hidden": "closed",
+      "flagged": "flag",
+      "mine": "mine",
+      "empty": "empty",
+      "wrongFlag": "wrong flag"
+    },
+    "help": {
+      "desktop": "Click to open a square and right-click (or press F) to plant a flag. The arrow keys also move around the field.",
+      "mobile": "Tap to open a square and press and hold to plant a flag. If you prefer, switch the tap action to Flag above the field.",
+      "numbers": "A square's number tells you how many mines are in the 8 squares around it. Your first click never hits a mine.",
+      "chord": "When a number already has all its flags around it, click it to open the remaining neighbours at once."
+    },
+    "victory": {
+      "title": "Field cleared!",
+      "description": "You found every mine without setting one off.",
+      "newRecord": "New record for this level!",
+      "retry": "Play again",
+      "viewBoard": "See the field",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Boom!",
+      "description": "You stepped on a mine. See where they were hiding and try again."
+    },
+    "share": {
+      "won": "I cleared Minesweeper on {difficulty} in {time}!",
+      "lost": "I took on Minesweeper on {difficulty}. Up for the challenge?",
+      "copied": "Share text copied to the clipboard; press Ctrl + V to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Minesweeper and how to play without guessing",
+      "time": "Time",
+      "mines": "Mines",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyRightClick": "Right-click",
+      "keyTap": "Tap",
+      "keyLongPress": "Hold",
+      "share": "Share",
+      "settings": "Settings"
     }
   }
 }

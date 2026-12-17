@@ -28,6 +28,7 @@ const config: Config = {
         game2048: { DEFAULT: "#7356E0", soft: "#ECE6FD", ink: "#3F2A8C" },
         wordsearch: { DEFAULT: "#7C5CE0", soft: "#ECE6FD", ink: "#3D2491" },
         ligue4: { DEFAULT: "#2F5BD3", soft: "#E1E8FB", ink: "#18337F" },
+        minesweeper: { DEFAULT: "#7C63D8", soft: "#ECE8FC", ink: "#3B2A8C" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

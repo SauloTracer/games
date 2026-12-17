@@ -17,7 +17,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -29,6 +29,7 @@ const accentTag: Record<GameNamespace, string> = {
   "2048": "bg-game2048 text-white",
   wordsearch: "bg-wordsearch text-white",
   ligue4: "bg-ligue4 text-white",
+  minesweeper: "bg-minesweeper text-white",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -110,6 +111,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     "2048": "bg-game2048-soft text-game2048-ink",
     wordsearch: "bg-wordsearch-soft text-wordsearch-ink",
     ligue4: "bg-ligue4-soft text-ligue4-ink",
+    minesweeper: "bg-minesweeper-soft text-minesweeper-ink",
   };
   return (
     <span

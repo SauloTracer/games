@@ -97,3 +97,37 @@ export function WordsearchThumb() {
     </svg>
   );
 }
+
+export function MinesweeperThumb() {
+  // [coluna, linha, conteúdo]: número, "F" (bandeira) ou "" (casa fechada).
+  const cells: Array<[number, number, string]> = [
+    [0, 0, "1"], [1, 0, "1"], [2, 0, ""],
+    [0, 1, "1"], [1, 1, "F"], [2, 1, ""],
+    [0, 2, "1"], [1, 2, "1"], [2, 2, "1"],
+  ];
+  const numberColor: Record<string, string> = { "1": "#2563EB" };
+  return (
+    <svg aria-hidden="true" className={svgClass} width="112" height="112" viewBox="0 0 90 90">
+      {cells.map(([col, row, value]) => {
+        const x = 3 + col * 29;
+        const y = 3 + row * 29;
+        const closed = value === "" || value === "F";
+        return (
+          <g key={`${col}-${row}`}>
+            <rect x={x} y={y} width="26" height="26" rx="5" fill={closed ? "#ECE8FC" : "#FFFFFF"} stroke="#24185A" strokeWidth="2.5" />
+            {value === "F" ? (
+              <g transform={`translate(${x + 8} ${y + 5})`}>
+                <path d="M2 0v16" stroke="#24185A" strokeWidth="2.5" strokeLinecap="round" />
+                <path d="M3 1l9 4-9 4z" fill="#EF4444" stroke="#B91C1C" strokeWidth="1.5" strokeLinejoin="round" />
+              </g>
+            ) : value ? (
+              <text x={x + 13} y={y + 19} textAnchor="middle" fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="16" fill={numberColor[value]}>
+                {value}
+              </text>
+            ) : null}
+          </g>
+        );
+      })}
+    </svg>
+  );
+}

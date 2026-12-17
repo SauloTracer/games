@@ -13,6 +13,7 @@ export const pagePaths = {
   "2048": "/2048",
   wordsearch: "/wordsearch",
   ligue4: "/ligue4",
+  minesweeper: "/minesweeper",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -226,6 +227,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico de alinear cuatro fichas en el navegador, con computadora en tres niveles, modo 2 jugadores y récords.",
     },
   },
+  minesweeper: {
+    pt: {
+      title: "Campo minado online | Jogo de lógica grátis | Puzzled",
+      description:
+        "Jogue Campo minado online grátis, nos níveis Fácil, Médio e Difícil. Use os números para deduzir onde estão as minas, marque bandeiras e bata seu recorde de tempo.",
+      ogDescription: "O clássico Campo minado no navegador e no celular: deduza as minas pelos números e limpe o campo.",
+    },
+    en: {
+      title: "Minesweeper online | Free logic game | Puzzled",
+      description:
+        "Play Minesweeper online for free on Easy, Medium and Hard. Use the numbers to deduce where the mines are, place flags and beat your best time.",
+      ogDescription: "Classic Minesweeper in your browser and on your phone: read the numbers, find the mines, clear the field.",
+    },
+    es: {
+      title: "Buscaminas online | Juego de lógica gratis | Puzzled",
+      description:
+        "Juega Buscaminas online gratis en Fácil, Medio y Difícil. Usa los números para deducir dónde están las minas, coloca banderas y supera tu mejor tiempo.",
+      ogDescription: "El clásico Buscaminas en el navegador y en el móvil: lee los números, encuentra las minas y despeja el campo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -316,6 +337,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   "2048": ["2048", "2048 online", "jogo 2048", "jogo de juntar números", "puzzle de números", "jogos de lógica"],
   wordsearch: ["caça-palavras", "caça palavras online", "jogo de palavras", "sopa de letras", "passatempo", "caça-palavras grátis"],
   ligue4: ["ligue 4", "ligue 4 online", "jogo de alinhar 4", "quatro em linha", "jogo contra o computador", "jogo para 2 jogadores"],
+  minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

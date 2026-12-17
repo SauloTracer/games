@@ -2020,5 +2020,93 @@
       "share": "Compartir",
       "settings": "Ajustes"
     }
+  },
+  "mahjong": {
+    "title": "Mahjong Solitario",
+    "homeDescription": "Forma parejas de fichas libres y desarma la pila hasta dejar la mesa vacía.",
+    "menu": {
+      "subtitle": "Encuentra fichas iguales y quítalas de la mesa.\nSolo valen las fichas libres: nada encima y un lado abierto. Todas las partidas tienen solución.",
+      "tagline": "Forma parejas de fichas libres hasta vaciar la mesa.",
+      "layout": "Montaje",
+      "tiles": "{count} fichas",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {value}"
+    },
+    "layouts": {
+      "piramide": "Pirámide",
+      "fortaleza": "Fortaleza",
+      "muralha": "Muralla"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "sound": "Sonidos de las fichas",
+      "highlight": "Resaltar fichas libres",
+      "highlightHelp": "Atenúa las fichas bloqueadas para que veas solo las que puedes quitar. Desactívalo para un reto mayor.",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "suits": {
+      "dots": "puntos",
+      "bars": "barras",
+      "glyphs": "círculo",
+      "winds": "viento",
+      "gems": "gema"
+    },
+    "board": {
+      "label": "Mesa de Mahjong",
+      "blocked": "bloqueada"
+    },
+    "records": {
+      "title": "Récords de este montaje",
+      "none": "--"
+    },
+    "notice": {
+      "blocked": "Esa ficha está bloqueada: primero quita las fichas de encima o de un lado.",
+      "noMoves": "No quedan parejas libres. Usa Deshacer o Barajar.",
+      "noSolution": "Desde aquí la mesa ya no se puede vaciar. Deshaz algunas jugadas o baraja las fichas.",
+      "stuck": "Las fichas que quedan están apiladas sin salida. Usa Deshacer o empieza de nuevo.",
+      "shuffled": "Fichas barajadas. Todavía hay un camino hasta el final.",
+      "copied": "Texto para compartir listo. Si no se abrió la ventana de compartir, se copió: solo pégalo."
+    },
+    "help": {
+      "line1": "Haz clic o toca dos fichas libres con el mismo dibujo para quitarlas de la mesa.",
+      "line2": "Una ficha está libre cuando no tiene ninguna ficha encima y su lado izquierdo o derecho está abierto. Las fichas bloqueadas se ven más apagadas.",
+      "line3": "¿No ves parejas? Pide una pista, deshaz la última jugada o baraja las fichas que quedan. Cada montaje se reparte con solución garantizada."
+    },
+    "victory": {
+      "title": "¡Mesa vacía!",
+      "description": "Quitaste todas las fichas del montaje.",
+      "time": "Tiempo {value}",
+      "shuffles": "Barajadas {value}",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Vacié la mesa del Mahjong Solitario ({layout}) en {time} en Puzzled.",
+      "invite": "Ven a jugar Mahjong Solitario en Puzzled."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Mahjong Solitario y cómo jugar mejor",
+      "time": "Tiempo",
+      "tilesLeft": "Fichas",
+      "movesAvailable": "Parejas libres ahora: {count}",
+      "hint": "Pista",
+      "undo": "Deshacer",
+      "shuffle": "Barajar",
+      "menu": "Menú",
+      "newGame": "Nueva partida",
+      "keyClick": "Clic",
+      "keyTap": "Toque"
+    }
   }
 }

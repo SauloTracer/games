@@ -2020,5 +2020,93 @@
       "share": "Share",
       "settings": "Settings"
     }
+  },
+  "mahjong": {
+    "title": "Mahjong Solitaire",
+    "homeDescription": "Match pairs of free tiles and take the stack apart until the table is clear.",
+    "menu": {
+      "subtitle": "Find matching tiles and take them off the table.\nOnly free tiles count: nothing on top and one side open. Every game can be solved.",
+      "tagline": "Match free tiles until the table is clear.",
+      "layout": "Layout",
+      "tiles": "{count} tiles",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {value}"
+    },
+    "layouts": {
+      "piramide": "Pyramid",
+      "fortaleza": "Fortress",
+      "muralha": "Wall"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "sound": "Tile sounds",
+      "highlight": "Highlight free tiles",
+      "highlightHelp": "Dims blocked tiles so you only see the ones you can take. Turn it off for a harder game.",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "suits": {
+      "dots": "dots",
+      "bars": "bars",
+      "glyphs": "circle",
+      "winds": "wind",
+      "gems": "gem"
+    },
+    "board": {
+      "label": "Mahjong table",
+      "blocked": "blocked"
+    },
+    "records": {
+      "title": "Records for this layout",
+      "none": "--"
+    },
+    "notice": {
+      "blocked": "That tile is blocked: first take the tiles on top of it or on one side.",
+      "noMoves": "No free pairs left. Use Undo or Shuffle.",
+      "noSolution": "The table can no longer be cleared from here. Undo a few moves or shuffle the tiles.",
+      "stuck": "The remaining tiles are stacked with no way out. Use Undo or start again.",
+      "shuffled": "Tiles shuffled. There is still a way to the end.",
+      "copied": "Share text ready. If the share window didn't open, it was copied: just paste it."
+    },
+    "help": {
+      "line1": "Click or tap two free tiles with the same picture to take them off the table.",
+      "line2": "A tile is free when no tile sits on top of it and its left or right side is open. Blocked tiles look faded.",
+      "line3": "No pairs in sight? Ask for a hint, undo your last move or shuffle the remaining tiles. Every layout is dealt with a guaranteed solution."
+    },
+    "victory": {
+      "title": "Table cleared!",
+      "description": "You took every tile off the layout.",
+      "time": "Time {value}",
+      "shuffles": "Shuffles {value}",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I cleared the Mahjong Solitaire table ({layout}) in {time} on Puzzled.",
+      "invite": "Come play Mahjong Solitaire on Puzzled."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Mahjong Solitaire and how to play better",
+      "time": "Time",
+      "tilesLeft": "Tiles",
+      "movesAvailable": "Free pairs right now: {count}",
+      "hint": "Hint",
+      "undo": "Undo",
+      "shuffle": "Shuffle",
+      "menu": "Menu",
+      "newGame": "New game",
+      "keyClick": "Click",
+      "keyTap": "Tap"
+    }
   }
 }

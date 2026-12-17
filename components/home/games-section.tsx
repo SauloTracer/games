@@ -3,7 +3,7 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
-import { BoxesThumb, CalcudokuThumb, FloodThumb, LightsThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
+import { BoxesThumb, CalcudokuThumb, FloodThumb, LightsThumb, MahjongThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
@@ -52,6 +52,7 @@ const GAMES: Game[] = [
   { id: "flood", href: "/flood", nameKey: "home.playFlood", descriptionKey: "home.floodDescription", category: "logic", Thumb: FloodThumb, thumbClass: "bg-flood", tagClass: "sm:bg-flood-soft sm:text-flood-ink" },
   { id: "breakout", href: "/breakout", nameKey: "home.playBreakout", descriptionKey: "home.breakoutDescription", category: "reflex", Thumb: BreakoutThumb, thumbClass: "bg-breakout", tagClass: "sm:bg-breakout-soft sm:text-breakout-ink" },
   { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", category: "logic", Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },
+  { id: "mahjong", href: "/mahjong", nameKey: "mahjong.title", descriptionKey: "mahjong.homeDescription", category: "logic", Thumb: MahjongThumb, thumbClass: "bg-mahjong", tagClass: "sm:bg-mahjong-soft sm:text-mahjong-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

@@ -26,6 +26,7 @@ export const pagePaths = {
   flood: "/flood",
   breakout: "/breakout",
   kakuro: "/kakuro",
+  mahjong: "/mahjong",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -499,6 +500,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Un crucigrama de números en el navegador, con tres niveles, notas, ayuda de combinaciones y récords.",
     },
   },
+  mahjong: {
+    pt: {
+      title: "Mahjong Paciência online grátis | Puzzled",
+      description:
+        "Jogue Mahjong Paciência online grátis. Forme pares de peças livres, limpe a mesa em três montagens com solução garantida e bata seu melhor tempo.",
+      ogDescription: "Peças em camadas, pares iguais e montagens que sempre têm solução, com dica, desfazer e embaralhar.",
+    },
+    en: {
+      title: "Free online Mahjong Solitaire | Puzzled",
+      description:
+        "Play Mahjong Solitaire online for free. Match pairs of free tiles, clear the table in three layouts that always have a solution and beat your best time.",
+      ogDescription: "Layered tiles, matching pairs and layouts that can always be solved, with hint, undo and shuffle.",
+    },
+    es: {
+      title: "Mahjong Solitario online gratis | Puzzled",
+      description:
+        "Juega Mahjong Solitario online gratis. Forma parejas de fichas libres, limpia la mesa en tres montajes con solución garantizada y supera tu mejor tiempo.",
+      ogDescription: "Fichas en capas, parejas iguales y montajes que siempre tienen solución, con pista, deshacer y barajar.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -602,6 +623,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
+  mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

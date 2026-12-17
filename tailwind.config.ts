@@ -41,6 +41,7 @@ const config: Config = {
         flood: { DEFAULT: "#9D85F5", soft: "#EDE7FE", ink: "#45288F" },
         breakout: { DEFAULT: "#A78BFA", soft: "#EDE9FE", ink: "#4C1D95" },
         kakuro: { DEFAULT: "#9B83E8", soft: "#ECE6FC", ink: "#3D2482" },
+        mahjong: { DEFAULT: "#A78BFA", soft: "#EFE9FE", ink: "#4C2A93" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

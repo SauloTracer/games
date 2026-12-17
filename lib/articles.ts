@@ -994,6 +994,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-mahjong-paciencia",
+    title: "A história do Mahjong Paciência: das mesas chinesas à pilha de peças na tela",
+    description:
+      "Veja como o Mahjong de quatro jogadores virou um quebra-cabeça solitário de pares, entenda a regra da peça livre e aprenda estratégias para limpar a mesa.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do mahjong", "mahjong paciência", "mahjong solitaire", "estratégia de mahjong", "jogo de pares"],
+    callToAction: {
+      href: "/mahjong",
+      label: "Jogar Mahjong Paciência",
+    },
+    sections: [
+      {
+        heading: "O Mahjong original",
+        paragraphs: [
+          "Antes de virar paciência, o Mahjong era um jogo de mesa para quatro pessoas. Ele ganhou forma na China no século XIX, a partir de jogos de cartas mais antigos, e usa um conjunto de 144 peças: três naipes numerados de 1 a 9 (círculos, bambus e caracteres), ventos, dragões, flores e estações. Cada jogador compra e descarta peças tentando montar combinações, num ritmo parecido com o de jogos de cartas como o buraco.",
+          "Nos anos 1920 o jogo virou febre nos Estados Unidos, com regras simplificadas e conjuntos vendidos em lojas de departamento. As peças, com desenhos delicados e o barulho característico quando são misturadas, ajudaram a criar a imagem que até hoje acompanha o nome Mahjong.",
+        ],
+      },
+      {
+        heading: "Do jogo em grupo ao quebra-cabeça solitário",
+        paragraphs: [
+          "A versão de paciência aproveita só as peças, não as regras do jogo original. Em vez de montar combinações contra outros jogadores, você encontra uma pilha em camadas e tira as peças em pares iguais. A primeira versão conhecida foi escrita por Brodie Lockard em 1981, no sistema educacional PLATO, e a ideia se espalhou pelos computadores pessoais nos anos seguintes. Versões comerciais em meados dos anos 1980 e o pacote de jogos do Windows no começo dos anos 1990 levaram a pilha de peças a milhões de telas.",
+          "A montagem mais famosa lembra uma tartaruga, com 144 peças em cinco camadas. Ela é tão associada ao jogo que muita gente acha que é a única. Na prática, qualquer forma serve, desde que as peças se apoiem umas nas outras e criem dependências: uma peça só sai depois que outras saem.",
+        ],
+      },
+      {
+        heading: "A regra da peça livre",
+        paragraphs: [
+          "Toda a profundidade do jogo vem de uma regra curta: uma peça está livre quando nada está em cima dela e pelo menos um dos lados, o esquerdo ou o direito, está aberto. Peças do meio de uma fileira ficam presas até que uma das pontas seja retirada. Peças de baixo ficam presas até que a camada de cima saia.",
+          "Isso transforma um simples jogo de achar pares em um problema de ordem. Pode haver três ou quatro peças iguais livres ao mesmo tempo, e a escolha de qual par tirar decide se a mesa vai abrir ou travar alguns lances depois.",
+        ],
+      },
+      {
+        heading: "Estratégias para limpar a mesa",
+        paragraphs: [
+          "Comece pelo que destrava mais. Peças no alto da pilha e nas pontas das fileiras longas costumam prender várias outras; tirá-las cedo abre caminho. Já um par que não libera nada pode esperar, porque ele continua disponível depois.",
+          "Quando as quatro peças de um mesmo desenho estiverem livres, tire os dois pares: não há como errar. Quando só três estiverem livres, pare e olhe onde está a quarta. Se ela estiver presa embaixo de uma das três, use essa peça de cima no par, senão a quarta pode ficar sem companheira.",
+          "Evite esvaziar uma fileira só por um lado quando o outro lado prende peças importantes, e preste atenção em peças iguais empilhadas uma sobre a outra: elas só saem se houver outra cópia livre em algum lugar da mesa.",
+        ],
+      },
+      {
+        heading: "O Mahjong Paciência no Puzzled",
+        paragraphs: [
+          "No Puzzled, as peças têm desenho próprio: pontos, barras e círculos numerados de 1 a 9, setas para os quatro ventos e três gemas. Você escolhe entre três montagens, Pirâmide, Fortaleza e Muralha, da mais aberta para a mais funda.",
+          "Cada partida é distribuída de trás para frente: o jogo sorteia uma ordem em que as peças podem ser retiradas e só então coloca desenhos iguais em cada par dessa ordem. Por isso toda mesa tem solução. Se você travar, pode pedir uma dica, desfazer jogadas ou embaralhar o que sobrou, e o embaralhamento também mantém um caminho até o fim.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

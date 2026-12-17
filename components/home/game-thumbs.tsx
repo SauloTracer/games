@@ -247,3 +247,32 @@ export function FloodThumb() {
     </svg>
   );
 }
+
+export function MahjongThumb() {
+  // Três peças empilhadas em degrau, com pontos, barras e uma gema.
+  const tile = (x: number, y: number) => (
+    <g key={`${x}-${y}`}>
+      <rect x={x + 4} y={y + 4} width="34" height="44" rx="5" fill="#4C2A93" />
+      <rect x={x} y={y} width="34" height="44" rx="5" fill="#FFFDF6" stroke="#4C2A93" strokeWidth="2.5" />
+    </g>
+  );
+  return (
+    <svg aria-hidden="true" className={svgClass} width="130" height="104" viewBox="0 0 130 104">
+      {tile(8, 46)}
+      {tile(48, 46)}
+      {tile(88, 46)}
+      {tile(28, 8)}
+      {tile(68, 8)}
+      <g fill="#2B8FC2">
+        <circle cx="38" cy="22" r="4.5" />
+        <circle cx="52" cy="38" r="4.5" />
+      </g>
+      <g fill="#1F9A66">
+        <rect x="76" y="17" width="5" height="26" rx="2.5" />
+        <rect x="86" y="17" width="5" height="26" rx="2.5" />
+        <rect x="96" y="17" width="5" height="26" rx="2.5" />
+      </g>
+      <path d="M65 54 L76 68 L65 82 L54 68 Z" fill="#7A55D6" />
+    </svg>
+  );
+}

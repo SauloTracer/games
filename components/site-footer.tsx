@@ -22,6 +22,7 @@ export function SiteFooter() {
         { href: "/minesweeper", label: t("chrome.minesweeper") },
         { href: "/lights", label: t("chrome.lights") },
         { href: "/solitaire", label: t("chrome.solitaire") },
+        { href: "/nonogram", label: t("chrome.nonogram") },
       ],
     },
     {

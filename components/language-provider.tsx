@@ -86,3 +86,23 @@ export function useLanguage() {
   }
   return context;
 }
+
+/**
+ * Acrescenta textos ao dicionário do idioma atual só dentro de `children`. Serve para um jogo
+ * trazer o próprio namespace de i18n (ex.: { nonogram: {...} }) sem mexer em locales/*.json.
+ */
+export function MessagesExtension({
+  messages: extra,
+  children,
+}: {
+  messages: Partial<Record<Language, Record<string, unknown>>>;
+  children: ReactNode;
+}) {
+  const parent = useLanguage();
+  const value = useMemo(() => {
+    const messages = { ...parent.messages, ...(extra[parent.language] ?? {}) } as Messages;
+    return { ...parent, messages, t: (key: string) => getMessage(messages, key) };
+  }, [extra, parent]);
+
+  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
+}

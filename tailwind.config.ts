@@ -34,6 +34,7 @@ const config: Config = {
         takuzu: { DEFAULT: "#9C82EB", soft: "#EDE7FD", ink: "#43298F" },
         lights: { DEFAULT: "#E879B0", soft: "#FCE4F1", ink: "#7A1D52" },
         solitaire: { DEFAULT: "#F08A4B", soft: "#FDE6D6", ink: "#7A3410" },
+        nonogram: { DEFAULT: "#A8CF45", soft: "#EEF6DA", ink: "#46600F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

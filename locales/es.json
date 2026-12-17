@@ -36,7 +36,8 @@
     "wordsearch": "Sopa de letras",
     "minesweeper": "Buscaminas",
     "lights": "Apaga las luces",
-    "solitaire": "Solitario"
+    "solitaire": "Solitario",
+    "nonogram": "Nonograma"
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
@@ -94,7 +95,9 @@
     "playLights": "Apaga las luces",
     "lightsDescription": "Toca para invertir las luces vecinas y deja todo el tablero apagado.",
     "playSolitaire": "Solitario",
-    "solitaireDescription": "El clásico de cartas: arma las cuatro pilas del As al Rey, arrastrando o tocando."
+    "solitaireDescription": "El clásico de cartas: arma las cuatro pilas del As al Rey, arrastrando o tocando.",
+    "playNonogram": "Nonograma",
+    "nonogramDescription": "Usa las pistas de filas y columnas para pintar las casillas y revelar la figura."
   },
   "articlesIndex": {
     "kicker": "Artículos",

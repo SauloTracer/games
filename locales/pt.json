@@ -36,7 +36,8 @@
     "wordsearch": "Caça-palavras",
     "minesweeper": "Campo minado",
     "lights": "Apague as luzes",
-    "solitaire": "Paciência"
+    "solitaire": "Paciência",
+    "nonogram": "Nonograma"
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
@@ -94,7 +95,9 @@
     "playLights": "Apague as luzes",
     "lightsDescription": "Toque para inverter as luzes vizinhas e deixe o tabuleiro todo apagado.",
     "playSolitaire": "Paciência",
-    "solitaireDescription": "O clássico de cartas: monte as quatro pilhas do Ás ao Rei, arrastando ou tocando."
+    "solitaireDescription": "O clássico de cartas: monte as quatro pilhas do Ás ao Rei, arrastando ou tocando.",
+    "playNonogram": "Nonograma",
+    "nonogramDescription": "Use as pistas das linhas e colunas para pintar as casas e revelar a figura."
   },
   "articlesIndex": {
     "kicker": "Artigos",

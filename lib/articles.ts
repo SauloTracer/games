@@ -638,6 +638,52 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-nonograma",
+    title: "A história do Nonograma: janelas acesas, jornais de domingo e Picross",
+    description:
+      "Saiba como o Nonograma nasceu no Japão, ganhou o mundo pelos jornais britânicos e pelos videogames, e aprenda as técnicas para resolver qualquer grade sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do nonograma", "nonograma", "picross", "griddlers", "como resolver nonograma", "jogo de lógica"],
+    callToAction: {
+      href: "/nonogram",
+      label: "Jogar Nonograma",
+    },
+    sections: [
+      {
+        heading: "Uma figura escondida em números",
+        paragraphs: [
+          "O Nonograma é uma grade em branco com números ao lado de cada linha e em cima de cada coluna. Cada número indica um bloco de casas pintadas seguidas, na ordem em que aparecem, e entre dois blocos há sempre pelo menos uma casa vazia. Quando todas as pistas são respeitadas ao mesmo tempo, a grade revela uma figura.",
+          "A graça está no cruzamento das informações. Uma pista de linha sozinha raramente diz onde fica cada bloco, mas ela limita as possibilidades, e essas limitações alteram o que as colunas podem ser. O jogo é uma conversa constante entre linhas e colunas até que não sobre dúvida.",
+        ],
+      },
+      {
+        heading: "Do Japão para os jornais",
+        paragraphs: [
+          "A ideia surgiu no Japão no fim dos anos 1980. A editora gráfica Non Ishida venceu, em 1987, um concurso em que criou imagens acendendo e apagando as janelas de um prédio, e percebeu que aquilo podia virar um passatempo de lógica. Na mesma época, o criador de puzzles Tetsuya Nishio chegou a um formato parecido de forma independente, e as primeiras grades começaram a sair em revistas japonesas.",
+          "O salto internacional veio quando o britânico James Dalgety levou o jogo ao Reino Unido e o batizou de Nonogram, juntando o nome de Non Ishida à palavra diagrama. A partir de 1990, o jornal The Sunday Telegraph passou a publicar uma grade por semana, e o puzzle ganhou outros nomes pelo caminho, como Griddlers, Hanjie e pintura por números.",
+        ],
+      },
+      {
+        heading: "Picross e a era dos videogames",
+        paragraphs: [
+          "Nos anos 1990 o Nonograma chegou aos consoles portáteis com o nome Picross, junção de picture e crossword. A tela em grade dos portáteis combinava com o jogo, e a versão eletrônica acrescentou cronômetro, marcação de casas vazias e a satisfação de ver a figura aparecer no fim.",
+          "Desde então o formato nunca saiu de cena: existe em revistas, aplicativos, sites e livros com centenas de grades. Matemáticos também se interessaram por ele, porque resolver nonogramas grandes em geral é um problema computacionalmente difícil, mesmo que as grades bem construídas possam ser resolvidas só com dedução.",
+        ],
+      },
+      {
+        heading: "Como resolver sem chutar",
+        paragraphs: [
+          "Comece pelas sobreposições. Em uma linha de 10 casas com a pista 7, o bloco pode começar no máximo três casas mais à direita; seja qual for a posição, as casas 4 a 7 ficam pintadas. A conta é simples: o que sobra da linha depois de somar os blocos e os espaços obrigatórios mostra quanto cada bloco pode se mexer, e todo bloco maior que essa folga tem casas garantidas no meio.",
+          "Depois, use as marcações de X. Quando uma linha já tem todos os blocos completos, o restante fica vazio. Casas vazias encurtam o espaço disponível e criam novas sobreposições nas colunas. As bordas também ajudam: uma casa pintada encostada na borda já define o começo do primeiro bloco, e você pode completá-lo de uma vez.",
+          "No Puzzled, cada nonograma é gerado com solução única e conferido por um resolvedor que só usa dedução linha a linha, então nunca é preciso chutar. Comece pelo 5x5 para pegar o ritmo, passe ao 10x10 e, quando as sobreposições ficarem naturais, encare o 15x15 ou o desafio do dia.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

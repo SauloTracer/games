@@ -36,7 +36,8 @@
     "wordsearch": "Word Search",
     "minesweeper": "Minesweeper",
     "lights": "Lights Out",
-    "solitaire": "Solitaire"
+    "solitaire": "Solitaire",
+    "nonogram": "Nonogram"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
@@ -94,7 +95,9 @@
     "playLights": "Lights Out",
     "lightsDescription": "Tap to flip the neighboring lights and leave the whole board dark.",
     "playSolitaire": "Solitaire",
-    "solitaireDescription": "The card classic: build the four piles from Ace to King, by dragging or tapping."
+    "solitaireDescription": "The card classic: build the four piles from Ace to King, by dragging or tapping.",
+    "playNonogram": "Nonogram",
+    "nonogramDescription": "Use the row and column clues to fill the cells and reveal the picture."
   },
   "articlesIndex": {
     "kicker": "Articles",

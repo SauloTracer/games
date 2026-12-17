@@ -19,6 +19,7 @@ export const pagePaths = {
   takuzu: "/takuzu",
   lights: "/lights",
   solitaire: "/solitaire",
+  nonogram: "/nonogram",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -352,6 +353,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico juego de cartas en el navegador, pensado para ratón y pantalla táctil, con pistas, deshacer y récords locales.",
     },
   },
+  nonogram: {
+    pt: {
+      title: "Nonograma online grátis | Picross | Puzzled",
+      description:
+        "Jogue Nonograma (Picross) online grátis. Use as pistas de linhas e colunas para pintar as casas certas e revelar a figura, em tabuleiros 5x5, 10x10 e 15x15 e com desafio do dia.",
+      ogDescription: "Puzzles de lógica com solução única: pinte as casas certas e revele a figura escondida.",
+    },
+    en: {
+      title: "Free online Nonogram | Picross | Puzzled",
+      description:
+        "Play Nonogram (Picross) online for free. Use the row and column clues to fill the right cells and reveal the picture, on 5x5, 10x10 and 15x15 boards with a daily challenge.",
+      ogDescription: "Logic puzzles with a unique solution: fill the right cells and reveal the hidden picture.",
+    },
+    es: {
+      title: "Nonograma online gratis | Picross | Puzzled",
+      description:
+        "Juega Nonograma (Picross) online gratis. Usa las pistas de filas y columnas para pintar las casillas correctas y revelar la figura, en tableros de 5x5, 10x10 y 15x15 y con desafío del día.",
+      ogDescription: "Puzzles de lógica con solución única: pinta las casillas correctas y revela la figura escondida.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -448,6 +469,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
   lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
   solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
+  nonogram: ["nonograma", "picross", "nonograma online", "griddlers", "jogo de lógica", "pintar por números"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

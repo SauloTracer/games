@@ -895,6 +895,60 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-quebra-blocos",
+    title: "A história do Quebra-blocos: da raquete do Pong às fases de tijolos",
+    description:
+      "Veja como o jogo de raquete, bolinha e tijolos nasceu nos fliperamas dos anos 1970, ganhou fases e itens nos anos 1980 e quais estratégias ajudam a limpar cada fase.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do quebra-blocos", "quebra tijolos", "breakout", "jogo de raquete e bolinha", "jogos de arcade", "estratégia"],
+    callToAction: {
+      href: "/breakout",
+      label: "Jogar Quebra-blocos",
+    },
+    sections: [
+      {
+        heading: "Do tênis de mesa eletrônico a uma parede de tijolos",
+        paragraphs: [
+          "No começo dos anos 1970, os fliperamas descobriram que uma raquete e uma bolinha bastavam para prender alguém na frente da tela. O Pong, lançado pela Atari em 1972, transformou o tênis de mesa em dois traços e um quadradinho. A pergunta seguinte era óbvia: e se, em vez de um adversário, o jogador enfrentasse uma parede?",
+          "Em 1976 a Atari lançou o Breakout, que trocou o outro lado da quadra por fileiras de tijolos coloridos. A cada rebatida, a bolinha arrancava um pedaço da parede, e o objetivo passava a ser abrir caminho até o fundo. O jogo foi concebido por Nolan Bushnell e Steve Bristow, e a história mais contada da época é que o protótipo do circuito foi montado por Steve Wozniak, com Steve Jobs intermediando o trabalho, pouco antes de os dois fundarem a Apple.",
+        ],
+      },
+      {
+        heading: "Velocidade, ângulo e o túnel",
+        paragraphs: [
+          "O Breakout original já tinha as ideias que definem o gênero até hoje. A bolinha acelera depois de um certo número de golpes e quando atinge as fileiras mais altas. A raquete encolhe quando a bolinha bate no teto. E o ponto de contato na raquete muda o ângulo de saída, então o jogador não apenas defende: ele mira.",
+          "Foi também ali que nasceu a jogada mais satisfatória do gênero, o túnel. Quando o jogador abre uma passagem em uma das laterais, a bolinha sobe por ela e fica quicando entre o teto e a parede, destruindo tijolos sozinha enquanto a raquete descansa.",
+        ],
+      },
+      {
+        heading: "Fases desenhadas e itens que caem",
+        paragraphs: [
+          "Nos anos seguintes surgiram variações com mais de uma bolinha e paredes que se moviam. Na metade dos anos 1980, os jogos do gênero ganharam fases com desenhos próprios, tijolos que pedem mais de um golpe, blocos indestrutíveis e itens que caem quando um tijolo quebra: raquete maior, bolinha mais lenta, várias bolinhas ao mesmo tempo, vida extra.",
+          "Essa mudança transformou o jogo de reflexo em um pequeno quebra-cabeça. Cada fase passou a ter uma forma, e a forma sugere um plano: por onde abrir o primeiro buraco, quais tijolos deixar para depois, onde a bolinha pode ficar presa quicando em um canto.",
+        ],
+      },
+      {
+        heading: "Estratégias para limpar a fase",
+        paragraphs: [
+          "Mire nas laterais primeiro. Abrir um túnel em uma das pontas costuma render mais do que atacar o meio da parede, porque a bolinha que passa para cima dos tijolos quebra vários de uma vez sem voltar para a raquete. No Quebra-blocos do Puzzled isso ainda vale mais: cada tijolo acertado em sequência, sem a bolinha tocar na raquete, aumenta o multiplicador de pontos.",
+          "Use a raquete para escolher o ângulo. Rebater com o centro manda a bolinha quase na vertical, o que é seguro, mas previsível. Rebater com as pontas manda a bolinha em diagonal, o que ajuda a alcançar os últimos tijolos escondidos nos cantos. Quando sobrarem poucos tijolos, vale arriscar as pontas.",
+          "Não persiga todos os itens. Um item caindo do outro lado da tela pode fazer você deixar a bolinha passar. Pegue o que estiver no caminho e priorize a bolinha. Com a multibola, acompanhe a bolinha mais baixa; as outras ainda estão subindo.",
+          "Leia o desenho da fase. Nas fases com aço, procure as passagens entre os blocos indestrutíveis antes de lançar. Na Fortaleza, por exemplo, o caminho para o miolo está nas aberturas da base. Nos tijolos com borda branca, os pontinhos mostram quantos golpes ainda faltam.",
+        ],
+      },
+      {
+        heading: "Por que continua divertido",
+        paragraphs: [
+          "O Quebra-blocos sobreviveu a cinco décadas porque entrega progresso visível a cada segundo. A parede encolhe, a bolinha acelera e o jogador sente que cada rebatida é uma decisão. Quase todo celular e navegador já teve uma versão dele.",
+          "No Puzzled, o Quebra-blocos tem 12 fases criadas para o site, itens, três níveis de velocidade e recorde salvo no seu navegador. Funciona com mouse, teclado e toque: no celular, basta arrastar o dedo sobre o tabuleiro.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-jogar-sudoku",
     title: "Como jogar Sudoku: regras, candidatos e o primeiro método de resolução",
     description:

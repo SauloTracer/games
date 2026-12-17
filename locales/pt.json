@@ -105,7 +105,9 @@
     "playCalcudoku": "Calcudoku",
     "calcudokuDescription": "Preencha a grade sem repetir números e feche a conta de cada região.",
     "playFlood": "Maré de Cores",
-    "floodDescription": "Escolha uma cor por vez e espalhe a maré até pintar o tabuleiro inteiro."
+    "floodDescription": "Escolha uma cor por vez e espalhe a maré até pintar o tabuleiro inteiro.",
+    "playBreakout": "Quebra-blocos",
+    "breakoutDescription": "Rebata a bolinha com a raquete e quebre todos os tijolos de 12 fases."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -1828,6 +1830,111 @@
       "settings": "Ajustes",
       "palette": "Cores",
       "boardLabel": "Tabuleiro {size}, {percent}% dominado"
+    }
+  },
+  "breakout": {
+    "title": "Quebra-blocos",
+    "menu": {
+      "subtitle": "Rebata a bolinha, quebre os tijolos e limpe a fase!\nSão 12 fases criadas para o Puzzled, com tijolos reforçados, aço e itens.\nAté que fase você chega com três vidas?",
+      "tagline": "Rebata a bolinha e quebre todos os tijolos.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar pontuação"
+    },
+    "hud": {
+      "bestScore": "Recorde {score}",
+      "bestLevel": "Melhor fase {level}/{total}",
+      "levelTag": "Fase {level} · {name}",
+      "launchHint": "Toque ou aperte espaço para lançar",
+      "pause": "Pausar",
+      "resume": "Retomar",
+      "share": "Compartilhar"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "ballSpeed": "Velocidade da bolinha",
+      "speed": {
+        "slow": "Lenta",
+        "normal": "Normal",
+        "fast": "Rápida"
+      },
+      "volume": "Volume",
+      "mute": "Mutar"
+    },
+    "levels": {
+      "warmup": "Aquecimento",
+      "pyramid": "Pirâmide",
+      "checkers": "Xadrez",
+      "heart": "Coração",
+      "fortress": "Fortaleza",
+      "waves": "Ondas",
+      "diamond": "Diamante",
+      "corridors": "Corredores",
+      "stairs": "Escada",
+      "target": "Alvo",
+      "rocket": "Foguete",
+      "finale": "Grande final"
+    },
+    "powerUps": {
+      "title": "Itens",
+      "wide": "Raquete larga",
+      "wideDetail": "por 12 segundos",
+      "multi": "Multibola",
+      "multiDetail": "até 3 bolinhas",
+      "slow": "Câmera lenta",
+      "slowDetail": "bolinha mais lenta por 9 s",
+      "life": "Vida extra",
+      "lifeDetail": "até 5 vidas"
+    },
+    "pause": {
+      "title": "Jogo pausado",
+      "description": "Respire. A bolinha espera você voltar.",
+      "resume": "Continuar"
+    },
+    "levelClear": {
+      "title": "Fase concluída!",
+      "description": "Você limpou a fase {level} e já tem {score} pontos. O bônus inclui pontos pelas vidas que sobraram.",
+      "next": "Próxima fase"
+    },
+    "victory": {
+      "title": "Você venceu!",
+      "description": "Todas as 12 fases foram limpas. Pontuação final: {score}."
+    },
+    "gameOver": {
+      "title": "Game Over",
+      "description": "Você fez {score} pontos e chegou à fase {level}.",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "help": {
+      "goal": "Quebre todos os tijolos coloridos para passar de fase. Se a bolinha passar da raquete, você perde uma vida. O ponto em que a bolinha bate na raquete define o ângulo: no centro ela sobe reta, nas pontas sai inclinada.",
+      "desktop": "Desktop: mova a raquete com o mouse, com as setas ou com A e D. Clique ou aperte espaço para lançar a bolinha e P para pausar.",
+      "mobile": "Celular: arraste o dedo sobre o tabuleiro para mover a raquete e dê um toque rápido para lançar a bolinha.",
+      "bricks": "Tijolos com borda branca aguentam mais de um golpe (os pontinhos mostram quantos faltam). Os de aço não quebram. Acertar vários tijolos sem a bolinha voltar à raquete aumenta os pontos."
+    },
+    "share": {
+      "message": "Fiz {score} pontos no Quebra-blocos! 🧱💥",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do Quebra-blocos: da raquete do Pong às fases de tijolos",
+      "score": "Pontos",
+      "best": "Recorde",
+      "level": "Fase",
+      "lives": "Vidas",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keySpace": "Espaço",
+      "keyMouse": "Mouse",
+      "keyDrag": "Arrastar",
+      "keyTap": "Tocar"
     }
   }
 }

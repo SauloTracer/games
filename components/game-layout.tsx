@@ -17,7 +17,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -40,6 +40,7 @@ const accentTag: Record<GameNamespace, string> = {
   calcudoku: "bg-calcudoku text-ink",
   meteoros: "bg-meteoros text-ink",
   flood: "bg-flood text-ink",
+  breakout: "bg-breakout text-ink",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -132,6 +133,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     calcudoku: "bg-calcudoku-soft text-calcudoku-ink",
     meteoros: "bg-meteoros-soft text-meteoros-ink",
     flood: "bg-flood-soft text-flood-ink",
+    breakout: "bg-breakout-soft text-breakout-ink",
   };
   return (
     <span

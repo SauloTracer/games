@@ -105,7 +105,9 @@
     "playCalcudoku": "Calcudoku",
     "calcudokuDescription": "Completa la cuadrícula sin repetir números y cierra la cuenta de cada región.",
     "playFlood": "Marea de Colores",
-    "floodDescription": "Elige un color a la vez y extiende la marea hasta pintar todo el tablero."
+    "floodDescription": "Elige un color a la vez y extiende la marea hasta pintar todo el tablero.",
+    "playBreakout": "Rompebloques",
+    "breakoutDescription": "Rebota la pelota con la paleta y rompe todos los ladrillos de 12 niveles."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -1828,6 +1830,111 @@
       "settings": "Ajustes",
       "palette": "Colores",
       "boardLabel": "Tablero {size}, {percent}% dominado"
+    }
+  },
+  "breakout": {
+    "title": "Rompebloques",
+    "menu": {
+      "subtitle": "¡Rebota la pelota, rompe los ladrillos y limpia el nivel!\nSon 12 niveles creados para Puzzled, con ladrillos reforzados, acero y potenciadores.\n¿Hasta qué nivel llegas con tres vidas?",
+      "tagline": "Rebota la pelota y rompe todos los ladrillos.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir puntuación"
+    },
+    "hud": {
+      "bestScore": "Récord {score}",
+      "bestLevel": "Mejor nivel {level}/{total}",
+      "levelTag": "Nivel {level} · {name}",
+      "launchHint": "Toca o pulsa espacio para lanzar",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "ballSpeed": "Velocidad de la pelota",
+      "speed": {
+        "slow": "Lenta",
+        "normal": "Normal",
+        "fast": "Rápida"
+      },
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "levels": {
+      "warmup": "Calentamiento",
+      "pyramid": "Pirámide",
+      "checkers": "Damas",
+      "heart": "Corazón",
+      "fortress": "Fortaleza",
+      "waves": "Olas",
+      "diamond": "Diamante",
+      "corridors": "Pasillos",
+      "stairs": "Escalera",
+      "target": "Diana",
+      "rocket": "Cohete",
+      "finale": "Gran final"
+    },
+    "powerUps": {
+      "title": "Potenciadores",
+      "wide": "Paleta ancha",
+      "wideDetail": "durante 12 segundos",
+      "multi": "Multibola",
+      "multiDetail": "hasta 3 pelotas",
+      "slow": "Cámara lenta",
+      "slowDetail": "pelota más lenta por 9 s",
+      "life": "Vida extra",
+      "lifeDetail": "hasta 5 vidas"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "Respira. La pelota te espera.",
+      "resume": "Continuar"
+    },
+    "levelClear": {
+      "title": "¡Nivel superado!",
+      "description": "Limpiaste el nivel {level} y ya tienes {score} puntos. El bono incluye puntos por las vidas que te quedan.",
+      "next": "Siguiente nivel"
+    },
+    "victory": {
+      "title": "¡Ganaste!",
+      "description": "Superaste los 12 niveles. Puntuación final: {score}."
+    },
+    "gameOver": {
+      "title": "Game Over",
+      "description": "Hiciste {score} puntos y llegaste al nivel {level}.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "help": {
+      "goal": "Rompe todos los ladrillos de colores para pasar de nivel. Si la pelota pasa la paleta, pierdes una vida. El punto donde la pelota toca la paleta define el ángulo: en el centro sube recta y en las puntas sale inclinada.",
+      "desktop": "Escritorio: mueve la paleta con el ratón, las flechas o A y D. Haz clic o pulsa espacio para lanzar la pelota y P para pausar.",
+      "mobile": "Móvil: arrastra el dedo sobre el tablero para mover la paleta y toca rápido para lanzar la pelota.",
+      "bricks": "Los ladrillos con borde blanco aguantan más de un golpe (los puntitos muestran cuántos faltan). Los de acero no se rompen. Golpear varios ladrillos sin que la pelota vuelva a la paleta aumenta los puntos."
+    },
+    "share": {
+      "message": "¡Hice {score} puntos en Rompebloques! 🧱💥",
+      "copied": "Texto copiado al portapapeles; pulsa Ctrl + V o usa el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Rompebloques: de la paleta del Pong a los niveles de ladrillos",
+      "score": "Puntos",
+      "best": "Récord",
+      "level": "Nivel",
+      "lives": "Vidas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "keyMouse": "Ratón",
+      "keyDrag": "Arrastrar",
+      "keyTap": "Tocar"
     }
   }
 }

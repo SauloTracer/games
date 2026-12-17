@@ -105,7 +105,9 @@
     "playCalcudoku": "Calcudoku",
     "calcudokuDescription": "Fill the grid without repeating numbers and make every cage add up.",
     "playFlood": "Color Tide",
-    "floodDescription": "Pick one color at a time and spread the tide until the whole board is painted."
+    "floodDescription": "Pick one color at a time and spread the tide until the whole board is painted.",
+    "playBreakout": "Brick Breaker",
+    "breakoutDescription": "Bounce the ball off your paddle and smash every brick across 12 levels."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -1828,6 +1830,111 @@
       "settings": "Settings",
       "palette": "Colors",
       "boardLabel": "{size} board, {percent}% taken"
+    }
+  },
+  "breakout": {
+    "title": "Brick Breaker",
+    "menu": {
+      "subtitle": "Bounce the ball, smash the bricks and clear the level!\n12 levels made for Puzzled, with reinforced bricks, steel and power-ups.\nHow far can you get with three lives?",
+      "tagline": "Bounce the ball and smash every brick.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share score"
+    },
+    "hud": {
+      "bestScore": "Best {score}",
+      "bestLevel": "Best level {level}/{total}",
+      "levelTag": "Level {level} · {name}",
+      "launchHint": "Tap or press space to launch",
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "ballSpeed": "Ball speed",
+      "speed": {
+        "slow": "Slow",
+        "normal": "Normal",
+        "fast": "Fast"
+      },
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "levels": {
+      "warmup": "Warm-up",
+      "pyramid": "Pyramid",
+      "checkers": "Checkers",
+      "heart": "Heart",
+      "fortress": "Fortress",
+      "waves": "Waves",
+      "diamond": "Diamond",
+      "corridors": "Corridors",
+      "stairs": "Stairs",
+      "target": "Target",
+      "rocket": "Rocket",
+      "finale": "Grand finale"
+    },
+    "powerUps": {
+      "title": "Power-ups",
+      "wide": "Wide paddle",
+      "wideDetail": "for 12 seconds",
+      "multi": "Multiball",
+      "multiDetail": "up to 3 balls",
+      "slow": "Slow motion",
+      "slowDetail": "slower ball for 9 s",
+      "life": "Extra life",
+      "lifeDetail": "up to 5 lives"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "Take a breath. The ball will wait for you.",
+      "resume": "Continue"
+    },
+    "levelClear": {
+      "title": "Level cleared!",
+      "description": "You cleared level {level} and have {score} points. The bonus includes points for the lives you have left.",
+      "next": "Next level"
+    },
+    "victory": {
+      "title": "You win!",
+      "description": "All 12 levels cleared. Final score: {score}."
+    },
+    "gameOver": {
+      "title": "Game Over",
+      "description": "You scored {score} points and reached level {level}.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "help": {
+      "goal": "Break every colored brick to clear the level. If the ball gets past your paddle, you lose a life. Where the ball hits the paddle sets the angle: in the middle it goes straight up, near the edges it leaves at a slant.",
+      "desktop": "Desktop: move the paddle with the mouse, the arrow keys or A and D. Click or press space to launch the ball and P to pause.",
+      "mobile": "Mobile: drag your finger across the board to move the paddle and tap quickly to launch the ball.",
+      "bricks": "Bricks with a white border take more than one hit (the dots show how many are left). Steel bricks never break. Hitting several bricks before the ball returns to the paddle raises your points."
+    },
+    "share": {
+      "message": "I scored {score} points in Brick Breaker! 🧱💥",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Brick Breaker: from Pong's paddle to levels of bricks",
+      "score": "Score",
+      "best": "Best",
+      "level": "Level",
+      "lives": "Lives",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "keyMouse": "Mouse",
+      "keyDrag": "Drag",
+      "keyTap": "Tap"
     }
   }
 }

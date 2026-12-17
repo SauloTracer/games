@@ -8,6 +8,7 @@ export const pagePaths = {
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
+  boxes: "/boxes",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -121,6 +122,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
     },
   },
+  boxes: {
+    pt: {
+      title: "Empurra Caixas online | Jogo de Sokoban grátis | Puzzled",
+      description:
+        "Jogue Empurra Caixas online grátis: um jogo no estilo Sokoban com 53 fases, caixas de gelo, pedras, ímãs, botões e portas. Desfaça jogadas e bata seus recordes.",
+      ogDescription: "Empurre as caixas até os alvos em 53 fases com gelo, pedras, ímãs e portas secretas.",
+    },
+    en: {
+      title: "Box Pusher online | Free Sokoban-style game | Puzzled",
+      description:
+        "Play Box Pusher online for free: a Sokoban-style puzzle with 53 levels, ice boxes, rocks, magnets, buttons and doors. Undo moves and beat your records.",
+      ogDescription: "Push the boxes onto the targets across 53 levels with ice, rocks, magnets and secret doors.",
+    },
+    es: {
+      title: "Empuja Cajas online | Juego tipo Sokoban gratis | Puzzled",
+      description:
+        "Juega Empuja Cajas online gratis: un puzzle tipo Sokoban con 53 niveles, cajas de hielo, piedras, imanes, botones y puertas. Deshaz jugadas y supera tus récords.",
+      ogDescription: "Empuja las cajas hasta los objetivos en 53 niveles con hielo, piedras, imanes y puertas secretas.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -206,6 +227,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  boxes: ["sokoban online", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "sokoban grátis"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

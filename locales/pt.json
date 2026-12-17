@@ -38,7 +38,8 @@
     "lights": "Apague as luzes",
     "solitaire": "Paciência",
     "nonogram": "Nonograma",
-    "reversi": "Reversi"
+    "reversi": "Reversi",
+    "flood": "Maré de Cores"
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
@@ -102,7 +103,9 @@
     "playReversi": "Reversi",
     "reversiDescription": "Cerque as peças do adversário e vire o tabuleiro, contra o computador ou a dois.",
     "playCalcudoku": "Calcudoku",
-    "calcudokuDescription": "Preencha a grade sem repetir números e feche a conta de cada região."
+    "calcudokuDescription": "Preencha a grade sem repetir números e feche a conta de cada região.",
+    "playFlood": "Maré de Cores",
+    "floodDescription": "Escolha uma cor por vez e espalhe a maré até pintar o tabuleiro inteiro."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -1733,6 +1736,98 @@
       "menu": "Menu",
       "keySpace": "Espaço",
       "boardLabel": "Área do jogo: a nave no centro e rochas espaciais ao redor"
+    }
+  },
+  "flood": {
+    "title": "Maré de Cores",
+    "menu": {
+      "subtitle": "A maré começa no canto de cima, à esquerda.\nA cada jogada ela muda de cor e engole as casas vizinhas dessa cor. Pinte o tabuleiro inteiro antes de acabarem as jogadas!",
+      "tagline": "Espalhe uma cor pelo tabuleiro inteiro em poucas jogadas.",
+      "play": "Jogar",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestMoves": "Menos jogadas {value}",
+      "bestTime": "Melhor tempo {value}",
+      "wins": "Vitórias {value}"
+    },
+    "levels": {
+      "small": "Pequeno",
+      "medium": "Médio",
+      "large": "Grande",
+      "huge": "Gigante",
+      "detail": "{size} · {colors} cores"
+    },
+    "colors": {
+      "red": "Coral",
+      "yellow": "Amarelo",
+      "green": "Verde",
+      "blue": "Azul",
+      "purple": "Roxo",
+      "navy": "Marinho",
+      "pink": "Rosa"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "level": "Tamanho do tabuleiro",
+      "sound": "Som das jogadas",
+      "animations": "Animação da maré",
+      "symbols": "Mostrar símbolos nas cores",
+      "symbolsHint": "Cada cor ganha um símbolo próprio, para jogar sem depender só do tom."
+    },
+    "hud": {
+      "level": "{level} · {size}",
+      "colors": "{count} cores",
+      "moves": "Jogadas {value}/{limit}",
+      "time": "Tempo {value}"
+    },
+    "records": {
+      "title": "Recordes {size}",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Toque em uma das cores da paleta (ou em qualquer casa do tabuleiro) para pintar a maré com essa cor. As casas vizinhas da mesma cor passam a fazer parte dela.",
+      "keys": "No teclado, as teclas numéricas escolhem a cor correspondente da paleta.",
+      "line2": "Você vence quando o tabuleiro inteiro fica de uma cor só, sem passar do limite de jogadas. O limite muda a cada tabuleiro e sempre dá para cumprir.",
+      "line3": "Dica: olhe duas jogadas à frente. Às vezes vale mais abrir caminho para um grande bloco de cor do que pegar as poucas casas que estão mais perto."
+    },
+    "victory": {
+      "title": "Tabuleiro inundado!",
+      "description": "Você pintou o tabuleiro {size} inteiro e ainda sobraram {left} jogadas.",
+      "descriptionExact": "Você pintou o tabuleiro {size} inteiro usando a última jogada!",
+      "next": "Novo tabuleiro",
+      "retry": "Repetir este tabuleiro",
+      "menu": "Voltar ao menu"
+    },
+    "defeat": {
+      "title": "As jogadas acabaram",
+      "description": "A maré cobriu {percent}% do tabuleiro. Tente de novo o mesmo tabuleiro ou sorteie outro."
+    },
+    "share": {
+      "message": "Inundei o tabuleiro {size} da Maré de Cores em {moves} de {limit} jogadas.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história e a estratégia dos jogos de inundar cores",
+      "moves": "Jogadas",
+      "time": "Tempo",
+      "progress": "Tabuleiro dominado",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "retry": "Repetir",
+      "retryTitle": "Recomeçar este mesmo tabuleiro",
+      "keyClick": "Clique",
+      "keyTap": "Toque",
+      "share": "Compartilhar",
+      "settings": "Ajustes",
+      "palette": "Cores",
+      "boardLabel": "Tabuleiro {size}, {percent}% dominado"
     }
   }
 }

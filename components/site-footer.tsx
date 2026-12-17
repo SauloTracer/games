@@ -24,6 +24,7 @@ export function SiteFooter() {
         { href: "/solitaire", label: t("chrome.solitaire") },
         { href: "/nonogram", label: t("chrome.nonogram") },
         { href: "/reversi", label: t("chrome.reversi") },
+        { href: "/flood", label: t("chrome.flood") },
       ],
     },
     {

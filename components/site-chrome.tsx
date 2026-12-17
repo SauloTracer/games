@@ -9,8 +9,8 @@ import { SiteFooter } from "@/components/site-footer";
 
 const LANGUAGES: Language[] = ["pt", "en", "es"];
 
-type GameId = "sudoku" | "snake" | "slide" | "tetris" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "solitaire" | "nonogram" | "reversi";
-const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch", "ligue4", "minesweeper", "solitaire", "nonogram", "reversi"];
+type GameId = "sudoku" | "snake" | "slide" | "tetris" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "solitaire" | "nonogram" | "reversi" | "flood";
+const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch", "ligue4", "minesweeper", "solitaire", "nonogram", "reversi", "flood"];
 
 // Classes completas (o Tailwind precisa enxergar os nomes literalmente).
 const GAME_ACTIVE: Record<GameId, string> = {
@@ -25,6 +25,7 @@ const GAME_ACTIVE: Record<GameId, string> = {
   solitaire: "bg-solitaire-soft text-solitaire-ink",
   nonogram: "bg-nonogram-soft text-nonogram-ink",
   reversi: "bg-reversi-soft text-reversi-ink",
+  flood: "bg-flood-soft text-flood-ink",
 };
 
 const navLinkBase =

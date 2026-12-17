@@ -23,6 +23,7 @@ export const pagePaths = {
   reversi: "/reversi",
   calcudoku: "/calcudoku",
   meteoros: "/meteoros",
+  flood: "/flood",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -436,6 +437,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Un juego de nave en el espacio: gira, acelera, dispara y rompe meteoros en pedazos cada vez más pequeños.",
     },
   },
+  flood: {
+    pt: {
+      title: "Maré de Cores online | Jogo de inundar cores grátis | Puzzled",
+      description:
+        "Jogue Maré de Cores online grátis. Escolha uma cor por vez, espalhe a maré a partir do canto e pinte o tabuleiro inteiro antes de acabarem as jogadas.",
+      ogDescription: "Um puzzle de cores para planejar jogadas: domine o tabuleiro inteiro com o menor número de trocas.",
+    },
+    en: {
+      title: "Color Tide online | Free color flood puzzle | Puzzled",
+      description:
+        "Play Color Tide online for free. Pick one color at a time, spread the tide from the corner and paint the whole board before you run out of moves.",
+      ogDescription: "A color puzzle about planning moves: take over the whole board in as few changes as possible.",
+    },
+    es: {
+      title: "Marea de Colores online | Juego de inundar colores gratis | Puzzled",
+      description:
+        "Juega Marea de Colores online gratis. Elige un color a la vez, extiende la marea desde la esquina y pinta todo el tablero antes de quedarte sin jugadas.",
+      ogDescription: "Un puzzle de colores para planear jugadas: domina todo el tablero con el menor número de cambios.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -536,6 +557,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   reversi: ["reversi online", "jogar reversi", "jogo de tabuleiro", "jogo contra o computador", "jogo para 2 jogadores"],
   calcudoku: ["calcudoku", "calcudoku online", "puzzle de contas", "jogo de matemática", "quebra-cabeça de lógica"],
   meteoros: ["jogo de nave", "jogo de asteroides", "meteoros online", "nave espacial", "jogo de tiro no espaço", "arcade online"],
+  flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

@@ -38,6 +38,7 @@ const config: Config = {
         reversi: { DEFAULT: "#8B6CD9", soft: "#EEE8FB", ink: "#3B2470" },
         calcudoku: { DEFAULT: "#A08BF5", soft: "#ECE7FE", ink: "#40278F" },
         meteoros: { DEFAULT: "#9D8CF5", soft: "#ECE8FE", ink: "#40308F" },
+        flood: { DEFAULT: "#9D85F5", soft: "#EDE7FE", ink: "#45288F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

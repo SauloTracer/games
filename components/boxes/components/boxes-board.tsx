@@ -2,7 +2,8 @@
 
 import { Magnet } from "lucide-react";
 import { useRef, type CSSProperties, type PointerEvent } from "react";
-import { pressedButtons } from "@/components/boxes/game/engine";
+import { pressedButtons, type MagnetFrame } from "@/components/boxes/game/engine";
+import { MAGNET_STEP_MS } from "@/components/boxes/hooks/use-boxes-game";
 import type { BoxKind, BoxesLevel, BoxesState, BoxesWorldId, Direction, Tile } from "@/components/boxes/game/types";
 
 type Theme = { floor: string; floorAlt: string; wall: string; wallEdge: string };
@@ -22,7 +23,31 @@ const SWIPE_MIN_PX = 24;
 
 const rotation: Record<Direction, number> = { up: 0, right: 90, down: 180, left: 270 };
 
-function TileView({ tile, theme, open, index, width }: { tile: Tile; theme: Theme; open: boolean; index: number; width: number }) {
+/** Tremor do ímã enquanto ele move uma caixa. */
+const SHAKE_CSS = `@keyframes boxes-magnet-shake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-7%, 4%); }
+  40% { transform: translate(6%, -5%); }
+  60% { transform: translate(-5%, -4%); }
+  80% { transform: translate(5%, 5%); }
+}
+@media (prefers-reduced-motion: reduce) { .boxes-magnet-shake { animation: none !important; } }`;
+
+function TileView({
+  tile,
+  theme,
+  open,
+  active,
+  index,
+  width,
+}: {
+  tile: Tile;
+  theme: Theme;
+  open: boolean;
+  active: boolean;
+  index: number;
+  width: number;
+}) {
   const x = index % width;
   const y = Math.floor(index / width);
   const floor = (x + y) % 2 === 0 ? theme.floor : theme.floorAlt;
@@ -41,11 +66,11 @@ function TileView({ tile, theme, open, index, width }: { tile: Tile; theme: Them
         >
           <Magnet
             aria-hidden="true"
-            className="h-[70%] w-[70%]"
+            className={`h-[70%] w-[70%] ${active ? "boxes-magnet-shake" : ""}`}
             strokeWidth={2.6}
             color={tile.pull ? "#FF8A8A" : "#8CC2FF"}
             // O ícone do lucide abre para baixo e à esquerda (225°); giramos para abrir para onde o ímã age.
-            style={{ transform: `rotate(${rotation[tile.facing] + 135}deg)` }}
+            style={{ rotate: `${rotation[tile.facing] + 135}deg`, animation: active ? "boxes-magnet-shake 110ms linear infinite" : undefined }}
           />
         </div>
       );
@@ -85,7 +110,7 @@ function TileView({ tile, theme, open, index, width }: { tile: Tile; theme: Them
   }
 }
 
-function BoxView({ kind, onGoal }: { kind: BoxKind; onGoal: boolean }) {
+function BoxView({ kind, onGoal, metal }: { kind: BoxKind; onGoal: boolean; metal: boolean }) {
   if (kind === "stone") {
     return (
       <div
@@ -104,6 +129,33 @@ function BoxView({ kind, onGoal }: { kind: BoxKind; onGoal: boolean }) {
         }}
       >
         <div className="absolute left-[16%] top-[14%] h-[14%] w-[44%] rounded-full bg-white/80" />
+      </div>
+    );
+  }
+  if (metal) {
+    // Nas fases com ímãs, as caixas comuns são de metal (são elas que os ímãs atraem).
+    return (
+      <div
+        className="relative h-full w-full overflow-hidden rounded-[14%] border-2"
+        style={{
+          background: onGoal
+            ? "linear-gradient(145deg, #B9EBD3 0%, #5FC195 55%, #2E9A6C 100%)"
+            : "linear-gradient(145deg, #E9EDF2 0%, #A9B3C1 55%, #7D8899 100%)",
+          borderColor: onGoal ? "#1E7F55" : "#5B6576",
+          boxShadow: "inset 0 -3px 0 rgba(0,0,0,0.2), inset 0 2px 0 rgba(255,255,255,0.5)",
+        }}
+      >
+        <svg viewBox="0 0 10 10" className="absolute inset-0 h-full w-full" aria-hidden="true">
+          <rect x="2.4" y="2.4" width="5.2" height="5.2" rx="0.6" fill="none" stroke={onGoal ? "#1E7F55" : "#5B6576"} strokeWidth="0.6" />
+          {[
+            [1.3, 1.3],
+            [8.7, 1.3],
+            [1.3, 8.7],
+            [8.7, 8.7],
+          ].map(([cx, cy]) => (
+            <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="0.55" fill={onGoal ? "#1E7F55" : "#4A5363"} />
+          ))}
+        </svg>
       </div>
     );
   }
@@ -146,11 +198,16 @@ type BoxesBoardProps = {
   label: string;
   onTapCell: (position: number) => void;
   onSwipe: (direction: Direction) => void;
+  /** Quadro da animação dos ímãs, quando há caixas andando sozinhas. */
+  frame?: MagnetFrame | null;
 };
 
-export function BoxesBoard({ level, state, label, onTapCell, onSwipe }: BoxesBoardProps) {
+export function BoxesBoard({ level, state, label, onTapCell, onSwipe, frame = null }: BoxesBoardProps) {
   const theme = WORLD_THEMES[level.world];
-  const pressed = pressedButtons(level, state.boxes);
+  const boxes = frame?.boxes ?? state.boxes;
+  const pressed = pressedButtons(level, boxes);
+  const activeMagnets = new Set(frame?.magnets ?? []);
+  const metal = level.magnets.length > 0;
   const start = useRef<{ x: number; y: number } | null>(null);
   const swiped = useRef(false);
 
@@ -193,6 +250,7 @@ export function BoxesBoard({ level, state, label, onTapCell, onSwipe }: BoxesBoa
         start.current = null;
       }}
     >
+      {metal ? <style>{SHAKE_CSS}</style> : null}
       <div
         className="grid h-full w-full gap-px"
         style={{
@@ -220,19 +278,24 @@ export function BoxesBoard({ level, state, label, onTapCell, onSwipe }: BoxesBoa
             index={index}
             width={level.width}
             open={tile.kind === "door" && pressed.has(tile.color)}
+            active={activeMagnets.has(index)}
           />
         ))}
       </div>
 
       <div className="pointer-events-none absolute inset-0">
-        {state.boxes.map((position, index) => (
+        {boxes.map((position, index) => (
           <div
             key={index}
             className="absolute transition-[left,top] duration-100 ease-out motion-reduce:transition-none"
-            style={cellStyle(position)}
+            style={{
+              ...cellStyle(position),
+              // Movidas por ímã, as caixas andam devagar e em ritmo constante.
+              ...(frame ? { transitionDuration: `${MAGNET_STEP_MS}ms`, transitionTimingFunction: "linear" } : null),
+            }}
           >
             <div className="absolute inset-[6%]">
-              <BoxView kind={level.boxKinds[index]} onGoal={level.tiles[position].kind === "goal"} />
+              <BoxView kind={level.boxKinds[index]} onGoal={level.tiles[position].kind === "goal"} metal={metal} />
             </div>
           </div>
         ))}

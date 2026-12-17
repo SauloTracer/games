@@ -9,6 +9,7 @@ import {
   findWalkPath,
   isSolved,
   moveState,
+  type MagnetFrame,
 } from "@/components/boxes/game/engine";
 import type {
   BoxesRecord,
@@ -33,6 +34,8 @@ import {
 /** Quantas fases à frente da última resolvida ficam abertas (para ninguém travar numa fase só). */
 const UNLOCK_AHEAD = 3;
 const VICTORY_DELAY_MS = 260;
+/** Tempo de cada casa andada por efeito de ímã (mais lento que um empurrão). */
+export const MAGNET_STEP_MS = 220;
 
 const KEY_DIRECTIONS: Record<string, Direction> = {
   ArrowUp: "up",
@@ -59,7 +62,11 @@ export function useBoxesGame() {
   const [records, setRecords] = useState<Record<string, BoxesRecord>>({});
   const [lastResult, setLastResult] = useState<BoxesResult | null>(null);
   const [statusMessage, setStatusMessage] = useState("");
+  /** Quadro da animação dos ímãs em exibição (null quando nada está se movendo sozinho). */
+  const [magnetFrame, setMagnetFrame] = useState<MagnetFrame | null>(null);
   const audioRef = useRef<BoxesAudioController | null>(null);
+  const animationTimers = useRef<number[]>([]);
+  const animatingRef = useRef(false);
 
   // Espelhos em ref para o teclado e os toques sempre lerem o estado mais recente.
   const stateRef = useRef(state);
@@ -134,7 +141,17 @@ export function useBoxesGame() {
     [settings.soundEnabled],
   );
 
+  const stopAnimation = useCallback(() => {
+    animationTimers.current.forEach((timer) => window.clearTimeout(timer));
+    animationTimers.current = [];
+    animatingRef.current = false;
+    setMagnetFrame(null);
+  }, []);
+
+  useEffect(() => stopAnimation, [stopAnimation]);
+
   const startLevel = useCallback(async (index: number) => {
+    stopAnimation();
     const safeIndex = Math.min(Math.max(index, 0), LEVELS.length - 1);
     await audioRef.current?.unlock();
     setLevelIndex(safeIndex);
@@ -144,7 +161,7 @@ export function useBoxesGame() {
     setStatusMessage("");
     setScreen("playing");
     saveBoxesCurrentLevel(LEVELS[safeIndex].id);
-  }, []);
+  }, [stopAnimation]);
 
   const restartLevel = useCallback(() => {
     void startLevel(levelIndex);
@@ -190,27 +207,51 @@ export function useBoxesGame() {
 
   /** Aplica um novo estado como uma jogada (uma entrada no histórico de desfazer). */
   const commit = useCallback(
-    (previous: BoxesState, next: BoxesState, pushed: boolean) => {
+    (previous: BoxesState, next: BoxesState, pushed: boolean, frames: MagnetFrame[] = []) => {
       const goalsBefore = countBoxesOnGoal(level, previous);
       const goalsAfter = countBoxesOnGoal(level, next);
       setHistory((current) => [...current, previous]);
       setState(next);
       stateRef.current = next;
-      if (isSolved(level, next)) {
+      const solved = isSolved(level, next);
+      if (solved) {
         screenRef.current = "victory";
-        applyVictory(next);
-      } else if (goalsAfter > goalsBefore) {
-        playSound("goal");
-      } else {
+      }
+      const finish = () => {
+        if (solved) {
+          applyVictory(next);
+        } else if (goalsAfter > goalsBefore) {
+          playSound("goal");
+        }
+      };
+      if (!solved && goalsAfter <= goalsBefore) {
         playSound(pushed ? "push" : "step");
       }
+      if (!frames.length) {
+        finish();
+        return;
+      }
+      // Ímãs: mostra as caixas andando uma casa por vez; os comandos esperam o fim.
+      animatingRef.current = true;
+      setMagnetFrame(frames[0]);
+      frames.slice(1).forEach((frame, index) => {
+        animationTimers.current.push(window.setTimeout(() => setMagnetFrame(frame), (index + 1) * MAGNET_STEP_MS));
+      });
+      animationTimers.current.push(
+        window.setTimeout(() => {
+          animationTimers.current = [];
+          animatingRef.current = false;
+          setMagnetFrame(null);
+          finish();
+        }, frames.length * MAGNET_STEP_MS),
+      );
     },
     [applyVictory, level, playSound],
   );
 
   const move = useCallback(
     (direction: Direction) => {
-      if (screenRef.current !== "playing") {
+      if (screenRef.current !== "playing" || animatingRef.current) {
         return;
       }
       const current = stateRef.current;
@@ -224,7 +265,7 @@ export function useBoxesGame() {
         }
         return;
       }
-      commit(current, result.state, result.pushed);
+      commit(current, result.state, result.pushed, result.frames);
     },
     [commit, level],
   );
@@ -232,7 +273,7 @@ export function useBoxesGame() {
   /** Toque/clique numa casa: anda até ela, ou empurra se for a caixa ao lado. */
   const tapCell = useCallback(
     (position: number) => {
-      if (screenRef.current !== "playing") {
+      if (screenRef.current !== "playing" || animatingRef.current) {
         return;
       }
       const current = stateRef.current;
@@ -246,10 +287,15 @@ export function useBoxesGame() {
         return;
       }
       let next = current;
+      const frames: MagnetFrame[] = [];
       for (const direction of path) {
-        next = moveState(level, next, direction)?.state ?? next;
+        const result = moveState(level, next, direction);
+        if (result) {
+          next = result.state;
+          frames.push(...result.frames);
+        }
       }
-      commit(current, next, false);
+      commit(current, next, false, frames);
     },
     [commit, level, move],
   );
@@ -262,13 +308,14 @@ export function useBoxesGame() {
     if (!past.length) {
       return;
     }
+    stopAnimation();
     const previous = past[past.length - 1];
     historyRef.current = past.slice(0, -1);
     stateRef.current = previous;
     setHistory(past.slice(0, -1));
     setState(previous);
     playSound("undo");
-  }, [playSound]);
+  }, [playSound, stopAnimation]);
 
   const nextLevel = useCallback(() => {
     void startLevel(Math.min(levelIndex + 1, LEVELS.length - 1));
@@ -340,6 +387,7 @@ export function useBoxesGame() {
     level,
     levelIndex,
     state,
+    magnetFrame,
     screen,
     settings,
     elapsedSeconds,

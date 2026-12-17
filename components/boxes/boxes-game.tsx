@@ -99,6 +99,7 @@ export function BoxesGame() {
               <BoxesBoard
                 level={level}
                 state={state}
+                frame={game.magnetFrame}
                 label={t("boxes.controls.board")}
                 onTapCell={game.tapCell}
                 onSwipe={game.move}
@@ -161,7 +162,7 @@ export function BoxesGame() {
 
             <p className="rounded-xl bg-boxes-soft p-3 text-sm leading-6 text-boxes-ink">{t(`boxes.tips.${level.world}`)}</p>
 
-            <ActionGrid cols={4}>
+            <ActionGrid cols={2}>
               <ActionButton
                 icon={<RotateCcw size={20} />}
                 label={t("boxes.layout.restart")}

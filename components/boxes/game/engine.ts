@@ -97,7 +97,7 @@ export const LEVELS: BoxesLevel[] = (() => {
 export function createInitialState(level: BoxesLevel): BoxesState {
   const state: BoxesState = { player: level.player, boxes: [...level.boxes], moves: 0, pushes: 0, facing: "down" };
   // Os ímãs já agem antes do primeiro passo, como no jogo original.
-  return { ...state, boxes: settleMagnets(level, state.boxes, state.player) };
+  return { ...state, boxes: settleMagnets(level, state.boxes, state.player).boxes };
 }
 
 function offset(level: BoxesLevel, direction: Direction) {
@@ -162,13 +162,13 @@ function opposite(direction: Direction): Direction {
 }
 
 /**
- * Direções em que os ímãs puxam/empurram a caixa nesta posição. Cada ímã age em todas as
- * caixas comuns da linha ou coluna para onde olha, mesmo atrás de paredes.
+ * Ímãs que agem na caixa nesta posição, com a direção em que cada um a move. Cada ímã age em
+ * todas as caixas comuns da linha ou coluna para onde olha, mesmo atrás de paredes.
  */
-function magnetForces(level: BoxesLevel, position: number): Direction[] {
+function magnetForces(level: BoxesLevel, position: number): { magnet: number; direction: Direction }[] {
   const x = position % level.width;
   const y = Math.floor(position / level.width);
-  const forces: Direction[] = [];
+  const forces: { magnet: number; direction: Direction }[] = [];
   for (const magnet of level.magnets) {
     const mx = magnet.position % level.width;
     const my = Math.floor(magnet.position / level.width);
@@ -178,20 +178,27 @@ function magnetForces(level: BoxesLevel, position: number): Direction[] {
       (magnet.facing === "down" && x === mx && y > my) ||
       (magnet.facing === "up" && x === mx && y < my);
     if (inRange) {
-      forces.push(magnet.pull ? opposite(magnet.facing) : magnet.facing);
+      forces.push({ magnet: magnet.position, direction: magnet.pull ? opposite(magnet.facing) : magnet.facing });
     }
   }
   return forces;
 }
 
-/** Move as caixas comuns pelos ímãs, uma casa por rodada, até tudo parar. */
-function settleMagnets(level: BoxesLevel, start: number[], player: number) {
+/** Um quadro da animação dos ímãs: onde as caixas ficaram e quais ímãs as moveram. */
+export type MagnetFrame = { boxes: number[]; magnets: number[] };
+
+/**
+ * Move as caixas comuns pelos ímãs, uma casa por rodada, até tudo parar. Devolve também
+ * cada rodada, para a tela mostrar as caixas andando devagar.
+ */
+function settleMagnets(level: BoxesLevel, start: number[], player: number): { boxes: number[]; frames: MagnetFrame[] } {
   if (!level.magnets.length) {
-    return start;
+    return { boxes: start, frames: [] };
   }
   const boxes = [...start];
+  const frames: MagnetFrame[] = [];
   for (let round = 0; round < MAX_MAGNET_ROUNDS; round += 1) {
-    let moved = false;
+    const acting = new Set<number>();
     for (let index = 0; index < boxes.length; index += 1) {
       if (level.boxKinds[index] !== "box") {
         continue;
@@ -204,8 +211,10 @@ function settleMagnets(level: BoxesLevel, start: number[], player: number) {
       // Forças opostas se anulam, como no original (cada ímã move a caixa se houver espaço).
       let dx = 0;
       let dy = 0;
-      for (const direction of magnetForces(level, boxes[index])) {
+      const pulling: number[] = [];
+      for (const { magnet, direction } of magnetForces(level, boxes[index])) {
         if (!canGo(direction)) continue;
+        pulling.push(magnet);
         if (direction === "left") dx -= 1;
         if (direction === "right") dx += 1;
         if (direction === "up") dy -= 1;
@@ -213,18 +222,23 @@ function settleMagnets(level: BoxesLevel, start: number[], player: number) {
       }
       const horizontal: Direction | null = dx < 0 ? "left" : dx > 0 ? "right" : null;
       const vertical: Direction | null = dy < 0 ? "up" : dy > 0 ? "down" : null;
+      let moved = false;
       for (const direction of [horizontal, vertical]) {
         if (direction && canGo(direction)) {
           boxes[index] = step(level, boxes[index], direction);
           moved = true;
         }
       }
+      if (moved) {
+        pulling.forEach((magnet) => acting.add(magnet));
+      }
     }
-    if (!moved) {
+    if (!acting.size) {
       break;
     }
+    frames.push({ boxes: [...boxes], magnets: [...acting] });
   }
-  return boxes;
+  return { boxes, frames };
 }
 
 /** Um passo do jogador. Devolve null se não der para andar (parede, porta fechada ou caixa travada). */
@@ -232,7 +246,7 @@ export function moveState(
   level: BoxesLevel,
   state: BoxesState,
   direction: Direction,
-): { state: BoxesState; pushed: boolean } | null {
+): { state: BoxesState; pushed: boolean; frames: MagnetFrame[] } | null {
   const target = step(level, state.player, direction);
   if (target < 0) {
     return null;
@@ -244,17 +258,18 @@ export function moveState(
     if (!isOpen(level, target, pressed)) {
       return null;
     }
-    const boxes = settleMagnets(level, state.boxes, target);
+    const settled = settleMagnets(level, state.boxes, target);
     return {
-      state: { ...state, player: target, boxes, moves: state.moves + 1, facing: direction },
+      state: { ...state, player: target, boxes: settled.boxes, moves: state.moves + 1, facing: direction },
       pushed: false,
+      frames: settled.frames,
     };
   }
 
   const free = (position: number, boxes: number[]) =>
     isOpen(level, position, pressedButtons(level, boxes)) && !boxes.includes(position);
 
-  let boxes = [...state.boxes];
+  const boxes = [...state.boxes];
   let destination = step(level, target, direction);
   if (!free(destination, boxes)) {
     return null;
@@ -273,10 +288,13 @@ export function moveState(
     }
   }
 
-  boxes = settleMagnets(level, boxes, target);
+  const pushedBoxes = [...boxes];
+  const settled = settleMagnets(level, boxes, target);
   return {
-    state: { player: target, boxes, moves: state.moves + 1, pushes: state.pushes + 1, facing: direction },
+    state: { player: target, boxes: settled.boxes, moves: state.moves + 1, pushes: state.pushes + 1, facing: direction },
     pushed: true,
+    // Primeiro quadro: a caixa empurrada antes de os ímãs agirem.
+    frames: settled.frames.length ? [{ boxes: pushedBoxes, magnets: [] }, ...settled.frames] : [],
   };
 }
 

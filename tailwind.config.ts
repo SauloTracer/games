@@ -30,6 +30,7 @@ const config: Config = {
         ligue4: { DEFAULT: "#2F5BD3", soft: "#E1E8FB", ink: "#18337F" },
         minesweeper: { DEFAULT: "#7C63D8", soft: "#ECE8FC", ink: "#3B2A8C" },
         paddle: { DEFAULT: "#E86BA0", soft: "#FCE4EF", ink: "#7A1747" },
+        senha: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#46288F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

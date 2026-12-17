@@ -9,7 +9,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
@@ -21,6 +21,7 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   ligue4: { pt: "Ligue 4", en: "Four in a Row", es: "Cuatro en raya" },
   minesweeper: { pt: "Campo minado", en: "Minesweeper", es: "Buscaminas" },
   paddle: { pt: "Rebatida", en: "Paddle Rally", es: "Rebote" },
+  senha: { pt: "Senha", en: "Color Code", es: "Código de colores" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

@@ -86,7 +86,9 @@
     "playMinesweeper": "Campo minado",
     "minesweeperDescription": "Leia os números, deduza onde estão as minas e limpe o campo sem explodir.",
     "playPaddle": "Rebatida",
-    "paddleDescription": "Rebata a bola, vença o computador ou desafie um amigo no mesmo aparelho."
+    "paddleDescription": "Rebata a bola, vença o computador ou desafie um amigo no mesmo aparelho.",
+    "playSenha": "Senha",
+    "senhaDescription": "Descubra a combinação de cores secreta usando as dicas de cada tentativa."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -1090,6 +1092,110 @@
       "menu": "Menu",
       "keySpace": "Espaço",
       "keyDrag": "Arrastar"
+    }
+  },
+  "senha": {
+    "title": "Senha",
+    "menu": {
+      "subtitle": "Uma combinação de cores está escondida.\nTeste palpites, leia as dicas e descubra a senha antes de acabarem as tentativas.",
+      "tagline": "Descubra a senha de cores no menor número de tentativas.",
+      "play": "Jogar",
+      "newGame": "Novo jogo",
+      "resume": "Continuar partida ({difficulty})",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado"
+    },
+    "difficulty": {
+      "label": "Nível",
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil",
+      "hintUnique": "{length} pinos, {colors} cores sem repetir, {attempts} tentativas",
+      "hintRepeats": "{length} pinos, {colors} cores que podem repetir, {attempts} tentativas"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "sound": "Sons",
+      "numbers": "Mostrar números nas cores",
+      "numbersHint": "Ajuda a diferenciar as cores sem depender só da visão de cores. As teclas 1 a 8 escolhem a cor de mesmo número.",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "colors": {
+      "0": "Vermelho",
+      "1": "Amarelo",
+      "2": "Verde",
+      "3": "Azul",
+      "4": "Laranja",
+      "5": "Roxo",
+      "6": "Rosa",
+      "7": "Ciano"
+    },
+    "board": {
+      "secret": "Senha",
+      "attempt": "Tentativa {row}",
+      "slot": "Casa {index}: {color}",
+      "empty": "vazia",
+      "feedback": "{exact} na posição certa, {partial} com a cor certa em outra posição",
+      "palette": "Cores",
+      "erase": "Apagar",
+      "submit": "Conferir"
+    },
+    "hud": {
+      "time": "Tempo {value}",
+      "attempts": "Tentativas {value}"
+    },
+    "records": {
+      "title": "Recordes · {difficulty}",
+      "none": "--",
+      "bestAttempts": "Menos tentativas {value}",
+      "bestTime": "Melhor tempo {value}",
+      "wins": "Vitórias {wins} de {played}"
+    },
+    "help": {
+      "line1": "Toque em uma cor para colocá-la na casa marcada. Toque numa casa para escolhê-la; toque de novo para esvaziar. Com as casas cheias, confira a tentativa.",
+      "line2": "As dicas dizem quantas cores estão certas, mas não quais. Use cada tentativa para eliminar possibilidades.",
+      "exact": "cor e posição certas",
+      "partial": "cor certa em outra posição",
+      "miss": "cor que não está na senha",
+      "keyboard": "No teclado, os números escolhem as cores, as setas mudam a casa, Backspace apaga e Enter confere."
+    },
+    "victory": {
+      "title": "Senha descoberta!",
+      "description": "Você quebrou o código em {attempts} tentativas.",
+      "descriptionOne": "Na primeira tentativa! Isso é que é intuição.",
+      "retry": "Jogar novamente",
+      "menu": "Voltar ao menu"
+    },
+    "defeat": {
+      "title": "Não foi dessa vez",
+      "description": "As tentativas acabaram. Esta era a senha:"
+    },
+    "share": {
+      "won": "Descobri a Senha ({difficulty}) em {attempts}/{max} tentativas no Puzzled.",
+      "lost": "A Senha ({difficulty}) me venceu em {max} tentativas no Puzzled.",
+      "invite": "Consegue descobrir a senha de cores? Jogue no Puzzled.",
+      "copied": "Resultado copiado. Cole onde quiser compartilhar."
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do jogo da senha e como jogar melhor",
+      "time": "Tempo",
+      "attempts": "Tentativas",
+      "remaining": "{count} senhas ainda combinam com as dicas.",
+      "remainingOne": "Só 1 senha combina com as dicas. Você já sabe qual é!",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keyClick": "Clique",
+      "keyTap": "Toque",
+      "share": "Compartilhar",
+      "settings": "Ajustes"
     }
   }
 }

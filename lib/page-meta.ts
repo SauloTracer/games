@@ -15,6 +15,7 @@ export const pagePaths = {
   ligue4: "/ligue4",
   minesweeper: "/minesweeper",
   paddle: "/paddle",
+  senha: "/senha",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -268,6 +269,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Paletas, pelota y reflejos: desafía a la computadora o a un amigo en el mismo dispositivo.",
     },
   },
+  senha: {
+    pt: {
+      title: "Senha online | Jogo de adivinhar cores grátis | Puzzled",
+      description:
+        "Jogue Senha online grátis. Descubra a combinação secreta de cores usando as dicas de cada tentativa, em três níveis, com recorde local e sem instalar nada.",
+      ogDescription: "Um jogo de dedução com cores: teste combinações, leia as dicas e quebre a senha em menos tentativas.",
+    },
+    en: {
+      title: "Color Code online | Free code-breaking game | Puzzled",
+      description:
+        "Play Color Code online for free. Crack the secret color combination using the clues from each guess, across three levels, with a local record and nothing to install.",
+      ogDescription: "A deduction game with colors: try combinations, read the clues and crack the code in fewer guesses.",
+    },
+    es: {
+      title: "Código de colores online | Juego de descifrar gratis | Puzzled",
+      description:
+        "Juega Código de colores online gratis. Descubre la combinación secreta de colores con las pistas de cada intento, en tres niveles, con récord local y sin instalar nada.",
+      ogDescription: "Un juego de deducción con colores: prueba combinaciones, lee las pistas y descifra el código en menos intentos.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -360,6 +381,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   ligue4: ["ligue 4", "ligue 4 online", "jogo de alinhar 4", "quatro em linha", "jogo contra o computador", "jogo para 2 jogadores"],
   minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
   paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
+  senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

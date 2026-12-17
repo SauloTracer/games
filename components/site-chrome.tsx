@@ -201,7 +201,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
           </Link>
 
           {game ? (
-            <nav aria-label={t("chrome.gamesNav")} className="hidden flex-1 items-center gap-1 md:flex">
+            <nav aria-label={t("chrome.gamesNav")} className="hidden min-w-0 flex-1 items-center gap-1 overflow-x-auto whitespace-nowrap [scrollbar-width:none] md:flex">
               {GAMES.map((id) => {
                 const active = id === game;
                 return (
@@ -209,7 +209,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
                     key={id}
                     href={`/${id}`}
                     aria-current={active ? "page" : undefined}
-                    className={`${navLinkBase} ${active ? `${GAME_ACTIVE[id]} font-bold` : "text-muted hover:bg-chip hover:text-ink"}`}
+                    className={`${navLinkBase} shrink-0 ${active ? `${GAME_ACTIVE[id]} font-bold` : "text-muted hover:bg-chip hover:text-ink"}`}
                   >
                     {t(`chrome.${id}`)}
                   </Link>

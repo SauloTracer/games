@@ -39,7 +39,8 @@
     "solitaire": "Paciência",
     "nonogram": "Nonograma",
     "reversi": "Reversi",
-    "flood": "Maré de Cores"
+    "flood": "Maré de Cores",
+    "kakuro": "Kakuro"
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
@@ -1935,6 +1936,89 @@
       "keyMouse": "Mouse",
       "keyDrag": "Arrastar",
       "keyTap": "Tocar"
+    }
+  },
+  "kakuro": {
+    "title": "Kakuro",
+    "homeDescription": "Palavras cruzadas de números: preencha as casas para chegar às somas, sem repetir dígitos.",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil"
+    },
+    "menu": {
+      "subtitle": "Palavras cruzadas com números.\nCada sequência de casas brancas precisa somar a pista da casa preta, sem repetir dígitos. Todo puzzle tem uma única solução.",
+      "tagline": "Chegue às somas sem repetir dígitos.",
+      "difficulty": "Dificuldade",
+      "play": "Novo puzzle",
+      "continue": "Continuar partida",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "generating": "Gerando puzzle…",
+      "bestTime": "Melhor tempo {value}",
+      "solved": "Resolvidos {count}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "showErrors": "Mostrar erros",
+      "showErrorsHint": "Marca em vermelho dígitos repetidos e somas que passaram do total.",
+      "sound": "Sons",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "time": "Tempo {value}"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--",
+      "solvedShort": "{count} resolvidos"
+    },
+    "board": {
+      "cell": "Linha {row}, coluna {col}: {value}",
+      "empty": "vazia",
+      "clue": "Pista {value}"
+    },
+    "combos": {
+      "title": "Combinações",
+      "run": "{sum} em {count} casas",
+      "hint": "Riscadas: combinações que não incluem os dígitos já colocados na sequência."
+    },
+    "help": {
+      "line1": "Toque em uma casa branca e escolha um dígito de 1 a 9. O número no alto de uma casa preta é a soma da sequência à direita; o de baixo é a soma da sequência abaixo.",
+      "line2": "Uma sequência não pode repetir dígitos. Use Notas para anotar candidatos e o quadro de Combinações para ver quais grupos de dígitos fecham cada soma.",
+      "line3": "Comece pelas somas com uma combinação só, como 3 em 2 casas (1+2) ou 17 em 2 casas (8+9), e cruze as linhas com as colunas.",
+      "keys": "Digite 1–9 para preencher, use as setas para andar, 0 ou Backspace para apagar, N para alternar as notas e Ctrl+Z para desfazer."
+    },
+    "victory": {
+      "title": "Kakuro resolvido!",
+      "description": "Todas as somas fecharam sem repetir dígitos.",
+      "retry": "Próximo puzzle",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Resolvi um Kakuro {difficulty} em {time} no Puzzled.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história do Kakuro e como resolvê-lo",
+      "time": "Tempo",
+      "difficulty": "Nível",
+      "newGame": "Novo puzzle",
+      "menu": "Menu",
+      "undo": "Desfazer",
+      "erase": "Apagar",
+      "notes": "Notas",
+      "notesTitle": "Anotar candidatos (N)",
+      "share": "Compartilhar",
+      "settings": "Ajustes"
     }
   }
 }

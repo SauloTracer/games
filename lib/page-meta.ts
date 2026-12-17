@@ -25,6 +25,7 @@ export const pagePaths = {
   meteoros: "/meteoros",
   flood: "/flood",
   breakout: "/breakout",
+  kakuro: "/kakuro",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -478,6 +479,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Una paleta, una pelota y 12 niveles de ladrillos para romper, con potenciadores, récord local y control táctil.",
     },
   },
+  kakuro: {
+    pt: {
+      title: "Kakuro online grátis | Palavras cruzadas de números | Puzzled",
+      description:
+        "Jogue Kakuro online grátis. Preencha as casas com dígitos de 1 a 9 para chegar às somas, sem repetir números. Três níveis, notas e puzzles com solução única.",
+      ogDescription: "Palavras cruzadas de números no navegador, com três níveis, notas, ajuda de combinações e recordes.",
+    },
+    en: {
+      title: "Free online Kakuro | Number crossword | Puzzled",
+      description:
+        "Play Kakuro online for free. Fill the cells with digits from 1 to 9 to reach each sum without repeating numbers. Three levels, notes and puzzles with a unique solution.",
+      ogDescription: "A number crossword in your browser, with three levels, notes, a combinations helper and records.",
+    },
+    es: {
+      title: "Kakuro online gratis | Crucigrama de números | Puzzled",
+      description:
+        "Juega Kakuro online gratis. Rellena las casillas con dígitos del 1 al 9 para llegar a cada suma sin repetir números. Tres niveles, notas y puzzles con solución única.",
+      ogDescription: "Un crucigrama de números en el navegador, con tres niveles, notas, ayuda de combinaciones y récords.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -580,6 +601,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   meteoros: ["jogo de nave", "jogo de asteroides", "meteoros online", "nave espacial", "jogo de tiro no espaço", "arcade online"],
   flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
+  kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

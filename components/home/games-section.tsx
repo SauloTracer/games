@@ -13,6 +13,7 @@ import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
 import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
 import { MeteorosThumb } from "@/components/meteoros/components/meteoros-thumb";
 import { BreakoutThumb } from "@/components/breakout/components/breakout-thumb";
+import { KakuroThumb } from "@/components/kakuro/components/kakuro-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -50,6 +51,7 @@ const GAMES: Game[] = [
   { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", category: "reflex", Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },
   { id: "flood", href: "/flood", nameKey: "home.playFlood", descriptionKey: "home.floodDescription", category: "logic", Thumb: FloodThumb, thumbClass: "bg-flood", tagClass: "sm:bg-flood-soft sm:text-flood-ink" },
   { id: "breakout", href: "/breakout", nameKey: "home.playBreakout", descriptionKey: "home.breakoutDescription", category: "reflex", Thumb: BreakoutThumb, thumbClass: "bg-breakout", tagClass: "sm:bg-breakout-soft sm:text-breakout-ink" },
+  { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", category: "logic", Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

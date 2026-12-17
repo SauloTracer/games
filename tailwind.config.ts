@@ -40,6 +40,7 @@ const config: Config = {
         meteoros: { DEFAULT: "#9D8CF5", soft: "#ECE8FE", ink: "#40308F" },
         flood: { DEFAULT: "#9D85F5", soft: "#EDE7FE", ink: "#45288F" },
         breakout: { DEFAULT: "#A78BFA", soft: "#EDE9FE", ink: "#4C1D95" },
+        kakuro: { DEFAULT: "#9B83E8", soft: "#ECE6FC", ink: "#3D2482" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

@@ -25,6 +25,7 @@ export function SiteFooter() {
         { href: "/nonogram", label: t("chrome.nonogram") },
         { href: "/reversi", label: t("chrome.reversi") },
         { href: "/flood", label: t("chrome.flood") },
+        { href: "/kakuro", label: t("chrome.kakuro") },
       ],
     },
     {

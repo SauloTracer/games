@@ -23,6 +23,7 @@ export function SiteFooter() {
         { href: "/lights", label: t("chrome.lights") },
         { href: "/solitaire", label: t("chrome.solitaire") },
         { href: "/nonogram", label: t("chrome.nonogram") },
+        { href: "/reversi", label: t("chrome.reversi") },
       ],
     },
     {

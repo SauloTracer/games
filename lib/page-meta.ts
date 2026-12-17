@@ -20,6 +20,7 @@ export const pagePaths = {
   lights: "/lights",
   solitaire: "/solitaire",
   nonogram: "/nonogram",
+  reversi: "/reversi",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -373,6 +374,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Puzzles de lógica con solución única: pinta las casillas correctas y revela la figura escondida.",
     },
   },
+  reversi: {
+    pt: {
+      title: "Reversi online grátis | Jogue contra o computador | Puzzled",
+      description:
+        "Jogue Reversi online grátis contra o computador em três níveis ou com 2 jogadores no mesmo aparelho. Cerque as peças do adversário, vire o tabuleiro e domine os cantos.",
+      ogDescription: "O clássico jogo de tabuleiro de peças pretas e brancas, contra o computador ou a dois no mesmo aparelho.",
+    },
+    en: {
+      title: "Free online Reversi | Play against the computer | Puzzled",
+      description:
+        "Play Reversi online for free against the computer at three levels or with 2 players on the same device. Outflank your opponent's discs, flip the board and take the corners.",
+      ogDescription: "The classic black-and-white disc board game, against the computer or with two players on one device.",
+    },
+    es: {
+      title: "Reversi online gratis | Juega contra la computadora | Puzzled",
+      description:
+        "Juega Reversi online gratis contra la computadora en tres niveles o con 2 jugadores en el mismo dispositivo. Encierra las fichas del rival, voltea el tablero y domina las esquinas.",
+      ogDescription: "El clásico juego de tablero de fichas negras y blancas, contra la computadora o entre dos en el mismo dispositivo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -470,6 +491,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
   solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
   nonogram: ["nonograma", "picross", "nonograma online", "griddlers", "jogo de lógica", "pintar por números"],
+  reversi: ["reversi online", "jogar reversi", "jogo de tabuleiro", "jogo contra o computador", "jogo para 2 jogadores"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

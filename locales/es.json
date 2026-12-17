@@ -37,7 +37,8 @@
     "minesweeper": "Buscaminas",
     "lights": "Apaga las luces",
     "solitaire": "Solitario",
-    "nonogram": "Nonograma"
+    "nonogram": "Nonograma",
+    "reversi": "Reversi"
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
@@ -97,7 +98,9 @@
     "playSolitaire": "Solitario",
     "solitaireDescription": "El clásico de cartas: arma las cuatro pilas del As al Rey, arrastrando o tocando.",
     "playNonogram": "Nonograma",
-    "nonogramDescription": "Usa las pistas de filas y columnas para pintar las casillas y revelar la figura."
+    "nonogramDescription": "Usa las pistas de filas y columnas para pintar las casillas y revelar la figura.",
+    "playReversi": "Reversi",
+    "reversiDescription": "Encierra las fichas del rival y voltea el tablero, contra la computadora o entre dos."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -778,7 +781,8 @@
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",
     "privacy": "Privacidad | Puzzled",
-    "minesweeper": "Buscaminas online | Juego de lógica gratis | Puzzled"
+    "minesweeper": "Buscaminas online | Juego de lógica gratis | Puzzled",
+    "reversi": "Reversi online gratis | Juega contra la computadora | Puzzled"
   },
   "2048": {
     "title": "2048",
@@ -1472,6 +1476,100 @@
       "settings": "Ajustes",
       "keyDrag": "Arrastra",
       "keyTap": "Toca"
+    }
+  },
+  "reversi": {
+    "title": "Reversi",
+    "menu": {
+      "subtitle": "¡Encierra, voltea y domina el tablero!\nCada jugada voltea las fichas del rival atrapadas entre las tuyas. Termina con más fichas de tu color para ganar.",
+      "tagline": "Voltea las fichas del rival y termina con más fichas de tu color.",
+      "play": "Jugar",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "modeCpu": "Contra la computadora · {difficulty}",
+      "modeLocal": "2 jugadores en el mismo dispositivo",
+      "record": "Victorias {wins} · Derrotas {losses} · Empates {draws}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "mode": "Modo de juego",
+      "modeCpu": "Contra la computadora",
+      "modeLocal": "2 jugadores",
+      "difficulty": "Dificultad",
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "color": "Tus fichas",
+      "colorBlack": "Negras (empiezan)",
+      "colorWhite": "Blancas",
+      "colorRandom": "Sorteo",
+      "hints": "Mostrar jugadas posibles",
+      "sound": "Sonido de las jugadas",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "black": "Negras",
+      "white": "Blancas",
+      "you": "Tú",
+      "cpu": "Computadora",
+      "turnYou": "Tu turno.",
+      "turnCpu": "La computadora está pensando…",
+      "turnBlack": "Turno de las negras.",
+      "turnWhite": "Turno de las blancas.",
+      "passed": "{player} no tenía jugada y pasó el turno.",
+      "moves": "Jugadas: {value}"
+    },
+    "records": {
+      "title": "Récords · {difficulty}",
+      "bestMargin": "Mayor victoria {value}",
+      "none": "--",
+      "localNote": "Las partidas de 2 jugadores no cuentan para los récords."
+    },
+    "board": {
+      "label": "Tablero de Reversi",
+      "black": "ficha negra",
+      "white": "ficha blanca",
+      "empty": "vacía",
+      "playHere": "jugada posible"
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla vacía que atrape una o más fichas del rival en línea recta, entre la ficha nueva y otra tuya. Las fichas atrapadas cambian a tu color.",
+      "line2": "Vale atrapar en horizontal, vertical y diagonal, en varias direcciones a la vez. Si no tienes jugada, pasas el turno.",
+      "line3": "La partida termina cuando nadie puede jugar. Gana quien tenga más fichas. Los puntos claros del tablero muestran dónde puedes jugar."
+    },
+    "result": {
+      "win": "¡Ganaste!",
+      "lose": "Ganó la computadora",
+      "draw": "Empate",
+      "blackWins": "¡Ganan las negras!",
+      "whiteWins": "¡Ganan las blancas!",
+      "score": "Negras {black} × {white} Blancas",
+      "level": "Nivel {difficulty}",
+      "retry": "Jugar de nuevo",
+      "review": "Ver tablero",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Terminé una partida de Reversi en Puzzled: negras {black} × {white} blancas.",
+      "copied": "Texto copiado al portapapeles; pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia del Reversi",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "settings": "Ajustes",
+      "share": "Compartir",
+      "keyClick": "Clic",
+      "keyTap": "Toque"
     }
   }
 }

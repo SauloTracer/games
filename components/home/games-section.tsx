@@ -10,6 +10,7 @@ import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
 import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
+import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -42,6 +43,7 @@ const GAMES: Game[] = [
   { id: "lights", href: "/lights", nameKey: "home.playLights", descriptionKey: "home.lightsDescription", category: "logic", Thumb: LightsThumb, thumbClass: "bg-lights", tagClass: "sm:bg-lights-soft sm:text-lights-ink" },
   { id: "solitaire", href: "/solitaire", nameKey: "home.playSolitaire", descriptionKey: "home.solitaireDescription", category: "logic", Thumb: SolitaireThumb, thumbClass: "bg-solitaire", tagClass: "sm:bg-solitaire-soft sm:text-solitaire-ink" },
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", category: "logic", Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
+  { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", category: "logic", Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

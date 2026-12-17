@@ -15,9 +15,8 @@ import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 
 export type { Language } from "@/lib/i18n";
 
-type Messages = typeof en & { memory: typeof memoryPt };
 // Jogos com textos em arquivo próprio (locales/<jogo>/) entram como mais um namespace.
-type Messages = typeof en & { ligue4: typeof ligue4En };
+type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En };
 
 type LanguageContextValue = {
   language: Language;
@@ -30,16 +29,10 @@ type LanguageContextValue = {
 };
 
 const STORAGE_KEY = "puzzled-language";
-// Textos de jogos em arquivo próprio (locales/<jogo>/), mesclados aqui sob o namespace do jogo.
 const dictionaries: Record<Language, Messages> = {
-  en: { ...en, memory: memoryEn },
-  pt: { ...pt, memory: memoryPt },
-  es: { ...es, memory: memoryEs },
-};
-const dictionaries: Record<Language, Messages> = {
-  en: { ...en, ligue4: ligue4En },
-  pt: { ...pt, ligue4: ligue4Pt },
-  es: { ...es, ligue4: ligue4Es },
+  en: { ...en, memory: memoryEn, ligue4: ligue4En },
+  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt },
+  es: { ...es, memory: memoryEs, ligue4: ligue4Es },
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);

@@ -25,6 +25,7 @@ const config: Config = {
         tetris: { DEFAULT: "#3BA7D9", soft: "#DCEFF8", ink: "#0B4560" },
         boxes: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#40278A" },
         memory: { DEFAULT: "#9B7BEA", soft: "#EDE6FD", ink: "#4B2A8A" },
+        game2048: { DEFAULT: "#7356E0", soft: "#ECE6FD", ink: "#3F2A8C" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

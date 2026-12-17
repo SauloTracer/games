@@ -5,6 +5,7 @@ import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { BoxesThumb, SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
+import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -27,6 +28,7 @@ const GAMES: Game[] = [
   { id: "tetris", href: "/tetris", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", category: "reflex", Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", category: "logic", Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },
   { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", category: "logic", Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
+  { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", category: "logic", Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

@@ -30,7 +30,8 @@
       "en": "EN",
       "pt": "PT",
       "es": "ES"
-    }
+    },
+    "2048": "2048"
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
@@ -74,7 +75,9 @@
     "readArticle": "Leer artículo",
     "minutes": "{minutes} min",
     "findsTitle": "Hallazgos para quienes aman los juegos",
-    "affiliateNote": "Enlaces de afiliado · Mercado Libre"
+    "affiliateNote": "Enlaces de afiliado · Mercado Libre",
+    "play2048": "2048",
+    "game2048Description": "Desliza las fichas, une números iguales y llega a 2048."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -754,5 +757,73 @@
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",
     "privacy": "Privacidad | Puzzled"
+  },
+  "2048": {
+    "title": "2048",
+    "menu": {
+      "subtitle": "¡Desliza, une y multiplica!\nCada par de números iguales se convierte en una sola ficha con el doble de valor. Planea tus jugadas y llega a la ficha 2048.",
+      "tagline": "Une números iguales hasta llegar a 2048.",
+      "play": "Jugar",
+      "continue": "Continuar partida",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestScore": "Récord {value}",
+      "bestTile": "Ficha mayor {value}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "sound": "Sonidos",
+      "animations": "Animaciones",
+      "soundOn": "Sonido activo",
+      "soundOff": "Sonido apagado"
+    },
+    "hud": {
+      "score": "Puntos {value}",
+      "tile": "Ficha mayor {value}",
+      "size": "Tablero {size}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "desktop": "Usa las flechas o W, A, S, D para deslizar todas las fichas a un lado a la vez.",
+      "mobile": "Desliza el dedo sobre el tablero para mover todas las fichas a un lado a la vez.",
+      "goal": "Cuando dos fichas iguales se encuentran, se unen en una con la suma de sus valores, que se añade a tu puntuación. En cada jugada aparece un 2 o un 4. Llega a 2048 antes de que se llene el tablero."
+    },
+    "victory": {
+      "title": "¡Llegaste a 2048!",
+      "description": "Formaste la ficha 2048. Puedes seguir jugando y buscar fichas aún mayores.",
+      "keepPlaying": "Seguir jugando",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "gameOver": {
+      "title": "Fin del juego",
+      "description": "El tablero se llenó y no quedan jugadas posibles."
+    },
+    "share": {
+      "message": "Hice {score} puntos en 2048 ({size}) y llegué a la ficha {tile}.",
+      "copied": "Texto de compartido copiado al portapapeles (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de 2048 y cómo llegar",
+      "score": "Puntos",
+      "best": "Récord",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySwipe": "Deslizar",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "boardLabel": "Tablero de 2048"
+    }
   }
 }

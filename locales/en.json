@@ -30,7 +30,8 @@
       "en": "EN",
       "pt": "PT",
       "es": "ES"
-    }
+    },
+    "2048": "2048"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
@@ -74,7 +75,9 @@
     "readArticle": "Read article",
     "minutes": "{minutes} min",
     "findsTitle": "Finds for people who love games",
-    "affiliateNote": "Affiliate links · Mercado Livre"
+    "affiliateNote": "Affiliate links · Mercado Livre",
+    "play2048": "2048",
+    "game2048Description": "Slide the tiles, merge equal numbers and reach 2048."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -754,5 +757,73 @@
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",
     "privacy": "Privacy | Puzzled"
+  },
+  "2048": {
+    "title": "2048",
+    "menu": {
+      "subtitle": "Slide, merge and multiply!\nEvery pair of equal numbers becomes one tile worth double. Plan your moves and reach the 2048 tile.",
+      "tagline": "Merge equal numbers until you reach 2048.",
+      "play": "Play",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestScore": "Best score {value}",
+      "bestTile": "Biggest tile {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "sound": "Sounds",
+      "animations": "Animations",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "score": "Score {value}",
+      "tile": "Biggest tile {value}",
+      "size": "Board {size}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "desktop": "Use the arrow keys or W, A, S, D to slide every tile to one side at once.",
+      "mobile": "Swipe on the board to slide every tile to one side at once.",
+      "goal": "When two equal tiles meet they merge into one with their sum, and that value is added to your score. A 2 or a 4 appears after every move. Reach 2048 before the board fills up."
+    },
+    "victory": {
+      "title": "You reached 2048!",
+      "description": "You built the 2048 tile. You can keep playing and go for even bigger tiles.",
+      "keepPlaying": "Keep playing",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "gameOver": {
+      "title": "Game over",
+      "description": "The board is full and there are no moves left."
+    },
+    "share": {
+      "message": "I scored {score} points in 2048 ({size}) and reached the {tile} tile.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The story of 2048 and how to get there",
+      "score": "Score",
+      "best": "Best",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySwipe": "Swipe",
+      "share": "Share",
+      "settings": "Settings",
+      "boardLabel": "2048 board"
+    }
   }
 }

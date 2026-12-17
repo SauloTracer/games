@@ -76,3 +76,24 @@ export function BoxesThumb() {
     </svg>
   );
 }
+
+export function WordsearchThumb() {
+  // "GATO" na horizontal e "LUA" na vertical, já marcadas.
+  const rows = ["GATO", "RXEL", "PEMU", "BSOA"];
+  return (
+    <svg aria-hidden="true" className={svgClass} width="112" height="112" viewBox="0 0 90 90">
+      <rect x="2" y="2" width="86" height="86" rx="8" fill="#FFFFFF" stroke="#2A1A66" strokeWidth="2.5" />
+      <rect x="8" y="9" width="74" height="17" rx="8.5" fill="#FFE27A" />
+      <rect x="63.5" y="29" width="17" height="56" rx="8.5" fill="#D9CCFF" />
+      <g fontFamily="Bricolage Grotesque, sans-serif" fontWeight="800" fontSize="14" fill="#2A1A66" textAnchor="middle">
+        {rows.map((row, rowIndex) =>
+          [...row].map((letter, colIndex) => (
+            <text key={`${rowIndex}-${colIndex}`} x={18 + colIndex * 18} y={23 + rowIndex * 19}>
+              {letter}
+            </text>
+          )),
+        )}
+      </g>
+    </svg>
+  );
+}

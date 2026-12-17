@@ -9,7 +9,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
@@ -17,6 +17,7 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   boxes: { pt: "Empurra Caixas", en: "Box Pusher", es: "Empuja Cajas" },
   memory: { pt: "Jogo da memória", en: "Memory Game", es: "Juego de memoria" },
   "2048": { pt: "2048", en: "2048", es: "2048" },
+  wordsearch: { pt: "Caça-palavras", en: "Word Search", es: "Sopa de letras" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

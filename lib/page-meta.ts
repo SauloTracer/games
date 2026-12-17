@@ -11,6 +11,7 @@ export const pagePaths = {
   boxes: "/boxes",
   memory: "/memory",
   "2048": "/2048",
+  wordsearch: "/wordsearch",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -184,6 +185,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El puzzle de deslizar y sumar números en el navegador, con récord local, tableros de 3x3 a 6x6 y controles táctiles y de teclado.",
     },
   },
+  wordsearch: {
+    pt: {
+      title: "Caça-palavras online grátis | Puzzled",
+      description:
+        "Jogue caça-palavras online grátis com temas como animais, frutas, países e esportes. Três níveis de dificuldade, dicas, recorde de tempo e controle por toque.",
+      ogDescription: "Encontre as palavras escondidas na grade, em linhas, colunas e diagonais, e bata seu melhor tempo.",
+    },
+    en: {
+      title: "Free online Word Search | Puzzled",
+      description:
+        "Play word search online for free with themes like animals, fruits, countries and sports. Three difficulty levels, hints, best-time records and touch controls.",
+      ogDescription: "Find the words hidden in the grid, across rows, columns and diagonals, and beat your best time.",
+    },
+    es: {
+      title: "Sopa de letras online gratis | Puzzled",
+      description:
+        "Juega a la sopa de letras online gratis con temas como animales, frutas, países y deportes. Tres niveles de dificultad, pistas, récord de tiempo y control táctil.",
+      ogDescription: "Encuentra las palabras escondidas en la cuadrícula, en filas, columnas y diagonales, y supera tu mejor tiempo.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -272,6 +293,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   boxes: ["sokoban online", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "sokoban grátis"],
   memory: ["jogo da memória", "jogo da memória online", "jogo de pares", "memória", "concentração", "jogo de cartas"],
   "2048": ["2048", "2048 online", "jogo 2048", "jogo de juntar números", "puzzle de números", "jogos de lógica"],
+  wordsearch: ["caça-palavras", "caça palavras online", "jogo de palavras", "sopa de letras", "passatempo", "caça-palavras grátis"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

@@ -26,6 +26,7 @@ const config: Config = {
         boxes: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#40278A" },
         memory: { DEFAULT: "#9B7BEA", soft: "#EDE6FD", ink: "#4B2A8A" },
         game2048: { DEFAULT: "#7356E0", soft: "#ECE6FD", ink: "#3F2A8C" },
+        wordsearch: { DEFAULT: "#7C5CE0", soft: "#ECE6FD", ink: "#3D2491" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

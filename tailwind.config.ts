@@ -37,6 +37,7 @@ const config: Config = {
         nonogram: { DEFAULT: "#A8CF45", soft: "#EEF6DA", ink: "#46600F" },
         reversi: { DEFAULT: "#8B6CD9", soft: "#EEE8FB", ink: "#3B2470" },
         calcudoku: { DEFAULT: "#A08BF5", soft: "#ECE7FE", ink: "#40278F" },
+        meteoros: { DEFAULT: "#9D8CF5", soft: "#ECE8FE", ink: "#40308F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

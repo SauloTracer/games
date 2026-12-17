@@ -11,6 +11,7 @@ import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
 import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
 import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
+import { MeteorosThumb } from "@/components/meteoros/components/meteoros-thumb";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -45,6 +46,7 @@ const GAMES: Game[] = [
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", category: "logic", Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", category: "logic", Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
   { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", category: "logic", Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
+  { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", category: "reflex", Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

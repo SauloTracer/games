@@ -18,6 +18,7 @@ export const pagePaths = {
   senha: "/senha",
   takuzu: "/takuzu",
   lights: "/lights",
+  solitaire: "/solitaire",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -331,6 +332,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico Lights Out en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
     },
   },
+  solitaire: {
+    pt: {
+      title: "Paciência online grátis | Klondike | Puzzled",
+      description:
+        "Jogue Paciência (Klondike) online grátis. Arraste ou toque nas cartas, vire 1 ou 3 do monte, desfaça jogadas, peça dicas e bata seus recordes sem instalar nada.",
+      ogDescription: "O clássico jogo de cartas no navegador, feito para mouse e toque, com dicas, desfazer e recordes locais.",
+    },
+    en: {
+      title: "Free online Solitaire | Klondike | Puzzled",
+      description:
+        "Play Klondike Solitaire online for free. Drag or tap the cards, draw 1 or 3 from the stock, undo moves, ask for hints and beat your records without installing anything.",
+      ogDescription: "The classic card game in your browser, built for mouse and touch, with hints, undo and local records.",
+    },
+    es: {
+      title: "Solitario online gratis | Klondike | Puzzled",
+      description:
+        "Juega al Solitario (Klondike) online gratis. Arrastra o toca las cartas, saca 1 o 3 del mazo, deshaz jugadas, pide pistas y supera tus récords sin instalar nada.",
+      ogDescription: "El clásico juego de cartas en el navegador, pensado para ratón y pantalla táctil, con pistas, deshacer y récords locales.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -426,6 +447,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
   takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
   lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
+  solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

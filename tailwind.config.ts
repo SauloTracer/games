@@ -33,6 +33,7 @@ const config: Config = {
         senha: { DEFAULT: "#A98BF0", soft: "#EEE8FD", ink: "#46288F" },
         takuzu: { DEFAULT: "#9C82EB", soft: "#EDE7FD", ink: "#43298F" },
         lights: { DEFAULT: "#E879B0", soft: "#FCE4F1", ink: "#7A1D52" },
+        solitaire: { DEFAULT: "#F08A4B", soft: "#FDE6D6", ink: "#7A3410" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

@@ -25,6 +25,7 @@ export function PrivacyPageContent() {
           <li>{t("privacy.localItemTetris")}</li>
           <li>{t("privacy.localItemBoxes")}</li>
           <li>{t("memory.privacyItem")}</li>
+          <li>{t("privacy.localItemSolitaire")}</li>
         </ul>
       </section>
 

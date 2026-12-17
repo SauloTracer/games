@@ -3,7 +3,7 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
-import { BoxesThumb, LightsThumb, MinesweeperThumb, SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
+import { BoxesThumb, LightsThumb, MinesweeperThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
@@ -40,6 +40,7 @@ const GAMES: Game[] = [
   { id: "senha", href: "/senha", nameKey: "home.playSenha", descriptionKey: "home.senhaDescription", category: "logic", Thumb: SenhaThumb, thumbClass: "bg-senha", tagClass: "sm:bg-senha-soft sm:text-senha-ink" },
   { id: "takuzu", href: "/takuzu", nameKey: "takuzu.home.name", descriptionKey: "takuzu.home.description", category: "logic", Thumb: TakuzuThumb, thumbClass: "bg-takuzu", tagClass: "sm:bg-takuzu-soft sm:text-takuzu-ink" },
   { id: "lights", href: "/lights", nameKey: "home.playLights", descriptionKey: "home.lightsDescription", category: "logic", Thumb: LightsThumb, thumbClass: "bg-lights", tagClass: "sm:bg-lights-soft sm:text-lights-ink" },
+  { id: "solitaire", href: "/solitaire", nameKey: "home.playSolitaire", descriptionKey: "home.solitaireDescription", category: "logic", Thumb: SolitaireThumb, thumbClass: "bg-solitaire", tagClass: "sm:bg-solitaire-soft sm:text-solitaire-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

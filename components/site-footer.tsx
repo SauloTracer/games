@@ -21,6 +21,7 @@ export function SiteFooter() {
         { href: "/ligue4", label: t("chrome.ligue4") },
         { href: "/minesweeper", label: t("chrome.minesweeper") },
         { href: "/lights", label: t("chrome.lights") },
+        { href: "/solitaire", label: t("chrome.solitaire") },
       ],
     },
     {

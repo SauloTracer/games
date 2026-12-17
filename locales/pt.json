@@ -35,7 +35,8 @@
     "2048": "2048",
     "wordsearch": "Caça-palavras",
     "minesweeper": "Campo minado",
-    "lights": "Apague as luzes"
+    "lights": "Apague as luzes",
+    "solitaire": "Paciência"
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
@@ -91,7 +92,9 @@
     "playSenha": "Senha",
     "senhaDescription": "Descubra a combinação de cores secreta usando as dicas de cada tentativa.",
     "playLights": "Apague as luzes",
-    "lightsDescription": "Toque para inverter as luzes vizinhas e deixe o tabuleiro todo apagado."
+    "lightsDescription": "Toque para inverter as luzes vizinhas e deixe o tabuleiro todo apagado.",
+    "playSolitaire": "Paciência",
+    "solitaireDescription": "O clássico de cartas: monte as quatro pilhas do Ás ao Rei, arrastando ou tocando."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -262,7 +265,8 @@
     "controlBody": "Você pode apagar os dados locais limpando os dados do site nas configurações do navegador. Se fizer isso, idioma, configurações, partidas salvas, recordes e rankings locais podem voltar ao estado inicial.",
     "changesTitle": "Mudanças futuras",
     "changesBody": "Se o Puzzled passar a usar contas, banco de dados, sincronização online ou novas formas de armazenamento, esta página será atualizada para explicar o que mudou e por quê.",
-    "contactLink": "Falar sobre privacidade"
+    "contactLink": "Falar sobre privacidade",
+    "localItemSolitaire": "Configurações, recordes, último resultado e partida em andamento da Paciência."
   },
   "ads": {
     "recommendation": "Recomendação",
@@ -1361,6 +1365,110 @@
       "boardLabel": "Tabuleiro de luzes",
       "cellOn": "Linha {row}, coluna {col}: acesa",
       "cellOff": "Linha {row}, coluna {col}: apagada"
+    }
+  },
+  "solitaire": {
+    "title": "Paciência",
+    "menu": {
+      "subtitle": "O clássico jogo de cartas, do jeito que você lembra.\nLeve as 52 cartas para as quatro fundações, do Ás ao Rei, alternando cores no tabuleiro.",
+      "tagline": "Monte as quatro pilhas, do Ás ao Rei.",
+      "play": "Nova partida",
+      "continue": "Continuar partida",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "wins": "Vitórias {wins} de {played}",
+      "bestTime": "Melhor tempo {value}",
+      "bestMoves": "Menos jogadas {value}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "draw": "Cartas viradas do monte",
+      "draw1": "Virar 1",
+      "draw3": "Virar 3",
+      "drawHint": "Virar 3 é o modo tradicional e bem mais difícil. A mudança vale a partir da próxima partida.",
+      "sound": "Sons",
+      "tapToMove": "Tocar em uma carta a move para o melhor lugar",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "time": "Tempo {value}",
+      "moves": "{value} jogadas"
+    },
+    "records": {
+      "title": "Recordes · {mode}",
+      "none": "--"
+    },
+    "board": {
+      "stock": "Monte: virar cartas",
+      "recycle": "Devolver o descarte para o monte",
+      "waste": "Descarte",
+      "foundation": "Fundação",
+      "column": "Coluna {n}"
+    },
+    "cards": {
+      "label": "{rank} de {suit}",
+      "hidden": "Carta virada para baixo",
+      "ranks": {
+        "1": "Ás",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "Valete",
+        "12": "Dama",
+        "13": "Rei"
+      },
+      "suits": {
+        "spades": "espadas",
+        "hearts": "copas",
+        "diamonds": "ouros",
+        "clubs": "paus"
+      }
+    },
+    "status": {
+      "noMoves": "Nenhuma jogada à vista. Tente desfazer algumas jogadas ou comece uma nova partida."
+    },
+    "help": {
+      "line1": "Arraste uma carta (ou uma sequência) para outra coluna ou para as fundações. Se preferir, toque na carta e ela vai sozinha para o melhor lugar.",
+      "line2": "No tabuleiro, as cartas descem em ordem e alternam cores: um 7 preto vai em cima de um 8 vermelho. Só um Rei pode ocupar uma coluna vazia.",
+      "line3": "Toque no monte para virar cartas. Quando tudo estiver virado, as cartas sobem sozinhas para as fundações."
+    },
+    "victory": {
+      "title": "Paciência concluída!",
+      "description": "Todas as 52 cartas estão nas fundações.",
+      "retry": "Jogar de novo",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Fechei a Paciência (virando {draw}) em {time} com {moves} jogadas.",
+      "copied": "Texto copiado para a área de transferência. Cole onde quiser compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história da Paciência e como ganhar mais partidas",
+      "time": "Tempo",
+      "moves": "Jogadas",
+      "progress": "Progresso",
+      "cardsHome": "{count} de 52 cartas nas fundações",
+      "newGame": "Nova partida",
+      "undo": "Desfazer",
+      "hint": "Dica",
+      "menu": "Menu",
+      "settings": "Ajustes",
+      "keyDrag": "Arraste",
+      "keyTap": "Toque"
     }
   }
 }

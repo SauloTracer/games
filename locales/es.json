@@ -100,7 +100,9 @@
     "playNonogram": "Nonograma",
     "nonogramDescription": "Usa las pistas de filas y columnas para pintar las casillas y revelar la figura.",
     "playReversi": "Reversi",
-    "reversiDescription": "Encierra las fichas del rival y voltea el tablero, contra la computadora o entre dos."
+    "reversiDescription": "Encierra las fichas del rival y voltea el tablero, contra la computadora o entre dos.",
+    "playCalcudoku": "Calcudoku",
+    "calcudokuDescription": "Completa la cuadrícula sin repetir números y cierra la cuenta de cada región."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -1570,6 +1572,88 @@
       "share": "Compartir",
       "keyClick": "Clic",
       "keyTap": "Toque"
+    }
+  },
+  "calcudoku": {
+    "title": "Calcudoku",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "expert": "Experto"
+    },
+    "menu": {
+      "subtitle": "Números, cuentas y pura lógica.\nCompleta la cuadrícula sin repetir números en filas y columnas y haz que cada región dé el resultado indicado en su esquina.",
+      "tagline": "Cierra la cuenta de cada región sin repetir números.",
+      "difficulty": "Dificultad",
+      "play": "Nuevo juego",
+      "resume": "Continuar partida",
+      "settings": "Configuración",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {value}"
+    },
+    "settings": {
+      "title": "Configuración",
+      "back": "Volver",
+      "conflicts": "Resaltar conflictos",
+      "conflictsHint": "Marca en rojo los números repetidos en una fila o columna y las regiones completas cuya cuenta no cierra.",
+      "sound": "Sonidos",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "board": {
+      "cell": "Fila {row}, columna {col}: {value}. Región {cage}",
+      "empty": "vacía"
+    },
+    "pad": {
+      "erase": "Borrar",
+      "notes": "Notas",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "number": "Poner {value}"
+    },
+    "help": {
+      "line1": "Coloca los números del 1 al tamaño de la cuadrícula, sin repetir ninguno en la misma fila o columna.",
+      "line2": "Cada región de borde grueso muestra un resultado y una operación: sus números deben llegar a ese resultado. En la resta y la división, la cuenta va del mayor al menor.",
+      "line3": "Elige una casilla y toca un número. Usa Notas para apuntar posibilidades y Pista cuando te atasques (las partidas con pistas no cuentan para el récord de tiempo).",
+      "keyboard": "Escribe el número, muévete con las flechas, N activa las notas y Supr borra. Ctrl+Z deshace."
+    },
+    "victory": {
+      "title": "¡Cuadrícula resuelta!",
+      "description": "Todas las cuentas cierran y ningún número se repite.",
+      "withHints": "Resuelto con ayuda. Intenta el siguiente sin pistas para que cuente como récord.",
+      "retry": "Jugar otro",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví un Calcudoku {difficulty} ({size}) en {time} en Puzzled.",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y las estrategias del Calcudoku",
+      "time": "Tiempo",
+      "hints": "Pistas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes"
     }
   }
 }

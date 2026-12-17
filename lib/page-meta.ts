@@ -21,6 +21,7 @@ export const pagePaths = {
   solitaire: "/solitaire",
   nonogram: "/nonogram",
   reversi: "/reversi",
+  calcudoku: "/calcudoku",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -394,6 +395,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico juego de tablero de fichas negras y blancas, contra la computadora o entre dos en el mismo dispositivo.",
     },
   },
+  calcudoku: {
+    pt: {
+      title: "Calcudoku online grátis | Puzzle de contas | Puzzled",
+      description:
+        "Jogue Calcudoku online grátis. Preencha a grade sem repetir números em linhas e colunas e feche a conta de cada região com soma, subtração, multiplicação e divisão.",
+      ogDescription: "Um puzzle de lógica e contas: grade de números sem repetição, regiões com operações e quatro níveis de dificuldade.",
+    },
+    en: {
+      title: "Free online Calcudoku | Math logic puzzle | Puzzled",
+      description:
+        "Play Calcudoku online for free. Fill the grid without repeating numbers in rows and columns and make every cage hit its target with addition, subtraction, multiplication and division.",
+      ogDescription: "A logic and arithmetic puzzle: a no-repeat number grid, cages with operations and four difficulty levels.",
+    },
+    es: {
+      title: "Calcudoku online gratis | Puzzle de cuentas | Puzzled",
+      description:
+        "Juega Calcudoku online gratis. Completa la cuadrícula sin repetir números en filas y columnas y cierra la cuenta de cada región con suma, resta, multiplicación y división.",
+      ogDescription: "Un puzzle de lógica y cuentas: cuadrícula sin repeticiones, regiones con operaciones y cuatro niveles de dificultad.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -492,6 +513,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
   nonogram: ["nonograma", "picross", "nonograma online", "griddlers", "jogo de lógica", "pintar por números"],
   reversi: ["reversi online", "jogar reversi", "jogo de tabuleiro", "jogo contra o computador", "jogo para 2 jogadores"],
+  calcudoku: ["calcudoku", "calcudoku online", "puzzle de contas", "jogo de matemática", "quebra-cabeça de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

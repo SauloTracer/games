@@ -36,6 +36,7 @@ const config: Config = {
         solitaire: { DEFAULT: "#F08A4B", soft: "#FDE6D6", ink: "#7A3410" },
         nonogram: { DEFAULT: "#A8CF45", soft: "#EEF6DA", ink: "#46600F" },
         reversi: { DEFAULT: "#8B6CD9", soft: "#EEE8FB", ink: "#3B2470" },
+        calcudoku: { DEFAULT: "#A08BF5", soft: "#ECE7FE", ink: "#40278F" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Bricolage Grotesque", ...defaultTheme.fontFamily.sans],

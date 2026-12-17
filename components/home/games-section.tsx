@@ -3,7 +3,7 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
-import { BoxesThumb, LightsThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
+import { BoxesThumb, CalcudokuThumb, LightsThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
@@ -44,6 +44,7 @@ const GAMES: Game[] = [
   { id: "solitaire", href: "/solitaire", nameKey: "home.playSolitaire", descriptionKey: "home.solitaireDescription", category: "logic", Thumb: SolitaireThumb, thumbClass: "bg-solitaire", tagClass: "sm:bg-solitaire-soft sm:text-solitaire-ink" },
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", category: "logic", Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", category: "logic", Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
+  { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", category: "logic", Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [

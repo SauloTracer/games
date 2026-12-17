@@ -100,7 +100,9 @@
     "playNonogram": "Nonograma",
     "nonogramDescription": "Use as pistas das linhas e colunas para pintar as casas e revelar a figura.",
     "playReversi": "Reversi",
-    "reversiDescription": "Cerque as peças do adversário e vire o tabuleiro, contra o computador ou a dois."
+    "reversiDescription": "Cerque as peças do adversário e vire o tabuleiro, contra o computador ou a dois.",
+    "playCalcudoku": "Calcudoku",
+    "calcudokuDescription": "Preencha a grade sem repetir números e feche a conta de cada região."
   },
   "articlesIndex": {
     "kicker": "Artigos",
@@ -1570,6 +1572,88 @@
       "share": "Compartilhar",
       "keyClick": "Clique",
       "keyTap": "Toque"
+    }
+  },
+  "calcudoku": {
+    "title": "Calcudoku",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Médio",
+      "hard": "Difícil",
+      "expert": "Expert"
+    },
+    "menu": {
+      "subtitle": "Números, contas e pura lógica.\nPreencha a grade sem repetir números em linhas e colunas e faça cada região bater a conta indicada no canto.",
+      "tagline": "Feche a conta de cada região sem repetir números.",
+      "difficulty": "Dificuldade",
+      "play": "Novo jogo",
+      "resume": "Continuar partida",
+      "settings": "Configurações",
+      "share": "Compartilhar resultado",
+      "bestTime": "Melhor tempo {value}",
+      "solved": "Resolvidos {value}"
+    },
+    "settings": {
+      "title": "Configurações",
+      "back": "Voltar",
+      "conflicts": "Destacar conflitos",
+      "conflictsHint": "Marca em vermelho números repetidos na linha ou na coluna e regiões completas cuja conta não fecha.",
+      "sound": "Sons",
+      "soundOn": "Som ligado",
+      "soundOff": "Som desligado"
+    },
+    "hud": {
+      "time": "Tempo {value}",
+      "hints": "Dicas usadas {value}"
+    },
+    "records": {
+      "title": "Recordes",
+      "none": "--"
+    },
+    "board": {
+      "cell": "Linha {row}, coluna {col}: {value}. Região {cage}",
+      "empty": "vazia"
+    },
+    "pad": {
+      "erase": "Apagar",
+      "notes": "Notas",
+      "undo": "Desfazer",
+      "hint": "Dica",
+      "number": "Colocar {value}"
+    },
+    "help": {
+      "line1": "Coloque os números de 1 até o tamanho da grade, sem repetir nenhum na mesma linha ou coluna.",
+      "line2": "Cada região de borda grossa mostra um resultado e uma operação: os números dela precisam chegar a esse resultado. Na subtração e na divisão, a conta é feita do maior para o menor.",
+      "line3": "Escolha uma casa e toque em um número. Use Notas para anotar possibilidades e Dica quando travar (partidas com dica não contam para o recorde de tempo).",
+      "keyboard": "Digite o número, mova com as setas, N liga as notas e Delete apaga. Ctrl+Z desfaz."
+    },
+    "victory": {
+      "title": "Grade resolvida!",
+      "description": "Todas as contas fecharam e nenhum número se repetiu.",
+      "withHints": "Resolvido com ajuda. Tente o próximo sem dicas para valer recorde.",
+      "retry": "Jogar outro",
+      "menu": "Voltar ao menu"
+    },
+    "share": {
+      "message": "Resolvi um Calcudoku {difficulty} ({size}) em {time} no Puzzled.",
+      "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+    },
+    "layout": {
+      "games": "Jogos",
+      "breadcrumb": "Trilha de navegação",
+      "howToPlay": "Como jogar",
+      "nextStep": "Próximo passo",
+      "minutes": "{count} min",
+      "readArticle": "Ler o artigo",
+      "nextStepTitle": "A história e as estratégias do Calcudoku",
+      "time": "Tempo",
+      "hints": "Dicas",
+      "newGame": "Novo jogo",
+      "menu": "Menu",
+      "keyClick": "Clique",
+      "keyTap": "Toque",
+      "share": "Compartilhar",
+      "settings": "Ajustes"
     }
   }
 }

@@ -7,7 +7,7 @@
     "subtitle": "Solte as peças, feche as linhas do adversário e alinhe quatro na horizontal, na vertical ou na diagonal.\nEnfrente o computador em três níveis ou chame alguém para jogar no mesmo aparelho.",
     "tagline": "Alinhe quatro peças antes do adversário.",
     "play": "Jogar",
-    "settings": "Configurações",
+    "settings": "Ajustes",
     "share": "Compartilhar resultado"
   },
   "mode": {
@@ -25,7 +25,7 @@
     "alternate": "Alternar"
   },
   "settings": {
-    "title": "Configurações",
+    "title": "Ajustes",
     "back": "Voltar",
     "mode": "Modo de jogo",
     "difficulty": "Dificuldade",

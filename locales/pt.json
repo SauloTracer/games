@@ -476,7 +476,7 @@
       "subtitle": "Desafie seus reflexos e vá além dos seus limites!\nCada movimento conta, cada ponto é uma conquista!\nAté onde você consegue chegar sem errar?",
       "tagline": "Desafie seus reflexos. Até onde você chega?",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar pontuação"
     },
     "hud": {
@@ -487,7 +487,7 @@
       "share": "Compartilhar"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "wallMode": "Tipo de parede",
       "wallWrap": "Cíclica",
@@ -549,13 +549,13 @@
       "subtitle": "Teste sua mente e supere seus limites!\nOrganize as peças em ordem crescente — pense rápido e prove que você consegue dominar o Racha-Cuca!",
       "tagline": "Coloque as peças em ordem com o menor número de jogadas.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "bestMoves": "Menos movimentos {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "boardSize": "Tamanho do tabuleiro",
       "sound": "Som de movimento",
@@ -614,7 +614,7 @@
       "subtitle": "Às vezes a vida parece um jogo de Tetris: as peças caem rápido, fora de ordem, e nem sempre do jeito que a gente quer.\n\nMas cada encaixe é uma chance de organizar o caos, transformando pressão em estratégia.\n\nNem todas as peças vão ser perfeitas — e tá tudo bem.\n\nO segredo não é esperar pela peça ideal, é aprender a jogar bem com o que você tem.\n\nRespira, foca, gira as possibilidades… e segue jogando.",
       "tagline": "Encaixe as peças, limpe linhas e bata seu recorde.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "bestScore": "Recorde local",
       "controlsTitle": "Controles",
       "goalTitle": "Objetivo",
@@ -625,7 +625,7 @@
       "mobile": "Mobile: deslize para a esquerda ou direita para mover, deslize para baixo para hard drop, deslize para cima para hold, toque para rotacionar e use o botão de pausa no canto superior esquerdo."
     },
     "settings": {
-      "kicker": "Configuração",
+      "kicker": "Ajustes",
       "description": "Ajuste o ritmo da partida, o comportamento das peças e a camada sonora sem espalhar opções desconectadas pela tela.",
       "summaryTitle": "Resumo",
       "summaryTheme": "Tema: {value}",
@@ -676,7 +676,7 @@
       "kicker": "Arcade Canvas",
       "title": "Tetris Canvas",
       "menu": "Menu",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "controlsTitle": "Controles",
       "controlMove": "Desktop: ← → mover",
       "controlRotate": "Desktop: ↑ rotacionar",
@@ -839,13 +839,13 @@
       "tagline": "Junte números iguais até chegar ao 2048.",
       "play": "Jogar",
       "continue": "Continuar partida",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestScore": "Recorde {value}",
       "bestTile": "Maior peça {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "boardSize": "Tamanho do tabuleiro",
       "sound": "Sons",
@@ -906,13 +906,13 @@
       "subtitle": "Encontre todas as palavras escondidas na grade!\nElas podem estar na horizontal, na vertical, na diagonal e, no difícil, até de trás para frente.",
       "tagline": "Ache todas as palavras do tema no menor tempo.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "completed": "Grades completas {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "difficulty": "Dificuldade",
       "theme": "Tema",
@@ -991,7 +991,7 @@
       "subtitle": "Cada número conta quantas minas estão escondidas em volta dele.\nLeia as pistas, marque as bandeiras e abra o campo inteiro sem pisar em nenhuma mina.",
       "tagline": "Use os números para achar as minas e limpe o campo.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "wins": "Vitórias {wins} de {played}"
@@ -1008,7 +1008,7 @@
       "flag": "Bandeira"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "difficulty": "Nível",
       "sound": "Sons",
@@ -1083,7 +1083,7 @@
       "record": "{wins} vitórias · melhor sequência {streak}",
       "cpu": "Jogar contra o computador",
       "versus": "2 jogadores",
-      "settings": "Configurações"
+      "settings": "Ajustes"
     },
     "mode": {
       "versus": "2 jogadores"
@@ -1100,7 +1100,7 @@
       "share": "Compartilhar"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "difficulty": "Nível do computador",
       "easy": "Fácil",
@@ -1164,7 +1164,7 @@
       "play": "Jogar",
       "newGame": "Novo jogo",
       "resume": "Continuar partida ({difficulty})",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado"
     },
     "difficulty": {
@@ -1176,7 +1176,7 @@
       "hintRepeats": "{length} pinos, {colors} cores que podem repetir, {attempts} tentativas"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "sound": "Sons",
       "numbers": "Mostrar números nas cores",
@@ -1272,7 +1272,7 @@
       "play": "Novo jogo",
       "continue": "Continuar partida",
       "generating": "Gerando puzzle...",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "solved": "Resolvidos {value}"
@@ -1283,7 +1283,7 @@
       "hard": "Difícil"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "boardSize": "Tamanho do tabuleiro",
       "difficulty": "Dificuldade",
@@ -1356,13 +1356,13 @@
       "subtitle": "Cada toque inverte a casa e as quatro vizinhas.\nApague todas as luzes do tabuleiro com o menor número de toques possível!",
       "tagline": "Apague todas as luzes com o menor número de toques.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "bestMoves": "Menos toques {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "boardSize": "Tamanho do tabuleiro",
       "sound": "Som dos toques",
@@ -1429,14 +1429,14 @@
       "tagline": "Monte as quatro pilhas, do Ás ao Rei.",
       "play": "Nova partida",
       "continue": "Continuar partida",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "wins": "Vitórias {wins} de {played}",
       "bestTime": "Melhor tempo {value}",
       "bestMoves": "Menos jogadas {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "draw": "Cartas viradas do monte",
       "draw1": "Virar 1",
@@ -1532,14 +1532,14 @@
       "subtitle": "Cerque, vire e domine o tabuleiro!\nCada jogada vira as peças do adversário presas entre as suas. Termine com mais peças da sua cor para vencer.",
       "tagline": "Vire as peças do adversário e termine com mais peças da sua cor.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "modeCpu": "Contra o computador · {difficulty}",
       "modeLocal": "2 jogadores no mesmo aparelho",
       "record": "Vitórias {wins} · Derrotas {losses} · Empates {draws}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "mode": "Modo de jogo",
       "modeCpu": "Contra o computador",
@@ -1634,13 +1634,13 @@
       "difficulty": "Dificuldade",
       "play": "Novo jogo",
       "resume": "Continuar partida",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "solved": "Resolvidos {value}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "conflicts": "Destacar conflitos",
       "conflictsHint": "Marca em vermelho números repetidos na linha ou na coluna e regiões completas cuja conta não fecha.",
@@ -1709,7 +1709,7 @@
       "subtitle": "Gire, acelere e atire para limpar o céu.\nCada rocha grande vira duas menores, e o espaço fica cada vez mais cheio.\nQuantas ondas você aguenta?",
       "tagline": "Quebre as rochas antes que elas te acertem.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar pontuação"
     },
     "hud": {
@@ -1719,7 +1719,7 @@
       "share": "Compartilhar"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "fireMode": "Disparo",
       "autoFire": "Automático",
@@ -1787,7 +1787,7 @@
       "subtitle": "A maré começa no canto de cima, à esquerda.\nA cada jogada ela muda de cor e engole as casas vizinhas dessa cor. Pinte o tabuleiro inteiro antes de acabarem as jogadas!",
       "tagline": "Espalhe uma cor pelo tabuleiro inteiro em poucas jogadas.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestMoves": "Menos jogadas {value}",
       "bestTime": "Melhor tempo {value}",
@@ -1810,7 +1810,7 @@
       "pink": "Rosa"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "level": "Tamanho do tabuleiro",
       "sound": "Som das jogadas",
@@ -1879,7 +1879,7 @@
       "subtitle": "Rebata a bolinha, quebre os tijolos e limpe a fase!\nSão 12 fases criadas para o Puzzled, com tijolos reforçados, aço e itens.\nAté que fase você chega com três vidas?",
       "tagline": "Rebata a bolinha e quebre todos os tijolos.",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar pontuação"
     },
     "hud": {
@@ -1892,7 +1892,7 @@
       "share": "Compartilhar"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "ballSpeed": "Velocidade da bolinha",
       "speed": {
@@ -1992,14 +1992,14 @@
       "difficulty": "Dificuldade",
       "play": "Novo puzzle",
       "continue": "Continuar partida",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "generating": "Gerando puzzle…",
       "bestTime": "Melhor tempo {value}",
       "solved": "Resolvidos {count}"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "showErrors": "Mostrar erros",
       "showErrorsHint": "Marca em vermelho dígitos repetidos e somas que passaram do total.",
@@ -2070,7 +2070,7 @@
       "layout": "Montagem",
       "tiles": "{count} peças",
       "play": "Jogar",
-      "settings": "Configurações",
+      "settings": "Ajustes",
       "share": "Compartilhar resultado",
       "bestTime": "Melhor tempo {value}",
       "wins": "Vitórias {value}"
@@ -2081,7 +2081,7 @@
       "muralha": "Muralha"
     },
     "settings": {
-      "title": "Configurações",
+      "title": "Ajustes",
       "back": "Voltar",
       "sound": "Sons das peças",
       "highlight": "Destacar peças livres",

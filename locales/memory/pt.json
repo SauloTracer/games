@@ -8,7 +8,7 @@
     "subtitle": "Vire duas cartas por vez e lembre onde cada figura está.\nEncontre todos os pares no menor tempo e com o menor número de jogadas!",
     "tagline": "Encontre todos os pares com o menor número de jogadas.",
     "play": "Jogar",
-    "settings": "Configurações",
+    "settings": "Ajustes",
     "share": "Compartilhar resultado",
     "bestTime": "Melhor tempo {value}",
     "bestMoves": "Menos jogadas {value}"
@@ -20,7 +20,7 @@
     "expert": "Expert"
   },
   "settings": {
-    "title": "Configurações",
+    "title": "Ajustes",
     "back": "Voltar",
     "level": "Nível (tamanho do tabuleiro)",
     "pairs": "{count} pares",

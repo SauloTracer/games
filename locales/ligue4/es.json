@@ -7,7 +7,7 @@
     "subtitle": "Suelta las fichas, corta las líneas del rival y alinea cuatro en horizontal, vertical o diagonal.\nEnfréntate a la computadora en tres niveles o juega con alguien en el mismo dispositivo.",
     "tagline": "Alinea cuatro fichas antes que tu rival.",
     "play": "Jugar",
-    "settings": "Configuración",
+    "settings": "Ajustes",
     "share": "Compartir resultado"
   },
   "mode": {
@@ -25,7 +25,7 @@
     "alternate": "Alternar"
   },
   "settings": {
-    "title": "Configuración",
+    "title": "Ajustes",
     "back": "Volver",
     "mode": "Modo de juego",
     "difficulty": "Dificultad",

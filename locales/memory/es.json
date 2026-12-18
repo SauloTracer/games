@@ -8,7 +8,7 @@
     "subtitle": "Voltea dos cartas a la vez y recuerda dónde está cada figura.\n¡Encuentra todas las parejas en el menor tiempo y con el menor número de jugadas!",
     "tagline": "Encuentra todas las parejas con el menor número de jugadas.",
     "play": "Jugar",
-    "settings": "Configuración",
+    "settings": "Ajustes",
     "share": "Compartir resultado",
     "bestTime": "Mejor tiempo {value}",
     "bestMoves": "Menos jugadas {value}"
@@ -20,7 +20,7 @@
     "expert": "Experto"
   },
   "settings": {
-    "title": "Configuración",
+    "title": "Ajustes",
     "back": "Volver",
     "level": "Nivel (tamaño del tablero)",
     "pairs": "{count} parejas",

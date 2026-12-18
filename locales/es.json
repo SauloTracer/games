@@ -476,7 +476,7 @@
       "subtitle": "Desafía tus reflejos y supera tus límites!\nCada movimiento cuenta, cada punto es una conquista!\n¿Hasta dónde puedes llegar sin equivocarte?",
       "tagline": "Pon a prueba tus reflejos. ¿Hasta dónde llegas?",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir puntuación"
     },
     "hud": {
@@ -487,7 +487,7 @@
       "share": "Compartir"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "wallMode": "Tipo de pared",
       "wallWrap": "Cíclica",
@@ -549,13 +549,13 @@
       "subtitle": "Pon a prueba tu mente y supera tus límites!\nOrdena las piezas en orden ascendente — piensa rápido y demuestra que puedes dominar el Racha Cuca!",
       "tagline": "Ordena las piezas con la menor cantidad de movimientos.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "bestMoves": "Menos movimientos {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "boardSize": "Tamaño del tablero",
       "sound": "Sonido de movimiento",
@@ -614,7 +614,7 @@
       "subtitle": "A veces la vida parece un juego de Tetris: las piezas caen rápido, fuera de orden, y no siempre como queremos.\n\nPero cada encaje es una oportunidad para organizar el caos, transformando la presión en estrategia.\n\nNo todas las piezas van a ser perfectas, y está bien.\n\nEl secreto no es esperar la pieza ideal, sino aprender a jugar bien con lo que tienes.\n\nRespira, enfócate, gira las posibilidades... y sigue jugando.",
       "tagline": "Encaja las piezas, limpia líneas y supera tu récord.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "bestScore": "Récord local",
       "controlsTitle": "Controles",
       "goalTitle": "Objetivo",
@@ -625,7 +625,7 @@
       "mobile": "Mobile: desliza a la izquierda o derecha para mover, desliza hacia abajo para hard drop, desliza hacia arriba para hold, toca para rotar y usa el botón de pausa en la esquina superior izquierda."
     },
     "settings": {
-      "kicker": "Configuración",
+      "kicker": "Ajustes",
       "description": "Ajusta el ritmo de la partida, el comportamiento de las piezas y la capa sonora sin dispersar opciones desconectadas por la pantalla.",
       "summaryTitle": "Resumen",
       "summaryTheme": "Tema: {value}",
@@ -676,7 +676,7 @@
       "kicker": "Arcade Canvas",
       "title": "Tetris Canvas",
       "menu": "Menú",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "controlsTitle": "Controles",
       "controlMove": "Desktop: ← → mover",
       "controlRotate": "Desktop: ↑ rotar",
@@ -839,13 +839,13 @@
       "tagline": "Une números iguales hasta llegar a 2048.",
       "play": "Jugar",
       "continue": "Continuar partida",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestScore": "Récord {value}",
       "bestTile": "Ficha mayor {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "boardSize": "Tamaño del tablero",
       "sound": "Sonidos",
@@ -906,13 +906,13 @@
       "subtitle": "¡Encuentra todas las palabras escondidas en la cuadrícula!\nPueden estar en horizontal, en vertical, en diagonal y, en difícil, incluso al revés.",
       "tagline": "Encuentra todas las palabras del tema en el menor tiempo.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "completed": "Cuadrículas completas {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "difficulty": "Dificultad",
       "theme": "Tema",
@@ -1083,7 +1083,7 @@
       "record": "{wins} victorias · mejor racha {streak}",
       "cpu": "Jugar contra la computadora",
       "versus": "2 jugadores",
-      "settings": "Configuración"
+      "settings": "Ajustes"
     },
     "mode": {
       "versus": "2 jugadores"
@@ -1100,7 +1100,7 @@
       "share": "Compartir"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "difficulty": "Nivel de la computadora",
       "easy": "Fácil",
@@ -1164,7 +1164,7 @@
       "play": "Jugar",
       "newGame": "Nueva partida",
       "resume": "Continuar partida ({difficulty})",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado"
     },
     "difficulty": {
@@ -1176,7 +1176,7 @@
       "hintRepeats": "{length} fichas, {colors} colores que pueden repetirse, {attempts} intentos"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "sound": "Sonidos",
       "numbers": "Mostrar números en los colores",
@@ -1272,7 +1272,7 @@
       "play": "Nueva partida",
       "continue": "Continuar partida",
       "generating": "Generando puzzle...",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "solved": "Resueltos {value}"
@@ -1283,7 +1283,7 @@
       "hard": "Difícil"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "boardSize": "Tamaño del tablero",
       "difficulty": "Dificultad",
@@ -1356,13 +1356,13 @@
       "subtitle": "Cada toque invierte la casilla y sus cuatro vecinas.\n¡Apaga todas las luces del tablero con la menor cantidad de toques posible!",
       "tagline": "Apaga todas las luces con la menor cantidad de toques.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "bestMoves": "Menos toques {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "boardSize": "Tamaño del tablero",
       "sound": "Sonido de los toques",
@@ -1429,14 +1429,14 @@
       "tagline": "Arma las cuatro pilas, del As al Rey.",
       "play": "Nueva partida",
       "continue": "Continuar partida",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "wins": "Victorias {wins} de {played}",
       "bestTime": "Mejor tiempo {value}",
       "bestMoves": "Menos jugadas {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "draw": "Cartas que se sacan del mazo",
       "draw1": "Sacar 1",
@@ -1532,14 +1532,14 @@
       "subtitle": "¡Encierra, voltea y domina el tablero!\nCada jugada voltea las fichas del rival atrapadas entre las tuyas. Termina con más fichas de tu color para ganar.",
       "tagline": "Voltea las fichas del rival y termina con más fichas de tu color.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "modeCpu": "Contra la computadora · {difficulty}",
       "modeLocal": "2 jugadores en el mismo dispositivo",
       "record": "Victorias {wins} · Derrotas {losses} · Empates {draws}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "mode": "Modo de juego",
       "modeCpu": "Contra la computadora",
@@ -1634,13 +1634,13 @@
       "difficulty": "Dificultad",
       "play": "Nuevo juego",
       "resume": "Continuar partida",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "solved": "Resueltos {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "conflicts": "Resaltar conflictos",
       "conflictsHint": "Marca en rojo los números repetidos en una fila o columna y las regiones completas cuya cuenta no cierra.",
@@ -1709,7 +1709,7 @@
       "subtitle": "Gira, acelera y dispara para despejar el cielo.\nCada roca grande se parte en dos más pequeñas, y el espacio se llena cada vez más.\n¿Cuántas oleadas aguantas?",
       "tagline": "Rompe las rocas antes de que te golpeen.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir puntuación"
     },
     "hud": {
@@ -1719,7 +1719,7 @@
       "share": "Compartir"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "fireMode": "Disparo",
       "autoFire": "Automático",
@@ -1787,7 +1787,7 @@
       "subtitle": "La marea empieza en la esquina superior izquierda.\nEn cada jugada cambia de color y se traga las casillas vecinas de ese color. ¡Pinta todo el tablero antes de quedarte sin jugadas!",
       "tagline": "Extiende un color por todo el tablero en pocas jugadas.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestMoves": "Menos jugadas {value}",
       "bestTime": "Mejor tiempo {value}",
@@ -1810,7 +1810,7 @@
       "pink": "Rosa"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "level": "Tamaño del tablero",
       "sound": "Sonido de las jugadas",
@@ -1879,7 +1879,7 @@
       "subtitle": "¡Rebota la pelota, rompe los ladrillos y limpia el nivel!\nSon 12 niveles creados para Puzzled, con ladrillos reforzados, acero y potenciadores.\n¿Hasta qué nivel llegas con tres vidas?",
       "tagline": "Rebota la pelota y rompe todos los ladrillos.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir puntuación"
     },
     "hud": {
@@ -1892,7 +1892,7 @@
       "share": "Compartir"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "ballSpeed": "Velocidad de la pelota",
       "speed": {
@@ -1992,14 +1992,14 @@
       "difficulty": "Dificultad",
       "play": "Nuevo puzzle",
       "continue": "Continuar partida",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "generating": "Generando puzzle…",
       "bestTime": "Mejor tiempo {value}",
       "solved": "Resueltos {count}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "showErrors": "Mostrar errores",
       "showErrorsHint": "Marca en rojo los dígitos repetidos y las sumas que superaron el total.",
@@ -2070,7 +2070,7 @@
       "layout": "Montaje",
       "tiles": "{count} fichas",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "wins": "Victorias {value}"
@@ -2081,7 +2081,7 @@
       "muralha": "Muralla"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "sound": "Sonidos de las fichas",
       "highlight": "Resaltar fichas libres",

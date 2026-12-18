@@ -6,6 +6,9 @@ import { SiteChrome } from "@/components/site-chrome";
 import { htmlLang, type Language } from "@/lib/i18n";
 import "@/app/globals.css";
 
+/** Conta do Google AdSense (a mesma do ads.txt). */
+export const ADSENSE_CLIENT = "ca-pub-8041117169271031";
+
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
   weight: ["600", "800"],
@@ -28,6 +31,16 @@ const sans = Inter({
 export function RootShell({ language, children }: { language: Language; children: ReactNode }) {
   return (
     <html lang={htmlLang[language]} className={`${display.variable} ${sans.variable}`}>
+      <head>
+        {/* Verificação do site e anúncios automáticos do AdSense. Script puro (não next/script),
+            porque o AdSense não aceita o atributo data-nscript que o next/script adiciona. */}
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="bg-ground font-sans text-ink antialiased">
         <LanguageProvider language={language}>
           <SiteChrome>{children}</SiteChrome>

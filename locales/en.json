@@ -45,7 +45,7 @@
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
-    "description": "Sudoku, Snake, Slide and Tetris under one roof, with strategy guides to help you play better every time.",
+    "description": "Over 20 logic and reflex games under one roof, with strategy guides to help you play better every time.",
     "play": "Sudoku",
     "playSnake": "Snake",
     "playSlide": "Slide",
@@ -215,15 +215,17 @@
   "about": {
     "title": "About Puzzled",
     "intro": "Puzzled is a straight-to-the-point site for people who enjoy puzzles and classic games.",
-    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a better Snake route, a cleaner Slide Puzzle solution, or a calmer Tetris decision.",
+    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a Minesweeper deduction, a well-planned Solitaire move, or a calmer Tetris decision.",
     "games": {
       "title": "What you can find here",
-      "body": "Each game was chosen because it combines simple rules with depth, making brain development possible in a playful and effortless way.",
+      "body": "Each game was chosen because it combines simple rules with depth. They all run right in the browser, on a computer or a phone, with no sign-up, and each one has an article about its history and strategy.",
       "items": [
-        "Online Sudoku with candidates, marks, print mode, and pattern filters",
-        "Online Snake with scoring, special foods, boost, and local best score",
-        "Slide Puzzle with numbered tiles, timer, and move counter",
-        "Online Tetris with tetrominoes, hold, preview, local ranking, and lines to clear"
+        "Number puzzles: Sudoku, Killer Sudoku, Diagonal Sudoku, Kakuro, Calcudoku, Binary Puzzle (Takuzu) and 2048",
+        "Logic and deduction: Minesweeper, Nonogram, Color Code, Lights Out, Color Tide, Sliding Puzzle and Box Pusher",
+        "Cards and tiles: Solitaire, Mahjong Solitaire and Memory Game",
+        "Strategy against the computer or a friend: Reversi and Four in a Row",
+        "Reflex: Tetris, Snake, Brick Breaker, Meteors and Paddle Rally",
+        "Themed Word Search"
       ]
     },
     "purpose": {
@@ -264,24 +266,97 @@
     "topicBusiness": "Talk about partnerships, publishing, content, press, or business opportunities."
   },
   "privacy": {
-    "title": "Privacy",
-    "description": "At this time, Puzzled game features use the browser's local storage to keep preferences, progress, and records on this device.",
-    "localTitle": "What is saved locally",
-    "localBody": "Local storage is space inside your browser. Puzzled uses it to remember simple choices and preserve matches. This data stays on the device and browser where you played; it does not create an account and does not become a public profile.",
-    "localItemLanguage": "Language chosen in the site selector.",
-    "localItemSudoku": "Saved Sudoku state when a match is in progress.",
-    "localItemSnake": "Snake settings and local best score.",
-    "localItemSlide": "Slide Puzzle settings, records, and recent result.",
-    "localItemTetris": "Tetris settings, high score, local ranking, and preferences.",
-    "localItemBoxes": "Box Pusher settings, records and current level.",
-    "noAccountTitle": "No Puzzled account",
-    "noAccountBody": "Puzzled does not ask you to log in before playing. In the current state of the site, game progress is not synchronized across different phones, computers, or browsers.",
-    "controlTitle": "How to delete this data",
-    "controlBody": "You can delete local data by clearing site data in your browser settings. If you do, language, settings, saved games, records, and local rankings may return to their initial state.",
-    "changesTitle": "Future changes",
-    "changesBody": "If Puzzled starts using accounts, a database, online sync, or new storage methods, this page should be updated to explain what changed and why.",
-    "contactLink": "Ask about privacy",
-    "localItemSolitaire": "Solitaire settings, records, latest result and game in progress."
+    "title": "Privacy Policy",
+    "description": "This page explains what data Puzzled (puzzled.com.br) uses, why, who else may receive it (such as Google, which serves ads on the site) and how you can control it.",
+    "updated": "Last updated: December 18, 2026",
+    "contactLink": "Contact us about privacy",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": "Puzzled is an independent website of logic, reasoning and reflex games, with articles about the history and strategy of those games. For any privacy matter, reach us through the contact page."
+      },
+      {
+        "title": "What is saved in your browser",
+        "body": "The games use your browser's local storage (localStorage) to keep simple things, without creating an account or profile:",
+        "items": [
+          "the language chosen in the site selector;",
+          "each game's settings (difficulty, board size, sound and similar);",
+          "games in progress, best scores, local rankings and the latest result."
+        ],
+        "note": "This data stays only on the device and browser where you played and is not sent to our servers."
+      },
+      {
+        "title": "Google AdSense ads and cookies",
+        "body": "Puzzled shows ads from Google AdSense. Google and other third-party vendors use cookies and similar identifiers to serve ads based on prior visits to this and other websites. Advertising cookies enable Google and its partners to serve ads based on your visits to Puzzled and other sites on the internet, and to measure ad performance and prevent fraud. Google processes this data under its own privacy policy.",
+        "items": [
+          "You can opt out of personalized advertising in Google's Ads Settings.",
+          "You can also opt out of third-party vendor cookies at aboutads.info (US) or youronlinechoices.eu (Europe).",
+          "For visitors from the European Economic Area, the UK and Switzerland, we ask for consent before using cookies for personalized ads, through the consent message shown by Google."
+        ],
+        "links": [
+          {
+            "label": "How Google uses data from partner sites",
+            "href": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Google Ads Settings",
+            "href": "https://adssettings.google.com"
+          },
+          {
+            "label": "aboutads.info",
+            "href": "https://www.aboutads.info/choices/"
+          },
+          {
+            "label": "youronlinechoices.eu",
+            "href": "https://www.youronlinechoices.eu/"
+          },
+          {
+            "label": "Google Privacy Policy",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Visit statistics",
+        "body": "We use Vercel Web Analytics to learn, in aggregate, which pages are visited most, where visits come from and on which kind of device. This tool does not use cookies and does not identify you individually.",
+        "links": [
+          {
+            "label": "Vercel Web Analytics privacy",
+            "href": "https://vercel.com/docs/analytics/privacy-policy"
+          }
+        ]
+      },
+      {
+        "title": "Affiliate links",
+        "body": "Some product recommendations on the site are Mercado Livre affiliate links, marked as \"affiliate\". If you buy something after clicking, Puzzled may earn a commission at no extra cost to you. When you click, you leave Puzzled and the destination site's privacy policy applies.",
+        "links": [
+          {
+            "label": "Mercado Livre privacy",
+            "href": "https://www.mercadolivre.com.br/privacidade"
+          }
+        ]
+      },
+      {
+        "title": "No sign-up",
+        "body": "Puzzled does not ask for a login, name, email or any other personal data to play. If you write to us through the contact page, we will use your email only to reply."
+      },
+      {
+        "title": "Children",
+        "body": "The games are for all ages, but Puzzled does not knowingly collect personal data from children. If you are responsible for a child and believe they sent us personal data, contact us so we can delete it."
+      },
+      {
+        "title": "Your rights (GDPR and LGPD)",
+        "body": "You may ask for information about the data we process, its correction or deletion, and withdraw consent you have given. Game data lives in your browser and you can delete it yourself. For ad data, use Google's controls above. For anything else, contact us through the contact page."
+      },
+      {
+        "title": "How to delete your data and cookies",
+        "body": "Clear the site's data and cookies in your browser settings. Language, settings, saved games and best scores will return to their initial state. You can also block third-party cookies in your browser; the games keep working."
+      },
+      {
+        "title": "Changes to this policy",
+        "body": "If Puzzled starts using accounts, online sync or new partners, this page will be updated and the date at the top will change."
+      }
+    ]
   },
   "ads": {
     "recommendation": "Recommendation",

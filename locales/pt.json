@@ -45,7 +45,7 @@
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
-    "description": "Sudoku, Snake, Racha Cuca e Tetris em uma só casa, com guias de estratégia para você jogar cada vez melhor.",
+    "description": "Mais de 20 jogos de lógica e de reflexo em um só lugar, com guias de estratégia para você jogar cada vez melhor.",
     "play": "Sudoku",
     "playSnake": "Snake",
     "playSlide": "Racha Cuca",
@@ -215,15 +215,17 @@
   "about": {
     "title": "Sobre o Puzzled",
     "intro": "O Puzzled é um site direto ao ponto para quem curte puzzles e jogos clássicos.",
-    "introDetail": "Reunimos versões acessíveis de jogos clássicos, artigos que explicam suas histórias, regras, técnicas e estratégias. A ideia é utilizar jogos para estimular o raciocínio lógico, foco e concentração: seja com uma eliminação no Sudoku, uma rota melhor no Snake, uma solução mais limpa no Racha Cuca ou uma decisão mais calma no Tetris.",
+    "introDetail": "Reunimos versões acessíveis de jogos clássicos e artigos que explicam suas histórias, regras, técnicas e estratégias. A ideia é utilizar jogos para estimular o raciocínio lógico, foco e concentração: seja com uma eliminação no Sudoku, uma dedução no Campo minado, uma jogada pensada na Paciência ou uma decisão mais calma no Tetris.",
     "games": {
       "title": "O que você encontra aqui",
-      "body": "Cada jogo foi escolhido por combinar regras simples com profundidade, possibilitando o desenvolvimento cerebral de forma lúdica e sem esforço.",
+      "body": "Cada jogo foi escolhido por combinar regras simples com profundidade. Todos rodam direto no navegador, no computador ou no celular, sem cadastro, e cada um tem um artigo sobre sua história e estratégia.",
       "items": [
-        "Sudoku online com candidatos, marcações, impressão e filtros de padrões",
-        "Snake online com pontuação, comidas especiais, boost e recorde local",
-        "Racha Cuca com peças deslizantes, cronômetro e contador de movimentos",
-        "Tetris online com tetrominós, hold, preview, ranking local e linhas para limpar"
+        "Quebra-cabeças de números: Sudoku, Killer Sudoku, Sudoku Diagonal, Kakuro, Calcudoku, Binário (Takuzu) e 2048",
+        "Lógica e dedução: Campo minado, Nonograma, Senha, Apague as luzes, Maré de Cores, Racha Cuca e Empurra Caixas",
+        "Cartas e peças: Paciência, Mahjong Paciência e Jogo da memória",
+        "Estratégia contra o computador ou a dois: Reversi e Ligue 4",
+        "Reflexo: Tetris, Snake, Quebra-blocos, Meteoros e Rebatida",
+        "Caça-palavras por tema"
       ]
     },
     "purpose": {
@@ -264,24 +266,97 @@
     "topicBusiness": "Conversar sobre parcerias, divulgação, conteúdo, imprensa ou oportunidades comerciais."
   },
   "privacy": {
-    "title": "Privacidade",
-    "description": "Até o momento, os recursos dos jogos do Puzzled usam armazenamento local do navegador para manter preferências, progresso e recordes neste dispositivo.",
-    "localTitle": "O que fica salvo localmente",
-    "localBody": "Armazenamento local é um espaço do seu navegador. O Puzzled usa esse recurso para lembrar escolhas simples e preservar partidas. Esses dados ficam no dispositivo e no navegador onde você jogou; eles não criam uma conta e não formam um perfil público.",
-    "localItemLanguage": "Idioma escolhido no seletor do site.",
-    "localItemSudoku": "Estado salvo do Sudoku, quando há uma partida em andamento.",
-    "localItemSnake": "Configurações do Snake e melhor pontuação local.",
-    "localItemSlide": "Configurações, recordes e resultado recente do Racha Cuca.",
-    "localItemTetris": "Configurações, recorde, ranking local e preferências do Tetris.",
-    "localItemBoxes": "Configurações, recordes e fase atual do Empurra Caixas.",
-    "noAccountTitle": "Sem cadastro no Puzzled",
-    "noAccountBody": "O Puzzled não pede login para jogar. No estado atual do site, o progresso dos jogos não é sincronizado entre celulares, computadores ou navegadores diferentes.",
-    "controlTitle": "Como apagar esses dados",
-    "controlBody": "Você pode apagar os dados locais limpando os dados do site nas configurações do navegador. Se fizer isso, idioma, configurações, partidas salvas, recordes e rankings locais podem voltar ao estado inicial.",
-    "changesTitle": "Mudanças futuras",
-    "changesBody": "Se o Puzzled passar a usar contas, banco de dados, sincronização online ou novas formas de armazenamento, esta página será atualizada para explicar o que mudou e por quê.",
+    "title": "Política de Privacidade",
+    "description": "Esta página explica quais dados o Puzzled (puzzled.com.br) usa, por que usa, quem mais pode receber esses dados (como o Google, que exibe anúncios no site) e como você pode controlá-los.",
+    "updated": "Última atualização: 18 de dezembro de 2026",
     "contactLink": "Falar sobre privacidade",
-    "localItemSolitaire": "Configurações, recordes, último resultado e partida em andamento da Paciência."
+    "sections": [
+      {
+        "title": "Quem somos",
+        "body": "O Puzzled é um site independente de jogos de lógica, raciocínio e reflexo, com artigos sobre a história e a estratégia desses jogos. Para qualquer assunto sobre privacidade, fale conosco pela página de contato."
+      },
+      {
+        "title": "O que fica salvo no seu navegador",
+        "body": "Os jogos usam o armazenamento local do navegador (localStorage) para guardar coisas simples, sem criar conta nem perfil:",
+        "items": [
+          "idioma escolhido no seletor do site;",
+          "ajustes de cada jogo (dificuldade, tamanho do tabuleiro, som e similares);",
+          "partidas em andamento, recordes, rankings locais e o último resultado."
+        ],
+        "note": "Esses dados ficam só no dispositivo e no navegador onde você jogou e não são enviados para os nossos servidores."
+      },
+      {
+        "title": "Anúncios e cookies do Google AdSense",
+        "body": "O Puzzled exibe anúncios do Google AdSense. O Google e outros fornecedores terceiros usam cookies e identificadores parecidos para exibir anúncios com base em visitas anteriores a este e a outros sites. Os cookies de publicidade permitem que o Google e seus parceiros mostrem anúncios com base nas suas visitas ao Puzzled e a outros sites da internet, além de medir o desempenho dos anúncios e evitar fraudes. Esses dados são tratados pelo Google conforme a política de privacidade dele.",
+        "items": [
+          "Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google.",
+          "Também pode desativar cookies de fornecedores terceiros em aboutads.info (EUA) ou youronlinechoices.eu (Europa).",
+          "Para visitantes do Espaço Econômico Europeu, do Reino Unido e da Suíça, pedimos o consentimento antes de usar cookies para anúncios personalizados, por meio da mensagem de consentimento exibida pelo Google."
+        ],
+        "links": [
+          {
+            "label": "Como o Google usa dados de sites parceiros",
+            "href": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Configurações de anúncios do Google",
+            "href": "https://adssettings.google.com"
+          },
+          {
+            "label": "aboutads.info",
+            "href": "https://www.aboutads.info/choices/"
+          },
+          {
+            "label": "youronlinechoices.eu",
+            "href": "https://www.youronlinechoices.eu/"
+          },
+          {
+            "label": "Política de Privacidade do Google",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Estatísticas de acesso",
+        "body": "Usamos o Vercel Web Analytics para saber, de forma agregada, quais páginas são mais visitadas, de onde vêm as visitas e em que tipo de aparelho. Essa ferramenta não usa cookies e não identifica você individualmente.",
+        "links": [
+          {
+            "label": "Privacidade do Vercel Web Analytics",
+            "href": "https://vercel.com/docs/analytics/privacy-policy"
+          }
+        ]
+      },
+      {
+        "title": "Links de afiliado",
+        "body": "Algumas recomendações de produtos no site são links de afiliado do Mercado Livre, marcados como \"afiliado\". Se você comprar algo depois de clicar, o Puzzled pode receber uma comissão, sem custo extra para você. Ao clicar, você sai do Puzzled e passa a valer a política de privacidade do site de destino.",
+        "links": [
+          {
+            "label": "Privacidade do Mercado Livre",
+            "href": "https://www.mercadolivre.com.br/privacidade"
+          }
+        ]
+      },
+      {
+        "title": "Sem cadastro",
+        "body": "O Puzzled não pede login, nome, e-mail nem qualquer outro dado pessoal para jogar. Se você nos escrever pela página de contato, usaremos seu e-mail apenas para responder."
+      },
+      {
+        "title": "Crianças",
+        "body": "Os jogos são para todas as idades, mas o Puzzled não coleta intencionalmente dados pessoais de crianças. Se você é responsável por uma criança e acredita que ela nos enviou dados pessoais, fale conosco para que possamos apagá-los."
+      },
+      {
+        "title": "Seus direitos (LGPD e GDPR)",
+        "body": "Você pode pedir informações sobre os dados que tratamos, a correção ou a exclusão deles, e retirar um consentimento dado. Os dados de jogo ficam no seu navegador e você mesmo pode apagá-los. Para dados de anúncios, use os controles do Google acima. Para o resto, fale conosco pela página de contato."
+      },
+      {
+        "title": "Como apagar seus dados e cookies",
+        "body": "Limpe os dados do site e os cookies nas configurações do seu navegador. Idioma, ajustes, partidas salvas e recordes voltarão ao estado inicial. Você também pode bloquear cookies de terceiros no navegador; os jogos continuam funcionando."
+      },
+      {
+        "title": "Mudanças nesta política",
+        "body": "Se o Puzzled passar a usar contas, sincronização online ou novos parceiros, esta página será atualizada e a data no topo será alterada."
+      }
+    ]
   },
   "ads": {
     "recommendation": "Recomendação",

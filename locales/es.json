@@ -45,7 +45,7 @@
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
-    "description": "Sudoku, Snake, Slide y Tetris en un solo lugar, con guías de estrategia para que juegues cada vez mejor.",
+    "description": "Más de 20 juegos de lógica y de reflejos en un solo lugar, con guías de estrategia para que juegues cada vez mejor.",
     "play": "Sudoku",
     "playSnake": "Snake",
     "playSlide": "Slide",
@@ -215,15 +215,17 @@
   "about": {
     "title": "Acerca de Puzzled",
     "intro": "Puzzled es un sitio directo al punto para quienes disfrutan puzzles y juegos clásicos.",
-    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una mejor ruta en Snake, una solución más limpia en Slide Puzzle o una decisión más tranquila en Tetris.",
+    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una deducción en Buscaminas, una jugada pensada en el Solitario o una decisión más tranquila en Tetris.",
     "games": {
       "title": "Qué encuentras aquí",
-      "body": "Cada juego fue elegido por combinar reglas simples con profundidad, haciendo posible el desarrollo cerebral de forma lúdica y sin esfuerzo.",
+      "body": "Cada juego fue elegido por combinar reglas simples con profundidad. Todos funcionan directo en el navegador, en la computadora o el celular, sin registro, y cada uno tiene un artículo sobre su historia y estrategia.",
       "items": [
-        "Sudoku online con candidatos, marcas, impresión y filtros de patrones",
-        "Snake online con puntuación, comidas especiales, boost y récord local",
-        "Slide Puzzle con piezas numeradas, cronómetro y contador de movimientos",
-        "Tetris online con tetrominós, hold, preview, ranking local y líneas para limpiar"
+        "Rompecabezas de números: Sudoku, Killer Sudoku, Sudoku Diagonal, Kakuro, Calcudoku, Binario (Takuzu) y 2048",
+        "Lógica y deducción: Buscaminas, Nonograma, Código de colores, Apaga las luces, Marea de Colores, Rompecabezas deslizante y Empuja Cajas",
+        "Cartas y fichas: Solitario, Mahjong Solitario y Juego de memoria",
+        "Estrategia contra la computadora o entre dos: Reversi y Cuatro en raya",
+        "Reflejos: Tetris, Snake, Rompebloques, Meteoros y Rebote",
+        "Sopa de letras por temas"
       ]
     },
     "purpose": {
@@ -264,24 +266,97 @@
     "topicBusiness": "Conversar sobre alianzas, publicación, contenido, prensa u oportunidades comerciales."
   },
   "privacy": {
-    "title": "Privacidad",
-    "description": "Hasta el momento, los recursos de los juegos de Puzzled usan el almacenamiento local del navegador para conservar preferencias, progreso y récords en este dispositivo.",
-    "localTitle": "Qué se guarda localmente",
-    "localBody": "El almacenamiento local es un espacio dentro de tu navegador. Puzzled usa este recurso para recordar elecciones simples y conservar partidas. Estos datos quedan en el dispositivo y en el navegador donde jugaste; no crean una cuenta y no forman un perfil público.",
-    "localItemLanguage": "Idioma elegido en el selector del sitio.",
-    "localItemSudoku": "Estado guardado del Sudoku cuando hay una partida en curso.",
-    "localItemSnake": "Configuración de Snake y mejor puntuación local.",
-    "localItemSlide": "Configuración, récords y resultado reciente de Slide Puzzle.",
-    "localItemTetris": "Configuración, récord, ranking local y preferencias de Tetris.",
-    "localItemBoxes": "Configuración, récords y nivel actual de Empuja Cajas.",
-    "noAccountTitle": "Sin cuenta en Puzzled",
-    "noAccountBody": "Puzzled no pide iniciar sesión para jugar. En el estado actual del sitio, el progreso de los juegos no se sincroniza entre teléfonos, computadoras o navegadores diferentes.",
-    "controlTitle": "Cómo borrar estos datos",
-    "controlBody": "Puedes borrar los datos locales limpiando los datos del sitio en la configuración del navegador. Si lo haces, idioma, configuración, partidas guardadas, récords y rankings locales pueden volver al estado inicial.",
-    "changesTitle": "Cambios futuros",
-    "changesBody": "Si Puzzled empieza a usar cuentas, base de datos, sincronización online o nuevas formas de almacenamiento, esta página deberá actualizarse para explicar qué cambió y por qué.",
+    "title": "Política de Privacidad",
+    "description": "Esta página explica qué datos usa Puzzled (puzzled.com.br), por qué los usa, quién más puede recibirlos (como Google, que muestra anuncios en el sitio) y cómo puedes controlarlos.",
+    "updated": "Última actualización: 18 de diciembre de 2026",
     "contactLink": "Hablar sobre privacidad",
-    "localItemSolitaire": "Configuración, récords, último resultado y partida en curso del Solitario."
+    "sections": [
+      {
+        "title": "Quiénes somos",
+        "body": "Puzzled es un sitio independiente de juegos de lógica, razonamiento y reflejos, con artículos sobre la historia y la estrategia de esos juegos. Para cualquier asunto de privacidad, escríbenos desde la página de contacto."
+      },
+      {
+        "title": "Qué se guarda en tu navegador",
+        "body": "Los juegos usan el almacenamiento local del navegador (localStorage) para guardar cosas simples, sin crear cuenta ni perfil:",
+        "items": [
+          "el idioma elegido en el selector del sitio;",
+          "los ajustes de cada juego (dificultad, tamaño del tablero, sonido y similares);",
+          "partidas en curso, récords, rankings locales y el último resultado."
+        ],
+        "note": "Estos datos quedan solo en el dispositivo y el navegador donde jugaste y no se envían a nuestros servidores."
+      },
+      {
+        "title": "Anuncios y cookies de Google AdSense",
+        "body": "Puzzled muestra anuncios de Google AdSense. Google y otros proveedores externos usan cookies e identificadores similares para mostrar anuncios basados en visitas anteriores a este y a otros sitios. Las cookies publicitarias permiten que Google y sus socios muestren anuncios basados en tus visitas a Puzzled y a otros sitios de internet, además de medir el rendimiento de los anuncios y prevenir fraudes. Google trata estos datos según su propia política de privacidad.",
+        "items": [
+          "Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google.",
+          "También puedes desactivar las cookies de proveedores externos en aboutads.info (EE. UU.) o youronlinechoices.eu (Europa).",
+          "Para visitantes del Espacio Económico Europeo, el Reino Unido y Suiza, pedimos el consentimiento antes de usar cookies para anuncios personalizados, mediante el mensaje de consentimiento que muestra Google."
+        ],
+        "links": [
+          {
+            "label": "Cómo usa Google los datos de sitios asociados",
+            "href": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Configuración de anuncios de Google",
+            "href": "https://adssettings.google.com"
+          },
+          {
+            "label": "aboutads.info",
+            "href": "https://www.aboutads.info/choices/"
+          },
+          {
+            "label": "youronlinechoices.eu",
+            "href": "https://www.youronlinechoices.eu/"
+          },
+          {
+            "label": "Política de Privacidad de Google",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Estadísticas de visitas",
+        "body": "Usamos Vercel Web Analytics para saber, de forma agregada, qué páginas se visitan más, de dónde vienen las visitas y en qué tipo de dispositivo. Esta herramienta no usa cookies y no te identifica individualmente.",
+        "links": [
+          {
+            "label": "Privacidad de Vercel Web Analytics",
+            "href": "https://vercel.com/docs/analytics/privacy-policy"
+          }
+        ]
+      },
+      {
+        "title": "Enlaces de afiliado",
+        "body": "Algunas recomendaciones de productos en el sitio son enlaces de afiliado de Mercado Libre, marcados como \"afiliado\". Si compras algo después de hacer clic, Puzzled puede recibir una comisión, sin costo extra para ti. Al hacer clic, sales de Puzzled y se aplica la política de privacidad del sitio de destino.",
+        "links": [
+          {
+            "label": "Privacidad de Mercado Libre",
+            "href": "https://www.mercadolivre.com.br/privacidade"
+          }
+        ]
+      },
+      {
+        "title": "Sin registro",
+        "body": "Puzzled no pide inicio de sesión, nombre, correo ni ningún otro dato personal para jugar. Si nos escribes desde la página de contacto, usaremos tu correo solo para responder."
+      },
+      {
+        "title": "Niños",
+        "body": "Los juegos son para todas las edades, pero Puzzled no recopila intencionalmente datos personales de niños. Si eres responsable de un niño y crees que nos envió datos personales, escríbenos para que podamos borrarlos."
+      },
+      {
+        "title": "Tus derechos (RGPD y LGPD)",
+        "body": "Puedes pedir información sobre los datos que tratamos, su corrección o eliminación, y retirar un consentimiento dado. Los datos de juego están en tu navegador y puedes borrarlos tú mismo. Para los datos de anuncios, usa los controles de Google indicados arriba. Para lo demás, escríbenos desde la página de contacto."
+      },
+      {
+        "title": "Cómo borrar tus datos y cookies",
+        "body": "Borra los datos del sitio y las cookies en la configuración de tu navegador. Idioma, ajustes, partidas guardadas y récords volverán a su estado inicial. También puedes bloquear las cookies de terceros en el navegador; los juegos siguen funcionando."
+      },
+      {
+        "title": "Cambios en esta política",
+        "body": "Si Puzzled empieza a usar cuentas, sincronización en línea o nuevos socios, esta página se actualizará y cambiará la fecha de arriba."
+      }
+    ]
   },
   "ads": {
     "recommendation": "Recomendación",

@@ -40,7 +40,8 @@
     "nonogram": "Nonograma",
     "reversi": "Reversi",
     "flood": "Maré de Cores",
-    "kakuro": "Kakuro"
+    "kakuro": "Kakuro",
+    "reviewBoard": "Revisar tabuleiro"
   },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",

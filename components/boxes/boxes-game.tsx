@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import {
   ArrowDown,
   ArrowLeft,
@@ -64,6 +65,11 @@ export function BoxesGame() {
   const worldName = t(`boxes.worlds.${level.world}`);
   const levelLabel = t("boxes.hud.level").replace("{world}", worldName).replace("{number}", String(level.number));
   const none = t("boxes.records.none");
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "victory";
   const isLast = level.index === game.levels.length - 1;
   const shareTemplate = t("boxes.share.message").replace("{level}", levelLabel);
@@ -225,7 +231,7 @@ export function BoxesGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div role="dialog" aria-modal="true" className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -263,6 +269,9 @@ export function BoxesGame() {
                   className="min-h-12 rounded-xl bg-ink px-4 py-3 font-semibold text-white"
                 >
                   {t("boxes.victory.retry")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <div className="grid grid-cols-2 gap-2">
                   <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">

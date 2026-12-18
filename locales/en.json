@@ -40,7 +40,8 @@
     "nonogram": "Nonogram",
     "reversi": "Reversi",
     "flood": "Color Tide",
-    "kakuro": "Kakuro"
+    "kakuro": "Kakuro",
+    "reviewBoard": "Review board"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",

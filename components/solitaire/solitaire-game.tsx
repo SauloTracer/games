@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { House, Lightbulb, Mouse, Settings, Share2, Undo2 } from "lucide-react";
 import {
   ActionButton,
@@ -92,6 +92,11 @@ export function SolitaireGame() {
     [cardLabel, t],
   );
 
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "victory";
   const foundationCount = game.foundations.reduce((total, pile) => total + pile.length, 0);
 
@@ -267,7 +272,7 @@ export function SolitaireGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div role="dialog" aria-modal="true" aria-labelledby="solitaire-victory" className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -293,6 +298,9 @@ export function SolitaireGame() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl bg-solitaire-soft px-4 py-3 font-semibold text-solitaire-ink">
                   {t("solitaire.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("solitaire.victory.menu")}

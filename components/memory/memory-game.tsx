@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { House, Mouse, Settings, Share2, Trophy } from "lucide-react";
 import {
   ActionButton,
@@ -67,6 +68,11 @@ export function MemoryGame() {
 
   const shareTemplate = t("memory.share.message");
   const copiedMessage = t("memory.share.copied");
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "victory";
   const shownLevel = inGame ? level : settings.level;
   const shownRecord = recordLabels(inGame ? currentRecord : menuRecord);
@@ -197,7 +203,7 @@ export function MemoryGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4" role="dialog" aria-modal="true" aria-labelledby="memory-victory-title">
             <div className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -223,6 +229,9 @@ export function MemoryGame() {
                 </button>
                 <button type="button" onClick={() => void shareResult(shareTemplate, copiedMessage)} className="min-h-12 rounded-xl border border-line-strong px-4 py-3 font-semibold text-ink">
                   {t("memory.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("memory.victory.menu")}

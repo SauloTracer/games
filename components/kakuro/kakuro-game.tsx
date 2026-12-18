@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { Delete, House, Keyboard, PencilLine, Settings, Share2, Undo2 } from "lucide-react";
 import {
   ActionButton,
@@ -69,6 +70,11 @@ export function KakuroGame() {
   );
   const solvedLabel = t("kakuro.menu.solved").replace("{count}", String(currentRecord.solved));
   const share = () => void game.shareResult(t("kakuro.share.message"), t("kakuro.share.copied"), difficultyLabel);
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = (screen === "playing" || screen === "victory") && puzzle !== null;
 
   const keypadButton = (digit: number, mobile: boolean) => (
@@ -273,7 +279,7 @@ export function KakuroGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div role="dialog" aria-modal="true" aria-labelledby="kakuro-victory-title" className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -303,6 +309,9 @@ export function KakuroGame() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl border border-line-strong bg-surface px-4 py-3 font-semibold text-ink">
                   {t("kakuro.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("kakuro.victory.menu")}

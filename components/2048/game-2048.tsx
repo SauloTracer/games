@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, House, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -60,6 +61,11 @@ export function Game2048() {
   );
   const share = () => void shareResult(t("2048.share.message"), t("2048.share.copied"));
 
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = (screen === "playing" || screen === "won" || screen === "over") && board;
   const score = inGame ? board.score : 0;
   const best = Math.max(currentRecord.bestScore, score);
@@ -183,7 +189,7 @@ export function Game2048() {
         }
       />
 
-      {(screen === "won" || screen === "over") && board ? (
+      {!reviewing && ((screen === "won" || screen === "over") && board) ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div role="dialog" aria-modal="true" aria-labelledby="g2048-result-title" className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -212,6 +218,9 @@ export function Game2048() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("2048.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("2048.victory.menu")}

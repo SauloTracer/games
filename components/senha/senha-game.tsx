@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { House, Keyboard, Mouse, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -70,6 +71,11 @@ export function SenhaGame() {
     });
   };
 
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "won" || screen === "lost";
   const shownDifficulty = inGame ? difficulty : settings.difficulty;
   const bestAttemptsLabel = (record: typeof currentRecord) =>
@@ -270,7 +276,7 @@ export function SenhaGame() {
         }
       />
 
-      {screen === "won" || screen === "lost" ? (
+      {!reviewing && (screen === "won" || screen === "lost") ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div
@@ -312,6 +318,9 @@ export function SenhaGame() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl border border-line-strong px-4 py-3 font-semibold text-ink">
                   {t("senha.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("senha.victory.menu")}

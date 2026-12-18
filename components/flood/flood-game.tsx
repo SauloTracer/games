@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { House, Keyboard, Mouse, RotateCcw, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -81,6 +82,11 @@ export function FloodGame() {
     onSelect: () => updateSettingsField("level", option.id),
   }));
 
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "victory" || screen === "defeat";
   const resultLevel = getLevel(lastResult?.level ?? settings.level);
   const movesLeft = Math.max(0, (lastResult?.moveLimit ?? moveLimit) - (lastResult?.moves ?? moves));
@@ -236,7 +242,7 @@ export function FloodGame() {
         }
       />
 
-      {screen === "victory" || screen === "defeat" ? (
+      {!reviewing && (screen === "victory" || screen === "defeat") ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div
@@ -284,6 +290,9 @@ export function FloodGame() {
                     {t("flood.menu.share")}
                   </button>
                 ) : null}
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
+                </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("flood.victory.menu")}
                 </button>

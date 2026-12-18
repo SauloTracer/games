@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { House, Keyboard, Mouse, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -63,6 +64,11 @@ export function CalcudokuGame() {
       t("calcudoku.share.copied"),
       difficultyName(lastResult?.difficulty ?? settings.difficulty),
     );
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const showBoard = puzzle && (screen === "playing" || screen === "victory");
 
   return (
@@ -223,7 +229,7 @@ export function CalcudokuGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div role="dialog" aria-modal="true" aria-labelledby="calcudoku-victory-title" className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -247,6 +253,9 @@ export function CalcudokuGame() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl border border-line-strong bg-surface px-4 py-3 font-semibold text-ink">
                   {t("calcudoku.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("calcudoku.victory.menu")}

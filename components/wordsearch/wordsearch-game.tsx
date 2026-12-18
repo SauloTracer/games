@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { House, Lightbulb, Mouse, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -60,6 +61,11 @@ export function WordsearchGame() {
     currentRecord.bestTimeSeconds === null ? t("wordsearch.records.none") : formatTime(currentRecord.bestTimeSeconds),
   );
   const completedLabel = t("wordsearch.menu.completed").replace("{value}", String(currentRecord.completed));
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = (screen === "playing" || screen === "victory") && puzzle !== null;
 
   const share = () => {
@@ -226,7 +232,7 @@ export function WordsearchGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -250,6 +256,9 @@ export function WordsearchGame() {
                 </button>
                 <button type="button" onClick={share} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("wordsearch.menu.share")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("wordsearch.victory.menu")}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { House, Mouse, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
@@ -71,6 +71,11 @@ export function SlideGame() {
     return "max-w-[42rem]";
   }, [settings.boardSize]);
 
+  // Fecha o resultado para revisar o tabuleiro final; volta a valer na próxima partida.
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    setReviewing(false);
+  }, [screen]);
   const inGame = screen === "playing" || screen === "victory";
 
   return (
@@ -210,7 +215,7 @@ export function SlideGame() {
         }
       />
 
-      {screen === "victory" ? (
+      {!reviewing && screen === "victory" ? (
         <BodyPortal>
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/60 p-4">
             <div className="w-full max-w-md rounded-[20px] bg-surface p-6 shadow-card">
@@ -229,6 +234,9 @@ export function SlideGame() {
               <div className="mt-6 grid gap-2">
                 <button type="button" onClick={() => void restartGame()} className="min-h-12 rounded-xl bg-ink px-4 py-3 font-semibold text-white">
                   {t("slide.victory.retry")}
+                </button>
+                <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
+                  {t("chrome.reviewBoard")}
                 </button>
                 <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("slide.victory.menu")}

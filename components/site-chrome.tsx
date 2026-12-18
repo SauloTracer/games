@@ -9,8 +9,8 @@ import { SiteFooter } from "@/components/site-footer";
 
 const LANGUAGES: Language[] = ["pt", "en", "es"];
 
-type GameId = "sudoku" | "snake" | "slide" | "tetris";
-const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris"];
+type GameId = "sudoku" | "snake" | "slide" | "tetris" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "solitaire" | "nonogram" | "reversi" | "flood" | "kakuro";
+const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch", "ligue4", "minesweeper", "solitaire", "nonogram", "reversi", "flood", "kakuro"];
 
 // Classes completas (o Tailwind precisa enxergar os nomes literalmente).
 const GAME_ACTIVE: Record<GameId, string> = {
@@ -18,6 +18,15 @@ const GAME_ACTIVE: Record<GameId, string> = {
   snake: "bg-snake-soft text-snake-ink",
   slide: "bg-slide-soft text-slide-ink",
   tetris: "bg-tetris-soft text-tetris-ink",
+  "2048": "bg-game2048-soft text-game2048-ink",
+  wordsearch: "bg-wordsearch-soft text-wordsearch-ink",
+  ligue4: "bg-ligue4-soft text-ligue4-ink",
+  minesweeper: "bg-minesweeper-soft text-minesweeper-ink",
+  solitaire: "bg-solitaire-soft text-solitaire-ink",
+  nonogram: "bg-nonogram-soft text-nonogram-ink",
+  reversi: "bg-reversi-soft text-reversi-ink",
+  flood: "bg-flood-soft text-flood-ink",
+  kakuro: "bg-kakuro-soft text-kakuro-ink",
 };
 
 const navLinkBase =
@@ -192,7 +201,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
           </Link>
 
           {game ? (
-            <nav aria-label={t("chrome.gamesNav")} className="hidden flex-1 items-center gap-1 md:flex">
+            <nav aria-label={t("chrome.gamesNav")} className="hidden min-w-0 flex-1 items-center gap-1 overflow-x-auto whitespace-nowrap [scrollbar-width:none] md:flex">
               {GAMES.map((id) => {
                 const active = id === game;
                 return (
@@ -200,7 +209,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
                     key={id}
                     href={`/${id}`}
                     aria-current={active ? "page" : undefined}
-                    className={`${navLinkBase} ${active ? `${GAME_ACTIVE[id]} font-bold` : "text-muted hover:bg-chip hover:text-ink"}`}
+                    className={`${navLinkBase} shrink-0 ${active ? `${GAME_ACTIVE[id]} font-bold` : "text-muted hover:bg-chip hover:text-ink"}`}
                   >
                     {t(`chrome.${id}`)}
                   </Link>

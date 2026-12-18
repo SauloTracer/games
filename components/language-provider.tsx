@@ -5,11 +5,18 @@ import { createContext, useCallback, useContext, useMemo, type ReactNode } from 
 import en from "@/locales/en.json";
 import es from "@/locales/es.json";
 import pt from "@/locales/pt.json";
+import memoryEn from "@/locales/memory/en.json";
+import memoryEs from "@/locales/memory/es.json";
+import memoryPt from "@/locales/memory/pt.json";
+import ligue4En from "@/locales/ligue4/en.json";
+import ligue4Es from "@/locales/ligue4/es.json";
+import ligue4Pt from "@/locales/ligue4/pt.json";
 import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 
 export type { Language } from "@/lib/i18n";
 
-type Messages = typeof en;
+// Jogos com textos em arquivo próprio (locales/<jogo>/) entram como mais um namespace.
+type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En };
 
 type LanguageContextValue = {
   language: Language;
@@ -22,7 +29,11 @@ type LanguageContextValue = {
 };
 
 const STORAGE_KEY = "puzzled-language";
-const dictionaries: Record<Language, Messages> = { en, pt, es };
+const dictionaries: Record<Language, Messages> = {
+  en: { ...en, memory: memoryEn, ligue4: ligue4En },
+  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt },
+  es: { ...es, memory: memoryEs, ligue4: ligue4Es },
+};
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
@@ -74,4 +85,24 @@ export function useLanguage() {
     throw new Error("useLanguage must be used within LanguageProvider");
   }
   return context;
+}
+
+/**
+ * Acrescenta textos ao dicionário do idioma atual só dentro de `children`. Serve para um jogo
+ * trazer o próprio namespace de i18n (ex.: { nonogram: {...} }) sem mexer em locales/*.json.
+ */
+export function MessagesExtension({
+  messages: extra,
+  children,
+}: {
+  messages: Partial<Record<Language, Record<string, unknown>>>;
+  children: ReactNode;
+}) {
+  const parent = useLanguage();
+  const value = useMemo(() => {
+    const messages = { ...parent.messages, ...(extra[parent.language] ?? {}) } as Messages;
+    return { ...parent, messages, t: (key: string) => getMessage(messages, key) };
+  }, [extra, parent]);
+
+  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }

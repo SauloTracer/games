@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "ligue4": "Cuatro en raya",
     "articles": "Artículos",
     "about": "Acerca",
     "contact": "Contacto",
@@ -30,7 +31,17 @@
       "en": "EN",
       "pt": "PT",
       "es": "ES"
-    }
+    },
+    "2048": "2048",
+    "wordsearch": "Sopa de letras",
+    "minesweeper": "Buscaminas",
+    "lights": "Apaga las luces",
+    "solitaire": "Solitario",
+    "nonogram": "Nonograma",
+    "reversi": "Reversi",
+    "flood": "Marea de Colores",
+    "kakuro": "Kakuro",
+    "reviewBoard": "Revisar tablero"
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
@@ -66,7 +77,7 @@
     "sudokuDescription": "Niveles de dificultad, candidatos y resaltados para entrenar técnicas.",
     "snakeDescription": "Comidas especiales, turbo y récord local. Funciona con el tacto.",
     "slideDescription": "Desliza las piezas hasta ponerlo todo en orden, con el menor número de movimientos.",
-    "tetrisDescription": "Encaja las piezas, limpia líneas y desafía a tus amigos en una sala.",
+    "tetrisDescription": "Encaja las piezas, limpia líneas y supera tu récord.",
     "playBoxes": "Empuja Cajas",
     "boxesDescription": "Empuja las cajas hasta los objetivos en 53 niveles con hielo, piedras, imanes y puertas.",
     "articlesTitle": "Aprende a jugar mejor",
@@ -74,7 +85,31 @@
     "readArticle": "Leer artículo",
     "minutes": "{minutes} min",
     "findsTitle": "Hallazgos para quienes aman los juegos",
-    "affiliateNote": "Enlaces de afiliado · Mercado Libre"
+    "affiliateNote": "Enlaces de afiliado · Mercado Libre",
+    "play2048": "2048",
+    "game2048Description": "Desliza las fichas, une números iguales y llega a 2048.",
+    "playWordsearch": "Sopa de letras",
+    "wordsearchDescription": "Encuentra las palabras escondidas por tema, en filas, columnas y diagonales.",
+    "playMinesweeper": "Buscaminas",
+    "minesweeperDescription": "Lee los números, deduce dónde están las minas y despeja el campo sin explotar.",
+    "playPaddle": "Rebote",
+    "paddleDescription": "Devuelve la pelota, vence a la computadora o reta a un amigo en el mismo dispositivo.",
+    "playSenha": "Código de colores",
+    "senhaDescription": "Descubre la combinación secreta de colores con las pistas de cada intento.",
+    "playLights": "Apaga las luces",
+    "lightsDescription": "Toca para invertir las luces vecinas y deja todo el tablero apagado.",
+    "playSolitaire": "Solitario",
+    "solitaireDescription": "El clásico de cartas: arma las cuatro pilas del As al Rey, arrastrando o tocando.",
+    "playNonogram": "Nonograma",
+    "nonogramDescription": "Usa las pistas de filas y columnas para pintar las casillas y revelar la figura.",
+    "playReversi": "Reversi",
+    "reversiDescription": "Encierra las fichas del rival y voltea el tablero, contra la computadora o entre dos.",
+    "playCalcudoku": "Calcudoku",
+    "calcudokuDescription": "Completa la cuadrícula sin repetir números y cierra la cuenta de cada región.",
+    "playFlood": "Marea de Colores",
+    "floodDescription": "Elige un color a la vez y extiende la marea hasta pintar todo el tablero.",
+    "playBreakout": "Rompebloques",
+    "breakoutDescription": "Rebota la pelota con la paleta y rompe todos los ladrillos de 12 niveles."
   },
   "articlesIndex": {
     "kicker": "Artículos",
@@ -245,7 +280,8 @@
     "controlBody": "Puedes borrar los datos locales limpiando los datos del sitio en la configuración del navegador. Si lo haces, idioma, configuración, partidas guardadas, récords y rankings locales pueden volver al estado inicial.",
     "changesTitle": "Cambios futuros",
     "changesBody": "Si Puzzled empieza a usar cuentas, base de datos, sincronización online o nuevas formas de almacenamiento, esta página deberá actualizarse para explicar qué cambió y por qué.",
-    "contactLink": "Hablar sobre privacidad"
+    "contactLink": "Hablar sobre privacidad",
+    "localItemSolitaire": "Configuración, récords, último resultado y partida en curso del Solitario."
   },
   "ads": {
     "recommendation": "Recomendación",
@@ -395,13 +431,53 @@
       "customizeHint": "Elige qué aparece en el panel. La elección se guarda en este navegador."
     }
   },
+  "killerSudoku": {
+    "title": "Killer Sudoku",
+    "homeDescription": "Sudoku sin números iniciales: suma las jaulas punteadas para descubrir cada casilla.",
+    "boardAriaLabel": "Tablero de Killer Sudoku",
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "Killer Sudoku: historia, combinaciones y la regla del 45",
+      "rules": "Completa cada fila, columna y bloque 3×3 con los números del 1 al 9, sin repetir. Los números de cada jaula punteada suman el valor de su esquina y tampoco se repiten dentro de ella.",
+      "tip": "Consejo: cada fila, columna y bloque suma 45. Si las jaulas de un bloque suman 38 y solo queda una casilla fuera de ellas, esa casilla vale 7. El botón Rellenar candidatos ya tiene en cuenta las sumas posibles.",
+      "time": "Tiempo",
+      "best": "Récord",
+      "newBest": "¡Nuevo récord!",
+      "assisted": "Con ayuda, no cuenta récord"
+    }
+  },
+  "diagonalSudoku": {
+    "title": "Sudoku Diagonal",
+    "homeDescription": "El Sudoku con una regla más: las dos diagonales también van del 1 al 9.",
+    "boardAriaLabel": "Tablero de Sudoku Diagonal",
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "Sudoku Diagonal: de dónde viene y cómo usar las diagonales",
+      "rules": "Completa cada fila, columna y bloque 3×3 con los números del 1 al 9, sin repetir. Las dos diagonales resaltadas también deben tener los números del 1 al 9, sin repetir.",
+      "tip": "Consejo: la casilla central está en las dos diagonales, y cada esquina de bloque en una diagonal ve cuatro regiones a la vez. Empieza por ahí.",
+      "time": "Tiempo",
+      "best": "Récord",
+      "newBest": "¡Nuevo récord!",
+      "assisted": "Con ayuda, no cuenta récord"
+    }
+  },
   "snake": {
     "title": "Snake",
     "menu": {
       "subtitle": "Desafía tus reflejos y supera tus límites!\nCada movimiento cuenta, cada punto es una conquista!\n¿Hasta dónde puedes llegar sin equivocarte?",
       "tagline": "Pon a prueba tus reflejos. ¿Hasta dónde llegas?",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir puntuación"
     },
     "hud": {
@@ -412,7 +488,7 @@
       "share": "Compartir"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "wallMode": "Tipo de pared",
       "wallWrap": "Cíclica",
@@ -474,13 +550,13 @@
       "subtitle": "Pon a prueba tu mente y supera tus límites!\nOrdena las piezas en orden ascendente — piensa rápido y demuestra que puedes dominar el Racha Cuca!",
       "tagline": "Ordena las piezas con la menor cantidad de movimientos.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "share": "Compartir resultado",
       "bestTime": "Mejor tiempo {value}",
       "bestMoves": "Menos movimientos {value}"
     },
     "settings": {
-      "title": "Configuración",
+      "title": "Ajustes",
       "back": "Volver",
       "boardSize": "Tamaño del tablero",
       "sound": "Sonido de movimiento",
@@ -539,7 +615,7 @@
       "subtitle": "A veces la vida parece un juego de Tetris: las piezas caen rápido, fuera de orden, y no siempre como queremos.\n\nPero cada encaje es una oportunidad para organizar el caos, transformando la presión en estrategia.\n\nNo todas las piezas van a ser perfectas, y está bien.\n\nEl secreto no es esperar la pieza ideal, sino aprender a jugar bien con lo que tienes.\n\nRespira, enfócate, gira las posibilidades... y sigue jugando.",
       "tagline": "Encaja las piezas, limpia líneas y supera tu récord.",
       "play": "Jugar",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "bestScore": "Récord local",
       "controlsTitle": "Controles",
       "goalTitle": "Objetivo",
@@ -550,7 +626,7 @@
       "mobile": "Mobile: desliza a la izquierda o derecha para mover, desliza hacia abajo para hard drop, desliza hacia arriba para hold, toca para rotar y usa el botón de pausa en la esquina superior izquierda."
     },
     "settings": {
-      "kicker": "Configuración",
+      "kicker": "Ajustes",
       "description": "Ajusta el ritmo de la partida, el comportamiento de las piezas y la capa sonora sin dispersar opciones desconectadas por la pantalla.",
       "summaryTitle": "Resumen",
       "summaryTheme": "Tema: {value}",
@@ -601,7 +677,7 @@
       "kicker": "Arcade Canvas",
       "title": "Tetris Canvas",
       "menu": "Menú",
-      "settings": "Configuración",
+      "settings": "Ajustes",
       "controlsTitle": "Controles",
       "controlMove": "Desktop: ← → mover",
       "controlRotate": "Desktop: ↑ rotar",
@@ -753,6 +829,1325 @@
     "articles": "Puzzled | Artículos | Historias de juegos y tutoriales",
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",
     "contact": "Contacto | Puzzled",
-    "privacy": "Privacidad | Puzzled"
+    "privacy": "Privacidad | Puzzled",
+    "minesweeper": "Buscaminas online | Juego de lógica gratis | Puzzled",
+    "reversi": "Reversi online gratis | Juega contra la computadora | Puzzled"
+  },
+  "2048": {
+    "title": "2048",
+    "menu": {
+      "subtitle": "¡Desliza, une y multiplica!\nCada par de números iguales se convierte en una sola ficha con el doble de valor. Planea tus jugadas y llega a la ficha 2048.",
+      "tagline": "Une números iguales hasta llegar a 2048.",
+      "play": "Jugar",
+      "continue": "Continuar partida",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestScore": "Récord {value}",
+      "bestTile": "Ficha mayor {value}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "sound": "Sonidos",
+      "animations": "Animaciones",
+      "soundOn": "Sonido activo",
+      "soundOff": "Sonido apagado"
+    },
+    "hud": {
+      "score": "Puntos {value}",
+      "tile": "Ficha mayor {value}",
+      "size": "Tablero {size}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "desktop": "Usa las flechas o W, A, S, D para deslizar todas las fichas a un lado a la vez.",
+      "mobile": "Desliza el dedo sobre el tablero para mover todas las fichas a un lado a la vez.",
+      "goal": "Cuando dos fichas iguales se encuentran, se unen en una con la suma de sus valores, que se añade a tu puntuación. En cada jugada aparece un 2 o un 4. Llega a 2048 antes de que se llene el tablero."
+    },
+    "victory": {
+      "title": "¡Llegaste a 2048!",
+      "description": "Formaste la ficha 2048. Puedes seguir jugando y buscar fichas aún mayores.",
+      "keepPlaying": "Seguir jugando",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "gameOver": {
+      "title": "Fin del juego",
+      "description": "El tablero se llenó y no quedan jugadas posibles."
+    },
+    "share": {
+      "message": "Hice {score} puntos en 2048 ({size}) y llegué a la ficha {tile}.",
+      "copied": "Texto de compartido copiado al portapapeles (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de 2048 y cómo llegar",
+      "score": "Puntos",
+      "best": "Récord",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySwipe": "Deslizar",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "boardLabel": "Tablero de 2048"
+    }
+  },
+  "wordsearch": {
+    "title": "Sopa de letras",
+    "menu": {
+      "subtitle": "¡Encuentra todas las palabras escondidas en la cuadrícula!\nPueden estar en horizontal, en vertical, en diagonal y, en difícil, incluso al revés.",
+      "tagline": "Encuentra todas las palabras del tema en el menor tiempo.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "completed": "Cuadrículas completas {value}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "difficulty": "Dificultad",
+      "theme": "Tema",
+      "sound": "Sonidos del juego"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "difficultyHint": {
+      "easy": "Cuadrícula de 10x10 con 8 palabras, solo en horizontal y vertical.",
+      "medium": "Cuadrícula de 12x12 con 10 palabras, incluidas las diagonales.",
+      "hard": "Cuadrícula de 14x14 con 12 palabras en todas las direcciones, también al revés."
+    },
+    "themes": {
+      "random": "Tema sorpresa",
+      "animals": "Animales",
+      "fruits": "Frutas",
+      "countries": "Países",
+      "sports": "Deportes",
+      "professions": "Profesiones",
+      "body": "Cuerpo humano",
+      "home": "Casa",
+      "nature": "Naturaleza"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Arrastra desde la primera hasta la última letra de una palabra, o toca la primera letra y después la última.",
+      "line2": "Las palabras aparecen sin tildes en la cuadrícula. Una pista muestra la primera letra de una palabra que falta, pero suma 10 segundos a tu tiempo.",
+      "line3": "Usa las flechas para moverte por la cuadrícula y Enter para marcar la primera y la última letra."
+    },
+    "victory": {
+      "title": "¡Cuadrícula completa!",
+      "description": "Encontraste todas las palabras.",
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}",
+      "retry": "Nueva cuadrícula",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Completé una sopa de letras {difficulty} de {theme} en {time} en Puzzled.",
+      "invite": "¡Ven a jugar a la sopa de letras conmigo en Puzzled!",
+      "copied": "Texto copiado al portapapeles. ¡Pégalo donde quieras compartirlo!"
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de la sopa de letras y cómo encontrar palabras más rápido",
+      "time": "Tiempo",
+      "found": "Halladas",
+      "wordsTitle": "Palabras · {found} de {total}",
+      "foundWord": "encontrada",
+      "boardLabel": "Cuadrícula de la sopa de letras",
+      "newGame": "Nueva cuadrícula",
+      "menu": "Menú",
+      "hint": "Pista",
+      "hintTitle": "Muestra la primera letra de una palabra (+{seconds} s)",
+      "hintsUsed": "Pistas usadas: {count}",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "keyDrag": "Arrastra",
+      "keyTap": "Toca inicio y fin"
+    }
+  },
+  "minesweeper": {
+    "title": "Buscaminas",
+    "menu": {
+      "subtitle": "Cada número indica cuántas minas hay escondidas a su alrededor.\nLee las pistas, coloca las banderas y abre todo el campo sin pisar ninguna mina.",
+      "tagline": "Usa los números para encontrar las minas y despeja el campo.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {wins} de {played}"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "detail": "{size} · {mines} minas"
+    },
+    "tool": {
+      "label": "Acción del toque",
+      "reveal": "Abrir",
+      "flag": "Bandera"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "difficulty": "Nivel",
+      "sound": "Sonidos",
+      "vibration": "Vibración en el móvil",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "board": {
+      "label": "Buscaminas",
+      "cell": "Fila {row}, columna {col}: {state}",
+      "hidden": "cerrada",
+      "flagged": "bandera",
+      "mine": "mina",
+      "empty": "vacía",
+      "wrongFlag": "bandera equivocada"
+    },
+    "help": {
+      "desktop": "Haz clic para abrir una casilla y usa el botón derecho (o la tecla F) para poner una bandera. Las flechas del teclado también recorren el campo.",
+      "mobile": "Toca para abrir una casilla y mantén pulsado para poner una bandera. Si lo prefieres, cambia la acción del toque a Bandera encima del campo.",
+      "numbers": "El número de una casilla indica cuántas minas hay en las 8 casillas que la rodean. El primer clic nunca cae en una mina.",
+      "chord": "Cuando un número ya tiene todas sus banderas alrededor, haz clic en él para abrir de una vez las demás casillas vecinas."
+    },
+    "victory": {
+      "title": "¡Campo despejado!",
+      "description": "Encontraste todas las minas sin hacer explotar ninguna.",
+      "newRecord": "¡Nuevo récord en este nivel!",
+      "retry": "Jugar de nuevo",
+      "viewBoard": "Ver el campo",
+      "menu": "Volver al menú"
+    },
+    "defeat": {
+      "title": "¡Bum!",
+      "description": "Pisaste una mina. Mira dónde estaban y vuelve a intentarlo."
+    },
+    "share": {
+      "won": "¡Despejé el Buscaminas en {difficulty} en {time}!",
+      "lost": "Me enfrenté al Buscaminas en {difficulty}. ¿Aceptas el reto?",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V para compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Buscaminas y cómo jugar sin adivinar",
+      "time": "Tiempo",
+      "mines": "Minas",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyRightClick": "Botón derecho",
+      "keyTap": "Toque",
+      "keyLongPress": "Mantener",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
+  },
+  "paddle": {
+    "title": "Rebote",
+    "menu": {
+      "subtitle": "Dos paletas, una pelota y ningún lugar donde esconderse.\nEnfrenta a la computadora o llama a alguien para jugar en el mismo dispositivo.\n¡Quien deje pasar la pelota pierde el punto!",
+      "tagline": "Devuélvela, acelérala y no la dejes pasar.",
+      "record": "{wins} victorias · mejor racha {streak}",
+      "cpu": "Jugar contra la computadora",
+      "versus": "2 jugadores",
+      "settings": "Ajustes"
+    },
+    "mode": {
+      "versus": "2 jugadores"
+    },
+    "players": {
+      "you": "Tú",
+      "cpu": "Computadora",
+      "p1": "Jugador 1",
+      "p2": "Jugador 2"
+    },
+    "hud": {
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "difficulty": "Nivel de la computadora",
+      "easy": "Fácil",
+      "normal": "Medio",
+      "hard": "Difícil",
+      "target": "Partida a",
+      "targetValue": "{count} puntos",
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "La pelota te espera. Reanuda cuando estés listo.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "won": "¡Ganaste!",
+      "lost": "Ganó la computadora",
+      "playerWins": "¡{player} gana!",
+      "description": "Marcador final: {left} a {right}. Peloteo más largo: {rally} golpes.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "records": {
+      "title": "Tus récords",
+      "wins": "Victorias en {difficulty}",
+      "streak": "Mejor racha",
+      "rally": "Peloteo más largo"
+    },
+    "help": {
+      "goal": "Golpea la pelota con tu paleta y haz que pase la paleta del rival. La pelota acelera con cada golpe, y el punto donde toca la paleta cambia el ángulo: en el centro vuelve recta y en las puntas sale inclinada. Gana quien llegue primero a los puntos de la partida.",
+      "desktop": "Teclado: contra la computadora, usa W y S o las flechas. En 2 jugadores, el Jugador 1 usa W y S y el Jugador 2 usa las flechas. También puedes mover la paleta pasando el ratón sobre el campo. P, Esc o espacio pausan.",
+      "mobile": "Táctil: arrastra el dedo sobre el campo para mover tu paleta. En 2 jugadores, cada uno usa su mitad de la pantalla; con el teléfono en horizontal es más cómodo."
+    },
+    "share": {
+      "won": "¡Le gané a la computadora en nivel {difficulty} en Rebote, {left} a {right}! 🏓",
+      "lost": "Perdí contra la computadora en nivel {difficulty} en Rebote, {left} a {right}. ¿Quién puede ganarle? 🏓",
+      "versus": "¡Nuestra partida de Rebote terminó {left} a {right}, con un peloteo de {rally} golpes! 🏓",
+      "record": "Ya le gané {wins} veces a la computadora en Rebote, con una racha de {streak}. ¿Aceptas el reto? 🏓",
+      "copied": "Texto copiado; pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "De los osciloscopios a los arcades: la historia de los juegos de paletas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "keyDrag": "Arrastrar"
+    }
+  },
+  "senha": {
+    "title": "Código de colores",
+    "menu": {
+      "subtitle": "Hay una combinación de colores escondida.\nPrueba combinaciones, lee las pistas y descifra el código antes de que se acaben los intentos.",
+      "tagline": "Descifra el código de colores en el menor número de intentos.",
+      "play": "Jugar",
+      "newGame": "Nueva partida",
+      "resume": "Continuar partida ({difficulty})",
+      "settings": "Ajustes",
+      "share": "Compartir resultado"
+    },
+    "difficulty": {
+      "label": "Nivel",
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "hintUnique": "{length} fichas, {colors} colores sin repetir, {attempts} intentos",
+      "hintRepeats": "{length} fichas, {colors} colores que pueden repetirse, {attempts} intentos"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "sound": "Sonidos",
+      "numbers": "Mostrar números en los colores",
+      "numbersHint": "Ayuda a distinguir los colores sin depender solo de la visión del color. Las teclas 1 a 8 eligen el color con ese número.",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "colors": {
+      "0": "Rojo",
+      "1": "Amarillo",
+      "2": "Verde",
+      "3": "Azul",
+      "4": "Naranja",
+      "5": "Morado",
+      "6": "Rosa",
+      "7": "Cian"
+    },
+    "board": {
+      "secret": "Código",
+      "attempt": "Intento {row}",
+      "slot": "Casilla {index}: {color}",
+      "empty": "vacía",
+      "feedback": "{exact} en la posición correcta, {partial} con el color correcto en otra posición",
+      "palette": "Colores",
+      "erase": "Borrar",
+      "submit": "Comprobar"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "attempts": "Intentos {value}"
+    },
+    "records": {
+      "title": "Récords · {difficulty}",
+      "none": "--",
+      "bestAttempts": "Menos intentos {value}",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {wins} de {played}"
+    },
+    "help": {
+      "line1": "Toca un color para ponerlo en la casilla marcada. Toca una casilla para elegirla; tócala otra vez para vaciarla. Con todas las casillas llenas, comprueba el intento.",
+      "line2": "Las pistas dicen cuántos colores son correctos, pero no cuáles. Usa cada intento para descartar posibilidades.",
+      "exact": "color y posición correctos",
+      "partial": "color correcto en otra posición",
+      "miss": "color que no está en el código",
+      "keyboard": "Con teclado, los números eligen colores, las flechas cambian de casilla, Backspace borra y Enter comprueba."
+    },
+    "victory": {
+      "title": "¡Código descifrado!",
+      "description": "Descifraste el código en {attempts} intentos.",
+      "descriptionOne": "¡Al primer intento! Eso es intuición.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "defeat": {
+      "title": "Esta vez no",
+      "description": "Se acabaron los intentos. Este era el código:"
+    },
+    "share": {
+      "won": "Descifré el Código de colores ({difficulty}) en {attempts}/{max} intentos en Puzzled.",
+      "lost": "El Código de colores ({difficulty}) me ganó en {max} intentos en Puzzled.",
+      "invite": "¿Puedes descifrar el código de colores? Juega en Puzzled.",
+      "copied": "Resultado copiado. Pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de los juegos de descifrar códigos y cómo jugar mejor",
+      "time": "Tiempo",
+      "attempts": "Intentos",
+      "remaining": "{count} códigos aún coinciden con las pistas.",
+      "remainingOne": "Solo 1 código coincide con las pistas. ¡Ya sabes cuál es!",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
+  },
+  "takuzu": {
+    "title": "Binario",
+    "home": {
+      "name": "Binario",
+      "description": "Llena la cuadrícula con 0 y 1, sin tres iguales seguidos y sin líneas repetidas."
+    },
+    "menu": {
+      "subtitle": "Un puzzle de lógica con solo dos símbolos.\nCompleta la cuadrícula con 0 y 1: la mitad de cada uno en cada fila y columna, nunca tres iguales seguidos y ninguna fila o columna repetida.",
+      "tagline": "Completa la cuadrícula con 0 y 1 siguiendo tres reglas simples.",
+      "play": "Nueva partida",
+      "continue": "Continuar partida",
+      "generating": "Generando puzzle...",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {value}"
+    },
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "difficulty": "Dificultad",
+      "easyHint": "Se resuelve solo con las reglas básicas: evitar tríos y completar la cuenta de 0 y 1.",
+      "mediumHint": "También pide la regla de que filas y columnas no pueden repetirse.",
+      "hardHint": "Pide probar un valor y darse cuenta de que rompe alguna regla más adelante.",
+      "sound": "Sonido al marcar",
+      "showErrors": "Resaltar casillas que rompen una regla",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "board": {
+      "label": "Tablero del Binario",
+      "cell": "Fila {row}, columna {col}: {value}",
+      "givenCell": "Fila {row}, columna {col}: {value} (fija)",
+      "empty": "vacía"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "hint": {
+      "wrong": "Esta casilla estaba mal y se borró.",
+      "filled": "Esta casilla se podía deducir ahora y se completó."
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla vacía para marcar 0, otra vez para 1 y una vez más para borrarla. Con el ratón, el botón derecho hace el camino inverso.",
+      "line2": "Cada fila y cada columna necesita la misma cantidad de 0 y 1, sin tres símbolos iguales seguidos.",
+      "line3": "No puede haber dos filas iguales ni dos columnas iguales. Cada puzzle tiene una única solución y se resuelve sin adivinar.",
+      "keyboard": "Con el teclado, usa las flechas para moverte por la cuadrícula, 0 y 1 para marcar y Supr para borrar."
+    },
+    "victory": {
+      "title": "Puzzle resuelto",
+      "description": "Todas las filas y columnas están equilibradas y son distintas entre sí.",
+      "retry": "Jugar otro",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví el Binario {size} ({difficulty}) en {time}.",
+      "copied": "Texto para compartir copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y las estrategias del Binario",
+      "time": "Tiempo",
+      "filled": "Completas",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "clear": "Limpiar",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
+  },
+  "lights": {
+    "title": "Apaga las luces",
+    "menu": {
+      "subtitle": "Cada toque invierte la casilla y sus cuatro vecinas.\n¡Apaga todas las luces del tablero con la menor cantidad de toques posible!",
+      "tagline": "Apaga todas las luces con la menor cantidad de toques.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "bestMoves": "Menos toques {value}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "boardSize": "Tamaño del tablero",
+      "sound": "Sonido de los toques",
+      "animations": "Animaciones",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "moves": "Toques {value}",
+      "size": "Tablero {size}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla: ella y sus vecinas de arriba, abajo y los lados cambian de estado, las encendidas se apagan y las apagadas se encienden.",
+      "line2": "Ganas cuando todas las luces están apagadas. Todos los niveles tienen solución, y la meta muestra la menor cantidad de toques posible.",
+      "line3": "Tocar dos veces la misma casilla deshace el toque, y el orden de los toques no cambia el resultado. La pista marca una casilla de la solución más corta, pero las partidas con pista no cuentan para los récords."
+    },
+    "victory": {
+      "title": "¡Luces apagadas!",
+      "perfect": "Solución perfecta: usaste la menor cantidad de toques posible.",
+      "description": "Apagaste todas las luces. Este nivel se puede resolver en {par} toques.",
+      "hintsUsed": "Pistas usadas: {count} (no cuentan para los récords)",
+      "retry": "Nuevo nivel",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Apagué todas las luces del tablero {size} en {time} con {moves} toques.",
+      "copied": "Texto para compartir copiado al portapapeles (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia de Apaga las luces",
+      "time": "Tiempo",
+      "moves": "Toques",
+      "lit": "Encendidas",
+      "par": "Meta: {value} toques",
+      "newGame": "Nuevo nivel",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "settings": "Ajustes",
+      "hint": "Pista",
+      "hintTitle": "Marca una casilla de la solución más corta",
+      "reset": "Reiniciar",
+      "resetTitle": "Vuelve este nivel al estado inicial",
+      "boardLabel": "Tablero de luces",
+      "cellOn": "Fila {row}, columna {col}: encendida",
+      "cellOff": "Fila {row}, columna {col}: apagada"
+    }
+  },
+  "solitaire": {
+    "title": "Solitario",
+    "menu": {
+      "subtitle": "El clásico juego de cartas, tal como lo recuerdas.\nLleva las 52 cartas a las cuatro fundaciones, del As al Rey, alternando colores en el tablero.",
+      "tagline": "Arma las cuatro pilas, del As al Rey.",
+      "play": "Nueva partida",
+      "continue": "Continuar partida",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "wins": "Victorias {wins} de {played}",
+      "bestTime": "Mejor tiempo {value}",
+      "bestMoves": "Menos jugadas {value}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "draw": "Cartas que se sacan del mazo",
+      "draw1": "Sacar 1",
+      "draw3": "Sacar 3",
+      "drawHint": "Sacar 3 es el modo tradicional y mucho más difícil. El cambio vale desde la próxima partida.",
+      "sound": "Sonidos",
+      "tapToMove": "Tocar una carta la mueve al mejor lugar",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "moves": "{value} jugadas"
+    },
+    "records": {
+      "title": "Récords · {mode}",
+      "none": "--"
+    },
+    "board": {
+      "stock": "Mazo: sacar cartas",
+      "recycle": "Devolver el descarte al mazo",
+      "waste": "Descarte",
+      "foundation": "Fundación",
+      "column": "Columna {n}"
+    },
+    "cards": {
+      "label": "{rank} de {suit}",
+      "hidden": "Carta boca abajo",
+      "ranks": {
+        "1": "As",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "Jota",
+        "12": "Reina",
+        "13": "Rey"
+      },
+      "suits": {
+        "spades": "picas",
+        "hearts": "corazones",
+        "diamonds": "diamantes",
+        "clubs": "tréboles"
+      }
+    },
+    "status": {
+      "noMoves": "No hay jugadas a la vista. Prueba a deshacer algunas jugadas o empieza una nueva partida."
+    },
+    "help": {
+      "line1": "Arrastra una carta (o una secuencia) a otra columna o a las fundaciones. Si prefieres, toca la carta y irá sola al mejor lugar.",
+      "line2": "En el tablero, las cartas bajan en orden y alternan colores: un 7 negro va sobre un 8 rojo. Solo un Rey puede ocupar una columna vacía.",
+      "line3": "Toca el mazo para sacar cartas. Cuando todo esté boca arriba, las cartas suben solas a las fundaciones."
+    },
+    "victory": {
+      "title": "¡Solitario resuelto!",
+      "description": "Las 52 cartas están en las fundaciones.",
+      "retry": "Jugar otra vez",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví el Solitario (sacando {draw}) en {time} con {moves} jugadas.",
+      "copied": "Texto copiado al portapapeles. ¡Pégalo donde quieras compartirlo!"
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Solitario y cómo ganar más partidas",
+      "time": "Tiempo",
+      "moves": "Jugadas",
+      "progress": "Progreso",
+      "cardsHome": "{count} de 52 cartas en las fundaciones",
+      "newGame": "Nueva partida",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "menu": "Menú",
+      "settings": "Ajustes",
+      "keyDrag": "Arrastra",
+      "keyTap": "Toca"
+    }
+  },
+  "reversi": {
+    "title": "Reversi",
+    "menu": {
+      "subtitle": "¡Encierra, voltea y domina el tablero!\nCada jugada voltea las fichas del rival atrapadas entre las tuyas. Termina con más fichas de tu color para ganar.",
+      "tagline": "Voltea las fichas del rival y termina con más fichas de tu color.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "modeCpu": "Contra la computadora · {difficulty}",
+      "modeLocal": "2 jugadores en el mismo dispositivo",
+      "record": "Victorias {wins} · Derrotas {losses} · Empates {draws}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "mode": "Modo de juego",
+      "modeCpu": "Contra la computadora",
+      "modeLocal": "2 jugadores",
+      "difficulty": "Dificultad",
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "color": "Tus fichas",
+      "colorBlack": "Negras (empiezan)",
+      "colorWhite": "Blancas",
+      "colorRandom": "Sorteo",
+      "hints": "Mostrar jugadas posibles",
+      "sound": "Sonido de las jugadas",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "black": "Negras",
+      "white": "Blancas",
+      "you": "Tú",
+      "cpu": "Computadora",
+      "turnYou": "Tu turno.",
+      "turnCpu": "La computadora está pensando…",
+      "turnBlack": "Turno de las negras.",
+      "turnWhite": "Turno de las blancas.",
+      "passed": "{player} no tenía jugada y pasó el turno.",
+      "moves": "Jugadas: {value}"
+    },
+    "records": {
+      "title": "Récords · {difficulty}",
+      "bestMargin": "Mayor victoria {value}",
+      "none": "--",
+      "localNote": "Las partidas de 2 jugadores no cuentan para los récords."
+    },
+    "board": {
+      "label": "Tablero de Reversi",
+      "black": "ficha negra",
+      "white": "ficha blanca",
+      "empty": "vacía",
+      "playHere": "jugada posible"
+    },
+    "help": {
+      "line1": "Haz clic o toca una casilla vacía que atrape una o más fichas del rival en línea recta, entre la ficha nueva y otra tuya. Las fichas atrapadas cambian a tu color.",
+      "line2": "Vale atrapar en horizontal, vertical y diagonal, en varias direcciones a la vez. Si no tienes jugada, pasas el turno.",
+      "line3": "La partida termina cuando nadie puede jugar. Gana quien tenga más fichas. Los puntos claros del tablero muestran dónde puedes jugar."
+    },
+    "result": {
+      "win": "¡Ganaste!",
+      "lose": "Ganó la computadora",
+      "draw": "Empate",
+      "blackWins": "¡Ganan las negras!",
+      "whiteWins": "¡Ganan las blancas!",
+      "score": "Negras {black} × {white} Blancas",
+      "level": "Nivel {difficulty}",
+      "retry": "Jugar de nuevo",
+      "review": "Ver tablero",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Terminé una partida de Reversi en Puzzled: negras {black} × {white} blancas.",
+      "copied": "Texto copiado al portapapeles; pégalo donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia del Reversi",
+      "newGame": "Nueva partida",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "settings": "Ajustes",
+      "share": "Compartir",
+      "keyClick": "Clic",
+      "keyTap": "Toque"
+    }
+  },
+  "calcudoku": {
+    "title": "Calcudoku",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil",
+      "expert": "Experto"
+    },
+    "menu": {
+      "subtitle": "Números, cuentas y pura lógica.\nCompleta la cuadrícula sin repetir números en filas y columnas y haz que cada región dé el resultado indicado en su esquina.",
+      "tagline": "Cierra la cuenta de cada región sin repetir números.",
+      "difficulty": "Dificultad",
+      "play": "Nuevo juego",
+      "resume": "Continuar partida",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {value}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "conflicts": "Resaltar conflictos",
+      "conflictsHint": "Marca en rojo los números repetidos en una fila o columna y las regiones completas cuya cuenta no cierra.",
+      "sound": "Sonidos",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}",
+      "hints": "Pistas usadas {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--"
+    },
+    "board": {
+      "cell": "Fila {row}, columna {col}: {value}. Región {cage}",
+      "empty": "vacía"
+    },
+    "pad": {
+      "erase": "Borrar",
+      "notes": "Notas",
+      "undo": "Deshacer",
+      "hint": "Pista",
+      "number": "Poner {value}"
+    },
+    "help": {
+      "line1": "Coloca los números del 1 al tamaño de la cuadrícula, sin repetir ninguno en la misma fila o columna.",
+      "line2": "Cada región de borde grueso muestra un resultado y una operación: sus números deben llegar a ese resultado. En la resta y la división, la cuenta va del mayor al menor.",
+      "line3": "Elige una casilla y toca un número. Usa Notas para apuntar posibilidades y Pista cuando te atasques (las partidas con pistas no cuentan para el récord de tiempo).",
+      "keyboard": "Escribe el número, muévete con las flechas, N activa las notas y Supr borra. Ctrl+Z deshace."
+    },
+    "victory": {
+      "title": "¡Cuadrícula resuelta!",
+      "description": "Todas las cuentas cierran y ningún número se repite.",
+      "withHints": "Resuelto con ayuda. Intenta el siguiente sin pistas para que cuente como récord.",
+      "retry": "Jugar otro",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví un Calcudoku {difficulty} ({size}) en {time} en Puzzled.",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y las estrategias del Calcudoku",
+      "time": "Tiempo",
+      "hints": "Pistas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
+  },
+  "meteoros": {
+    "title": "Meteoros",
+    "homeDescription": "Pilota la nave, rompe rocas espaciales y sobrevive a las oleadas. Funciona en pantallas táctiles.",
+    "menu": {
+      "subtitle": "Gira, acelera y dispara para despejar el cielo.\nCada roca grande se parte en dos más pequeñas, y el espacio se llena cada vez más.\n¿Cuántas oleadas aguantas?",
+      "tagline": "Rompe las rocas antes de que te golpeen.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir puntuación"
+    },
+    "hud": {
+      "bestScore": "Récord {score}",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "fireMode": "Disparo",
+      "autoFire": "Automático",
+      "singleFire": "Tiro a tiro",
+      "fireModeHint": "En automático, mantener el botón de disparo dispara sin parar. En tiro a tiro, cada toque o tecla dispara una vez.",
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "rocks": {
+      "title": "Rocas",
+      "large": "Grande",
+      "medium": "Mediana",
+      "small": "Pequeña",
+      "extraLife": "Vida extra cada {points} puntos."
+    },
+    "controls": {
+      "left": "Girar a la izquierda",
+      "right": "Girar a la derecha",
+      "thrust": "Acelerar",
+      "fire": "Disparar"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "Las rocas te esperan. Reanuda cuando estés listo.",
+      "resume": "Continuar"
+    },
+    "gameOver": {
+      "title": "Fin del juego",
+      "newRecord": "¡Nuevo récord!",
+      "description": "Hiciste {score} puntos y llegaste a la oleada {wave}.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "help": {
+      "desktop": "Teclado: ← y → (o A y D) giran la nave, ↑ (o W) acelera, la barra espaciadora dispara y P pausa.",
+      "mobile": "Táctil: usa los botones debajo del juego. A la izquierda giras la nave; a la derecha aceleras y disparas. Puedes mantener más de un botón a la vez.",
+      "goal": "Destruye todas las rocas para empezar la siguiente oleada. Las rocas grandes se parten en dos medianas, y las medianas en dos pequeñas. La nave conserva el impulso y cruza los bordes de la pantalla, así que acelera de a poco."
+    },
+    "share": {
+      "message": "¡Hice {score} puntos en Meteoros! ☄️🚀",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia de los juegos de nave contra meteoros",
+      "score": "Puntos",
+      "best": "Récord",
+      "lives": "Vidas",
+      "wave": "Oleada",
+      "waveTag": "Oleada {wave}",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "boardLabel": "Área de juego: la nave en el centro y rocas espaciales alrededor"
+    }
+  },
+  "flood": {
+    "title": "Marea de Colores",
+    "menu": {
+      "subtitle": "La marea empieza en la esquina superior izquierda.\nEn cada jugada cambia de color y se traga las casillas vecinas de ese color. ¡Pinta todo el tablero antes de quedarte sin jugadas!",
+      "tagline": "Extiende un color por todo el tablero en pocas jugadas.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestMoves": "Menos jugadas {value}",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {value}"
+    },
+    "levels": {
+      "small": "Pequeño",
+      "medium": "Mediano",
+      "large": "Grande",
+      "huge": "Gigante",
+      "detail": "{size} · {colors} colores"
+    },
+    "colors": {
+      "red": "Coral",
+      "yellow": "Amarillo",
+      "green": "Verde",
+      "blue": "Azul",
+      "purple": "Morado",
+      "navy": "Marino",
+      "pink": "Rosa"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "level": "Tamaño del tablero",
+      "sound": "Sonido de las jugadas",
+      "animations": "Animación de la marea",
+      "symbols": "Mostrar símbolos en los colores",
+      "symbolsHint": "Cada color tiene su propio símbolo, para jugar sin depender solo del tono."
+    },
+    "hud": {
+      "level": "{level} · {size}",
+      "colors": "{count} colores",
+      "moves": "Jugadas {value}/{limit}",
+      "time": "Tiempo {value}"
+    },
+    "records": {
+      "title": "Récords {size}",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Toca un color de la paleta (o cualquier casilla del tablero) para pintar la marea de ese color. Las casillas vecinas del mismo color pasan a formar parte de ella.",
+      "keys": "Con teclado, las teclas numéricas eligen el color correspondiente de la paleta.",
+      "line2": "Ganas cuando todo el tablero queda de un solo color sin pasar el límite de jugadas. El límite cambia en cada tablero y siempre se puede cumplir.",
+      "line3": "Consejo: mira dos jugadas por delante. A veces vale más abrir camino hacia un gran bloque de color que tomar las pocas casillas más cercanas."
+    },
+    "victory": {
+      "title": "¡Tablero inundado!",
+      "description": "Pintaste todo el tablero {size} y te sobraron {left} jugadas.",
+      "descriptionExact": "¡Pintaste todo el tablero {size} con la última jugada!",
+      "next": "Nuevo tablero",
+      "retry": "Repetir este tablero",
+      "menu": "Volver al menú"
+    },
+    "defeat": {
+      "title": "Se acabaron las jugadas",
+      "description": "La marea cubrió el {percent}% del tablero. Intenta de nuevo el mismo tablero o sortea otro."
+    },
+    "share": {
+      "message": "Inundé el tablero {size} de Marea de Colores en {moves} de {limit} jugadas.",
+      "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia y la estrategia de los juegos de inundar colores",
+      "moves": "Jugadas",
+      "time": "Tiempo",
+      "progress": "Tablero dominado",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "retry": "Repetir",
+      "retryTitle": "Reiniciar este mismo tablero",
+      "keyClick": "Clic",
+      "keyTap": "Toque",
+      "share": "Compartir",
+      "settings": "Ajustes",
+      "palette": "Colores",
+      "boardLabel": "Tablero {size}, {percent}% dominado"
+    }
+  },
+  "breakout": {
+    "title": "Rompebloques",
+    "menu": {
+      "subtitle": "¡Rebota la pelota, rompe los ladrillos y limpia el nivel!\nSon 12 niveles creados para Puzzled, con ladrillos reforzados, acero y potenciadores.\n¿Hasta qué nivel llegas con tres vidas?",
+      "tagline": "Rebota la pelota y rompe todos los ladrillos.",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir puntuación"
+    },
+    "hud": {
+      "bestScore": "Récord {score}",
+      "bestLevel": "Mejor nivel {level}/{total}",
+      "levelTag": "Nivel {level} · {name}",
+      "launchHint": "Toca o pulsa espacio para lanzar",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "share": "Compartir"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "ballSpeed": "Velocidad de la pelota",
+      "speed": {
+        "slow": "Lenta",
+        "normal": "Normal",
+        "fast": "Rápida"
+      },
+      "volume": "Volumen",
+      "mute": "Silenciar"
+    },
+    "levels": {
+      "warmup": "Calentamiento",
+      "pyramid": "Pirámide",
+      "checkers": "Damas",
+      "heart": "Corazón",
+      "fortress": "Fortaleza",
+      "waves": "Olas",
+      "diamond": "Diamante",
+      "corridors": "Pasillos",
+      "stairs": "Escalera",
+      "target": "Diana",
+      "rocket": "Cohete",
+      "finale": "Gran final"
+    },
+    "powerUps": {
+      "title": "Potenciadores",
+      "wide": "Paleta ancha",
+      "wideDetail": "durante 12 segundos",
+      "multi": "Multibola",
+      "multiDetail": "hasta 3 pelotas",
+      "slow": "Cámara lenta",
+      "slowDetail": "pelota más lenta por 9 s",
+      "life": "Vida extra",
+      "lifeDetail": "hasta 5 vidas"
+    },
+    "pause": {
+      "title": "Juego en pausa",
+      "description": "Respira. La pelota te espera.",
+      "resume": "Continuar"
+    },
+    "levelClear": {
+      "title": "¡Nivel superado!",
+      "description": "Limpiaste el nivel {level} y ya tienes {score} puntos. El bono incluye puntos por las vidas que te quedan.",
+      "next": "Siguiente nivel"
+    },
+    "victory": {
+      "title": "¡Ganaste!",
+      "description": "Superaste los 12 niveles. Puntuación final: {score}."
+    },
+    "gameOver": {
+      "title": "Game Over",
+      "description": "Hiciste {score} puntos y llegaste al nivel {level}.",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "help": {
+      "goal": "Rompe todos los ladrillos de colores para pasar de nivel. Si la pelota pasa la paleta, pierdes una vida. El punto donde la pelota toca la paleta define el ángulo: en el centro sube recta y en las puntas sale inclinada.",
+      "desktop": "Escritorio: mueve la paleta con el ratón, las flechas o A y D. Haz clic o pulsa espacio para lanzar la pelota y P para pausar.",
+      "mobile": "Móvil: arrastra el dedo sobre el tablero para mover la paleta y toca rápido para lanzar la pelota.",
+      "bricks": "Los ladrillos con borde blanco aguantan más de un golpe (los puntitos muestran cuántos faltan). Los de acero no se rompen. Golpear varios ladrillos sin que la pelota vuelva a la paleta aumenta los puntos."
+    },
+    "share": {
+      "message": "¡Hice {score} puntos en Rompebloques! 🧱💥",
+      "copied": "Texto copiado al portapapeles; pulsa Ctrl + V o usa el menú contextual \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Rompebloques: de la paleta del Pong a los niveles de ladrillos",
+      "score": "Puntos",
+      "best": "Récord",
+      "level": "Nivel",
+      "lives": "Vidas",
+      "newGame": "Nuevo juego",
+      "menu": "Menú",
+      "keySpace": "Espacio",
+      "keyMouse": "Ratón",
+      "keyDrag": "Arrastrar",
+      "keyTap": "Tocar"
+    }
+  },
+  "kakuro": {
+    "title": "Kakuro",
+    "homeDescription": "Un crucigrama de números: rellena las casillas para llegar a cada suma sin repetir dígitos.",
+    "difficulty": {
+      "easy": "Fácil",
+      "medium": "Medio",
+      "hard": "Difícil"
+    },
+    "menu": {
+      "subtitle": "Un crucigrama de números.\nCada secuencia de casillas blancas debe sumar la pista de su casilla negra, sin repetir dígitos. Cada puzzle tiene una única solución.",
+      "tagline": "Llega a cada suma sin repetir dígitos.",
+      "difficulty": "Dificultad",
+      "play": "Nuevo puzzle",
+      "continue": "Continuar partida",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "generating": "Generando puzzle…",
+      "bestTime": "Mejor tiempo {value}",
+      "solved": "Resueltos {count}"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "showErrors": "Mostrar errores",
+      "showErrorsHint": "Marca en rojo los dígitos repetidos y las sumas que superaron el total.",
+      "sound": "Sonidos",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "hud": {
+      "time": "Tiempo {value}"
+    },
+    "records": {
+      "title": "Récords",
+      "none": "--",
+      "solvedShort": "{count} resueltos"
+    },
+    "board": {
+      "cell": "Fila {row}, columna {col}: {value}",
+      "empty": "vacía",
+      "clue": "Pista {value}"
+    },
+    "combos": {
+      "title": "Combinaciones",
+      "run": "{sum} en {count} casillas",
+      "hint": "Tachadas: combinaciones que no incluyen los dígitos ya colocados en la secuencia."
+    },
+    "help": {
+      "line1": "Toca una casilla blanca y elige un dígito del 1 al 9. El número de arriba de una casilla negra es la suma de la secuencia a su derecha; el de abajo, la suma de la secuencia de debajo.",
+      "line2": "Una secuencia no puede repetir dígitos. Usa Notas para anotar candidatos y el cuadro de Combinaciones para ver qué grupos de dígitos forman cada suma.",
+      "line3": "Empieza por las sumas que tienen una sola combinación, como 3 en 2 casillas (1+2) o 17 en 2 casillas (8+9), y cruza filas con columnas.",
+      "keys": "Escribe 1–9 para rellenar, usa las flechas para moverte, 0 o Retroceso para borrar, N para alternar las notas y Ctrl+Z para deshacer."
+    },
+    "victory": {
+      "title": "¡Kakuro resuelto!",
+      "description": "Todas las sumas cuadran sin repetir dígitos.",
+      "retry": "Siguiente puzzle",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Resolví un Kakuro {difficulty} en {time} en Puzzled.",
+      "copied": "Texto copiado al portapapeles; pulsa Ctrl + V o usa \"Pegar\" donde quieras compartirlo."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Kakuro y cómo resolverlo",
+      "time": "Tiempo",
+      "difficulty": "Nivel",
+      "newGame": "Nuevo puzzle",
+      "menu": "Menú",
+      "undo": "Deshacer",
+      "erase": "Borrar",
+      "notes": "Notas",
+      "notesTitle": "Anotar candidatos (N)",
+      "share": "Compartir",
+      "settings": "Ajustes"
+    }
+  },
+  "mahjong": {
+    "title": "Mahjong Solitario",
+    "homeDescription": "Forma parejas de fichas libres y desarma la pila hasta dejar la mesa vacía.",
+    "menu": {
+      "subtitle": "Encuentra fichas iguales y quítalas de la mesa.\nSolo valen las fichas libres: nada encima y un lado abierto. Todas las partidas tienen solución.",
+      "tagline": "Forma parejas de fichas libres hasta vaciar la mesa.",
+      "layout": "Montaje",
+      "tiles": "{count} fichas",
+      "play": "Jugar",
+      "settings": "Ajustes",
+      "share": "Compartir resultado",
+      "bestTime": "Mejor tiempo {value}",
+      "wins": "Victorias {value}"
+    },
+    "layouts": {
+      "piramide": "Pirámide",
+      "fortaleza": "Fortaleza",
+      "muralha": "Muralla"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "back": "Volver",
+      "sound": "Sonidos de las fichas",
+      "highlight": "Resaltar fichas libres",
+      "highlightHelp": "Atenúa las fichas bloqueadas para que veas solo las que puedes quitar. Desactívalo para un reto mayor.",
+      "soundOn": "Sonido activado",
+      "soundOff": "Sonido desactivado"
+    },
+    "suits": {
+      "dots": "puntos",
+      "bars": "barras",
+      "glyphs": "círculo",
+      "winds": "viento",
+      "gems": "gema"
+    },
+    "board": {
+      "label": "Mesa de Mahjong",
+      "blocked": "bloqueada"
+    },
+    "records": {
+      "title": "Récords de este montaje",
+      "none": "--"
+    },
+    "notice": {
+      "blocked": "Esa ficha está bloqueada: primero quita las fichas de encima o de un lado.",
+      "noMoves": "No quedan parejas libres. Usa Deshacer o Barajar.",
+      "noSolution": "Desde aquí la mesa ya no se puede vaciar. Deshaz algunas jugadas o baraja las fichas.",
+      "stuck": "Las fichas que quedan están apiladas sin salida. Usa Deshacer o empieza de nuevo.",
+      "shuffled": "Fichas barajadas. Todavía hay un camino hasta el final.",
+      "copied": "Texto para compartir listo. Si no se abrió la ventana de compartir, se copió: solo pégalo."
+    },
+    "help": {
+      "line1": "Haz clic o toca dos fichas libres con el mismo dibujo para quitarlas de la mesa.",
+      "line2": "Una ficha está libre cuando no tiene ninguna ficha encima y su lado izquierdo o derecho está abierto. Las fichas bloqueadas se ven más apagadas.",
+      "line3": "¿No ves parejas? Pide una pista, deshaz la última jugada o baraja las fichas que quedan. Cada montaje se reparte con solución garantizada."
+    },
+    "victory": {
+      "title": "¡Mesa vacía!",
+      "description": "Quitaste todas las fichas del montaje.",
+      "time": "Tiempo {value}",
+      "shuffles": "Barajadas {value}",
+      "retry": "Jugar de nuevo",
+      "menu": "Volver al menú"
+    },
+    "share": {
+      "message": "Vacié la mesa del Mahjong Solitario ({layout}) en {time} en Puzzled.",
+      "invite": "Ven a jugar Mahjong Solitario en Puzzled."
+    },
+    "layout": {
+      "games": "Juegos",
+      "breadcrumb": "Ruta de navegación",
+      "howToPlay": "Cómo jugar",
+      "nextStep": "Siguiente paso",
+      "minutes": "{count} min",
+      "readArticle": "Leer el artículo",
+      "nextStepTitle": "La historia del Mahjong Solitario y cómo jugar mejor",
+      "time": "Tiempo",
+      "tilesLeft": "Fichas",
+      "movesAvailable": "Parejas libres ahora: {count}",
+      "hint": "Pista",
+      "undo": "Deshacer",
+      "shuffle": "Barajar",
+      "menu": "Menú",
+      "newGame": "Nueva partida",
+      "keyClick": "Clic",
+      "keyTap": "Toque"
+    }
   }
 }

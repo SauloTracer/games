@@ -1,0 +1,79 @@
+{
+  "title": "Jogo da memória",
+  "card": {
+    "description": "Vire as cartas e encontre todos os pares com o menor número de jogadas."
+  },
+  "privacyItem": "Configurações, recordes de tempo e jogadas e resultado recente do Jogo da memória.",
+  "menu": {
+    "subtitle": "Vire duas cartas por vez e lembre onde cada figura está.\nEncontre todos os pares no menor tempo e com o menor número de jogadas!",
+    "tagline": "Encontre todos os pares com o menor número de jogadas.",
+    "play": "Jogar",
+    "settings": "Ajustes",
+    "share": "Compartilhar resultado",
+    "bestTime": "Melhor tempo {value}",
+    "bestMoves": "Menos jogadas {value}"
+  },
+  "levels": {
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "expert": "Expert"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "level": "Nível (tamanho do tabuleiro)",
+    "pairs": "{count} pares",
+    "sound": "Sons",
+    "animations": "Animações",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado"
+  },
+  "board": {
+    "card": "Carta {n}",
+    "hidden": "virada para baixo"
+  },
+  "symbols": ["maçã", "âncora", "sino", "pássaro", "bolo", "carro", "gato", "nuvem", "coroa", "cachorro", "peixe", "flor", "joia", "fantasma", "coração", "chave", "folha", "lua", "nota musical", "avião", "foguete", "estrela", "sol", "guarda-chuva"],
+  "hud": {
+    "time": "Tempo {value}",
+    "moves": "Jogadas {value}"
+  },
+  "records": {
+    "title": "Recordes",
+    "none": "--"
+  },
+  "help": {
+    "line1": "Clique ou toque em uma carta para virá-la. A cada jogada, vire duas cartas.",
+    "line2": "Se as figuras forem iguais, o par fica aberto. Se forem diferentes, as cartas voltam a ficar viradas para baixo.",
+    "line3": "Cada par de cartas viradas conta uma jogada. O relógio começa na primeira carta."
+  },
+  "victory": {
+    "title": "Todos os pares encontrados!",
+    "description": "Você encontrou os {count} pares do tabuleiro.",
+    "newRecord": "Recorde",
+    "retry": "Jogar novamente",
+    "menu": "Voltar ao menu"
+  },
+  "share": {
+    "message": "Terminei o Jogo da memória {size} em {time} com {moves} jogadas.",
+    "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história do jogo da memória",
+    "time": "Tempo",
+    "moves": "Jogadas",
+    "pairs": "Pares",
+    "newGame": "Novo jogo",
+    "menu": "Menu",
+    "keyClick": "Clique",
+    "keyTap": "Toque",
+    "share": "Compartilhar",
+    "settings": "Ajustes"
+  }
+}

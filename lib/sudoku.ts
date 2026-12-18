@@ -1,5 +1,89 @@
 import type { Cell, Difficulty } from "@/lib/types";
 
+/**
+ * Regras extras das variantes (Sudoku Diagonal e Killer Sudoku). Sem regras, é o Sudoku clássico.
+ * - diagonals: as duas diagonais principais também não repetem números.
+ * - cages: gaiolas do Killer; cada uma soma `sum` e não repete números. Células em [linha, coluna].
+ */
+export type SudokuCage = { sum: number; cells: Array<[number, number]> };
+export type SudokuRules = { diagonals?: boolean; cages?: SudokuCage[] };
+
+function onMainDiagonal(row: number, col: number) {
+  return row === col;
+}
+
+function onAntiDiagonal(row: number, col: number) {
+  return row + col === 8;
+}
+
+export function isDiagonalCell(row: number, col: number) {
+  return onMainDiagonal(row, col) || onAntiDiagonal(row, col);
+}
+
+export function findCage(rules: SudokuRules | undefined, row: number, col: number) {
+  return rules?.cages?.find((cage) => cage.cells.some(([r, c]) => r === row && c === col));
+}
+
+/** Células que não podem repetir o número de (row, col) além de linha, coluna e bloco. */
+function extraPeers(rules: SudokuRules | undefined, row: number, col: number): Array<[number, number]> {
+  if (!rules) {
+    return [];
+  }
+  const peers: Array<[number, number]> = [];
+  if (rules.diagonals) {
+    for (let index = 0; index < 9; index += 1) {
+      if (onMainDiagonal(row, col) && index !== row) {
+        peers.push([index, index]);
+      }
+      if (onAntiDiagonal(row, col) && index !== row) {
+        peers.push([index, 8 - index]);
+      }
+    }
+  }
+  const cage = findCage(rules, row, col);
+  if (cage) {
+    for (const [r, c] of cage.cells) {
+      if (r !== row || c !== col) {
+        peers.push([r, c]);
+      }
+    }
+  }
+  return peers;
+}
+
+/** O número cabe na gaiola? Considera o que já está preenchido e se a soma ainda fecha. */
+function fitsCage(grid: number[][], cage: SudokuCage, row: number, col: number, value: number) {
+  let remaining = cage.sum - value;
+  let open = 0;
+  let used = 1 << value;
+  for (const [r, c] of cage.cells) {
+    if (r === row && c === col) {
+      continue;
+    }
+    const placed = grid[r][c];
+    if (placed) {
+      if (placed === value) {
+        return false;
+      }
+      used |= 1 << placed;
+      remaining -= placed;
+    } else {
+      open += 1;
+    }
+  }
+  if (open === 0) {
+    return remaining === 0;
+  }
+  // Menor e maior soma possível com `open` números ainda livres na gaiola.
+  const free = Array.from({ length: 9 }, (_, index) => index + 1).filter((digit) => !(used & (1 << digit)));
+  if (free.length < open) {
+    return false;
+  }
+  const min = free.slice(0, open).reduce((sum, digit) => sum + digit, 0);
+  const max = free.slice(-open).reduce((sum, digit) => sum + digit, 0);
+  return remaining >= min && remaining <= max;
+}
+
 export const difficultyLabels: Record<Difficulty, string> = {
   easy: "Easy",
   medium: "Medium",
@@ -47,7 +131,7 @@ export function serializeValues(board: Cell[][]) {
   return board.map((row) => row.map((cell) => cell.value ?? 0));
 }
 
-export function isValidPlacement(grid: number[][], row: number, col: number, value: number) {
+export function isValidPlacement(grid: number[][], row: number, col: number, value: number, rules?: SudokuRules) {
   for (let index = 0; index < 9; index += 1) {
     if (grid[row][index] === value || grid[index][col] === value) {
       return false;
@@ -64,10 +148,22 @@ export function isValidPlacement(grid: number[][], row: number, col: number, val
     }
   }
 
+  if (rules) {
+    for (const [r, c] of extraPeers(rules, row, col)) {
+      if (grid[r][c] === value) {
+        return false;
+      }
+    }
+    const cage = findCage(rules, row, col);
+    if (cage && !fitsCage(grid, cage, row, col, value)) {
+      return false;
+    }
+  }
+
   return true;
 }
 
-export function solveGrid(grid: number[][]): number[][] | null {
+export function solveGrid(grid: number[][], rules?: SudokuRules): number[][] | null {
   const copy = grid.map((row) => [...row]);
 
   function backtrack() {
@@ -78,7 +174,7 @@ export function solveGrid(grid: number[][]): number[][] | null {
         }
 
         for (let value = 1; value <= 9; value += 1) {
-          if (!isValidPlacement(copy, row, col, value)) {
+          if (!isValidPlacement(copy, row, col, value, rules)) {
             continue;
           }
 
@@ -99,31 +195,31 @@ export function solveGrid(grid: number[][]): number[][] | null {
   return backtrack() ? copy : null;
 }
 
-export function getCandidates(board: Cell[][], row: number, col: number) {
+export function getCandidates(board: Cell[][], row: number, col: number, rules?: SudokuRules) {
   if (board[row][col].value) {
     return [];
   }
 
   const grid = serializeValues(board);
   return Array.from({ length: 9 }, (_, index) => index + 1).filter((value) =>
-    isValidPlacement(grid, row, col, value),
+    isValidPlacement(grid, row, col, value, rules),
   );
 }
 
-export function autoFillCandidates(board: Cell[][]) {
+export function autoFillCandidates(board: Cell[][], rules?: SudokuRules) {
   return board.map((row, rowIndex) =>
     row.map((cell, colIndex) => {
       if (cell.given || cell.value) {
         return { ...cell, candidates: [], storedCandidates: [...cell.storedCandidates] };
       }
 
-      const candidates = getCandidates(board, rowIndex, colIndex);
+      const candidates = getCandidates(board, rowIndex, colIndex, rules);
       return { ...cell, candidates, storedCandidates: [...candidates] };
     }),
   );
 }
 
-export function removeCandidateFromPeers(board: Cell[][], row: number, col: number, value: number) {
+export function removeCandidateFromPeers(board: Cell[][], row: number, col: number, value: number, rules?: SudokuRules) {
   const blockRow = Math.floor(row / 3) * 3;
   const blockCol = Math.floor(col / 3) * 3;
 
@@ -148,10 +244,17 @@ export function removeCandidateFromPeers(board: Cell[][], row: number, col: numb
     }
   }
 
+  for (const [r, c] of extraPeers(rules, row, col)) {
+    if (!board[r][c].value) {
+      board[r][c].candidates = board[r][c].candidates.filter((candidate) => candidate !== value);
+      board[r][c].storedCandidates = board[r][c].storedCandidates.filter((candidate) => candidate !== value);
+    }
+  }
+
   return board;
 }
 
-export function promoteSingles(board: Cell[][]) {
+export function promoteSingles(board: Cell[][], rules?: SudokuRules) {
   const next = board.map((row) =>
     row.map((cell) => ({
       ...cell,
@@ -172,7 +275,7 @@ export function promoteSingles(board: Cell[][]) {
       cell.value = value;
       cell.candidates = [];
       cell.status = (value === cell.answer ? "correct" : "wrong") as Cell["status"];
-      removeCandidateFromPeers(next, row, col, value);
+      removeCandidateFromPeers(next, row, col, value, rules);
     }
   }
 

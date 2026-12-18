@@ -9,12 +9,32 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "killer-sudoku" | "sudoku-diagonal", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
+  "killer-sudoku": { pt: "Killer Sudoku", en: "Killer Sudoku", es: "Killer Sudoku" },
+  "sudoku-diagonal": { pt: "Sudoku Diagonal", en: "Diagonal Sudoku", es: "Sudoku Diagonal" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
   tetris: { pt: "Tetris", en: "Tetris", es: "Tetris" },
   boxes: { pt: "Empurra Caixas", en: "Box Pusher", es: "Empuja Cajas" },
+  memory: { pt: "Jogo da memória", en: "Memory Game", es: "Juego de memoria" },
+  "2048": { pt: "2048", en: "2048", es: "2048" },
+  wordsearch: { pt: "Caça-palavras", en: "Word Search", es: "Sopa de letras" },
+  ligue4: { pt: "Ligue 4", en: "Four in a Row", es: "Cuatro en raya" },
+  minesweeper: { pt: "Campo minado", en: "Minesweeper", es: "Buscaminas" },
+  paddle: { pt: "Rebatida", en: "Paddle Rally", es: "Rebote" },
+  senha: { pt: "Senha", en: "Color Code", es: "Código de colores" },
+  takuzu: { pt: "Binário (Takuzu)", en: "Binary Puzzle (Takuzu)", es: "Binario (Takuzu)" },
+  lights: { pt: "Apague as luzes", en: "Lights Out", es: "Apaga las luces" },
+  solitaire: { pt: "Paciência", en: "Solitaire (Klondike)", es: "Solitario (Klondike)" },
+  nonogram: { pt: "Nonograma | Picross", en: "Nonogram | Picross", es: "Nonograma | Picross" },
+  reversi: { pt: "Reversi", en: "Reversi", es: "Reversi" },
+  calcudoku: { pt: "Calcudoku", en: "Calcudoku", es: "Calcudoku" },
+  meteoros: { pt: "Meteoros", en: "Meteors", es: "Meteoros" },
+  flood: { pt: "Maré de Cores", en: "Color Tide", es: "Marea de Colores" },
+  breakout: { pt: "Quebra-blocos", en: "Brick Breaker", es: "Rompebloques" },
+  kakuro: { pt: "Kakuro", en: "Kakuro", es: "Kakuro" },
+  mahjong: { pt: "Mahjong Paciência", en: "Mahjong Solitaire", es: "Mahjong Solitario" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

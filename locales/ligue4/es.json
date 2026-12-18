@@ -1,0 +1,115 @@
+{
+  "title": "Cuatro en raya",
+  "card": {
+    "description": "Alinea 4 fichas antes que tu rival. Contra la computadora o con un amigo."
+  },
+  "menu": {
+    "subtitle": "Suelta las fichas, corta las líneas del rival y alinea cuatro en horizontal, vertical o diagonal.\nEnfréntate a la computadora en tres niveles o juega con alguien en el mismo dispositivo.",
+    "tagline": "Alinea cuatro fichas antes que tu rival.",
+    "play": "Jugar",
+    "settings": "Ajustes",
+    "share": "Compartir resultado"
+  },
+  "mode": {
+    "cpu": "Contra la computadora",
+    "local": "2 jugadores"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  "starter": {
+    "player": "Empiezo yo",
+    "cpu": "Empieza la computadora",
+    "alternate": "Alternar"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "mode": "Modo de juego",
+    "difficulty": "Dificultad",
+    "starter": "Quién empieza",
+    "sound": "Sonido de las fichas",
+    "animations": "Animación de caída",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "board": {
+    "label": "Tablero de Cuatro en raya, 7 columnas y 6 filas",
+    "column": "Soltar ficha en la columna {n}"
+  },
+  "hud": {
+    "vsCpu": "Computadora · {difficulty}",
+    "wins": "¡{name} ganó!",
+    "draw": "Empate: el tablero está lleno",
+    "thinking": "La computadora está pensando…",
+    "yourTurn": "Tu turno",
+    "turnOf": "Turno de {name}",
+    "ready": "Elige el modo y empieza",
+    "moves": "{value} fichas en el tablero"
+  },
+  "players": {
+    "p1": "Jugador 1",
+    "p2": "Jugador 2",
+    "you": "Tú",
+    "cpu": "Computadora"
+  },
+  "records": {
+    "title": "Récords · {difficulty}",
+    "wins": "Victorias {value}",
+    "bestStreak": "Mejor racha {value}",
+    "summary": "{wins} victorias · {losses} derrotas · {draws} empates",
+    "summaryWithLevel": "{difficulty}: {wins} V · {losses} D · {draws} E",
+    "fastestWin": "Victoria más rápida {value}",
+    "pieces": "{count} fichas",
+    "none": "--",
+    "session": "Marcador de esta sesión",
+    "playerWins": "{name}: {value}",
+    "draws": "Empates: {value}"
+  },
+  "share": {
+    "invite": "¡Ven a jugar Cuatro en raya conmigo en Puzzled!",
+    "win": "Le gané a la computadora en Cuatro en raya ({difficulty}) con {moves} fichas en el tablero.",
+    "loss": "La computadora me ganó en Cuatro en raya ({difficulty}). ¿Te animas?",
+    "draw": "Empaté con la computadora en Cuatro en raya ({difficulty}).",
+    "p1": "Partida de Cuatro en raya decidida en {moves} jugadas. ¿Quién quiere la revancha?",
+    "p2": "Partida de Cuatro en raya decidida en {moves} jugadas. ¿Quién quiere la revancha?",
+    "copied": "Texto copiado al portapapeles; usa Ctrl + V o el menú \"Pegar\" donde quieras compartirlo."
+  },
+  "help": {
+    "line1": "Haz clic o toca una columna para soltar tu ficha. Cae hasta el hueco libre más bajo.",
+    "keyboard": "Con teclado, elige la columna con las flechas y suelta con ↓ o Enter; las teclas 1 a 7 sueltan directamente.",
+    "line2": "Gana quien alinee cuatro fichas de su color en horizontal, vertical o diagonal. Si el tablero se llena, es empate.",
+    "line3": "Contra la computadora, elige Fácil, Medio o Difícil. En el modo 2 jugadores se turnan en el mismo dispositivo y el marcador de la sesión queda en el panel."
+  },
+  "result": {
+    "win": { "title": "¡Ganaste!", "description": "Cuatro en raya. La computadora no lo vio venir." },
+    "loss": { "title": "Ganó la computadora", "description": "Mira dónde se formó la línea y vuelve a intentarlo. Bloquear a tiempo marca la diferencia." },
+    "draw": { "title": "Empate", "description": "El tablero se llenó sin que nadie alineara cuatro fichas." },
+    "p1": { "title": "", "description": "¡Buena partida! El marcador de la sesión se actualizó." },
+    "p2": { "title": "", "description": "¡Buena partida! El marcador de la sesión se actualizó." },
+    "retry": "Jugar de nuevo",
+    "viewBoard": "Ver tablero",
+    "menu": "Volver al menú"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia y la estrategia del Cuatro en raya",
+    "moves": "Jugadas",
+    "streak": "Racha",
+    "score": "Marcador",
+    "undo": "Deshacer",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú",
+    "newGame": "Nuevo juego",
+    "keyClick": "Clic",
+    "keyTap": "Toque"
+  }
+}

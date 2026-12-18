@@ -5,10 +5,30 @@ import { absoluteUrl, htmlLang, locales, ogLocale, SITE_URL, type Language } fro
 export const pagePaths = {
   home: "/",
   sudoku: "/sudoku",
+  "killer-sudoku": "/killer-sudoku",
+  "sudoku-diagonal": "/sudoku-diagonal",
   snake: "/snake",
   slide: "/slide",
   tetris: "/tetris",
   boxes: "/boxes",
+  memory: "/memory",
+  "2048": "/2048",
+  wordsearch: "/wordsearch",
+  ligue4: "/ligue4",
+  minesweeper: "/minesweeper",
+  paddle: "/paddle",
+  senha: "/senha",
+  takuzu: "/takuzu",
+  lights: "/lights",
+  solitaire: "/solitaire",
+  nonogram: "/nonogram",
+  reversi: "/reversi",
+  calcudoku: "/calcudoku",
+  meteoros: "/meteoros",
+  flood: "/flood",
+  breakout: "/breakout",
+  kakuro: "/kakuro",
+  mahjong: "/mahjong",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -60,6 +80,46 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       description:
         "Juega Sudoku online gratis con candidatos, marcas, impresión, opción de compartir y filtros para patrones como X-Wing y Swordfish.",
       ogDescription: "Un tablero de Sudoku online con candidatos, marcas, impresión y herramientas de estudio.",
+    },
+  },
+  "killer-sudoku": {
+    pt: {
+      title: "Killer Sudoku online grátis | Puzzled",
+      description:
+        "Jogue Killer Sudoku online grátis: some as gaiolas, use a regra dos 45 e preencha o tabuleiro sem repetir números. Quatro níveis, candidatos e recorde de tempo.",
+      ogDescription: "Sudoku com gaiolas de soma, candidatos automáticos, quatro dificuldades e recorde de tempo no navegador.",
+    },
+    en: {
+      title: "Free online Killer Sudoku | Puzzled",
+      description:
+        "Play Killer Sudoku online for free: add up the cages, use the rule of 45 and fill the grid without repeating numbers. Four levels, candidates and a best-time record.",
+      ogDescription: "Sudoku with sum cages, automatic candidates, four difficulty levels and a best-time record in your browser.",
+    },
+    es: {
+      title: "Killer Sudoku online gratis | Puzzled",
+      description:
+        "Juega Killer Sudoku online gratis: suma las jaulas, usa la regla del 45 y completa el tablero sin repetir números. Cuatro niveles, candidatos y récord de tiempo.",
+      ogDescription: "Sudoku con jaulas de suma, candidatos automáticos, cuatro dificultades y récord de tiempo en el navegador.",
+    },
+  },
+  "sudoku-diagonal": {
+    pt: {
+      title: "Sudoku Diagonal online grátis | Sudoku X | Puzzled",
+      description:
+        "Jogue Sudoku Diagonal (Sudoku X) online grátis: além de linhas, colunas e blocos, as duas diagonais também têm os números de 1 a 9. Quatro níveis e recorde de tempo.",
+      ogDescription: "O Sudoku com as duas diagonais como regra extra, com candidatos, marcações e recorde de tempo.",
+    },
+    en: {
+      title: "Free online Diagonal Sudoku | Sudoku X | Puzzled",
+      description:
+        "Play Diagonal Sudoku (Sudoku X) online for free: besides rows, columns and boxes, both diagonals also hold the numbers 1 to 9. Four levels and a best-time record.",
+      ogDescription: "Sudoku with both diagonals as an extra rule, with candidates, marks and a best-time record.",
+    },
+    es: {
+      title: "Sudoku Diagonal online gratis | Sudoku X | Puzzled",
+      description:
+        "Juega Sudoku Diagonal (Sudoku X) online gratis: además de filas, columnas y bloques, las dos diagonales también tienen los números del 1 al 9. Cuatro niveles y récord de tiempo.",
+      ogDescription: "El Sudoku con las dos diagonales como regla extra, con candidatos, marcas y récord de tiempo.",
     },
   },
   snake: {
@@ -140,6 +200,366 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       description:
         "Juega Empuja Cajas online gratis: un puzzle tipo Sokoban con 53 niveles, cajas de hielo, piedras, imanes, botones y puertas. Deshaz jugadas y supera tus récords.",
       ogDescription: "Empuja las cajas hasta los objetivos en 53 niveles con hielo, piedras, imanes y puertas secretas.",
+    },
+  },
+  memory: {
+    pt: {
+      title: "Jogo da memória online grátis | Encontre os pares | Puzzled",
+      description:
+        "Jogue o Jogo da memória online grátis. Vire as cartas, encontre todos os pares em 4 níveis de tabuleiro e bata seus recordes de tempo e de jogadas.",
+      ogDescription: "Vire as cartas, encontre os pares e bata seus recordes de tempo e jogadas em 4 tamanhos de tabuleiro.",
+    },
+    en: {
+      title: "Free online Memory Game | Match the pairs | Puzzled",
+      description:
+        "Play the Memory Game online for free. Flip the cards, find every pair on 4 board sizes and beat your best time and fewest moves.",
+      ogDescription: "Flip the cards, match the pairs and beat your best time and moves on 4 board sizes.",
+    },
+    es: {
+      title: "Juego de memoria online gratis | Encuentra las parejas | Puzzled",
+      description:
+        "Juega al Juego de memoria online gratis. Voltea las cartas, encuentra todas las parejas en 4 tamaños de tablero y supera tus récords de tiempo y jugadas.",
+      ogDescription: "Voltea las cartas, encuentra las parejas y supera tus récords de tiempo y jugadas en 4 tamaños de tablero.",
+    },
+  },
+  "2048": {
+    pt: {
+      title: "2048 online grátis | Jogo de juntar números | Puzzled",
+      description:
+        "Jogue 2048 online grátis. Deslize as peças, junte números iguais, chegue ao bloco 2048 e bata seu recorde no teclado ou no toque do celular.",
+      ogDescription: "O puzzle de deslizar e somar números no navegador, com recorde local, tabuleiros de 3x3 a 6x6 e controles por toque e teclado.",
+    },
+    en: {
+      title: "Free online 2048 | Number merging puzzle | Puzzled",
+      description:
+        "Play 2048 online for free. Slide the tiles, merge equal numbers, reach the 2048 tile and beat your record with the keyboard or by swiping on your phone.",
+      ogDescription: "The slide-and-merge number puzzle in your browser, with a local record, 3x3 to 6x6 boards and touch and keyboard controls.",
+    },
+    es: {
+      title: "2048 online gratis | Juego de unir números | Puzzled",
+      description:
+        "Juega 2048 online gratis. Desliza las fichas, une números iguales, llega a la ficha 2048 y supera tu récord con el teclado o deslizando en el móvil.",
+      ogDescription: "El puzzle de deslizar y sumar números en el navegador, con récord local, tableros de 3x3 a 6x6 y controles táctiles y de teclado.",
+    },
+  },
+  wordsearch: {
+    pt: {
+      title: "Caça-palavras online grátis | Puzzled",
+      description:
+        "Jogue caça-palavras online grátis com temas como animais, frutas, países e esportes. Três níveis de dificuldade, dicas, recorde de tempo e controle por toque.",
+      ogDescription: "Encontre as palavras escondidas na grade, em linhas, colunas e diagonais, e bata seu melhor tempo.",
+    },
+    en: {
+      title: "Free online Word Search | Puzzled",
+      description:
+        "Play word search online for free with themes like animals, fruits, countries and sports. Three difficulty levels, hints, best-time records and touch controls.",
+      ogDescription: "Find the words hidden in the grid, across rows, columns and diagonals, and beat your best time.",
+    },
+    es: {
+      title: "Sopa de letras online gratis | Puzzled",
+      description:
+        "Juega a la sopa de letras online gratis con temas como animales, frutas, países y deportes. Tres niveles de dificultad, pistas, récord de tiempo y control táctil.",
+      ogDescription: "Encuentra las palabras escondidas en la cuadrícula, en filas, columnas y diagonales, y supera tu mejor tiempo.",
+    },
+  },
+  ligue4: {
+    pt: {
+      title: "Ligue 4 online grátis | Contra o computador ou 2 jogadores | Puzzled",
+      description:
+        "Jogue Ligue 4 online grátis. Alinhe quatro peças contra o computador em três níveis de dificuldade ou desafie um amigo no mesmo aparelho.",
+      ogDescription: "O clássico de alinhar quatro peças no navegador, com computador em três níveis, modo 2 jogadores e recordes.",
+    },
+    en: {
+      title: "Free online Four in a Row | Vs computer or 2 players | Puzzled",
+      description:
+        "Play Four in a Row online for free. Connect four pieces against the computer at three difficulty levels or challenge a friend on the same device.",
+      ogDescription: "The classic connect-four-pieces game in your browser, with a three-level computer, 2-player mode and records.",
+    },
+    es: {
+      title: "Cuatro en raya online gratis | Contra la computadora o 2 jugadores | Puzzled",
+      description:
+        "Juega Cuatro en raya online gratis. Alinea cuatro fichas contra la computadora en tres niveles de dificultad o reta a un amigo en el mismo dispositivo.",
+      ogDescription: "El clásico de alinear cuatro fichas en el navegador, con computadora en tres niveles, modo 2 jugadores y récords.",
+    },
+  },
+  minesweeper: {
+    pt: {
+      title: "Campo minado online | Jogo de lógica grátis | Puzzled",
+      description:
+        "Jogue Campo minado online grátis, nos níveis Fácil, Médio e Difícil. Use os números para deduzir onde estão as minas, marque bandeiras e bata seu recorde de tempo.",
+      ogDescription: "O clássico Campo minado no navegador e no celular: deduza as minas pelos números e limpe o campo.",
+    },
+    en: {
+      title: "Minesweeper online | Free logic game | Puzzled",
+      description:
+        "Play Minesweeper online for free on Easy, Medium and Hard. Use the numbers to deduce where the mines are, place flags and beat your best time.",
+      ogDescription: "Classic Minesweeper in your browser and on your phone: read the numbers, find the mines, clear the field.",
+    },
+    es: {
+      title: "Buscaminas online | Juego de lógica gratis | Puzzled",
+      description:
+        "Juega Buscaminas online gratis en Fácil, Medio y Difícil. Usa los números para deducir dónde están las minas, coloca banderas y supera tu mejor tiempo.",
+      ogDescription: "El clásico Buscaminas en el navegador y en el móvil: lee los números, encuentra las minas y despeja el campo.",
+    },
+  },
+  paddle: {
+    pt: {
+      title: "Rebatida online | Jogo de raquete e bola grátis | Puzzled",
+      description:
+        "Jogue Rebatida online grátis: um jogo de raquetes no estilo dos clássicos de fliperama. Enfrente o computador em três níveis ou jogue com um amigo no mesmo teclado ou celular.",
+      ogDescription: "Raquetes, bola e reflexo: desafie o computador ou um amigo no mesmo aparelho.",
+    },
+    en: {
+      title: "Paddle Rally online | Free paddle and ball game | Puzzled",
+      description:
+        "Play Paddle Rally online for free: a paddle game in the style of the arcade classics. Take on the computer at three levels or play a friend on the same keyboard or phone.",
+      ogDescription: "Paddles, a ball and quick reflexes: challenge the computer or a friend on the same device.",
+    },
+    es: {
+      title: "Rebote online | Juego de paletas y pelota gratis | Puzzled",
+      description:
+        "Juega Rebote online gratis: un juego de paletas al estilo de los clásicos de arcade. Enfrenta a la computadora en tres niveles o juega con un amigo en el mismo teclado o celular.",
+      ogDescription: "Paletas, pelota y reflejos: desafía a la computadora o a un amigo en el mismo dispositivo.",
+    },
+  },
+  senha: {
+    pt: {
+      title: "Senha online | Jogo de adivinhar cores grátis | Puzzled",
+      description:
+        "Jogue Senha online grátis. Descubra a combinação secreta de cores usando as dicas de cada tentativa, em três níveis, com recorde local e sem instalar nada.",
+      ogDescription: "Um jogo de dedução com cores: teste combinações, leia as dicas e quebre a senha em menos tentativas.",
+    },
+    en: {
+      title: "Color Code online | Free code-breaking game | Puzzled",
+      description:
+        "Play Color Code online for free. Crack the secret color combination using the clues from each guess, across three levels, with a local record and nothing to install.",
+      ogDescription: "A deduction game with colors: try combinations, read the clues and crack the code in fewer guesses.",
+    },
+    es: {
+      title: "Código de colores online | Juego de descifrar gratis | Puzzled",
+      description:
+        "Juega Código de colores online gratis. Descubre la combinación secreta de colores con las pistas de cada intento, en tres niveles, con récord local y sin instalar nada.",
+      ogDescription: "Un juego de deducción con colores: prueba combinaciones, lee las pistas y descifra el código en menos intentos.",
+    },
+  },
+  takuzu: {
+    pt: {
+      title: "Binário online | Takuzu grátis | Puzzled",
+      description:
+        "Jogue Binário (Takuzu) online grátis. Preencha a grade com 0 e 1 sem três iguais seguidos, com linhas equilibradas e sem repetição, em 4 tamanhos e 3 níveis.",
+      ogDescription: "O puzzle de lógica com 0 e 1: puzzles de solução única, do 6x6 fácil ao 12x12 difícil.",
+    },
+    en: {
+      title: "Online binary puzzle | Free Takuzu | Puzzled",
+      description:
+        "Play the binary puzzle (Takuzu) online for free. Fill the grid with 0s and 1s, no three in a row, balanced lines and no repeats, in 4 sizes and 3 levels.",
+      ogDescription: "The logic puzzle of 0s and 1s: unique-solution puzzles from an easy 6x6 to a hard 12x12.",
+    },
+    es: {
+      title: "Binario online | Takuzu gratis | Puzzled",
+      description:
+        "Juega al Binario (Takuzu) online gratis. Llena la cuadrícula con 0 y 1 sin tres iguales seguidos, con líneas equilibradas y sin repetir, en 4 tamaños y 3 niveles.",
+      ogDescription: "El puzzle de lógica de 0 y 1: puzzles de solución única, del 6x6 fácil al 12x12 difícil.",
+    },
+  },
+  lights: {
+    pt: {
+      title: "Apague as luzes online | Lights Out grátis | Puzzled",
+      description:
+        "Jogue Apague as luzes online grátis. Toque em uma casa para inverter ela e as vizinhas, apague todas as luzes e tente resolver no menor número de toques.",
+      ogDescription: "O clássico Lights Out no navegador: toda fase tem solução, com dica, recordes e tabuleiros de 3x3 a 7x7.",
+    },
+    en: {
+      title: "Online Lights Out | Free logic puzzle | Puzzled",
+      description:
+        "Play Lights Out online for free. Tap a cell to flip it and its neighbors, switch every light off and try to finish in the fewest taps.",
+      ogDescription: "The classic Lights Out in your browser: every level is solvable, with hints, records and boards from 3x3 to 7x7.",
+    },
+    es: {
+      title: "Apaga las luces online | Lights Out gratis | Puzzled",
+      description:
+        "Juega Apaga las luces online gratis. Toca una casilla para invertirla junto con sus vecinas, apaga todas las luces e intenta terminar con la menor cantidad de toques.",
+      ogDescription: "El clásico Lights Out en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
+    },
+  },
+  solitaire: {
+    pt: {
+      title: "Paciência online grátis | Klondike | Puzzled",
+      description:
+        "Jogue Paciência (Klondike) online grátis. Arraste ou toque nas cartas, vire 1 ou 3 do monte, desfaça jogadas, peça dicas e bata seus recordes sem instalar nada.",
+      ogDescription: "O clássico jogo de cartas no navegador, feito para mouse e toque, com dicas, desfazer e recordes locais.",
+    },
+    en: {
+      title: "Free online Solitaire | Klondike | Puzzled",
+      description:
+        "Play Klondike Solitaire online for free. Drag or tap the cards, draw 1 or 3 from the stock, undo moves, ask for hints and beat your records without installing anything.",
+      ogDescription: "The classic card game in your browser, built for mouse and touch, with hints, undo and local records.",
+    },
+    es: {
+      title: "Solitario online gratis | Klondike | Puzzled",
+      description:
+        "Juega al Solitario (Klondike) online gratis. Arrastra o toca las cartas, saca 1 o 3 del mazo, deshaz jugadas, pide pistas y supera tus récords sin instalar nada.",
+      ogDescription: "El clásico juego de cartas en el navegador, pensado para ratón y pantalla táctil, con pistas, deshacer y récords locales.",
+    },
+  },
+  nonogram: {
+    pt: {
+      title: "Nonograma online grátis | Picross | Puzzled",
+      description:
+        "Jogue Nonograma (Picross) online grátis. Use as pistas de linhas e colunas para pintar as casas certas e revelar a figura, em tabuleiros 5x5, 10x10 e 15x15 e com desafio do dia.",
+      ogDescription: "Puzzles de lógica com solução única: pinte as casas certas e revele a figura escondida.",
+    },
+    en: {
+      title: "Free online Nonogram | Picross | Puzzled",
+      description:
+        "Play Nonogram (Picross) online for free. Use the row and column clues to fill the right cells and reveal the picture, on 5x5, 10x10 and 15x15 boards with a daily challenge.",
+      ogDescription: "Logic puzzles with a unique solution: fill the right cells and reveal the hidden picture.",
+    },
+    es: {
+      title: "Nonograma online gratis | Picross | Puzzled",
+      description:
+        "Juega Nonograma (Picross) online gratis. Usa las pistas de filas y columnas para pintar las casillas correctas y revelar la figura, en tableros de 5x5, 10x10 y 15x15 y con desafío del día.",
+      ogDescription: "Puzzles de lógica con solución única: pinta las casillas correctas y revela la figura escondida.",
+    },
+  },
+  reversi: {
+    pt: {
+      title: "Reversi online grátis | Jogue contra o computador | Puzzled",
+      description:
+        "Jogue Reversi online grátis contra o computador em três níveis ou com 2 jogadores no mesmo aparelho. Cerque as peças do adversário, vire o tabuleiro e domine os cantos.",
+      ogDescription: "O clássico jogo de tabuleiro de peças pretas e brancas, contra o computador ou a dois no mesmo aparelho.",
+    },
+    en: {
+      title: "Free online Reversi | Play against the computer | Puzzled",
+      description:
+        "Play Reversi online for free against the computer at three levels or with 2 players on the same device. Outflank your opponent's discs, flip the board and take the corners.",
+      ogDescription: "The classic black-and-white disc board game, against the computer or with two players on one device.",
+    },
+    es: {
+      title: "Reversi online gratis | Juega contra la computadora | Puzzled",
+      description:
+        "Juega Reversi online gratis contra la computadora en tres niveles o con 2 jugadores en el mismo dispositivo. Encierra las fichas del rival, voltea el tablero y domina las esquinas.",
+      ogDescription: "El clásico juego de tablero de fichas negras y blancas, contra la computadora o entre dos en el mismo dispositivo.",
+    },
+  },
+  calcudoku: {
+    pt: {
+      title: "Calcudoku online grátis | Puzzle de contas | Puzzled",
+      description:
+        "Jogue Calcudoku online grátis. Preencha a grade sem repetir números em linhas e colunas e feche a conta de cada região com soma, subtração, multiplicação e divisão.",
+      ogDescription: "Um puzzle de lógica e contas: grade de números sem repetição, regiões com operações e quatro níveis de dificuldade.",
+    },
+    en: {
+      title: "Free online Calcudoku | Math logic puzzle | Puzzled",
+      description:
+        "Play Calcudoku online for free. Fill the grid without repeating numbers in rows and columns and make every cage hit its target with addition, subtraction, multiplication and division.",
+      ogDescription: "A logic and arithmetic puzzle: a no-repeat number grid, cages with operations and four difficulty levels.",
+    },
+    es: {
+      title: "Calcudoku online gratis | Puzzle de cuentas | Puzzled",
+      description:
+        "Juega Calcudoku online gratis. Completa la cuadrícula sin repetir números en filas y columnas y cierra la cuenta de cada región con suma, resta, multiplicación y división.",
+      ogDescription: "Un puzzle de lógica y cuentas: cuadrícula sin repeticiones, regiones con operaciones y cuatro niveles de dificultad.",
+    },
+  },
+  meteoros: {
+    pt: {
+      title: "Meteoros online | Jogo de nave grátis | Puzzled",
+      description:
+        "Jogue Meteoros online grátis. Pilote a nave, destrua rochas espaciais, sobreviva a ondas cada vez mais rápidas e bata seu recorde no teclado ou no toque.",
+      ogDescription: "Um jogo de nave no espaço: gire, acelere, atire e quebre meteoros em pedaços cada vez menores.",
+    },
+    en: {
+      title: "Meteors online | Free space shooter | Puzzled",
+      description:
+        "Play Meteors online for free. Pilot the ship, blast space rocks, survive ever faster waves and beat your record with keyboard or touch controls.",
+      ogDescription: "A space ship game: rotate, thrust, shoot and break meteors into smaller and smaller pieces.",
+    },
+    es: {
+      title: "Meteoros online | Juego de nave gratis | Puzzled",
+      description:
+        "Juega Meteoros online gratis. Pilota la nave, destruye rocas espaciales, sobrevive a oleadas cada vez más rápidas y supera tu récord con teclado o pantalla táctil.",
+      ogDescription: "Un juego de nave en el espacio: gira, acelera, dispara y rompe meteoros en pedazos cada vez más pequeños.",
+    },
+  },
+  flood: {
+    pt: {
+      title: "Maré de Cores online | Jogo de inundar cores grátis | Puzzled",
+      description:
+        "Jogue Maré de Cores online grátis. Escolha uma cor por vez, espalhe a maré a partir do canto e pinte o tabuleiro inteiro antes de acabarem as jogadas.",
+      ogDescription: "Um puzzle de cores para planejar jogadas: domine o tabuleiro inteiro com o menor número de trocas.",
+    },
+    en: {
+      title: "Color Tide online | Free color flood puzzle | Puzzled",
+      description:
+        "Play Color Tide online for free. Pick one color at a time, spread the tide from the corner and paint the whole board before you run out of moves.",
+      ogDescription: "A color puzzle about planning moves: take over the whole board in as few changes as possible.",
+    },
+    es: {
+      title: "Marea de Colores online | Juego de inundar colores gratis | Puzzled",
+      description:
+        "Juega Marea de Colores online gratis. Elige un color a la vez, extiende la marea desde la esquina y pinta todo el tablero antes de quedarte sin jugadas.",
+      ogDescription: "Un puzzle de colores para planear jugadas: domina todo el tablero con el menor número de cambios.",
+    },
+  },
+  breakout: {
+    pt: {
+      title: "Quebra-blocos online grátis | Jogo de arcade | Puzzled",
+      description:
+        "Jogue Quebra-blocos online grátis. Rebata a bolinha com a raquete, quebre todos os tijolos de 12 fases, pegue itens e bata seu recorde no navegador ou no celular.",
+      ogDescription: "Raquete, bolinha e 12 fases de tijolos para quebrar, com itens, recorde local e controle por toque.",
+    },
+    en: {
+      title: "Free online Brick Breaker | Arcade game | Puzzled",
+      description:
+        "Play Brick Breaker online for free. Bounce the ball off your paddle, smash every brick across 12 levels, catch power-ups and beat your record on desktop or mobile.",
+      ogDescription: "A paddle, a ball and 12 levels of bricks to smash, with power-ups, a local record and touch controls.",
+    },
+    es: {
+      title: "Rompebloques online gratis | Juego arcade | Puzzled",
+      description:
+        "Juega Rompebloques online gratis. Rebota la pelota con la paleta, rompe todos los ladrillos de 12 niveles, atrapa potenciadores y supera tu récord en el navegador o el móvil.",
+      ogDescription: "Una paleta, una pelota y 12 niveles de ladrillos para romper, con potenciadores, récord local y control táctil.",
+    },
+  },
+  kakuro: {
+    pt: {
+      title: "Kakuro online grátis | Palavras cruzadas de números | Puzzled",
+      description:
+        "Jogue Kakuro online grátis. Preencha as casas com dígitos de 1 a 9 para chegar às somas, sem repetir números. Três níveis, notas e puzzles com solução única.",
+      ogDescription: "Palavras cruzadas de números no navegador, com três níveis, notas, ajuda de combinações e recordes.",
+    },
+    en: {
+      title: "Free online Kakuro | Number crossword | Puzzled",
+      description:
+        "Play Kakuro online for free. Fill the cells with digits from 1 to 9 to reach each sum without repeating numbers. Three levels, notes and puzzles with a unique solution.",
+      ogDescription: "A number crossword in your browser, with three levels, notes, a combinations helper and records.",
+    },
+    es: {
+      title: "Kakuro online gratis | Crucigrama de números | Puzzled",
+      description:
+        "Juega Kakuro online gratis. Rellena las casillas con dígitos del 1 al 9 para llegar a cada suma sin repetir números. Tres niveles, notas y puzzles con solución única.",
+      ogDescription: "Un crucigrama de números en el navegador, con tres niveles, notas, ayuda de combinaciones y récords.",
+    },
+  },
+  mahjong: {
+    pt: {
+      title: "Mahjong Paciência online grátis | Puzzled",
+      description:
+        "Jogue Mahjong Paciência online grátis. Forme pares de peças livres, limpe a mesa em três montagens com solução garantida e bata seu melhor tempo.",
+      ogDescription: "Peças em camadas, pares iguais e montagens que sempre têm solução, com dica, desfazer e embaralhar.",
+    },
+    en: {
+      title: "Free online Mahjong Solitaire | Puzzled",
+      description:
+        "Play Mahjong Solitaire online for free. Match pairs of free tiles, clear the table in three layouts that always have a solution and beat your best time.",
+      ogDescription: "Layered tiles, matching pairs and layouts that can always be solved, with hint, undo and shuffle.",
+    },
+    es: {
+      title: "Mahjong Solitario online gratis | Puzzled",
+      description:
+        "Juega Mahjong Solitario online gratis. Forma parejas de fichas libres, limpia la mesa en tres montajes con solución garantizada y supera tu mejor tiempo.",
+      ogDescription: "Fichas en capas, parejas iguales y montajes que siempre tienen solución, con pista, deshacer y barajar.",
     },
   },
   articles: {
@@ -224,10 +644,30 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
 const ptKeywords: Partial<Record<PageKey, string[]>> = {
   home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "tetris", "tutoriais de sudoku"],
   sudoku: ["sudoku", "free sudoku online", "math game", "numbers game", "organize os números", "técnicas de sudoku"],
+  "killer-sudoku": ["killer sudoku", "killer sudoku online", "sudoku de soma", "sudoku com gaiolas", "regra dos 45"],
+  "sudoku-diagonal": ["sudoku diagonal", "sudoku x", "sudoku diagonal online", "variante de sudoku"],
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
   tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
   boxes: ["sokoban online", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "sokoban grátis"],
+  memory: ["jogo da memória", "jogo da memória online", "jogo de pares", "memória", "concentração", "jogo de cartas"],
+  "2048": ["2048", "2048 online", "jogo 2048", "jogo de juntar números", "puzzle de números", "jogos de lógica"],
+  wordsearch: ["caça-palavras", "caça palavras online", "jogo de palavras", "sopa de letras", "passatempo", "caça-palavras grátis"],
+  ligue4: ["ligue 4", "ligue 4 online", "jogo de alinhar 4", "quatro em linha", "jogo contra o computador", "jogo para 2 jogadores"],
+  minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
+  paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
+  senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
+  takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
+  lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
+  solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
+  nonogram: ["nonograma", "picross", "nonograma online", "griddlers", "jogo de lógica", "pintar por números"],
+  reversi: ["reversi online", "jogar reversi", "jogo de tabuleiro", "jogo contra o computador", "jogo para 2 jogadores"],
+  calcudoku: ["calcudoku", "calcudoku online", "puzzle de contas", "jogo de matemática", "quebra-cabeça de lógica"],
+  meteoros: ["jogo de nave", "jogo de asteroides", "meteoros online", "nave espacial", "jogo de tiro no espaço", "arcade online"],
+  flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
+  breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
+  kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
+  mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };
 

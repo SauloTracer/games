@@ -3,7 +3,18 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
-import { BoxesThumb, SlideThumb, SnakeThumb, SudokuThumb, TetrisThumb } from "@/components/home/game-thumbs";
+import { BoxesThumb, CalcudokuThumb, FloodThumb, LightsThumb, MahjongThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
+import { MemoryThumb } from "@/components/memory/components/memory-thumb";
+import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
+import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
+import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
+import { SenhaThumb } from "@/components/senha/components/senha-thumb";
+import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
+import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
+import { MeteorosThumb } from "@/components/meteoros/components/meteoros-thumb";
+import { BreakoutThumb } from "@/components/breakout/components/breakout-thumb";
+import { KakuroThumb } from "@/components/kakuro/components/kakuro-thumb";
+import { DiagonalSudokuThumb, KillerSudokuThumb } from "@/components/sudoku-variants/components/thumbs";
 
 type Category = "logic" | "reflex";
 type Filter = "all" | Category;
@@ -21,10 +32,30 @@ type Game = {
 
 const GAMES: Game[] = [
   { id: "sudoku", href: "/sudoku", nameKey: "home.play", descriptionKey: "home.sudokuDescription", category: "logic", Thumb: SudokuThumb, thumbClass: "bg-sudoku", tagClass: "sm:bg-sudoku-soft sm:text-sudoku-ink" },
+  { id: "killer-sudoku", href: "/killer-sudoku", nameKey: "killerSudoku.title", descriptionKey: "killerSudoku.homeDescription", category: "logic", Thumb: KillerSudokuThumb, thumbClass: "bg-killerSudoku", tagClass: "sm:bg-killerSudoku-soft sm:text-killerSudoku-ink" },
+  { id: "sudoku-diagonal", href: "/sudoku-diagonal", nameKey: "diagonalSudoku.title", descriptionKey: "diagonalSudoku.homeDescription", category: "logic", Thumb: DiagonalSudokuThumb, thumbClass: "bg-diagonalSudoku", tagClass: "sm:bg-diagonalSudoku-soft sm:text-diagonalSudoku-ink" },
   { id: "snake", href: "/snake", nameKey: "home.playSnake", descriptionKey: "home.snakeDescription", category: "reflex", Thumb: SnakeThumb, thumbClass: "bg-snake", tagClass: "sm:bg-snake-soft sm:text-snake-ink" },
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", category: "logic", Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
   { id: "tetris", href: "/tetris", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", category: "reflex", Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", category: "logic", Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },
+  { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", category: "logic", Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
+  { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", category: "logic", Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
+  { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", category: "logic", Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
+  { id: "ligue4", href: "/ligue4", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", category: "logic", Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
+  { id: "minesweeper", href: "/minesweeper", nameKey: "home.playMinesweeper", descriptionKey: "home.minesweeperDescription", category: "logic", Thumb: MinesweeperThumb, thumbClass: "bg-minesweeper", tagClass: "sm:bg-minesweeper-soft sm:text-minesweeper-ink" },
+  { id: "paddle", href: "/paddle", nameKey: "home.playPaddle", descriptionKey: "home.paddleDescription", category: "reflex", Thumb: PaddleThumb, thumbClass: "bg-paddle", tagClass: "sm:bg-paddle-soft sm:text-paddle-ink" },
+  { id: "senha", href: "/senha", nameKey: "home.playSenha", descriptionKey: "home.senhaDescription", category: "logic", Thumb: SenhaThumb, thumbClass: "bg-senha", tagClass: "sm:bg-senha-soft sm:text-senha-ink" },
+  { id: "takuzu", href: "/takuzu", nameKey: "takuzu.home.name", descriptionKey: "takuzu.home.description", category: "logic", Thumb: TakuzuThumb, thumbClass: "bg-takuzu", tagClass: "sm:bg-takuzu-soft sm:text-takuzu-ink" },
+  { id: "lights", href: "/lights", nameKey: "home.playLights", descriptionKey: "home.lightsDescription", category: "logic", Thumb: LightsThumb, thumbClass: "bg-lights", tagClass: "sm:bg-lights-soft sm:text-lights-ink" },
+  { id: "solitaire", href: "/solitaire", nameKey: "home.playSolitaire", descriptionKey: "home.solitaireDescription", category: "logic", Thumb: SolitaireThumb, thumbClass: "bg-solitaire", tagClass: "sm:bg-solitaire-soft sm:text-solitaire-ink" },
+  { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", category: "logic", Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
+  { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", category: "logic", Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
+  { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", category: "logic", Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
+  { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", category: "reflex", Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },
+  { id: "flood", href: "/flood", nameKey: "home.playFlood", descriptionKey: "home.floodDescription", category: "logic", Thumb: FloodThumb, thumbClass: "bg-flood", tagClass: "sm:bg-flood-soft sm:text-flood-ink" },
+  { id: "breakout", href: "/breakout", nameKey: "home.playBreakout", descriptionKey: "home.breakoutDescription", category: "reflex", Thumb: BreakoutThumb, thumbClass: "bg-breakout", tagClass: "sm:bg-breakout-soft sm:text-breakout-ink" },
+  { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", category: "logic", Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },
+  { id: "mahjong", href: "/mahjong", nameKey: "mahjong.title", descriptionKey: "mahjong.homeDescription", category: "logic", Thumb: MahjongThumb, thumbClass: "bg-mahjong", tagClass: "sm:bg-mahjong-soft sm:text-mahjong-ink" },
 ];
 
 const FILTERS: Array<{ value: Filter; labelKey: string }> = [
@@ -81,9 +112,9 @@ export function GamesSection() {
                 <Thumb />
               </span>
               <div className="flex flex-1 flex-col gap-0.5 px-3.5 pb-3.5 pt-3 sm:gap-2 sm:px-5 sm:pb-5 sm:pt-[18px]">
-                <div className="flex flex-col gap-0.5 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                  <h3 className="font-display text-lg font-extrabold text-ink sm:text-[22px]">{t(nameKey)}</h3>
-                  <span className={`self-start rounded-md text-[13px] text-subtle sm:self-auto sm:px-2 sm:py-1 sm:text-xs sm:font-bold ${tagClass}`}>
+                <div className="flex flex-col gap-0.5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-x-2 sm:gap-y-1">
+                  <h3 className="min-w-0 break-words font-display text-lg font-extrabold text-ink sm:text-[22px]">{t(nameKey)}</h3>
+                  <span className={`shrink-0 self-start rounded-md text-[13px] text-subtle sm:self-auto sm:px-2 sm:py-1 sm:text-xs sm:font-bold ${tagClass}`}>
                     {t(CATEGORY_LABEL[category])}
                   </span>
                 </div>

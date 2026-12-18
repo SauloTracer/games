@@ -5,6 +5,7 @@
     "snake": "Snake",
     "slide": "Slide",
     "tetris": "Tetris",
+    "ligue4": "Four in a Row",
     "articles": "Articles",
     "about": "About",
     "contact": "Contact",
@@ -30,7 +31,17 @@
       "en": "EN",
       "pt": "PT",
       "es": "ES"
-    }
+    },
+    "2048": "2048",
+    "wordsearch": "Word Search",
+    "minesweeper": "Minesweeper",
+    "lights": "Lights Out",
+    "solitaire": "Solitaire",
+    "nonogram": "Nonogram",
+    "reversi": "Reversi",
+    "flood": "Color Tide",
+    "kakuro": "Kakuro",
+    "reviewBoard": "Review board"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",
@@ -66,7 +77,7 @@
     "sudokuDescription": "Difficulty levels, candidates and highlights to practice techniques.",
     "snakeDescription": "Special food, boost and a local high score. Works with touch.",
     "slideDescription": "Slide the tiles until everything is in order, in as few moves as possible.",
-    "tetrisDescription": "Fit the pieces, clear lines and challenge friends in a room.",
+    "tetrisDescription": "Fit the pieces, clear lines and beat your high score.",
     "playBoxes": "Box Pusher",
     "boxesDescription": "Push the boxes onto the targets across 53 levels with ice, rocks, magnets and doors.",
     "articlesTitle": "Learn to play better",
@@ -74,7 +85,31 @@
     "readArticle": "Read article",
     "minutes": "{minutes} min",
     "findsTitle": "Finds for people who love games",
-    "affiliateNote": "Affiliate links · Mercado Livre"
+    "affiliateNote": "Affiliate links · Mercado Livre",
+    "play2048": "2048",
+    "game2048Description": "Slide the tiles, merge equal numbers and reach 2048.",
+    "playWordsearch": "Word Search",
+    "wordsearchDescription": "Find the hidden words by theme, across rows, columns and diagonals.",
+    "playMinesweeper": "Minesweeper",
+    "minesweeperDescription": "Read the numbers, work out where the mines are and clear the field without blowing up.",
+    "playPaddle": "Paddle Rally",
+    "paddleDescription": "Return the ball, beat the computer or challenge a friend on the same device.",
+    "playSenha": "Color Code",
+    "senhaDescription": "Crack the secret color combination using the clues from each guess.",
+    "playLights": "Lights Out",
+    "lightsDescription": "Tap to flip the neighboring lights and leave the whole board dark.",
+    "playSolitaire": "Solitaire",
+    "solitaireDescription": "The card classic: build the four piles from Ace to King, by dragging or tapping.",
+    "playNonogram": "Nonogram",
+    "nonogramDescription": "Use the row and column clues to fill the cells and reveal the picture.",
+    "playReversi": "Reversi",
+    "reversiDescription": "Outflank your opponent's discs and flip the board, against the computer or with a friend.",
+    "playCalcudoku": "Calcudoku",
+    "calcudokuDescription": "Fill the grid without repeating numbers and make every cage add up.",
+    "playFlood": "Color Tide",
+    "floodDescription": "Pick one color at a time and spread the tide until the whole board is painted.",
+    "playBreakout": "Brick Breaker",
+    "breakoutDescription": "Bounce the ball off your paddle and smash every brick across 12 levels."
   },
   "articlesIndex": {
     "kicker": "Articles",
@@ -245,7 +280,8 @@
     "controlBody": "You can delete local data by clearing site data in your browser settings. If you do, language, settings, saved games, records, and local rankings may return to their initial state.",
     "changesTitle": "Future changes",
     "changesBody": "If Puzzled starts using accounts, a database, online sync, or new storage methods, this page should be updated to explain what changed and why.",
-    "contactLink": "Ask about privacy"
+    "contactLink": "Ask about privacy",
+    "localItemSolitaire": "Solitaire settings, records, latest result and game in progress."
   },
   "ads": {
     "recommendation": "Recommendation",
@@ -393,6 +429,46 @@
       "customize": "Customize",
       "customizeDone": "Done",
       "customizeHint": "Choose what shows in the panel. Your choice is saved in this browser."
+    }
+  },
+  "killerSudoku": {
+    "title": "Killer Sudoku",
+    "homeDescription": "Sudoku with no starting numbers: add up the dashed cages to find every cell.",
+    "boardAriaLabel": "Killer Sudoku board",
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "Killer Sudoku: history, combinations and the rule of 45",
+      "rules": "Fill every row, column and 3×3 box with the numbers 1 to 9, without repeating. The numbers in each dashed cage add up to the value in its corner and don't repeat inside it either.",
+      "tip": "Tip: every row, column and box adds up to 45. If the cages in a box add up to 38 and only one cell is left outside them, that cell is 7. The Auto candidate button already takes the possible sums into account.",
+      "time": "Time",
+      "best": "Best",
+      "newBest": "New record!",
+      "assisted": "Assisted, no record"
+    }
+  },
+  "diagonalSudoku": {
+    "title": "Diagonal Sudoku",
+    "homeDescription": "Sudoku with one more rule: both diagonals also run from 1 to 9.",
+    "boardAriaLabel": "Diagonal Sudoku board",
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "Diagonal Sudoku: where it came from and how to use the diagonals",
+      "rules": "Fill every row, column and 3×3 box with the numbers 1 to 9, without repeating. The two highlighted diagonals must also hold the numbers 1 to 9, without repeating.",
+      "tip": "Tip: the center cell sits on both diagonals, and every box corner on a diagonal sees four regions at once. Start there.",
+      "time": "Time",
+      "best": "Best",
+      "newBest": "New record!",
+      "assisted": "Assisted, no record"
     }
   },
   "snake": {
@@ -753,6 +829,1325 @@
     "articles": "Puzzled | Articles | Game stories and tutorials",
     "about": "About Puzzled | Online games, logic and strategy",
     "contact": "Contact | Puzzled",
-    "privacy": "Privacy | Puzzled"
+    "privacy": "Privacy | Puzzled",
+    "minesweeper": "Minesweeper online | Free logic game | Puzzled",
+    "reversi": "Free online Reversi | Play against the computer | Puzzled"
+  },
+  "2048": {
+    "title": "2048",
+    "menu": {
+      "subtitle": "Slide, merge and multiply!\nEvery pair of equal numbers becomes one tile worth double. Plan your moves and reach the 2048 tile.",
+      "tagline": "Merge equal numbers until you reach 2048.",
+      "play": "Play",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestScore": "Best score {value}",
+      "bestTile": "Biggest tile {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "sound": "Sounds",
+      "animations": "Animations",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "score": "Score {value}",
+      "tile": "Biggest tile {value}",
+      "size": "Board {size}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "desktop": "Use the arrow keys or W, A, S, D to slide every tile to one side at once.",
+      "mobile": "Swipe on the board to slide every tile to one side at once.",
+      "goal": "When two equal tiles meet they merge into one with their sum, and that value is added to your score. A 2 or a 4 appears after every move. Reach 2048 before the board fills up."
+    },
+    "victory": {
+      "title": "You reached 2048!",
+      "description": "You built the 2048 tile. You can keep playing and go for even bigger tiles.",
+      "keepPlaying": "Keep playing",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "gameOver": {
+      "title": "Game over",
+      "description": "The board is full and there are no moves left."
+    },
+    "share": {
+      "message": "I scored {score} points in 2048 ({size}) and reached the {tile} tile.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The story of 2048 and how to get there",
+      "score": "Score",
+      "best": "Best",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySwipe": "Swipe",
+      "share": "Share",
+      "settings": "Settings",
+      "boardLabel": "2048 board"
+    }
+  },
+  "wordsearch": {
+    "title": "Word Search",
+    "menu": {
+      "subtitle": "Find every word hidden in the grid!\nThey can run across, down, diagonally and, on hard, even backwards.",
+      "tagline": "Find all the words of the theme as fast as you can.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "completed": "Grids completed {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Difficulty",
+      "theme": "Theme",
+      "sound": "Game sounds"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "difficultyHint": {
+      "easy": "10x10 grid with 8 words, across and down only.",
+      "medium": "12x12 grid with 10 words, including diagonals.",
+      "hard": "14x14 grid with 12 words in every direction, backwards included."
+    },
+    "themes": {
+      "random": "Surprise theme",
+      "animals": "Animals",
+      "fruits": "Fruits",
+      "countries": "Countries",
+      "sports": "Sports",
+      "professions": "Jobs",
+      "body": "Human body",
+      "home": "Home",
+      "nature": "Nature"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Drag from the first to the last letter of a word, or tap the first letter and then the last one.",
+      "line2": "Words appear without accents in the grid. A hint shows the first letter of a missing word, but adds 10 seconds to your time.",
+      "line3": "Use the arrow keys to move around the grid and Enter to mark the first and last letter."
+    },
+    "victory": {
+      "title": "Grid complete!",
+      "description": "You found every word.",
+      "time": "Time {value}",
+      "hints": "Hints used {value}",
+      "retry": "New grid",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I finished a {difficulty} {theme} word search in {time} on Puzzled.",
+      "invite": "Come play word search with me on Puzzled!",
+      "copied": "Text copied to the clipboard. Paste it wherever you want to share!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of word search and how to find words faster",
+      "time": "Time",
+      "found": "Found",
+      "wordsTitle": "Words · {found} of {total}",
+      "foundWord": "found",
+      "boardLabel": "Word search grid",
+      "newGame": "New grid",
+      "menu": "Menu",
+      "hint": "Hint",
+      "hintTitle": "Shows the first letter of a word (+{seconds} s)",
+      "hintsUsed": "Hints used: {count}",
+      "share": "Share",
+      "settings": "Settings",
+      "keyDrag": "Drag",
+      "keyTap": "Tap start and end"
+    }
+  },
+  "minesweeper": {
+    "title": "Minesweeper",
+    "menu": {
+      "subtitle": "Every number tells you how many mines are hidden around it.\nRead the clues, plant your flags and open the whole field without stepping on a mine.",
+      "tagline": "Use the numbers to find the mines and clear the field.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {wins} of {played}"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "detail": "{size} · {mines} mines"
+    },
+    "tool": {
+      "label": "Tap action",
+      "reveal": "Open",
+      "flag": "Flag"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Level",
+      "sound": "Sounds",
+      "vibration": "Vibration on phones",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "board": {
+      "label": "Minefield",
+      "cell": "Row {row}, column {col}: {state}",
+      "hidden": "closed",
+      "flagged": "flag",
+      "mine": "mine",
+      "empty": "empty",
+      "wrongFlag": "wrong flag"
+    },
+    "help": {
+      "desktop": "Click to open a square and right-click (or press F) to plant a flag. The arrow keys also move around the field.",
+      "mobile": "Tap to open a square and press and hold to plant a flag. If you prefer, switch the tap action to Flag above the field.",
+      "numbers": "A square's number tells you how many mines are in the 8 squares around it. Your first click never hits a mine.",
+      "chord": "When a number already has all its flags around it, click it to open the remaining neighbours at once."
+    },
+    "victory": {
+      "title": "Field cleared!",
+      "description": "You found every mine without setting one off.",
+      "newRecord": "New record for this level!",
+      "retry": "Play again",
+      "viewBoard": "See the field",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Boom!",
+      "description": "You stepped on a mine. See where they were hiding and try again."
+    },
+    "share": {
+      "won": "I cleared Minesweeper on {difficulty} in {time}!",
+      "lost": "I took on Minesweeper on {difficulty}. Up for the challenge?",
+      "copied": "Share text copied to the clipboard; press Ctrl + V to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Minesweeper and how to play without guessing",
+      "time": "Time",
+      "mines": "Mines",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyRightClick": "Right-click",
+      "keyTap": "Tap",
+      "keyLongPress": "Hold",
+      "share": "Share",
+      "settings": "Settings"
+    }
+  },
+  "paddle": {
+    "title": "Paddle Rally",
+    "menu": {
+      "subtitle": "Two paddles, one ball and nowhere to hide.\nTake on the computer or call someone over to play on the same device.\nLet the ball slip past and you lose the point!",
+      "tagline": "Hit it back, speed it up, don't let it pass.",
+      "record": "{wins} wins · best streak {streak}",
+      "cpu": "Play the computer",
+      "versus": "2 players",
+      "settings": "Settings"
+    },
+    "mode": {
+      "versus": "2 players"
+    },
+    "players": {
+      "you": "You",
+      "cpu": "Computer",
+      "p1": "Player 1",
+      "p2": "Player 2"
+    },
+    "hud": {
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "difficulty": "Computer level",
+      "easy": "Easy",
+      "normal": "Medium",
+      "hard": "Hard",
+      "target": "Match to",
+      "targetValue": "{count} points",
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "The ball will wait for you. Resume when you are ready.",
+      "resume": "Continue"
+    },
+    "gameOver": {
+      "won": "You win!",
+      "lost": "The computer wins",
+      "playerWins": "{player} wins!",
+      "description": "Final score: {left} to {right}. Longest rally: {rally} hits.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "records": {
+      "title": "Your records",
+      "wins": "Wins on {difficulty}",
+      "streak": "Best streak",
+      "rally": "Longest rally"
+    },
+    "help": {
+      "goal": "Hit the ball with your paddle and get it past your opponent's. The ball speeds up with every hit, and where it meets the paddle sets the angle: the center sends it straight back, the edges send it out at a slant. The first to reach the match score wins.",
+      "desktop": "Keyboard: against the computer, use W and S or the arrow keys. In 2-player mode, Player 1 uses W and S and Player 2 uses the arrows. You can also move your paddle by hovering the mouse over the field. P, Esc or Space pause.",
+      "mobile": "Touch: drag your finger over the field to move your paddle. In 2-player mode, each player uses their half of the screen; holding the phone sideways is more comfortable."
+    },
+    "share": {
+      "won": "I beat the computer on {difficulty} in Paddle Rally, {left} to {right}! 🏓",
+      "lost": "I lost to the computer on {difficulty} in Paddle Rally, {left} to {right}. Who can beat it? 🏓",
+      "versus": "Our Paddle Rally match ended {left} to {right}, with a {rally}-hit rally! 🏓",
+      "record": "I've beaten the computer {wins} times in Paddle Rally, with a streak of {streak}. Up for the challenge? 🏓",
+      "copied": "Share text copied; paste it wherever you want to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "From oscilloscopes to arcades: the history of paddle games",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "keyDrag": "Drag"
+    }
+  },
+  "senha": {
+    "title": "Color Code",
+    "menu": {
+      "subtitle": "A color combination is hidden.\nMake guesses, read the clues and crack the code before you run out of tries.",
+      "tagline": "Crack the color code in as few guesses as you can.",
+      "play": "Play",
+      "newGame": "New game",
+      "resume": "Resume game ({difficulty})",
+      "settings": "Settings",
+      "share": "Share result"
+    },
+    "difficulty": {
+      "label": "Level",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "hintUnique": "{length} pegs, {colors} colors with no repeats, {attempts} guesses",
+      "hintRepeats": "{length} pegs, {colors} colors that may repeat, {attempts} guesses"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "sound": "Sounds",
+      "numbers": "Show numbers on colors",
+      "numbersHint": "Helps tell the colors apart without relying on color vision alone. Keys 1 to 8 pick the color with that number.",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "colors": {
+      "0": "Red",
+      "1": "Yellow",
+      "2": "Green",
+      "3": "Blue",
+      "4": "Orange",
+      "5": "Purple",
+      "6": "Pink",
+      "7": "Cyan"
+    },
+    "board": {
+      "secret": "Code",
+      "attempt": "Guess {row}",
+      "slot": "Slot {index}: {color}",
+      "empty": "empty",
+      "feedback": "{exact} in the right place, {partial} right color in another place",
+      "palette": "Colors",
+      "erase": "Erase",
+      "submit": "Check"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "attempts": "Guesses {value}"
+    },
+    "records": {
+      "title": "Records · {difficulty}",
+      "none": "--",
+      "bestAttempts": "Fewest guesses {value}",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {wins} of {played}"
+    },
+    "help": {
+      "line1": "Tap a color to place it in the marked slot. Tap a slot to select it; tap it again to clear it. When every slot is filled, check your guess.",
+      "line2": "The clues tell you how many colors are right, but not which ones. Use each guess to rule out possibilities.",
+      "exact": "right color, right place",
+      "partial": "right color, other place",
+      "miss": "color not in the code",
+      "keyboard": "On a keyboard, numbers pick colors, arrows move between slots, Backspace erases and Enter checks."
+    },
+    "victory": {
+      "title": "Code cracked!",
+      "description": "You cracked the code in {attempts} guesses.",
+      "descriptionOne": "On the very first guess! Now that is intuition.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Not this time",
+      "description": "You ran out of guesses. This was the code:"
+    },
+    "share": {
+      "won": "I cracked Color Code ({difficulty}) in {attempts}/{max} guesses on Puzzled.",
+      "lost": "Color Code ({difficulty}) beat me in {max} guesses on Puzzled.",
+      "invite": "Can you crack the color code? Play on Puzzled.",
+      "copied": "Result copied. Paste it wherever you want to share it."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of code-breaking games and how to play better",
+      "time": "Time",
+      "attempts": "Guesses",
+      "remaining": "{count} codes still match the clues.",
+      "remainingOne": "Only 1 code matches the clues. You already know which one!",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings"
+    }
+  },
+  "takuzu": {
+    "title": "Binary Puzzle",
+    "home": {
+      "name": "Binary",
+      "description": "Fill the grid with 0s and 1s, with no three in a row and no repeated lines."
+    },
+    "menu": {
+      "subtitle": "A logic puzzle with only two symbols.\nComplete the grid with 0s and 1s: half of each in every row and column, never three alike in a row and no repeated row or column.",
+      "tagline": "Complete the grid with 0s and 1s following three simple rules.",
+      "play": "New game",
+      "continue": "Continue game",
+      "generating": "Generating puzzle...",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {value}"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "difficulty": "Difficulty",
+      "easyHint": "Solvable with the basic rules alone: avoid triples and complete the count of 0s and 1s.",
+      "mediumHint": "Also needs the rule that rows and columns cannot repeat.",
+      "hardHint": "Needs you to try a value and notice that it breaks a rule further along.",
+      "sound": "Sound when marking",
+      "showErrors": "Highlight cells that break a rule",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "board": {
+      "label": "Binary puzzle board",
+      "cell": "Row {row}, column {col}: {value}",
+      "givenCell": "Row {row}, column {col}: {value} (fixed)",
+      "empty": "empty"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "hints": "Hints used {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "hint": {
+      "wrong": "This cell was wrong and has been cleared.",
+      "filled": "This cell could be deduced now and has been filled."
+    },
+    "help": {
+      "line1": "Click or tap an empty cell to mark 0, again for 1 and once more to clear it. With a mouse, the right button goes the other way.",
+      "line2": "Every row and every column needs the same number of 0s and 1s, with no three identical symbols in a row.",
+      "line3": "No two rows can be the same, and no two columns either. Every puzzle has a single solution and can be solved without guessing.",
+      "keyboard": "On a keyboard, use the arrows to move around the grid, 0 and 1 to mark and Delete to clear."
+    },
+    "victory": {
+      "title": "Puzzle solved",
+      "description": "Every row and column is balanced and different from the others.",
+      "retry": "Play another",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved the {size} Binary Puzzle ({difficulty}) in {time}.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of the binary puzzle",
+      "time": "Time",
+      "filled": "Filled",
+      "newGame": "New game",
+      "menu": "Menu",
+      "undo": "Undo",
+      "hint": "Hint",
+      "clear": "Clear",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings"
+    }
+  },
+  "lights": {
+    "title": "Lights Out",
+    "menu": {
+      "subtitle": "Each tap flips the cell and its four neighbors.\nSwitch off every light on the board in as few taps as possible!",
+      "tagline": "Switch off every light in as few taps as possible.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "bestMoves": "Fewest taps {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "boardSize": "Board size",
+      "sound": "Tap sound",
+      "animations": "Animations",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "moves": "Taps {value}",
+      "size": "Board {size}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Click or tap a cell: it and its neighbors above, below and to the sides flip, so lit cells go dark and dark cells light up.",
+      "line2": "You win when every light is off. Every level is solvable, and the target shows the fewest taps possible.",
+      "line3": "Tapping the same cell twice undoes it, and the order of taps does not change the result. A hint marks one cell of the shortest solution, but games with hints do not count for records."
+    },
+    "victory": {
+      "title": "Lights out!",
+      "perfect": "Perfect solution: you used the fewest taps possible.",
+      "description": "You switched off every light. This level can be solved in {par} taps.",
+      "hintsUsed": "Hints used: {count} (not counted for records)",
+      "retry": "New level",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I switched off every light on the {size} board in {time} with {moves} taps.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Lights Out",
+      "time": "Time",
+      "moves": "Taps",
+      "lit": "Lit",
+      "par": "Target: {value} taps",
+      "newGame": "New level",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "settings": "Settings",
+      "hint": "Hint",
+      "hintTitle": "Marks one cell of the shortest solution",
+      "reset": "Reset",
+      "resetTitle": "Puts this level back to the start",
+      "boardLabel": "Lights board",
+      "cellOn": "Row {row}, column {col}: on",
+      "cellOff": "Row {row}, column {col}: off"
+    }
+  },
+  "solitaire": {
+    "title": "Solitaire",
+    "menu": {
+      "subtitle": "The classic card game, just the way you remember it.\nMove all 52 cards to the four foundations, Ace to King, alternating colors on the tableau.",
+      "tagline": "Build the four piles, from Ace to King.",
+      "play": "New game",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "wins": "Wins {wins} of {played}",
+      "bestTime": "Best time {value}",
+      "bestMoves": "Fewest moves {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "draw": "Cards drawn from the stock",
+      "draw1": "Draw 1",
+      "draw3": "Draw 3",
+      "drawHint": "Draw 3 is the traditional and much harder mode. The change applies from the next game.",
+      "sound": "Sounds",
+      "tapToMove": "Tapping a card moves it to the best spot",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "moves": "{value} moves"
+    },
+    "records": {
+      "title": "Records · {mode}",
+      "none": "--"
+    },
+    "board": {
+      "stock": "Stock: draw cards",
+      "recycle": "Return the waste to the stock",
+      "waste": "Waste",
+      "foundation": "Foundation",
+      "column": "Column {n}"
+    },
+    "cards": {
+      "label": "{rank} of {suit}",
+      "hidden": "Face-down card",
+      "ranks": {
+        "1": "Ace",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "Jack",
+        "12": "Queen",
+        "13": "King"
+      },
+      "suits": {
+        "spades": "spades",
+        "hearts": "hearts",
+        "diamonds": "diamonds",
+        "clubs": "clubs"
+      }
+    },
+    "status": {
+      "noMoves": "No moves in sight. Try undoing a few moves or start a new game."
+    },
+    "help": {
+      "line1": "Drag a card (or a run of cards) to another column or to the foundations. If you prefer, tap the card and it goes to the best spot on its own.",
+      "line2": "On the tableau, cards go down in order and alternate colors: a black 7 goes on a red 8. Only a King can fill an empty column.",
+      "line3": "Tap the stock to draw cards. Once everything is face up, the cards climb to the foundations by themselves."
+    },
+    "victory": {
+      "title": "Solitaire solved!",
+      "description": "All 52 cards are on the foundations.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved Solitaire (draw {draw}) in {time} with {moves} moves.",
+      "copied": "Text copied to the clipboard. Paste it wherever you want to share!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Solitaire and how to win more games",
+      "time": "Time",
+      "moves": "Moves",
+      "progress": "Progress",
+      "cardsHome": "{count} of 52 cards on the foundations",
+      "newGame": "New game",
+      "undo": "Undo",
+      "hint": "Hint",
+      "menu": "Menu",
+      "settings": "Settings",
+      "keyDrag": "Drag",
+      "keyTap": "Tap"
+    }
+  },
+  "reversi": {
+    "title": "Reversi",
+    "menu": {
+      "subtitle": "Outflank, flip and take over the board!\nEvery move flips the opponent's discs trapped between yours. Finish with more discs of your colour to win.",
+      "tagline": "Flip your opponent's discs and finish with more of your colour.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "modeCpu": "Against the computer · {difficulty}",
+      "modeLocal": "2 players on one device",
+      "record": "Wins {wins} · Losses {losses} · Draws {draws}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "mode": "Game mode",
+      "modeCpu": "Against the computer",
+      "modeLocal": "2 players",
+      "difficulty": "Difficulty",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "color": "Your discs",
+      "colorBlack": "Black (moves first)",
+      "colorWhite": "White",
+      "colorRandom": "Random",
+      "hints": "Show possible moves",
+      "sound": "Move sound",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "black": "Black",
+      "white": "White",
+      "you": "You",
+      "cpu": "Computer",
+      "turnYou": "Your turn.",
+      "turnCpu": "The computer is thinking…",
+      "turnBlack": "Black to move.",
+      "turnWhite": "White to move.",
+      "passed": "{player} had no move and passed.",
+      "moves": "Moves: {value}"
+    },
+    "records": {
+      "title": "Records · {difficulty}",
+      "bestMargin": "Biggest win {value}",
+      "none": "--",
+      "localNote": "Two-player games don't count towards records."
+    },
+    "board": {
+      "label": "Reversi board",
+      "black": "black disc",
+      "white": "white disc",
+      "empty": "empty",
+      "playHere": "possible move"
+    },
+    "help": {
+      "line1": "Click or tap an empty square that traps one or more of your opponent's discs in a straight line between the new disc and another of yours. The trapped discs flip to your colour.",
+      "line2": "Lines count horizontally, vertically and diagonally, in several directions at once. If you have no legal move, you pass.",
+      "line3": "The game ends when nobody can move. Whoever has more discs wins. The light dots on the board show where you can play."
+    },
+    "result": {
+      "win": "You won!",
+      "lose": "The computer won",
+      "draw": "Draw",
+      "blackWins": "Black wins!",
+      "whiteWins": "White wins!",
+      "score": "Black {black} × {white} White",
+      "level": "{difficulty} level",
+      "retry": "Play again",
+      "review": "View board",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I finished a game of Reversi on Puzzled: black {black} × {white} white.",
+      "copied": "Share text copied to the clipboard (Ctrl + C)."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Reversi",
+      "newGame": "New game",
+      "menu": "Menu",
+      "undo": "Undo",
+      "settings": "Settings",
+      "share": "Share",
+      "keyClick": "Click",
+      "keyTap": "Tap"
+    }
+  },
+  "calcudoku": {
+    "title": "Calcudoku",
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "expert": "Expert"
+    },
+    "menu": {
+      "subtitle": "Numbers, arithmetic and pure logic.\nFill the grid without repeating numbers in any row or column and make each cage hit the target shown in its corner.",
+      "tagline": "Make every cage hit its target without repeating numbers.",
+      "difficulty": "Difficulty",
+      "play": "New game",
+      "resume": "Resume game",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {value}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "conflicts": "Highlight conflicts",
+      "conflictsHint": "Marks in red any number repeated in a row or column and any full cage whose math doesn't work out.",
+      "sound": "Sounds",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}",
+      "hints": "Hints used {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--"
+    },
+    "board": {
+      "cell": "Row {row}, column {col}: {value}. Cage {cage}",
+      "empty": "empty"
+    },
+    "pad": {
+      "erase": "Erase",
+      "notes": "Notes",
+      "undo": "Undo",
+      "hint": "Hint",
+      "number": "Place {value}"
+    },
+    "help": {
+      "line1": "Place the numbers from 1 up to the grid size, never repeating one in the same row or column.",
+      "line2": "Each thick-bordered cage shows a target and an operation: its numbers must reach that target. Subtraction and division always go from the larger number to the smaller.",
+      "line3": "Pick a cell and tap a number. Use Notes to jot down candidates and Hint when you get stuck (games with hints don't count toward the best time).",
+      "keyboard": "Type the number, move with the arrows, N toggles notes and Delete erases. Ctrl+Z undoes."
+    },
+    "victory": {
+      "title": "Grid solved!",
+      "description": "Every cage adds up and no number repeats.",
+      "withHints": "Solved with some help. Try the next one without hints to set a record.",
+      "retry": "Play another",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved a {difficulty} Calcudoku ({size}) in {time} on Puzzled.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of Calcudoku",
+      "time": "Time",
+      "hints": "Hints",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings"
+    }
+  },
+  "meteoros": {
+    "title": "Meteors",
+    "homeDescription": "Pilot the ship, break space rocks and survive the waves. Works on touch screens.",
+    "menu": {
+      "subtitle": "Rotate, thrust and shoot to clear the sky.\nEvery big rock splits into two smaller ones, and space keeps getting crowded.\nHow many waves can you last?",
+      "tagline": "Break the rocks before they hit you.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share score"
+    },
+    "hud": {
+      "bestScore": "Best {score}",
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "fireMode": "Firing",
+      "autoFire": "Automatic",
+      "singleFire": "Single shot",
+      "fireModeHint": "In automatic mode, holding the fire button keeps shooting. In single shot, each tap or key press fires once.",
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "rocks": {
+      "title": "Rocks",
+      "large": "Large",
+      "medium": "Medium",
+      "small": "Small",
+      "extraLife": "Extra life every {points} points."
+    },
+    "controls": {
+      "left": "Rotate left",
+      "right": "Rotate right",
+      "thrust": "Thrust",
+      "fire": "Fire"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "The rocks will wait for you. Resume when you are ready.",
+      "resume": "Continue"
+    },
+    "gameOver": {
+      "title": "Game over",
+      "newRecord": "New record!",
+      "description": "You scored {score} points and reached wave {wave}.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "help": {
+      "desktop": "Keyboard: ← and → (or A and D) rotate the ship, ↑ (or W) thrusts, the space bar fires and P pauses.",
+      "mobile": "Touch: use the buttons below the game. On the left you rotate the ship; on the right you thrust and fire. You can hold more than one button at a time.",
+      "goal": "Destroy every rock to start the next wave. Large rocks split into two medium ones, and medium ones into two small ones. The ship keeps its momentum and wraps around the screen edges, so thrust in short bursts."
+    },
+    "share": {
+      "message": "I scored {score} points in Meteors! ☄️🚀",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of ship-versus-meteor games",
+      "score": "Score",
+      "best": "Best",
+      "lives": "Lives",
+      "wave": "Wave",
+      "waveTag": "Wave {wave}",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "boardLabel": "Game area: the ship in the middle with space rocks around it"
+    }
+  },
+  "flood": {
+    "title": "Color Tide",
+    "menu": {
+      "subtitle": "The tide starts in the top-left corner.\nEach move changes its color and swallows the neighboring tiles of that color. Paint the whole board before you run out of moves!",
+      "tagline": "Spread one color across the whole board in a few moves.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestMoves": "Fewest moves {value}",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {value}"
+    },
+    "levels": {
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "huge": "Huge",
+      "detail": "{size} · {colors} colors"
+    },
+    "colors": {
+      "red": "Coral",
+      "yellow": "Yellow",
+      "green": "Green",
+      "blue": "Blue",
+      "purple": "Purple",
+      "navy": "Navy",
+      "pink": "Pink"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "level": "Board size",
+      "sound": "Move sounds",
+      "animations": "Tide animation",
+      "symbols": "Show symbols on colors",
+      "symbolsHint": "Each color gets its own symbol, so you don't have to rely on shade alone."
+    },
+    "hud": {
+      "level": "{level} · {size}",
+      "colors": "{count} colors",
+      "moves": "Moves {value}/{limit}",
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records {size}",
+      "none": "--"
+    },
+    "help": {
+      "line1": "Tap a color in the palette (or any tile on the board) to paint the tide that color. Neighboring tiles of the same color join it.",
+      "keys": "On a keyboard, the number keys pick the matching color in the palette.",
+      "line2": "You win when the whole board is a single color without going over the move limit. The limit changes with each board and can always be met.",
+      "line3": "Tip: look two moves ahead. Sometimes opening a path to a big block of color is worth more than grabbing the few tiles closest to you."
+    },
+    "victory": {
+      "title": "Board flooded!",
+      "description": "You painted the whole {size} board with {left} moves to spare.",
+      "descriptionExact": "You painted the whole {size} board on your very last move!",
+      "next": "New board",
+      "retry": "Replay this board",
+      "menu": "Back to menu"
+    },
+    "defeat": {
+      "title": "Out of moves",
+      "description": "The tide covered {percent}% of the board. Try the same board again or draw a new one."
+    },
+    "share": {
+      "message": "I flooded the {size} Color Tide board in {moves} of {limit} moves.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history and strategy of color flood games",
+      "moves": "Moves",
+      "time": "Time",
+      "progress": "Board taken",
+      "newGame": "New game",
+      "menu": "Menu",
+      "retry": "Replay",
+      "retryTitle": "Restart this same board",
+      "keyClick": "Click",
+      "keyTap": "Tap",
+      "share": "Share",
+      "settings": "Settings",
+      "palette": "Colors",
+      "boardLabel": "{size} board, {percent}% taken"
+    }
+  },
+  "breakout": {
+    "title": "Brick Breaker",
+    "menu": {
+      "subtitle": "Bounce the ball, smash the bricks and clear the level!\n12 levels made for Puzzled, with reinforced bricks, steel and power-ups.\nHow far can you get with three lives?",
+      "tagline": "Bounce the ball and smash every brick.",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share score"
+    },
+    "hud": {
+      "bestScore": "Best {score}",
+      "bestLevel": "Best level {level}/{total}",
+      "levelTag": "Level {level} · {name}",
+      "launchHint": "Tap or press space to launch",
+      "pause": "Pause",
+      "resume": "Resume",
+      "share": "Share"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "ballSpeed": "Ball speed",
+      "speed": {
+        "slow": "Slow",
+        "normal": "Normal",
+        "fast": "Fast"
+      },
+      "volume": "Volume",
+      "mute": "Mute"
+    },
+    "levels": {
+      "warmup": "Warm-up",
+      "pyramid": "Pyramid",
+      "checkers": "Checkers",
+      "heart": "Heart",
+      "fortress": "Fortress",
+      "waves": "Waves",
+      "diamond": "Diamond",
+      "corridors": "Corridors",
+      "stairs": "Stairs",
+      "target": "Target",
+      "rocket": "Rocket",
+      "finale": "Grand finale"
+    },
+    "powerUps": {
+      "title": "Power-ups",
+      "wide": "Wide paddle",
+      "wideDetail": "for 12 seconds",
+      "multi": "Multiball",
+      "multiDetail": "up to 3 balls",
+      "slow": "Slow motion",
+      "slowDetail": "slower ball for 9 s",
+      "life": "Extra life",
+      "lifeDetail": "up to 5 lives"
+    },
+    "pause": {
+      "title": "Game paused",
+      "description": "Take a breath. The ball will wait for you.",
+      "resume": "Continue"
+    },
+    "levelClear": {
+      "title": "Level cleared!",
+      "description": "You cleared level {level} and have {score} points. The bonus includes points for the lives you have left.",
+      "next": "Next level"
+    },
+    "victory": {
+      "title": "You win!",
+      "description": "All 12 levels cleared. Final score: {score}."
+    },
+    "gameOver": {
+      "title": "Game Over",
+      "description": "You scored {score} points and reached level {level}.",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "help": {
+      "goal": "Break every colored brick to clear the level. If the ball gets past your paddle, you lose a life. Where the ball hits the paddle sets the angle: in the middle it goes straight up, near the edges it leaves at a slant.",
+      "desktop": "Desktop: move the paddle with the mouse, the arrow keys or A and D. Click or press space to launch the ball and P to pause.",
+      "mobile": "Mobile: drag your finger across the board to move the paddle and tap quickly to launch the ball.",
+      "bricks": "Bricks with a white border take more than one hit (the dots show how many are left). Steel bricks never break. Hitting several bricks before the ball returns to the paddle raises your points."
+    },
+    "share": {
+      "message": "I scored {score} points in Brick Breaker! 🧱💥",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use the \"Paste\" context menu wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Brick Breaker: from Pong's paddle to levels of bricks",
+      "score": "Score",
+      "best": "Best",
+      "level": "Level",
+      "lives": "Lives",
+      "newGame": "New game",
+      "menu": "Menu",
+      "keySpace": "Space",
+      "keyMouse": "Mouse",
+      "keyDrag": "Drag",
+      "keyTap": "Tap"
+    }
+  },
+  "kakuro": {
+    "title": "Kakuro",
+    "homeDescription": "A crossword made of numbers: fill the cells to reach each sum without repeating digits.",
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "menu": {
+      "subtitle": "A crossword made of numbers.\nEvery run of white cells must add up to the clue in its black cell, with no repeated digits. Every puzzle has exactly one solution.",
+      "tagline": "Reach every sum without repeating digits.",
+      "difficulty": "Difficulty",
+      "play": "New puzzle",
+      "continue": "Continue game",
+      "settings": "Settings",
+      "share": "Share result",
+      "generating": "Generating puzzle…",
+      "bestTime": "Best time {value}",
+      "solved": "Solved {count}"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "showErrors": "Show mistakes",
+      "showErrorsHint": "Marks repeated digits and sums that went over the total in red.",
+      "sound": "Sounds",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "hud": {
+      "time": "Time {value}"
+    },
+    "records": {
+      "title": "Records",
+      "none": "--",
+      "solvedShort": "{count} solved"
+    },
+    "board": {
+      "cell": "Row {row}, column {col}: {value}",
+      "empty": "empty",
+      "clue": "Clue {value}"
+    },
+    "combos": {
+      "title": "Combinations",
+      "run": "{sum} in {count} cells",
+      "hint": "Crossed out: combinations that leave out digits already placed in the run."
+    },
+    "help": {
+      "line1": "Tap a white cell and pick a digit from 1 to 9. The number at the top of a black cell is the sum of the run to its right; the bottom one is the sum of the run below it.",
+      "line2": "A run can't repeat digits. Use Notes to pencil in candidates and the Combinations box to see which groups of digits make each sum.",
+      "line3": "Start with sums that have a single combination, such as 3 in 2 cells (1+2) or 17 in 2 cells (8+9), and cross rows with columns.",
+      "keys": "Type 1–9 to fill, use the arrows to move, 0 or Backspace to erase, N to toggle notes and Ctrl+Z to undo."
+    },
+    "victory": {
+      "title": "Kakuro solved!",
+      "description": "Every sum adds up with no repeated digits.",
+      "retry": "Next puzzle",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I solved a {difficulty} Kakuro in {time} on Puzzled.",
+      "copied": "Share text copied to the clipboard; press Ctrl + V or use \"Paste\" wherever you want to share it!"
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Kakuro and how to solve it",
+      "time": "Time",
+      "difficulty": "Level",
+      "newGame": "New puzzle",
+      "menu": "Menu",
+      "undo": "Undo",
+      "erase": "Erase",
+      "notes": "Notes",
+      "notesTitle": "Pencil in candidates (N)",
+      "share": "Share",
+      "settings": "Settings"
+    }
+  },
+  "mahjong": {
+    "title": "Mahjong Solitaire",
+    "homeDescription": "Match pairs of free tiles and take the stack apart until the table is clear.",
+    "menu": {
+      "subtitle": "Find matching tiles and take them off the table.\nOnly free tiles count: nothing on top and one side open. Every game can be solved.",
+      "tagline": "Match free tiles until the table is clear.",
+      "layout": "Layout",
+      "tiles": "{count} tiles",
+      "play": "Play",
+      "settings": "Settings",
+      "share": "Share result",
+      "bestTime": "Best time {value}",
+      "wins": "Wins {value}"
+    },
+    "layouts": {
+      "piramide": "Pyramid",
+      "fortaleza": "Fortress",
+      "muralha": "Wall"
+    },
+    "settings": {
+      "title": "Settings",
+      "back": "Back",
+      "sound": "Tile sounds",
+      "highlight": "Highlight free tiles",
+      "highlightHelp": "Dims blocked tiles so you only see the ones you can take. Turn it off for a harder game.",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    },
+    "suits": {
+      "dots": "dots",
+      "bars": "bars",
+      "glyphs": "circle",
+      "winds": "wind",
+      "gems": "gem"
+    },
+    "board": {
+      "label": "Mahjong table",
+      "blocked": "blocked"
+    },
+    "records": {
+      "title": "Records for this layout",
+      "none": "--"
+    },
+    "notice": {
+      "blocked": "That tile is blocked: first take the tiles on top of it or on one side.",
+      "noMoves": "No free pairs left. Use Undo or Shuffle.",
+      "noSolution": "The table can no longer be cleared from here. Undo a few moves or shuffle the tiles.",
+      "stuck": "The remaining tiles are stacked with no way out. Use Undo or start again.",
+      "shuffled": "Tiles shuffled. There is still a way to the end.",
+      "copied": "Share text ready. If the share window didn't open, it was copied: just paste it."
+    },
+    "help": {
+      "line1": "Click or tap two free tiles with the same picture to take them off the table.",
+      "line2": "A tile is free when no tile sits on top of it and its left or right side is open. Blocked tiles look faded.",
+      "line3": "No pairs in sight? Ask for a hint, undo your last move or shuffle the remaining tiles. Every layout is dealt with a guaranteed solution."
+    },
+    "victory": {
+      "title": "Table cleared!",
+      "description": "You took every tile off the layout.",
+      "time": "Time {value}",
+      "shuffles": "Shuffles {value}",
+      "retry": "Play again",
+      "menu": "Back to menu"
+    },
+    "share": {
+      "message": "I cleared the Mahjong Solitaire table ({layout}) in {time} on Puzzled.",
+      "invite": "Come play Mahjong Solitaire on Puzzled."
+    },
+    "layout": {
+      "games": "Games",
+      "breadcrumb": "Breadcrumb",
+      "howToPlay": "How to play",
+      "nextStep": "Next step",
+      "minutes": "{count} min",
+      "readArticle": "Read the article",
+      "nextStepTitle": "The history of Mahjong Solitaire and how to play better",
+      "time": "Time",
+      "tilesLeft": "Tiles",
+      "movesAvailable": "Free pairs right now: {count}",
+      "hint": "Hint",
+      "undo": "Undo",
+      "shuffle": "Shuffle",
+      "menu": "Menu",
+      "newGame": "New game",
+      "keyClick": "Click",
+      "keyTap": "Tap"
+    }
   }
 }

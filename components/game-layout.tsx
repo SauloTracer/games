@@ -11,20 +11,40 @@ import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
 
 /**
- * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Tetris).
+ * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Tetris, 2048).
  * Só cuidam de estrutura e estilo; a lógica de cada jogo continua no próprio componente.
  *
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
+  killerSudoku: "bg-killerSudoku text-ink",
+  diagonalSudoku: "bg-diagonalSudoku text-ink",
   snake: "bg-snake text-ink",
   slide: "bg-slide text-ink",
   tetris: "bg-tetris text-ink",
   boxes: "bg-boxes text-ink",
+  memory: "bg-memory text-ink",
+  "2048": "bg-game2048 text-white",
+  wordsearch: "bg-wordsearch text-white",
+  ligue4: "bg-ligue4 text-white",
+  minesweeper: "bg-minesweeper text-white",
+  paddle: "bg-paddle text-ink",
+  senha: "bg-senha text-ink",
+  takuzu: "bg-takuzu text-ink",
+  lights: "bg-lights text-ink",
+  solitaire: "bg-solitaire text-ink",
+  nonogram: "bg-nonogram text-ink",
+  reversi: "bg-reversi text-white",
+  calcudoku: "bg-calcudoku text-ink",
+  meteoros: "bg-meteoros text-ink",
+  flood: "bg-flood text-ink",
+  breakout: "bg-breakout text-ink",
+  kakuro: "bg-kakuro text-ink",
+  mahjong: "bg-mahjong text-ink",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -98,10 +118,30 @@ export function Segmented({
 export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; children: ReactNode; muted?: boolean }) {
   const tone: Record<GameNamespace, string> = {
     sudoku: "bg-sudoku-soft text-sudoku-ink",
+    killerSudoku: "bg-killerSudoku-soft text-killerSudoku-ink",
+    diagonalSudoku: "bg-diagonalSudoku-soft text-diagonalSudoku-ink",
     snake: "bg-snake-soft text-snake-ink",
     slide: "bg-slide-soft text-slide-ink",
     tetris: "bg-tetris-soft text-tetris-ink",
     boxes: "bg-boxes-soft text-boxes-ink",
+    memory: "bg-memory-soft text-memory-ink",
+    "2048": "bg-game2048-soft text-game2048-ink",
+    wordsearch: "bg-wordsearch-soft text-wordsearch-ink",
+    ligue4: "bg-ligue4-soft text-ligue4-ink",
+    minesweeper: "bg-minesweeper-soft text-minesweeper-ink",
+    paddle: "bg-paddle-soft text-paddle-ink",
+    senha: "bg-senha-soft text-senha-ink",
+    takuzu: "bg-takuzu-soft text-takuzu-ink",
+    lights: "bg-lights-soft text-lights-ink",
+    solitaire: "bg-solitaire-soft text-solitaire-ink",
+    nonogram: "bg-nonogram-soft text-nonogram-ink",
+    reversi: "bg-reversi-soft text-reversi-ink",
+    calcudoku: "bg-calcudoku-soft text-calcudoku-ink",
+    meteoros: "bg-meteoros-soft text-meteoros-ink",
+    flood: "bg-flood-soft text-flood-ink",
+    breakout: "bg-breakout-soft text-breakout-ink",
+    kakuro: "bg-kakuro-soft text-kakuro-ink",
+    mahjong: "bg-mahjong-soft text-mahjong-ink",
   };
   return (
     <span
@@ -265,6 +305,34 @@ export function ActionGrid({ children, cols = 4 }: { children: ReactNode; cols?:
   return <div className={`grid ${colClass} gap-2`}>{children}</div>;
 }
 
+const VOWELS = "aeiouáàâãéêíóôõúü";
+const UNSPLIT = ["lh", "nh", "ch", "qu", "gu"];
+
+/**
+ * Põe um hífen opcional (U+00AD) numa fronteira de sílaba perto do meio de palavras longas
+ * ("Compar·tilhar"), para o rótulo quebrar em duas linhas só se não couber.
+ */
+function softHyphenate(word: string) {
+  if (word.includes(" ")) return word;
+  const lower = word.toLowerCase();
+  const isVowel = (ch: string | undefined) => ch !== undefined && VOWELS.includes(ch);
+  const ok = (i: number) => {
+    const a = lower[i - 1];
+    const b = lower[i];
+    if (UNSPLIT.includes(a + b)) return false;
+    // consoante|consoante ("r|t"), ou vogal|consoante+vogal ("a|ra")
+    if (!isVowel(a) && !isVowel(b)) return !"lr".includes(b) || "rlsn".includes(a);
+    return isVowel(a) && !isVowel(b) && isVowel(lower[i + 1]);
+  };
+  const mid = Math.floor(word.length / 2);
+  for (let d = 0; d <= mid - 3; d++) {
+    for (const i of [mid + d, mid - d]) {
+      if (i >= 3 && i <= word.length - 3 && ok(i)) return `${word.slice(0, i)}\u00AD${word.slice(i)}`;
+    }
+  }
+  return word;
+}
+
 /** Botão de ação com ícone em cima e rótulo embaixo. */
 export function ActionButton({
   icon,
@@ -284,6 +352,10 @@ export function ActionButton({
   className?: string;
 }) {
   const active = pressed === true;
+  // Rótulos longos ("Embaralhar", "Compartilhar") não cabem a 12px numa grade de 4 colunas:
+  // a fonte diminui um pouco e, a partir de 11 letras, a palavra pode quebrar com hífen.
+  const long = label.length >= 11;
+  const labelSize = label.length >= 9 ? "text-[10px] tracking-tighter" : label.length >= 8 ? "text-[11px]" : "text-xs";
   return (
     <button
       type="button"
@@ -291,7 +363,7 @@ export function ActionButton({
       aria-pressed={pressed}
       disabled={disabled}
       title={title}
-      className={`flex min-h-16 flex-col items-center justify-center gap-1 rounded-xl border px-1 py-2 text-center text-xs font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`flex min-h-16 min-w-0 flex-col items-center justify-center gap-1 rounded-xl border px-0.5 py-2 text-center ${labelSize} font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
         active
           ? "border-ink bg-ink text-white"
           : "border-line-strong bg-surface text-ink hover:border-ink/40 hover:bg-chip"
@@ -300,7 +372,7 @@ export function ActionButton({
       <span aria-hidden="true" className="flex h-5 items-center">
         {icon}
       </span>
-      {label}
+      <span className={long ? "max-w-full" : "whitespace-nowrap"}>{long ? softHyphenate(label) : label}</span>
     </button>
   );
 }
@@ -329,7 +401,7 @@ export function ToolButton({
       aria-pressed={pressed}
       disabled={disabled}
       title={title}
-      className={`flex min-h-11 items-center gap-2 rounded-xl border px-3 py-2 text-left text-[13px] font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`flex min-h-11 min-w-0 items-center gap-1.5 rounded-xl border px-2 py-2 text-left text-[13px] font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
         active
           ? "border-ink bg-ink text-white"
           : "border-line-strong bg-surface text-ink hover:border-ink/40 hover:bg-chip"
@@ -338,7 +410,7 @@ export function ToolButton({
       <span aria-hidden="true" className="shrink-0">
         {icon}
       </span>
-      <span className="min-w-0">{label}</span>
+      <span className="min-w-0 break-words">{label}</span>
     </button>
   );
 }

@@ -75,6 +75,96 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-killer-sudoku",
+    title: "Killer Sudoku: história, combinações e a regra dos 45",
+    description:
+      "Conheça a origem japonesa do Killer Sudoku, como ele chegou aos jornais britânicos e as três ideias que resolvem quase toda gaiola: combinações, dígitos obrigatórios e a regra dos 45.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["killer sudoku", "história do killer sudoku", "regra dos 45", "sudoku de soma", "gaiolas sudoku"],
+    callToAction: {
+      href: "/killer-sudoku",
+      label: "Jogar Killer Sudoku",
+    },
+    sections: [
+      {
+        heading: "Um Sudoku que também é conta",
+        paragraphs: [
+          "O Killer Sudoku mantém a regra clássica: cada linha, coluna e bloco 3×3 recebe os números de 1 a 9 sem repetir. A diferença está nas gaiolas, grupos de casas contornados por uma linha tracejada com um número no canto. Os dígitos de cada gaiola precisam somar esse número e não podem se repetir dentro dela.",
+          "Na maioria dos puzzles não há nenhum número inicial. Toda a informação está nas somas, por isso o jogo mistura dois tipos de raciocínio: a eliminação típica do Sudoku e a aritmética das combinações, parecida com a do Kakuro.",
+        ],
+      },
+      {
+        heading: "Do Japão para os jornais",
+        paragraphs: [
+          "No Japão, a ideia circulava com o nome samunamupure, algo como \"sum number place\", o lugar dos números com soma. O autor de puzzles Tetsuya Nishio costuma ser apontado como quem desenvolveu o formato, a partir de uma ideia de uma estudante.",
+          "Fora do Japão, a estreia veio em 2005, no jornal britânico The Times, no auge da febre do Sudoku. O nome Killer, \"matador\", vendia a promessa de um Sudoku mais cruel, e a variante virou presença fixa em jornais, revistas e aplicativos.",
+        ],
+      },
+      {
+        heading: "Combinações que se resolvem sozinhas",
+        paragraphs: [
+          "Algumas gaiolas têm uma única combinação possível. Duas casas que somam 3 só podem ser 1 e 2; duas que somam 17 só podem ser 8 e 9. Três casas somando 6 são sempre 1, 2 e 3, e três somando 24 são sempre 7, 8 e 9. Vale decorar os extremos: são eles que abrem o tabuleiro.",
+          "Mesmo quando há mais de uma combinação, um número pode aparecer em todas. Uma gaiola de duas casas que soma 10 pode ser 1+9, 2+8, 3+7 ou 4+6, mas nunca 5+5. Se uma gaiola obrigatória fica inteira dentro de uma linha, coluna ou bloco, os dígitos dela saem das outras casas dessa região.",
+        ],
+      },
+      {
+        heading: "A regra dos 45",
+        paragraphs: [
+          "Cada linha, coluna e bloco soma 1+2+…+9 = 45. Quando as gaiolas que cabem inteiras num bloco somam, por exemplo, 38, e só uma casa do bloco fica de fora delas, essa casa vale 7. É o chamado innie. O raciocínio inverso também vale: se as gaiolas que tocam um bloco somam 52 e só uma casa delas fica do lado de fora, essa casa é 7, o outie.",
+          "A mesma conta funciona para duas linhas juntas (90) ou três (135). Nos níveis Difícil e Especialista do Puzzled, os puzzles foram gerados para exigir passos como esse, mas todos podem ser resolvidos sem chute. O botão de candidatos automáticos já descarta números que não fecham a soma da gaiola, o que ajuda a enxergar as combinações.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-sudoku-diagonal",
+    title: "Sudoku Diagonal: de onde veio e como usar as diagonais",
+    description:
+      "O Sudoku Diagonal, ou Sudoku X, acrescenta as duas diagonais às regras do Sudoku. Veja como a variante surgiu, por que ela pede menos pistas e quais técnicas mudam.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["sudoku diagonal", "sudoku x", "variantes de sudoku", "estratégia sudoku diagonal"],
+    callToAction: {
+      href: "/sudoku-diagonal",
+      label: "Jogar Sudoku Diagonal",
+    },
+    sections: [
+      {
+        heading: "Uma regra a mais",
+        paragraphs: [
+          "O Sudoku Diagonal, também chamado de Sudoku X, segue tudo o que o Sudoku clássico pede e acrescenta duas regiões: as diagonais que ligam os cantos opostos do tabuleiro. Cada uma delas também precisa ter os números de 1 a 9, sem repetir.",
+          "Parece pouco, mas são 17 casas com uma restrição extra. A casa do centro pertence às duas diagonais ao mesmo tempo, e cada casa diagonal passa a enxergar quatro regiões em vez de três.",
+        ],
+      },
+      {
+        heading: "Do quadrado latino às bancas",
+        paragraphs: [
+          "A ideia de diagonais sem repetição é antiga: quadrados mágicos e alguns quadrados latinos estudados por matemáticos já exigiam que as diagonais também fossem completas. Quando o Sudoku explodiu nos jornais em meados dos anos 2000, editores buscaram variações que mantivessem a regra fácil de explicar, e o X nas diagonais virou uma das mais populares.",
+          "Hoje ele aparece em revistas de passatempos, livros de variantes e aplicativos, quase sempre com as diagonais sombreadas, como no tabuleiro do Puzzled.",
+        ],
+      },
+      {
+        heading: "Menos pistas, mais conexões",
+        paragraphs: [
+          "Como há mais restrições, um Sudoku Diagonal precisa de menos números iniciais para ter solução única. Os puzzles de nível Especialista do Puzzled começam com cerca de 18 pistas, número que no Sudoku clássico já seria raríssimo.",
+          "Essa economia muda o ritmo: no começo parece não haver nada a fazer, até que uma diagonal quase completa entrega um single escondido. Por isso vale varrer as diagonais com a mesma atenção que se dá a linhas e colunas.",
+        ],
+      },
+      {
+        heading: "Técnicas que mudam",
+        paragraphs: [
+          "Os candidatos travados ganham novas combinações. Se, dentro de um bloco, um número só pode ficar nas casas da diagonal, ele sai do resto da diagonal; e se, na diagonal, ele só cabe dentro de um bloco, sai do resto daquele bloco.",
+          "Algumas técnicas avançadas precisam de cuidado: o Retângulo Único, por exemplo, não vale quando um dos cantos está numa diagonal, porque trocar os números quebraria a regra do X. No Puzzled, o botão de candidatos automáticos e o Promover singles já levam as diagonais em conta.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-snake",
     title: "A história do Snake: da sala de arcade ao jogo da cobrinha no bolso",
     description:
@@ -146,6 +236,97 @@ export const articles: Article[] = [
         paragraphs: [
           "Um método comum é resolver por camadas: fechar a primeira linha, depois a segunda, depois reduzir o problema até o canto final. A tentação é mover a peça desejada diretamente; o jogo ensina a pensar no conjunto, porque o espaço vazio também é uma peça estratégica.",
           "No Puzzled, o Slide Puzzle é direto: clique ou toque uma peça vizinha ao vazio e acompanhe tempo e movimentos. O desafio real está em criar ordem sem destruir a parte que você já organizou.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-jogo-da-memoria",
+    title: "A história do jogo da memória: das cartas viradas ao tabuleiro na tela",
+    description:
+      "Veja como o jogo da memória passou de brincadeira com baralho a clássico de mesa, por que ele treina atenção e quais estratégias ajudam a achar os pares com menos jogadas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["história do jogo da memória", "jogo da memória", "concentration", "jogo de pares", "memória de trabalho"],
+    callToAction: {
+      href: "/memory",
+      label: "Jogar Jogo da memória",
+    },
+    sections: [
+      {
+        heading: "Um jogo de baralho sem dono",
+        paragraphs: [
+          "Antes de virar caixa de brinquedo, o jogo da memória era uma brincadeira de baralho. As cartas eram espalhadas viradas para baixo e cada jogador virava duas por vez: se formassem um par, como dois reis ou dois setes, ficavam com ele; se não, voltavam para a mesa. Em inglês, a brincadeira ficou conhecida como Concentration, nome que resume bem o que ela exige.",
+          "Como muitos jogos de cartas tradicionais, ele não tem um inventor conhecido. A regra é tão simples que passa de uma geração para outra sem precisar de manual: virar, olhar, lembrar e tentar de novo.",
+        ],
+      },
+      {
+        heading: "Da televisão às caixas de figuras",
+        paragraphs: [
+          "Em 1958, a televisão americana estreou um programa de auditório chamado Concentration, em que os participantes viravam painéis de um grande quadro em busca de pares de prêmios. O formato durou anos no ar e ajudou a popularizar a ideia de procurar pares escondidos.",
+          "Em 1959, a editora alemã Ravensburger lançou o Memory, um jogo com cartas ilustradas no lugar do baralho. As figuras deixaram a brincadeira acessível para crianças que ainda não sabem ler e transformaram o jogo da memória em presença garantida em casas e escolas. Desde então surgiram versões com animais, letras, bandeiras, personagens e praticamente qualquer tema.",
+        ],
+      },
+      {
+        heading: "O que o jogo exercita",
+        paragraphs: [
+          "O jogo da memória trabalha a chamada memória de trabalho: a capacidade de guardar por alguns instantes onde cada figura apareceu enquanto você decide a próxima jogada. Ele também exige atenção, porque uma carta vista de relance no começo da partida pode ser exatamente a que fecha um par dez jogadas depois.",
+          "Por isso o jogo é usado em salas de aula e atividades de estímulo cognitivo. Não é uma fórmula mágica para melhorar a memória, mas é um exercício leve, divertido e fácil de repetir.",
+        ],
+      },
+      {
+        heading: "Estratégias para fazer menos jogadas",
+        paragraphs: [
+          "No começo, toda carta é novidade, então vale explorar: vire cartas que você ainda não viu em vez de repetir as conhecidas. Quando a primeira carta da jogada revelar uma figura que você já viu antes, use a segunda para fechar o par na hora.",
+          "Organizar o tabuleiro na cabeça também ajuda. Muitos jogadores varrem as cartas em ordem, linha por linha, e associam cada figura a uma posição com uma frase curta, como \"gato no canto\" ou \"sol no meio da segunda linha\". Dizer o nome em voz baixa ou criar pequenas histórias torna as lembranças mais firmes.",
+          "No Puzzled, o Jogo da memória tem quatro tamanhos de tabuleiro, do Fácil, com 6 pares, ao Expert, com 18. Cada nível guarda seu melhor tempo e o menor número de jogadas no seu navegador. Comece pelo tamanho que parecer confortável e aumente quando estiver fechando os pares sem esforço.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-kakuro",
+    title: "A história do Kakuro: as palavras cruzadas que trocaram letras por somas",
+    description:
+      "Conheça a origem do Kakuro, das Cross Sums das revistas americanas ao nome japonês, e aprenda as estratégias que resolvem o puzzle sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do kakuro", "kakuro", "cross sums", "como jogar kakuro", "estratégia de kakuro", "palavras cruzadas de números"],
+    callToAction: {
+      href: "/kakuro",
+      label: "Jogar Kakuro",
+    },
+    sections: [
+      {
+        heading: "Palavras cruzadas sem letras",
+        paragraphs: [
+          "O Kakuro tem a cara de uma palavra cruzada: uma grade com casas pretas e brancas e pistas que apontam para a direita e para baixo. A diferença é que, em vez de palavras, cada sequência de casas brancas recebe dígitos de 1 a 9. A pista diz quanto essa sequência precisa somar, e nenhum dígito pode se repetir dentro dela.",
+          "Essa regra curta esconde um puzzle de lógica pura. Não é preciso fazer contas difíceis: as somas vão no máximo até 45 (1+2+...+9). O desafio está em cruzar informações, porque cada casa branca pertence a uma sequência horizontal e a uma vertical ao mesmo tempo.",
+        ],
+      },
+      {
+        heading: "De Cross Sums a Kakuro",
+        paragraphs: [
+          "O jogo nasceu nas revistas de passatempo dos Estados Unidos com o nome Cross Sums, ou somas cruzadas. Em 1966, o canadense Jacob E. Funk, funcionário da editora Dell Magazines, deu esse nome em inglês ao puzzle, que também circulou como Cross Addition.",
+          "No Japão, o puzzle ganhou o nome kasan kurosu, algo como cruzadinha de adição, que foi encurtado para Kakuro. Por lá, ele foi o puzzle de lógica mais popular das publicações impressas até 1992, quando o Sudoku tomou o primeiro lugar. Quando o Sudoku virou febre no Ocidente, nos anos 2000, jornais britânicos como The Guardian, The Telegraph e Daily Mail passaram a publicar também o Kakuro, e o nome japonês acabou adotado no mundo todo.",
+        ],
+      },
+      {
+        heading: "As somas que só têm um jeito",
+        paragraphs: [
+          "A primeira estratégia é decorar as somas com uma combinação só. Em 2 casas: 3 é sempre 1+2, 4 é 1+3, 16 é 7+9 e 17 é 8+9. Em 3 casas: 6 é 1+2+3, 7 é 1+2+4, 23 é 6+8+9 e 24 é 7+8+9. Em 4 casas: 10 é 1+2+3+4 e 30 é 6+7+8+9. Essas sequências são as portas de entrada de quase todo puzzle.",
+          "Outra ideia útil é pensar nos limites. Uma sequência de 2 casas que soma 15 só aceita 6+9 ou 7+8, então 1, 2, 3, 4 e 5 ficam de fora. Uma sequência longa com soma baixa só aceita dígitos pequenos. No Puzzled, o quadro de Combinações mostra essas opções para a casa selecionada e risca as que não combinam com o que você já colocou.",
+        ],
+      },
+      {
+        heading: "Cruzando linhas e colunas",
+        paragraphs: [
+          "O passo seguinte é a interseção. Se a sequência horizontal de uma casa só aceita {1, 2} e a vertical só aceita {1, 3}, a casa só pode ser 1. Anotar candidatos com o modo Notas ajuda a enxergar essas interseções sem guardar tudo de cabeça.",
+          "Quando sobra uma casa numa sequência, ela é a diferença entre a pista e o que já está preenchido. E em regiões maiores vale somar pistas: se um bloco de casas é coberto por certas linhas e também por certas colunas, os dois totais precisam bater, o que às vezes revela uma casa isolada. Todo Kakuro do Puzzled tem solução única, então sempre existe um próximo passo lógico, sem precisar chutar.",
         ],
       },
     ],
@@ -237,6 +418,720 @@ export const articles: Article[] = [
         paragraphs: [
           "As fases do Empurra Caixas vêm do SokoboX, um jogo feito pelo criador do Puzzled. São 53 fases divididas em seis mundos. Na floresta estão as regras clássicas; na indústria aparecem ímãs que puxam ou empurram caixas pela linha inteira; no deserto, botões que abrem paredes; no gelo, caixas que deslizam até bater; na caverna, pedras que só atrapalham; e na masmorra tudo se mistura.",
           "Diferente do armazém original, aqui você pode desfazer quantas jogadas quiser. Use isso para explorar: tente uma ideia, veja onde ela trava e volte. O contador de movimentos e empurrões fica para depois, quando der vontade de achar uma solução mais curta.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-2048",
+    title: "A história do 2048: o puzzle de fim de semana que virou febre (e como chegar lá)",
+    description:
+      "Saiba como o 2048 nasceu de um projeto de fim de semana em 2014, por que somar potências de dois prende tanto e quais estratégias ajudam a formar a peça 2048.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do 2048", "como ganhar no 2048", "estratégia 2048", "jogo de juntar números", "puzzle de números"],
+    callToAction: {
+      href: "/2048",
+      label: "Jogar 2048",
+    },
+    sections: [
+      {
+        heading: "Um projeto de fim de semana",
+        paragraphs: [
+          "O 2048 foi publicado em março de 2014 pelo desenvolvedor italiano Gabriele Cirulli, então com 19 anos, como um experimento feito em poucos dias. O código foi aberto desde o início, e a página simples, com um tabuleiro 4x4 e algumas peças numeradas, se espalhou pelas redes sociais em questão de dias.",
+          "A ideia não surgiu do nada. Cirulli se inspirou em jogos parecidos que circulavam na época, como o 1024 e, por tabela, o Threes!, lançado semanas antes para celulares. O mérito do 2048 foi simplificar a regra ao máximo: toda junção dobra o valor, e o objetivo cabe no próprio nome do jogo.",
+        ],
+      },
+      {
+        heading: "Por que ele prende tanto",
+        paragraphs: [
+          "Cada jogada move todas as peças de uma vez para um lado. Peças iguais que se encontram viram uma só, com o dobro do valor, e uma nova peça (quase sempre um 2, às vezes um 4) aparece numa casa vazia. A regra é aprendida em segundos, mas cada movimento muda o tabuleiro inteiro.",
+          "Como 2048 é 2 elevado a 11, chegar lá exige somar, aos poucos, peças que valem 2048 no total. Na prática são quase mil jogadas, e um único movimento descuidado pode prender uma peça grande longe do lugar certo. Esse equilíbrio entre regra simples e consequência longa é o que faz o jogador apertar \"mais uma\" partida.",
+        ],
+      },
+      {
+        heading: "A estratégia do canto",
+        paragraphs: [
+          "A técnica mais conhecida é escolher um canto e manter a maior peça sempre nele. A partir daí, a linha encostada nesse canto deve ficar em ordem decrescente, como uma escada: 1024, 512, 256, 128. Quando a linha se completa, as junções acontecem em cadeia na direção do canto.",
+          "Para proteger esse canto, use quase só duas direções, por exemplo esquerda e baixo, e a terceira quando não houver alternativa. A quarta direção é a mais perigosa: ela costuma tirar a peça grande do canto e abrir espaço para um 2 cair exatamente onde não deveria.",
+        ],
+      },
+      {
+        heading: "Hábitos que fazem diferença",
+        paragraphs: [
+          "Mantenha a linha do canto cheia, para que ela não se mova sem querer quando você deslizar para o lado. Junte as peças pequenas perto das grandes que vão precisar delas, em vez de deixá-las espalhadas pelo lado oposto. E antes de cada jogada, olhe onde a nova peça pode surgir: às vezes vale mais manter espaço livre do que fazer a maior junção possível.",
+          "No Puzzled, o 2048 tem tabuleiros de 3x3 a 6x6, guarda seu recorde e a maior peça no navegador e salva a partida em andamento. Depois de chegar ao 2048, dá para continuar jogando: no tabuleiro 4x4, a maior peça teoricamente possível é 131072.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-caca-palavras",
+    title: "A história do caça-palavras e como achar palavras mais rápido",
+    description:
+      "Conheça a origem do caça-palavras, de um pequeno jornal de Oklahoma às revistas de banca, e veja estratégias simples para encontrar palavras escondidas em menos tempo.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 5,
+    keywords: ["história do caça-palavras", "caça-palavras", "sopa de letras", "word search", "estratégia caça-palavras"],
+    callToAction: {
+      href: "/wordsearch",
+      label: "Jogar Caça-palavras",
+    },
+    sections: [
+      {
+        heading: "Uma grade de letras em um jornal pequeno",
+        paragraphs: [
+          "O caça-palavras como conhecemos costuma ter sua origem atribuída ao americano Norman E. Gibat, que publicou uma grade de palavras escondidas no Selenby Digest, um pequeno jornal de anúncios da cidade de Norman, em Oklahoma, em 1968. A ideia era simples: uma lista de palavras e um quadrado cheio de letras em que elas estavam escondidas em linha reta.",
+          "Na Espanha, o criador de passatempos Pedro Ocón de Oro é lembrado por publicar grades parecidas, as sopas de letras, e há quem aponte versões anteriores à de Gibat. Seja qual for o primeiro, o formato se espalhou depressa porque não precisava de instruções longas: quem sabe ler já sabe jogar.",
+        ],
+      },
+      {
+        heading: "Das revistas de banca à tela do celular",
+        paragraphs: [
+          "Nos anos seguintes, professores passaram a usar o caça-palavras para fixar vocabulário, e editoras lançaram revistas inteiras com grades por tema. No Brasil, ele virou presença certa nas bancas, ao lado de cruzadas e diagramas. Em espanhol ganhou o nome de sopa de letras; em inglês, word search ou word find.",
+          "A versão digital manteve a regra e mudou o gesto: em vez de circular com a caneta, o jogador arrasta o dedo sobre as letras. Isso permite gerar grades novas a cada partida, misturar temas e medir o tempo, que é o que fazemos no Puzzled.",
+        ],
+      },
+      {
+        heading: "Estratégias para achar palavras mais rápido",
+        paragraphs: [
+          "Comece pelas palavras com letras raras. Um K, um Z, um J ou um X aparecem poucas vezes na grade, então procurar por eles reduz muito os lugares possíveis. Palavras com letras dobradas, como CACHORRO ou CORRIDA, também se destacam quando você passa os olhos pelas linhas.",
+          "Procure a primeira letra e confira a segunda em volta dela. Em vez de ler a grade inteira, encontre cada ocorrência da letra inicial e olhe as oito casas vizinhas atrás da segunda letra. Só siga em frente na direção que bater. Nos níveis mais altos, lembre que a palavra pode estar de trás para frente, então a última letra também serve de ponto de partida.",
+          "Varra a grade com método: primeiro todas as linhas, depois as colunas e por último as diagonais. Palavras longas são mais fáceis de achar no começo, porque ocupam muito espaço e cruzam várias outras. E use a lista a seu favor: as palavras de um mesmo tema costumam ter terminações parecidas, como -EIRO em profissões, e reconhecer o padrão ajuda o olho a encontrar o resto.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-ligue-4",
+    title: "A história do Ligue 4: quatro peças em linha e um jogo que a matemática resolveu",
+    description:
+      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Ligue 4 e as ideias de estratégia que fazem diferença em cada partida.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do ligue 4", "ligue 4", "estratégia ligue 4", "quatro em linha", "jogo resolvido"],
+    callToAction: {
+      href: "/ligue4",
+      label: "Jogar Ligue 4",
+    },
+    sections: [
+      {
+        heading: "Uma ideia antiga em uma grade vertical",
+        paragraphs: [
+          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Ligue 4 pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
+          "Essa gravidade reduz as escolhas a sete colunas por jogada, mas cria um problema novo. Não basta ver onde você quer jogar; é preciso pensar em qual casa ficará disponível depois. Uma jogada inocente pode abrir, logo acima, exatamente a casa de que o adversário precisava.",
+        ],
+      },
+      {
+        heading: "Do brinquedo de 1974 aos computadores",
+        paragraphs: [
+          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes diferentes. Em português, o jogo ficou conhecido como Ligue 4, Lig 4 ou simplesmente quatro em linha; em espanhol, é o Cuatro en raya.",
+          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Ligue 4 é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
+          "Isso não tira a graça do jogo. Saber que existe uma vitória perfeita é bem diferente de encontrá-la no meio da partida, quando o tabuleiro tem trilhões de posições possíveis e cada peça mexe com várias linhas ao mesmo tempo.",
+        ],
+      },
+      {
+        heading: "Ocupe o centro",
+        paragraphs: [
+          "A coluna do meio participa de mais linhas de quatro do que qualquer outra: horizontais, verticais e as duas diagonais passam por ela. Uma peça no centro ajuda em muitas combinações; uma peça na borda ajuda em poucas. Por isso, no começo da partida, as colunas centrais valem mais que as laterais.",
+          "O computador do Puzzled segue essa mesma ideia ao avaliar o tabuleiro, e você pode perceber que ele raramente desperdiça as primeiras jogadas nas bordas. Disputar o centro desde cedo é o primeiro passo para não ficar só se defendendo.",
+        ],
+      },
+      {
+        heading: "Ameaças, ameaças duplas e a casa de baixo",
+        paragraphs: [
+          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Ligue 4 é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
+          "Igualmente importante é olhar para baixo. Se o adversário tem uma ameaça esperando em uma casa que ainda está no ar, nunca jogue na casa logo abaixo dela, porque você estaria entregando o apoio da peça vencedora. Muitas partidas são decididas assim: o tabuleiro vai enchendo, e alguém é obrigado a jogar justamente embaixo da ameaça do outro.",
+        ],
+      },
+      {
+        heading: "Linhas pares e ímpares",
+        paragraphs: [
+          "Jogadores experientes contam as linhas de baixo para cima. Como as peças se alternam, quando o tabuleiro vai enchendo, quem começou tende a ocupar as casas das linhas ímpares (1ª, 3ª, 5ª) e quem joga em segundo, as das linhas pares. Por isso, uma ameaça de quem começou costuma valer mais em linha ímpar, e uma ameaça do segundo jogador, em linha par.",
+          "Essa ideia, chamada de zugzwang no xadrez, explica por que algumas ameaças parecem fortes e não dão em nada, enquanto outras ficam esperando quietas até o fim da partida. Ao jogar no modo Difícil, vale observar onde o computador monta suas ameaças: muitas vezes ele está preparando exatamente esse tipo de final.",
+        ],
+      },
+      {
+        heading: "Como treinar no Puzzled",
+        paragraphs: [
+          "Comece no Fácil para pegar o hábito de procurar ameaças e bloqueios, passe para o Médio quando as vitórias vierem com frequência e encare o Difícil quando quiser um adversário que enxerga várias jogadas à frente. Os recordes de vitórias, derrotas e sequência ficam salvos no seu navegador para cada nível.",
+          "Se houver alguém por perto, o modo 2 jogadores transforma o celular ou o computador em tabuleiro compartilhado, com placar da sessão. E, se errar, o botão Desfazer deixa você voltar a jogada e testar outra ideia.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-campo-minado",
+    title: "A história do Campo minado: das minas do Windows à lógica pura",
+    description:
+      "Saiba como o Campo minado nasceu, por que virou um clássico dos computadores e quais padrões ajudam a limpar o campo sem depender da sorte.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história do campo minado", "campo minado", "minesweeper", "estratégia campo minado", "jogo de lógica", "jogos clássicos"],
+    callToAction: {
+      href: "/minesweeper",
+      label: "Jogar Campo minado",
+    },
+    sections: [
+      {
+        heading: "Antes do Windows",
+        paragraphs: [
+          "A ideia de atravessar um terreno com minas escondidas apareceu em vários jogos de computador no começo dos anos 1980. Em Mined-Out, lançado para o ZX Spectrum em 1983, o jogador cruzava um campo e o jogo dizia quantas minas havia ao lado de cada passo. Pouco depois, Relentless Logic levou a mesma premissa para os PCs, com um soldado que precisava chegar ao outro lado do mapa.",
+          "Esses jogos já tinham a semente do que viria depois: a informação é parcial, mas nunca inútil. Cada número revelado diminui o espaço de dúvida, e o desafio está em transformar pistas pequenas em certezas.",
+        ],
+      },
+      {
+        heading: "O clássico dos escritórios",
+        paragraphs: [
+          "A versão que ficou famosa foi escrita por Robert Donner e Curt Johnson e chegou ao público no Microsoft Entertainment Pack, em 1990. Com o Windows 3.1, em 1992, o Campo minado passou a vir instalado em milhões de computadores. Dizia-se que ele ajudava as pessoas a se acostumarem com o mouse, porque o jogo pede precisão no clique e usa o botão direito para marcar bandeiras.",
+          "Os três níveis que conhecemos até hoje vêm dessa época: Iniciante com 9x9 casas e 10 minas, Intermediário com 16x16 e 40 minas e Especialista com 30x16 e 99 minas. Durante décadas, bater o próprio tempo no nível Especialista virou um passatempo de intervalo, e uma comunidade de jogadores competitivos passou a registrar partidas resolvidas em poucos segundos.",
+          "O jogo também gerou discussão. No início dos anos 2000, uma campanha bem-humorada pediu a troca das minas por algo menos bélico, e algumas versões do Windows passaram a oferecer um tema com flores. A partir do Windows 8, o Campo minado deixou de vir instalado e passou a ser baixado à parte.",
+        ],
+      },
+      {
+        heading: "Um problema que intriga matemáticos",
+        paragraphs: [
+          "Por trás da aparência simples existe um problema difícil. Em 2000, o matemático Richard Kaye mostrou que decidir se um tabuleiro de Campo minado parcialmente aberto é consistente pertence à família dos problemas NP-completos, a mesma de questões famosas da ciência da computação. Na prática, isso quer dizer que não se conhece um atalho rápido para resolver qualquer tabuleiro, por maior que ele seja.",
+          "Para o jogador, a boa notícia é que a maior parte das situações se resolve com alguns padrões que se repetem. Reconhecê-los é o que separa quem chuta de quem deduz.",
+        ],
+      },
+      {
+        heading: "Padrões para jogar sem chutar",
+        paragraphs: [
+          "Comece pelo mais simples: se um número já tem em volta a mesma quantidade de casas fechadas, todas elas são minas. Se ele já tem todas as bandeiras de que precisa, as outras vizinhas são seguras. No Puzzled, clicar num número completo abre essas vizinhas de uma vez, o que economiza muito tempo.",
+          "Depois, aprenda os padrões de borda. No 1-1 encostado numa parede, a mina do primeiro 1 é compartilhada com o segundo, então a terceira casa ao lado do segundo 1 é segura. No 1-2-1, as minas ficam embaixo dos dois 1, e a casa do meio é livre. No 1-2-2-1, as minas ficam embaixo dos dois 2. Esses três casos resolvem boa parte das fronteiras do nível Médio.",
+          "Quando nada mais funciona, conte. O contador de minas restantes ajuda no fim da partida: às vezes só existe uma forma de distribuir as últimas minas. Se mesmo assim sobrar um impasse de 50%, não há dedução possível. Escolha logo e siga em frente, porque esse chute faz parte do jogo.",
+        ],
+      },
+      {
+        heading: "Como o Puzzled monta o campo",
+        paragraphs: [
+          "No Campo minado do Puzzled, as minas só são sorteadas depois do seu primeiro clique, e nunca na casa clicada nem nas vizinhas dela. Assim, toda partida começa abrindo uma área. Os três níveis seguem os tamanhos clássicos e, no celular, o nível Difícil fica em pé para caber melhor na tela.",
+          "No toque, segure o dedo sobre uma casa para marcar a bandeira, ou troque a ação para Bandeira logo acima do campo. Seu melhor tempo e o número de vitórias ficam guardados no próprio navegador, separados por nível.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-jogo-da-senha",
+    title: "A história do jogo da Senha: de lápis e papel à dedução com cores",
+    description:
+      "Conheça a origem dos jogos de adivinhar códigos, dos números escritos no papel aos pinos coloridos, e aprenda estratégias para descobrir a senha em menos tentativas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["jogo da senha", "história do jogo da senha", "touros e vacas", "jogo de dedução", "estratégia senha de cores"],
+    callToAction: {
+      href: "/senha",
+      label: "Jogar Senha",
+    },
+    sections: [
+      {
+        heading: "Touros e vacas no papel",
+        paragraphs: [
+          "Muito antes dos tabuleiros de plástico, já se jogava uma versão com lápis e papel conhecida em inglês como Bulls and Cows, algo como touros e vacas. Um jogador pensa em um número de quatro dígitos diferentes; o outro tenta adivinhar. A cada palpite, a resposta diz quantos dígitos estão no lugar certo (os touros) e quantos existem no número, mas em outra posição (as vacas).",
+          "A origem exata desse passatempo se perdeu, mas a ideia é a mesma que move o jogo até hoje: uma resposta curta e parcial vale muito quando é combinada com as anteriores. Nenhuma dica resolve o problema sozinha; juntas, elas apertam o cerco até sobrar uma única possibilidade.",
+        ],
+      },
+      {
+        heading: "Dos computadores aos pinos coloridos",
+        paragraphs: [
+          "No fim dos anos 1960, a versão com números virou programa de computador em universidades, com nomes como MOO. Era um teste perfeito para as máquinas da época: regras simples, entrada por teclado e uma resposta calculada na hora, sem precisar de um segundo jogador.",
+          "Em 1970, o israelense Mordecai Meirowitz trocou os dígitos por pinos coloridos. A versão de tabuleiro chegou às lojas no começo da década seguinte, com um jogador escondendo a combinação atrás de uma tampa e o outro marcando as tentativas em fileiras. Os pinos pretos e brancos das dicas tornaram a leitura visual e rápida, e o formato virou um dos jogos de dedução mais conhecidos do mundo.",
+        ],
+      },
+      {
+        heading: "Quando a matemática entrou no jogo",
+        paragraphs: [
+          "Com quatro posições e seis cores que podem se repetir, existem 6 × 6 × 6 × 6 = 1.296 senhas possíveis. Parece muito, mas cada dica corta esse número drasticamente. Em 1977, o cientista da computação Donald Knuth mostrou que é sempre possível descobrir a senha em no máximo cinco tentativas, desde que cada palpite seja escolhido com cuidado.",
+          "Depois dele, outros pesquisadores buscaram estratégias que reduzissem a média de tentativas, e o jogo virou um exemplo clássico em cursos de algoritmos e teoria da informação. A mesma lógica reaparece em jogos recentes de adivinhar palavras, em que cada letra colorida funciona como uma dica de posição.",
+        ],
+      },
+      {
+        heading: "Estratégias para descobrir a senha",
+        paragraphs: [
+          "Comece com um palpite que traga informação, não com um chute caprichado. No nível Médio do Puzzled, um bom começo é usar duas cores, cada uma repetida duas vezes, como vermelho, vermelho, amarelo, amarelo. A resposta mostra de uma vez se essas cores aparecem e em que quantidade.",
+          "Daí em diante, só faça palpites que ainda poderiam ser a senha. Antes de conferir, pergunte: se esta fosse a resposta, as dicas anteriores teriam sido as mesmas? Se não, o palpite desperdiça uma linha. O contador de senhas que ainda combinam com as dicas, no painel ao lado do tabuleiro, ajuda a medir quanto cada tentativa rendeu.",
+          "Preste atenção nas linhas sem nenhuma dica: elas eliminam todas as cores usadas de uma vez. E lembre que a ordem dos pinos de dica não diz qual casa está certa. Para descobrir a posição, mude uma cor de lugar por vez e compare as respostas.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "A Senha do Puzzled tem três níveis. No Fácil, quatro cores entre seis, sem repetição, em até dez tentativas. No Médio, as cores podem se repetir. No Difícil, são cinco casas, oito cores e doze tentativas. Os recordes de menos tentativas, melhor tempo e vitórias ficam guardados no seu navegador.",
+          "Os pinos podem mostrar números, para quem prefere não depender só das cores, e no computador o teclado funciona como atalho: números escolhem a cor, Backspace apaga e Enter confere. Quando terminar, compartilhe o resultado com as dicas de cada linha e desafie alguém a fazer melhor.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-takuzu",
+    title: "A história do Binário (Takuzu): três regras, dois símbolos e muita dedução",
+    description:
+      "Conheça a origem do Binário, também chamado de Takuzu ou Binairo, entenda suas três regras e aprenda as técnicas que resolvem qualquer grade sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do takuzu", "binário", "binairo", "takuzu estratégia", "puzzle de 0 e 1", "jogo de lógica"],
+    callToAction: {
+      href: "/takuzu",
+      label: "Jogar Binário",
+    },
+    sections: [
+      {
+        heading: "Um puzzle com só dois símbolos",
+        paragraphs: [
+          "O Binário é um passatempo de lógica jogado numa grade quadrada, quase sempre de tamanho par, como 6x6, 8x8 ou 12x12. Algumas casas já vêm preenchidas com 0 ou 1, e o objetivo é completar o resto. Não há conta nenhuma: os números funcionam apenas como dois símbolos diferentes, e poderiam muito bem ser cores, círculos ou cruzes.",
+          "Três regras definem o jogo. Cada linha e cada coluna precisa ter a mesma quantidade de 0 e de 1. Nunca podem aparecer três símbolos iguais seguidos, nem na horizontal nem na vertical. E duas linhas não podem ser idênticas, assim como duas colunas. Um bom puzzle tem uma única solução, e ela pode ser encontrada só com raciocínio.",
+        ],
+      },
+      {
+        heading: "De onde veio e por que tem tantos nomes",
+        paragraphs: [
+          "O jogo surgiu na Bélgica: o Binairo foi criado em 2009 pelos belgas Peter De Schepper e Frank Coussement, autores de passatempos para jornais e revistas. Mais ou menos na mesma época, o italiano Adolfo Zanellati criou uma versão chamada Tohu wa Vohu, e outra linhagem do puzzle se apresentou como Tic-Tac-Logic, uma espécie de jogo da velha ao contrário, em que a meta é justamente não formar três iguais.",
+          "Por isso o mesmo puzzle circula com muitos nomes: Takuzu, Binairo, Binero, Binoxxo, Zernero, Eins und Zwei, Binary Puzzle e até Sudoku Binário. Alguns desses nomes são marcas registradas de editoras. No Puzzled usamos Binário, que descreve bem a ideia, e mantemos Takuzu ao lado porque é como muita gente procura o jogo.",
+          "A grade de 0 e 1 também chamou a atenção de pesquisadores. Como as regras são simples e bem definidas, o Binário aparece em trabalhos sobre resolução automática de problemas, que testam busca com retrocesso, solucionadores de satisfatibilidade e outras técnicas para descobrir a resposta sem ajuda humana.",
+        ],
+      },
+      {
+        heading: "As primeiras técnicas: pares, sanduíches e contagem",
+        paragraphs: [
+          "Quase toda partida começa pelos pares. Se duas casas vizinhas têm o mesmo símbolo, as casas logo antes e logo depois delas precisam ter o outro, senão formariam um trio. O mesmo vale para o sanduíche: quando dois símbolos iguais estão separados por uma casa vazia, o meio só pode ser o contrário. Essas duas leituras sozinhas já preenchem boa parte de uma grade fácil.",
+          "A segunda ferramenta é a contagem. Numa linha de 8 casas, cada símbolo aparece exatamente 4 vezes. Assim que uma linha tem quatro 1, todas as casas livres dela são 0. Vale prestar atenção também quando falta só um símbolo de um tipo: ele precisa ir para um lugar que não crie trio com os outros, o que muitas vezes deixa uma única posição possível.",
+        ],
+      },
+      {
+        heading: "Técnicas avançadas: linhas diferentes e testar um valor",
+        paragraphs: [
+          "A regra de que não pode haver linhas repetidas parece decorativa, mas resolve situações travadas. Imagine uma linha quase completa, com só duas casas vazias, uma para cada símbolo. Se o que já está escrito nela coincide com uma linha completa de outro lugar da grade, completar do mesmo jeito criaria uma cópia. Então as duas casas vazias ficam ao contrário daquela linha.",
+          "Nos puzzles difíceis, às vezes nenhuma regra direta avança. Aí entra o teste: escolha uma casa, suponha que ela é 0 e siga as consequências imediatas. Se em poucos passos surgir um trio, uma linha com símbolos demais ou duas linhas iguais, a suposição estava errada e a casa é 1. Isso não é chutar, porque a conclusão vem de uma contradição. No modo Difícil do Puzzled, todo puzzle sai com esse tipo de raciocínio, sem precisar adivinhar.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "Escolha o tamanho, de 6x6 a 12x12, e a dificuldade. No Fácil bastam pares, sanduíches e contagem; o Médio pede também a regra das linhas diferentes; o Difícil exige o teste de um valor. Cada puzzle é gerado na hora e tem uma única solução.",
+          "Toque numa casa para alternar entre 0, 1 e vazio. As casas que quebram uma regra ficam destacadas, o botão de dica mostra uma casa que dá para deduzir naquele momento e o seu melhor tempo fica salvo no navegador para cada combinação de tamanho e dificuldade.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-da-paciencia",
+    title: "A história da Paciência: do baralho de salão ao clique do mouse",
+    description:
+      "Conheça a origem da Paciência, por que a versão Klondike virou o padrão nos computadores e quais estratégias ajudam a ganhar mais partidas.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história da paciência", "paciência klondike", "como ganhar paciência", "jogo de cartas", "solitaire"],
+    callToAction: {
+      href: "/solitaire",
+      label: "Jogar Paciência",
+    },
+    sections: [
+      {
+        heading: "Um jogo para uma pessoa só",
+        paragraphs: [
+          "A Paciência é uma família de jogos de cartas feitos para jogar sozinho. A ideia aparece na Europa por volta do fim do século XVIII, e os primeiros registros vêm de países como Alemanha e regiões nórdicas. O nome já diz muito: em alemão, Geduld; em francês e inglês, patience. Não há adversário, apenas o baralho embaralhado e a vontade de colocá-lo em ordem.",
+          "Ao longo do século XIX, as paciências viraram passatempo de salão e ganharam livros dedicados só a elas, com dezenas de variações e regras diferentes. Uma lenda famosa diz que Napoleão passava o tempo com paciências durante o exílio. Não há prova firme disso, mas alguns jogos levam o nome dele até hoje, sinal de como o passatempo se espalhou.",
+        ],
+      },
+      {
+        heading: "Klondike: a versão que todo mundo conhece",
+        paragraphs: [
+          "Entre tantas variações, a mais conhecida é a Klondike: sete colunas com uma carta virada no topo de cada uma, um monte de onde se viram cartas e quatro fundações que precisam ser montadas do Ás ao Rei, uma para cada naipe. O nome costuma ser associado à corrida do ouro de Klondike, no Canadá, no fim do século XIX, época em que o jogo ficou popular na América do Norte.",
+          "O que torna a Klondike tão boa é o equilíbrio entre sorte e decisão. A distribuição das cartas é aleatória, mas quase toda jogada tem uma alternativa: mover esta carta ou aquela, virar o monte agora ou esperar, liberar uma coluna ou guardar a carta para depois. É simples de aprender e difícil de dominar.",
+        ],
+      },
+      {
+        heading: "Do baralho para a tela",
+        paragraphs: [
+          "A Paciência ganhou uma segunda vida com os computadores pessoais. Em 1990, uma versão da Klondike passou a vir instalada no Windows 3.0, criada por um estagiário da Microsoft, com cartas desenhadas pela designer Susan Kare. Conta-se que ela também servia para ensinar as pessoas a usar o mouse: arrastar uma carta e soltá-la no lugar certo era o treino perfeito para clicar e arrastar.",
+          "Daí em diante, a Paciência virou um dos jogos mais jogados do mundo, presente em escritórios, casas e, mais tarde, celulares. O toque na tela trouxe outra facilidade: tocar em uma carta para que ela vá sozinha para o melhor lugar. No Puzzled, dá para jogar dos dois jeitos, arrastando ou tocando, e ainda desfazer jogadas e pedir dicas.",
+        ],
+      },
+      {
+        heading: "Estratégias para ganhar mais partidas",
+        paragraphs: [
+          "Nem toda partida tem solução, mas estudos feitos com computador indicam que a maioria das distribuições da Klondike pode ser vencida quando se joga sem errar. A diferença entre ganhar e perder costuma estar em poucas decisões. A primeira regra é priorizar as cartas viradas para baixo: sempre que puder, faça a jogada que revela uma carta nova, de preferência nas colunas que escondem mais cartas.",
+          "Ases e dois podem subir para as fundações sem medo. Já as cartas médias, como um 5 ou um 6, às vezes são mais úteis no tabuleiro, servindo de base para outra sequência. Antes de esvaziar uma coluna, confira se há um Rei pronto para ocupá-la; uma coluna vazia sem Rei não ajuda em nada. E prefira jogadas do tabuleiro às do monte: o monte continua lá, mas uma carta escondida no tabuleiro só aparece se você abrir caminho.",
+          "No modo virar 3, a ordem do monte importa muito. Tirar uma carta do descarte muda quais cartas vão aparecer na próxima volta, então pense antes de usar a carta de cima só porque ela encaixa. Por fim, use o botão Desfazer para explorar: na Paciência, testar um caminho e voltar atrás é a melhor forma de aprender a ler o tabuleiro.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-nonograma",
+    title: "A história do Nonograma: janelas acesas, jornais de domingo e Picross",
+    description:
+      "Saiba como o Nonograma nasceu no Japão, ganhou o mundo pelos jornais britânicos e pelos videogames, e aprenda as técnicas para resolver qualquer grade sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do nonograma", "nonograma", "picross", "griddlers", "como resolver nonograma", "jogo de lógica"],
+    callToAction: {
+      href: "/nonogram",
+      label: "Jogar Nonograma",
+    },
+    sections: [
+      {
+        heading: "Uma figura escondida em números",
+        paragraphs: [
+          "O Nonograma é uma grade em branco com números ao lado de cada linha e em cima de cada coluna. Cada número indica um bloco de casas pintadas seguidas, na ordem em que aparecem, e entre dois blocos há sempre pelo menos uma casa vazia. Quando todas as pistas são respeitadas ao mesmo tempo, a grade revela uma figura.",
+          "A graça está no cruzamento das informações. Uma pista de linha sozinha raramente diz onde fica cada bloco, mas ela limita as possibilidades, e essas limitações alteram o que as colunas podem ser. O jogo é uma conversa constante entre linhas e colunas até que não sobre dúvida.",
+        ],
+      },
+      {
+        heading: "Do Japão para os jornais",
+        paragraphs: [
+          "A ideia surgiu no Japão no fim dos anos 1980. A editora gráfica Non Ishida venceu, em 1987, um concurso em que criou imagens acendendo e apagando as janelas de um prédio, e percebeu que aquilo podia virar um passatempo de lógica. Na mesma época, o criador de puzzles Tetsuya Nishio chegou a um formato parecido de forma independente, e as primeiras grades começaram a sair em revistas japonesas.",
+          "O salto internacional veio quando o britânico James Dalgety levou o jogo ao Reino Unido e o batizou de Nonogram, juntando o nome de Non Ishida à palavra diagrama. A partir de 1990, o jornal The Sunday Telegraph passou a publicar uma grade por semana, e o puzzle ganhou outros nomes pelo caminho, como Griddlers, Hanjie e pintura por números.",
+        ],
+      },
+      {
+        heading: "Picross e a era dos videogames",
+        paragraphs: [
+          "Nos anos 1990 o Nonograma chegou aos consoles portáteis com o nome Picross, junção de picture e crossword. A tela em grade dos portáteis combinava com o jogo, e a versão eletrônica acrescentou cronômetro, marcação de casas vazias e a satisfação de ver a figura aparecer no fim.",
+          "Desde então o formato nunca saiu de cena: existe em revistas, aplicativos, sites e livros com centenas de grades. Matemáticos também se interessaram por ele, porque resolver nonogramas grandes em geral é um problema computacionalmente difícil, mesmo que as grades bem construídas possam ser resolvidas só com dedução.",
+        ],
+      },
+      {
+        heading: "Como resolver sem chutar",
+        paragraphs: [
+          "Comece pelas sobreposições. Em uma linha de 10 casas com a pista 7, o bloco pode começar no máximo três casas mais à direita; seja qual for a posição, as casas 4 a 7 ficam pintadas. A conta é simples: o que sobra da linha depois de somar os blocos e os espaços obrigatórios mostra quanto cada bloco pode se mexer, e todo bloco maior que essa folga tem casas garantidas no meio.",
+          "Depois, use as marcações de X. Quando uma linha já tem todos os blocos completos, o restante fica vazio. Casas vazias encurtam o espaço disponível e criam novas sobreposições nas colunas. As bordas também ajudam: uma casa pintada encostada na borda já define o começo do primeiro bloco, e você pode completá-lo de uma vez.",
+          "No Puzzled, cada nonograma é gerado com solução única e conferido por um resolvedor que só usa dedução linha a linha, então nunca é preciso chutar. Comece pelo 5x5 para pegar o ritmo, passe ao 10x10 e, quando as sobreposições ficarem naturais, encare o 15x15 ou o desafio do dia.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-reversi",
+    title: "A história do Reversi: da Inglaterra vitoriana à estratégia dos cantos",
+    description:
+      "Conheça a origem do Reversi, como uma regra simples de cercar e virar peças virou um clássico de tabuleiro e quais ideias de estratégia ajudam a vencer.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["história do reversi", "estratégia de reversi", "como jogar reversi", "jogo de tabuleiro", "cantos e mobilidade"],
+    callToAction: {
+      href: "/reversi",
+      label: "Jogar Reversi",
+    },
+    sections: [
+      {
+        heading: "Uma rivalidade na Inglaterra do século XIX",
+        paragraphs: [
+          "O Reversi nasceu na Inglaterra, por volta de 1883, e começou cercado de disputa. Dois ingleses, Lewis Waterman e John W. Mollett, afirmavam ter inventado o jogo, e a briga sobre quem chegou primeiro foi parar nas revistas da época. O nome Reversi vem justamente do gesto central da partida: reverter as peças do adversário para a sua cor.",
+          "A versão vitoriana já tinha a ideia que define o jogo até hoje. Uma peça colocada no tabuleiro prende, em linha reta, as peças inimigas que ficam entre ela e outra peça da mesma cor, e todas as peças presas mudam de lado. Os detalhes, porém, eram diferentes: cada jogador tinha um estoque limitado de peças e a abertura no centro não era fixa. O jogo fez sucesso como passatempo de salão e chegou a outros países europeus ainda no fim do século XIX.",
+        ],
+      },
+      {
+        heading: "O renascimento japonês e as regras modernas",
+        paragraphs: [
+          "No começo dos anos 1970, o japonês Goro Hasegawa popularizou uma versão com regras padronizadas: tabuleiro de 8 por 8, 64 peças de duas faces, quatro peças cruzadas no centro e as pretas começando. Lançada comercialmente no Japão com o nome Othello, essa versão virou febre e fixou as regras que quase todo mundo usa hoje, inclusive o Puzzled.",
+          "A partir de 1977, campeonatos mundiais passaram a reunir jogadores de vários países, e o Japão dominou boa parte dos títulos. O jogo também ganhou fama pelo slogan de que se aprende em um minuto e se domina numa vida inteira. É uma descrição honesta: as regras cabem em três frases, mas a estratégia contradiz a intuição de quem está começando.",
+        ],
+      },
+      {
+        heading: "Computadores e um jogo quase resolvido",
+        paragraphs: [
+          "O Reversi sempre foi um campo de testes para a inteligência artificial. O número de jogadas possíveis em cada lance é pequeno e o fim da partida é fácil de calcular, o que permite que programas pesquisem muitos lances à frente. Em 1997, o programa Logistello venceu o campeão mundial Takeshi Murakami por 6 a 0, poucos meses depois de outro marco famoso dos computadores contra humanos, no xadrez.",
+          "Em 2023, um pesquisador japonês publicou um estudo afirmando ter resolvido o Reversi 8 por 8 de forma fraca: com jogo perfeito dos dois lados, a partida termina empatada. Isso não tira a graça do jogo para pessoas, já que nenhum humano consegue memorizar essa perfeição, mas confirma o quanto o equilíbrio entre os dois lados é delicado.",
+        ],
+      },
+      {
+        heading: "Primeira lição: mais peças nem sempre é melhor",
+        paragraphs: [
+          "O erro mais comum de quem começa é escolher sempre a jogada que vira mais peças. No meio da partida, ter muitas peças costuma ser um problema: cada peça sua é uma ponte que o adversário pode usar para jogar, e um tabuleiro cheio da sua cor deixa você com poucas opções. Jogadores fortes muitas vezes passam o meio do jogo com menos peças e viram o placar só nos últimos lances.",
+          "A ideia que substitui a contagem é a mobilidade. Prefira jogadas que deixem você com muitas opções no próximo lance e o adversário com poucas. Jogadas silenciosas, que viram uma ou duas peças no interior do tabuleiro sem abrir caminhos novos, costumam ser as melhores. Quando o adversário fica sem boas jogadas, ele é obrigado a entregar posições importantes.",
+        ],
+      },
+      {
+        heading: "Cantos, casas X e bordas",
+        paragraphs: [
+          "Os quatro cantos são as casas mais valiosas do tabuleiro, porque uma peça no canto nunca pode ser virada. A partir de um canto, o jogador consegue construir bordas e blocos estáveis que ficam com ele até o fim. Por isso, boa parte da estratégia gira em torno de conquistar cantos e de não oferecê-los ao adversário.",
+          "As casas diagonais vizinhas a cada canto, chamadas de casas X, são as mais perigosas. Jogar nelas com o canto vazio quase sempre abre caminho para o adversário tomar o canto. As casas laterais ao lado do canto, chamadas de casas C, também pedem cuidado. Já as bordas, longe dos cantos, são boas quando formam linhas que o adversário não consegue atacar.",
+        ],
+      },
+      {
+        heading: "Como treinar no Puzzled",
+        paragraphs: [
+          "O Reversi do Puzzled tem três níveis contra o computador. O Fácil prefere virar muitas peças e não presta atenção nos cantos, o que é ótimo para testar a ideia da mobilidade. O Médio pensa dois lances à frente e conhece o valor das casas. O Difícil pesquisa mais fundo e calcula o fim da partida com exatidão nas últimas casas, então qualquer canto entregue costuma custar a vitória.",
+          "Também dá para jogar a dois no mesmo aparelho, passando o celular ou dividindo o teclado e o mouse. Use os pontos de ajuda para ver as jogadas possíveis, o botão Desfazer para testar alternativas e o recorde por nível para acompanhar sua evolução. Comece pelos cantos e pela mobilidade, e o placar final vai mudar mais rápido do que parece.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-calcudoku",
+    title: "A história do Calcudoku: o puzzle que junta Sudoku e contas",
+    description:
+      "Conheça a origem do Calcudoku, criado por um professor japonês para ensinar matemática, e aprenda as estratégias que destravam regiões, somas e produtos.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do calcudoku", "calcudoku", "como jogar calcudoku", "estratégia calcudoku", "puzzle de contas"],
+    callToAction: {
+      href: "/calcudoku",
+      label: "Jogar Calcudoku",
+    },
+    sections: [
+      {
+        heading: "Uma sala de aula no Japão",
+        paragraphs: [
+          "O Calcudoku nasceu em 2004, nas aulas do professor de matemática japonês Tetsuya Miyamoto. Ele procurava um jeito de fazer os alunos treinarem contas e raciocínio sem depender de explicações longas: o próprio puzzle deveria ensinar. A ideia era que o estudante descobrisse sozinho, tentando, errando e ajustando, por que uma combinação funciona e outra não.",
+          "A estrutura pega emprestada a regra mais famosa do Sudoku, a de não repetir números em linhas e colunas, e troca os blocos fixos por regiões de formatos variados. Cada região traz um resultado e uma operação. Assim, o jogador precisa pensar ao mesmo tempo em lógica de posição e em aritmética.",
+        ],
+      },
+      {
+        heading: "Dos jornais para as telas",
+        paragraphs: [
+          "No fim dos anos 2000 o puzzle chegou aos jornais do Reino Unido e dos Estados Unidos, ao lado das palavras cruzadas e do Sudoku. A versão comercial ganhou um nome de marca, mas o formato se espalhou com nomes genéricos como Calcudoku, Mathdoku e KenDoku, usados por sites e aplicativos de todo o mundo.",
+          "A migração para a tela foi natural. Grades geradas por computador permitem partidas infinitas, vários tamanhos e a garantia de que cada puzzle tem uma solução só. É essa garantia que torna o jogo justo: todo número pode ser deduzido, sem precisar chutar.",
+        ],
+      },
+      {
+        heading: "Por onde começar uma grade",
+        paragraphs: [
+          "Comece pelas casas soltas, que já trazem o número, e pelas regiões com poucas combinações possíveis. Em uma grade 6x6, uma região de duas casas com 11+ só pode ser 5 e 6; uma com 5− só pode ser 1 e 6; uma com 3+ só pode ser 1 e 2. Anote essas duplas nas duas casas: mesmo sem saber a ordem, elas já eliminam esses números do resto da linha ou da coluna.",
+          "Na multiplicação, pense em fatores primos. Em uma grade 7x7, uma região de duas casas com 35× precisa conter 5 e 7. Se uma região de três casas pede 60× em uma grade 5x5, a única saída é 3, 4 e 5, porque 2 × 5 × 6 exigiria um 6, que não existe. Quanto maior o número primo envolvido, mais rápido a região se resolve.",
+        ],
+      },
+      {
+        heading: "A conta da linha inteira",
+        paragraphs: [
+          "Toda linha e toda coluna usa cada número uma vez, então a soma de uma linha é sempre a mesma: 10 em uma grade 4x4, 15 em 5x5, 21 em 6x6 e 28 em 7x7. Quando quase todas as regiões de uma linha ficam dentro dela, essa soma revela o valor da casa que sobra. A mesma ideia vale para duas ou três linhas juntas, e é uma das ferramentas mais fortes das grades difíceis.",
+          "Outra pista vem da paridade. Uma soma ímpar em duas casas exige um número par e um ímpar; um produto ímpar proíbe qualquer número par na região. Pequenas observações assim cortam metade das anotações de uma casa.",
+        ],
+      },
+      {
+        heading: "Como jogar no Puzzled",
+        paragraphs: [
+          "No Puzzled, o Calcudoku tem quatro níveis, do 4x4 com somas e subtrações ao 7x7 com as quatro operações. Toque em uma casa e escolha o número, use Notas para anotar candidatos e ative o destaque de conflitos para ver em vermelho repetições e contas que não fecham.",
+          "Cada partida é gerada na hora e tem solução única. O melhor tempo de cada nível fica guardado no seu navegador, e partidas em que você pediu dica contam como resolvidas, mas não valem recorde. O desafio é chegar ao fim só com dedução.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-dos-jogos-de-meteoros",
+    title: "A história dos jogos de nave contra meteoros: inércia, vetores e sobrevivência",
+    description:
+      "De Spacewar! aos fliperamas de 1979, veja como nasceu o jogo de pilotar uma nave entre rochas espaciais e aprenda estratégias para sobreviver mais ondas no Meteoros.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["jogo de nave", "jogo de asteroides", "história dos fliperamas", "gráficos vetoriais", "meteoros online", "estratégia"],
+    callToAction: {
+      href: "/meteoros",
+      label: "Jogar Meteoros",
+    },
+    sections: [
+      {
+        heading: "Uma nave, um computador e muita física",
+        paragraphs: [
+          "Em 1962, estudantes do MIT criaram Spacewar! em um computador PDP-1. Duas naves giravam ao redor de uma estrela, disparavam torpedos e precisavam lidar com gravidade e inércia. Não havia lojas de jogos nem fliperamas; havia uma máquina do tamanho de uma sala e a vontade de ver o que ela conseguia fazer.",
+          "A ideia central de Spacewar! atravessou décadas: a nave não para quando você solta o acelerador. Ela continua deslizando na direção em que estava indo, e girar não muda o movimento, só a mira. Controlar uma nave assim é aprender a pensar em velocidade, não apenas em posição.",
+        ],
+      },
+      {
+        heading: "O fliperama de 1979",
+        paragraphs: [
+          "Em 1979, a Atari lançou Asteroids, criado por Lyle Rains e Ed Logg. O jogador pilotava uma nave triangular no meio de um campo de rochas que se partiam em pedaços menores a cada tiro. O monitor vetorial desenhava linhas finas e brilhantes em vez de pixels, o que dava ao espaço um visual limpo e marcante.",
+          "O jogo virou um dos maiores sucessos da Atari nos fliperamas e ajudou a popularizar a disputa por recordes, com iniciais gravadas na tela de pontuação. A fórmula era simples de entender e difícil de dominar: rochas grandes são lentas, mas cada acerto cria rochas menores e mais rápidas.",
+        ],
+      },
+      {
+        heading: "Um gênero que nunca saiu de moda",
+        paragraphs: [
+          "Depois dos fliperamas, os jogos de nave contra meteoros chegaram a consoles, computadores pessoais, celulares e navegadores. Cada versão mudou algo, como cores, inimigos extras, escudos ou trilha sonora, mas manteve o essencial: uma tela que se emenda nas bordas, uma nave com inércia e um céu que fica mais perigoso a cada onda.",
+          "O Meteoros do Puzzled segue essa tradição com visual próprio. A nave gira, acelera e atira; rochas grandes se dividem em médias, e as médias em pequenas. Cada onda traz mais rochas e um pouco mais de velocidade, e a cada 10.000 pontos você ganha uma vida extra.",
+        ],
+      },
+      {
+        heading: "Estratégias para sobreviver mais ondas",
+        paragraphs: [
+          "Acelere pouco. A tentação é sair voando pela tela, mas a inércia cobra caro: quanto mais rápido você está, mais tempo leva para corrigir o rumo. Jogadores experientes ficam perto do centro, giram para mirar e usam toques curtos no acelerador só para desviar.",
+          "Não quebre tudo ao mesmo tempo. Cada rocha grande vira duas médias, e cada média vira duas pequenas. Se você parte várias rochas grandes de uma vez, a tela enche de fragmentos rápidos. Prefira limpar os pedaços de uma rocha antes de atacar a próxima.",
+          "Lembre que as bordas se emendam. Uma rocha que sai pela direita volta pela esquerda, e seus tiros também. Olhe para os lados da tela antes de se mexer, e use isso a seu favor para acertar rochas que estão do outro lado.",
+          "Por fim, aproveite os segundos de proteção depois de perder uma vida, quando a nave pisca. Use esse tempo para se posicionar, não para atacar sem pensar. Sobreviver é o que mantém a pontuação crescendo.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-flood-it",
+    title: "Jogos de inundar cores: a história e a estratégia por trás da Maré de Cores",
+    description:
+      "De quebra-cabeças de navegador a problema estudado por cientistas da computação, veja de onde vêm os jogos de inundar o tabuleiro com cores e como jogar melhor.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["flood it", "jogo de inundar cores", "maré de cores", "estratégia flood it", "jogos de lógica", "NP-difícil"],
+    callToAction: {
+      href: "/flood",
+      label: "Jogar Maré de Cores",
+    },
+    sections: [
+      {
+        heading: "Uma regra que cabe em uma linha",
+        paragraphs: [
+          "Os jogos de inundar cores partem de uma grade preenchida ao acaso com poucas cores. O jogador controla uma única região, que começa em um canto. A cada jogada, escolhe uma cor: a região inteira passa a ter essa cor e, com isso, absorve todas as casas vizinhas que já tinham o mesmo tom. O objetivo é deixar o tabuleiro inteiro de uma cor só antes de acabar um limite de jogadas.",
+          "A ideia vem do preenchimento por inundação, o famoso balde de tinta dos programas de desenho. Clicar com o balde em uma área pinta todos os pontos ligados a ela que têm a mesma cor. O jogo transforma essa ferramenta em desafio: em vez de pintar um desenho, você usa o balde repetidas vezes para conquistar a grade.",
+        ],
+      },
+      {
+        heading: "Dos duelos de dois jogadores ao passatempo de bolso",
+        paragraphs: [
+          "Antes da versão solitária ficar conhecida, já existiam variantes competitivas: dois jogadores começam em cantos opostos e disputam casas trocando de cor, sem poder escolher a cor que o adversário está usando. Quem dominar mais da metade do tabuleiro vence. Essas versões mostram que a mesma regra serve tanto para corrida contra o relógio quanto para disputa territorial.",
+          "No fim dos anos 2000, uma versão para um jogador chamada Flood-It se espalhou por navegadores e pelos primeiros smartphones, com tabuleiro de 14x14, seis cores e 25 jogadas. O formato era ideal para o celular: partidas de um ou dois minutos, controles de um toque só e a vontade imediata de tentar de novo depois de perder por uma jogada.",
+        ],
+      },
+      {
+        heading: "Um jogo simples que os computadores acham difícil",
+        paragraphs: [
+          "Em 2010, pesquisadores da Universidade de Bristol mostraram que descobrir o menor número de jogadas para inundar um tabuleiro qualquer é um problema NP-difícil. Na prática, isso quer dizer que não se conhece um método rápido que garanta a solução ótima para tabuleiros grandes: o número de caminhos possíveis cresce depressa demais.",
+          "Por isso, programas que jogam bem costumam usar heurísticas, regras práticas que encontram boas soluções sem provar que são as melhores. Na Maré de Cores, o limite de cada tabuleiro vem justamente de um resolvedor desse tipo, que olha duas jogadas à frente. Somamos uma pequena folga ao resultado dele, então todo tabuleiro tem solução dentro do limite, e um jogador atento consegue terminar com jogadas sobrando.",
+        ],
+      },
+      {
+        heading: "Estratégias que fazem diferença",
+        paragraphs: [
+          "Avance pela diagonal. A região começa no canto e o caminho mais longo até o canto oposto é a diagonal. Puxar a maré em direção ao centro cedo aumenta a borda da região e, com ela, as opções de cada jogada seguinte. Quem só segue pelas bordas costuma terminar com um bolsão distante que custa várias jogadas.",
+          "Olhe para os grandes blocos, não só para os vizinhos. A jogada que pega mais casas agora nem sempre é a melhor. Muitas vezes vale escolher uma cor que abre caminho até um bloco grande do outro lado de uma faixa estreita. Pensar duas jogadas à frente já resolve boa parte dos tabuleiros.",
+          "Elimine cores por completo. Quando uma cor some do tabuleiro, todas as jogadas seguintes ficam mais eficientes, porque sobram menos tons para limpar. Perto do fim, conte quantas cores ainda faltam: se restam três cores fora da maré, você precisa de pelo menos três jogadas, e a ordem certa pode economizar mais uma.",
+        ],
+      },
+      {
+        heading: "A Maré de Cores no Puzzled",
+        paragraphs: [
+          "A versão do Puzzled tem quatro tamanhos, de 10x10 com cinco cores até 22x22 com sete cores. Você joga tocando na paleta, tocando direto em uma casa do tabuleiro ou usando as teclas numéricas. Um modo com símbolos ajuda quem tem dificuldade para distinguir cores, e o botão Repetir deixa tentar o mesmo tabuleiro até achar um caminho mais curto.",
+          "Seus recordes de menos jogadas, melhor tempo e vitórias ficam guardados no próprio navegador, separados por tamanho. Comece pelo Médio, que segue o formato clássico, e só depois encare o Gigante, em que cada jogada mal pensada pesa muito mais.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-quebra-blocos",
+    title: "A história do Quebra-blocos: da raquete do Pong às fases de tijolos",
+    description:
+      "Veja como o jogo de raquete, bolinha e tijolos nasceu nos fliperamas dos anos 1970, ganhou fases e itens nos anos 1980 e quais estratégias ajudam a limpar cada fase.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do quebra-blocos", "quebra tijolos", "breakout", "jogo de raquete e bolinha", "jogos de arcade", "estratégia"],
+    callToAction: {
+      href: "/breakout",
+      label: "Jogar Quebra-blocos",
+    },
+    sections: [
+      {
+        heading: "Do tênis de mesa eletrônico a uma parede de tijolos",
+        paragraphs: [
+          "No começo dos anos 1970, os fliperamas descobriram que uma raquete e uma bolinha bastavam para prender alguém na frente da tela. O Pong, lançado pela Atari em 1972, transformou o tênis de mesa em dois traços e um quadradinho. A pergunta seguinte era óbvia: e se, em vez de um adversário, o jogador enfrentasse uma parede?",
+          "Em 1976 a Atari lançou o Breakout, que trocou o outro lado da quadra por fileiras de tijolos coloridos. A cada rebatida, a bolinha arrancava um pedaço da parede, e o objetivo passava a ser abrir caminho até o fundo. O jogo foi concebido por Nolan Bushnell e Steve Bristow, e a história mais contada da época é que o protótipo do circuito foi montado por Steve Wozniak, com Steve Jobs intermediando o trabalho, pouco antes de os dois fundarem a Apple.",
+        ],
+      },
+      {
+        heading: "Velocidade, ângulo e o túnel",
+        paragraphs: [
+          "O Breakout original já tinha as ideias que definem o gênero até hoje. A bolinha acelera depois de um certo número de golpes e quando atinge as fileiras mais altas. A raquete encolhe quando a bolinha bate no teto. E o ponto de contato na raquete muda o ângulo de saída, então o jogador não apenas defende: ele mira.",
+          "Foi também ali que nasceu a jogada mais satisfatória do gênero, o túnel. Quando o jogador abre uma passagem em uma das laterais, a bolinha sobe por ela e fica quicando entre o teto e a parede, destruindo tijolos sozinha enquanto a raquete descansa.",
+        ],
+      },
+      {
+        heading: "Fases desenhadas e itens que caem",
+        paragraphs: [
+          "Nos anos seguintes surgiram variações com mais de uma bolinha e paredes que se moviam. Na metade dos anos 1980, os jogos do gênero ganharam fases com desenhos próprios, tijolos que pedem mais de um golpe, blocos indestrutíveis e itens que caem quando um tijolo quebra: raquete maior, bolinha mais lenta, várias bolinhas ao mesmo tempo, vida extra.",
+          "Essa mudança transformou o jogo de reflexo em um pequeno quebra-cabeça. Cada fase passou a ter uma forma, e a forma sugere um plano: por onde abrir o primeiro buraco, quais tijolos deixar para depois, onde a bolinha pode ficar presa quicando em um canto.",
+        ],
+      },
+      {
+        heading: "Estratégias para limpar a fase",
+        paragraphs: [
+          "Mire nas laterais primeiro. Abrir um túnel em uma das pontas costuma render mais do que atacar o meio da parede, porque a bolinha que passa para cima dos tijolos quebra vários de uma vez sem voltar para a raquete. No Quebra-blocos do Puzzled isso ainda vale mais: cada tijolo acertado em sequência, sem a bolinha tocar na raquete, aumenta o multiplicador de pontos.",
+          "Use a raquete para escolher o ângulo. Rebater com o centro manda a bolinha quase na vertical, o que é seguro, mas previsível. Rebater com as pontas manda a bolinha em diagonal, o que ajuda a alcançar os últimos tijolos escondidos nos cantos. Quando sobrarem poucos tijolos, vale arriscar as pontas.",
+          "Não persiga todos os itens. Um item caindo do outro lado da tela pode fazer você deixar a bolinha passar. Pegue o que estiver no caminho e priorize a bolinha. Com a multibola, acompanhe a bolinha mais baixa; as outras ainda estão subindo.",
+          "Leia o desenho da fase. Nas fases com aço, procure as passagens entre os blocos indestrutíveis antes de lançar. Na Fortaleza, por exemplo, o caminho para o miolo está nas aberturas da base. Nos tijolos com borda branca, os pontinhos mostram quantos golpes ainda faltam.",
+        ],
+      },
+      {
+        heading: "Por que continua divertido",
+        paragraphs: [
+          "O Quebra-blocos sobreviveu a cinco décadas porque entrega progresso visível a cada segundo. A parede encolhe, a bolinha acelera e o jogador sente que cada rebatida é uma decisão. Quase todo celular e navegador já teve uma versão dele.",
+          "No Puzzled, o Quebra-blocos tem 12 fases criadas para o site, itens, três níveis de velocidade e recorde salvo no seu navegador. Funciona com mouse, teclado e toque: no celular, basta arrastar o dedo sobre o tabuleiro.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-mahjong-paciencia",
+    title: "A história do Mahjong Paciência: das mesas chinesas à pilha de peças na tela",
+    description:
+      "Veja como o Mahjong de quatro jogadores virou um quebra-cabeça solitário de pares, entenda a regra da peça livre e aprenda estratégias para limpar a mesa.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história do mahjong", "mahjong paciência", "mahjong solitaire", "estratégia de mahjong", "jogo de pares"],
+    callToAction: {
+      href: "/mahjong",
+      label: "Jogar Mahjong Paciência",
+    },
+    sections: [
+      {
+        heading: "O Mahjong original",
+        paragraphs: [
+          "Antes de virar paciência, o Mahjong era um jogo de mesa para quatro pessoas. Ele ganhou forma na China no século XIX, a partir de jogos de cartas mais antigos, e usa um conjunto de 144 peças: três naipes numerados de 1 a 9 (círculos, bambus e caracteres), ventos, dragões, flores e estações. Cada jogador compra e descarta peças tentando montar combinações, num ritmo parecido com o de jogos de cartas como o buraco.",
+          "Nos anos 1920 o jogo virou febre nos Estados Unidos, com regras simplificadas e conjuntos vendidos em lojas de departamento. As peças, com desenhos delicados e o barulho característico quando são misturadas, ajudaram a criar a imagem que até hoje acompanha o nome Mahjong.",
+        ],
+      },
+      {
+        heading: "Do jogo em grupo ao quebra-cabeça solitário",
+        paragraphs: [
+          "A versão de paciência aproveita só as peças, não as regras do jogo original. Em vez de montar combinações contra outros jogadores, você encontra uma pilha em camadas e tira as peças em pares iguais. A primeira versão conhecida foi escrita por Brodie Lockard em 1981, no sistema educacional PLATO, e a ideia se espalhou pelos computadores pessoais nos anos seguintes. Versões comerciais em meados dos anos 1980 e o pacote de jogos do Windows no começo dos anos 1990 levaram a pilha de peças a milhões de telas.",
+          "A montagem mais famosa lembra uma tartaruga, com 144 peças em cinco camadas. Ela é tão associada ao jogo que muita gente acha que é a única. Na prática, qualquer forma serve, desde que as peças se apoiem umas nas outras e criem dependências: uma peça só sai depois que outras saem.",
+        ],
+      },
+      {
+        heading: "A regra da peça livre",
+        paragraphs: [
+          "Toda a profundidade do jogo vem de uma regra curta: uma peça está livre quando nada está em cima dela e pelo menos um dos lados, o esquerdo ou o direito, está aberto. Peças do meio de uma fileira ficam presas até que uma das pontas seja retirada. Peças de baixo ficam presas até que a camada de cima saia.",
+          "Isso transforma um simples jogo de achar pares em um problema de ordem. Pode haver três ou quatro peças iguais livres ao mesmo tempo, e a escolha de qual par tirar decide se a mesa vai abrir ou travar alguns lances depois.",
+        ],
+      },
+      {
+        heading: "Estratégias para limpar a mesa",
+        paragraphs: [
+          "Comece pelo que destrava mais. Peças no alto da pilha e nas pontas das fileiras longas costumam prender várias outras; tirá-las cedo abre caminho. Já um par que não libera nada pode esperar, porque ele continua disponível depois.",
+          "Quando as quatro peças de um mesmo desenho estiverem livres, tire os dois pares: não há como errar. Quando só três estiverem livres, pare e olhe onde está a quarta. Se ela estiver presa embaixo de uma das três, use essa peça de cima no par, senão a quarta pode ficar sem companheira.",
+          "Evite esvaziar uma fileira só por um lado quando o outro lado prende peças importantes, e preste atenção em peças iguais empilhadas uma sobre a outra: elas só saem se houver outra cópia livre em algum lugar da mesa.",
+        ],
+      },
+      {
+        heading: "O Mahjong Paciência no Puzzled",
+        paragraphs: [
+          "No Puzzled, as peças têm desenho próprio: pontos, barras e círculos numerados de 1 a 9, setas para os quatro ventos e três gemas. Você escolhe entre três montagens, Pirâmide, Fortaleza e Muralha, da mais aberta para a mais funda.",
+          "Cada partida é distribuída de trás para frente: o jogo sorteia uma ordem em que as peças podem ser retiradas e só então coloca desenhos iguais em cada par dessa ordem. Por isso toda mesa tem solução. Se você travar, pode pedir uma dica, desfazer jogadas ou embaralhar o que sobrou, e o embaralhamento também mantém um caminho até o fim.",
         ],
       },
     ],
@@ -464,6 +1359,106 @@ export const articles: Article[] = [
         paragraphs: [
           "Um hidden single aparece quando um número só tem uma posição possível dentro de uma região, mesmo que aquela casa tenha outros candidatos anotados. Por exemplo: em um bloco, apenas uma casa aceita o 4. Então essa casa é 4.",
           "Para encontrá-lo, mude a pergunta. Não olhe apenas casa por casa; olhe número por número dentro de cada linha, coluna e bloco. Onde o 1 pode entrar? Onde o 2 pode entrar? Essa varredura revela candidatos únicos escondidos.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-dos-jogos-de-raquete",
+    title: "Dos osciloscópios aos fliperamas: a história dos jogos de raquete",
+    description:
+      "Como uma bolinha quicando em uma tela de laboratório virou o primeiro grande sucesso dos videogames, e o que separa uma rebatida segura de um ponto vencedor.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 6,
+    keywords: ["história dos videogames", "jogo de raquete", "tennis for two", "magnavox odyssey", "jogos de fliperama", "estratégia"],
+    callToAction: {
+      href: "/paddle",
+      label: "Jogar Rebatida",
+    },
+    sections: [
+      {
+        heading: "Uma bola em um laboratório",
+        paragraphs: [
+          "Em 1958, o físico William Higinbotham queria deixar mais interessante o dia de visitação do Laboratório Nacional de Brookhaven, nos Estados Unidos. Com um computador analógico e a tela redonda de um osciloscópio, ele montou o Tennis for Two: uma quadra vista de lado, uma rede no meio e uma bola que obedecia à gravidade. Cada visitante girava um botão para escolher o ângulo e apertava outro para rebater.",
+          "O aparelho foi desmontado pouco depois, e a ideia ficou anos esquecida. Mesmo assim, ele já tinha o essencial do gênero: dois lados, um objeto que vai e volta e a tensão de reagir a tempo. Não havia placar nem tela de vitória; bastava não deixar a bola cair.",
+        ],
+      },
+      {
+        heading: "A raquete chega à sala de casa",
+        paragraphs: [
+          "No fim dos anos 1960, o engenheiro Ralph Baer construiu protótipos de um aparelho que ligava na televisão da sala. Um dos jogos era justamente uma partida de tênis de mesa: dois blocos verticais e um ponto luminoso. O projeto virou o Magnavox Odyssey, lançado em 1972 e considerado o primeiro console doméstico.",
+          "No mesmo ano, um jogo de raquetes em gabinete de fliperama colocado em um bar da Califórnia fez tanto sucesso que, segundo a história contada pelos criadores, a máquina parou porque a caixa de moedas encheu. Aquilo mostrou que videogame podia ser negócio, e a década seguinte encheu bares, shoppings e salas de estar de versões e imitações.",
+        ],
+      },
+      {
+        heading: "Por que a ideia nunca envelheceu",
+        paragraphs: [
+          "Jogos de raquete se explicam em segundos. Não há menus complicados nem regras escondidas: a bola vem, você rebate. Essa clareza fez deles a porta de entrada de uma geração inteira e explica por que o formato continua sendo usado para ensinar programação de jogos até hoje.",
+          "Outro motivo é o duelo. Jogar contra outra pessoa ao lado, no mesmo aparelho, cria uma conversa que nenhum placar online substitui. A Rebatida do Puzzled mantém esse espírito com o modo para 2 jogadores no mesmo teclado ou celular, além de um computador com três níveis para quem joga sozinho.",
+        ],
+      },
+      {
+        heading: "Estratégia: onde a bola bate importa",
+        paragraphs: [
+          "Na Rebatida, o ponto da raquete que toca a bola decide o ângulo de volta. No centro, a bola volta quase reta e fácil de defender. Nas pontas, ela sai inclinada, bate na parede e chega ao outro lado por um caminho mais difícil de prever. Rebater com a ponta é arriscado, mas é assim que se ganha ponto.",
+          "A bola também acelera a cada rebatida. Em trocas longas, quem volta para o meio do campo depois de cada jogada tem mais tempo para reagir do que quem fica parado no canto. Mover a raquete no momento da batida dá um pouco de efeito, o que ajuda a surpreender o computador no nível difícil.",
+          "Por fim, observe o adversário. O computador nos níveis fácil e médio demora a reagir e erra mais quando a bola chega rápida e inclinada. Contra uma pessoa, vale variar: algumas bolas retas e calmas deixam o rival confortável antes da rebatida de ponta que decide a partida.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-apague-as-luzes",
+    title: "Apague as luzes: a história do Lights Out e como resolver qualquer fase",
+    description:
+      "Conheça a origem do Lights Out, entenda por que nem todo tabuleiro tem solução e aprenda o método de perseguir as luzes, linha por linha, até o tabuleiro ficar escuro.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 7,
+    keywords: ["apague as luzes", "lights out", "como resolver lights out", "jogo de lógica", "álgebra linear"],
+    callToAction: {
+      href: "/lights",
+      label: "Jogar Apague as luzes",
+    },
+    sections: [
+      {
+        heading: "Uma regra que cabe em uma frase",
+        paragraphs: [
+          "Apague as luzes é jogado em uma grade de casas que podem estar acesas ou apagadas. Ao tocar em uma casa, ela troca de estado, e as vizinhas de cima, de baixo e dos lados trocam junto. O objetivo é deixar o tabuleiro inteiro escuro.",
+          "A graça está no efeito colateral. Apagar uma luz quase sempre acende outra, então não adianta atacar as casas acesas uma por uma. É preciso pensar em grupos de toques que, somados, se anulam onde não devem mexer e apagam o que precisa ser apagado.",
+        ],
+      },
+      {
+        heading: "De brinquedo eletrônico a clássico de bolso",
+        paragraphs: [
+          "A ideia apareceu antes do nome que a deixou famosa. No fim dos anos 1970, brinquedos eletrônicos de botões luminosos, como o Merlin da Parker Brothers, já traziam um modo em que cada botão invertia um grupo de luzes. Nos anos 1980 surgiram outras versões portáteis com grades de luzes que seguiam a mesma lógica.",
+          "O nome Lights Out veio com o brinquedo lançado pela Tiger Electronics em 1995: uma grade de 5x5 botões, fases prontas na memória e um contador de jogadas. O aparelho fez sucesso, ganhou continuações com mais cores e tabuleiros maiores e virou referência para as versões digitais que vieram depois, em celulares, navegadores e coletâneas de quebra-cabeças.",
+        ],
+      },
+      {
+        heading: "A matemática por trás das luzes",
+        paragraphs: [
+          "O jogo esconde duas propriedades simples. A primeira: a ordem dos toques não importa, porque cada toque só inverte casas, e inverter é a mesma coisa em qualquer momento. A segunda: tocar duas vezes na mesma casa é igual a não tocar. Por isso toda solução se resume a escolher um conjunto de casas para tocar uma única vez.",
+          "Com isso, o tabuleiro vira um sistema de equações em que cada casa vale 0 ou 1 e a soma funciona como o ou-exclusivo: 1 mais 1 dá 0. Matemáticos usaram álgebra linear para estudar o jogo e mostraram que, no 5x5, só um quarto das combinações possíveis de luzes tem solução. Também existem padrões silenciosos, conjuntos de toques que não mudam nada no tabuleiro, e por isso uma mesma fase pode ter mais de uma resposta.",
+          "No Puzzled, cada fase nasce de um tabuleiro apagado em que aplicamos toques aleatórios. Como ela foi construída de trás para frente, sempre existe um caminho de volta. O jogo resolve o sistema na hora para mostrar a meta, que é o menor número de toques possível, e para a dica, que aponta uma casa da solução mais curta.",
+        ],
+      },
+      {
+        heading: "Estratégia: persiga as luzes",
+        paragraphs: [
+          "O método mais conhecido para resolver qualquer fase sem decorar nada se chama perseguir as luzes. Olhe a primeira linha. Para cada luz acesa nela, toque na casa logo abaixo, na segunda linha. Isso apaga a luz de cima sem mexer no resto da primeira linha. Depois repita com a segunda linha, tocando na terceira, e assim por diante até a penúltima linha.",
+          "No fim, todas as luzes acesas ficam concentradas na última linha. Em tabuleiros como o 3x3, o 6x6 e o 7x7, existe uma única forma de corrigir isso, e vale a pena descobri-la por tentativa: toque em algumas casas da primeira linha, persiga as luzes de novo e veja o que muda embaixo.",
+          "No 5x5 clássico, a última linha só pode terminar em sete padrões. Lendo da esquerda para a direita, com X para acesa e _ para apagada, o que tocar na primeira linha antes de perseguir de novo é: XXX__ pede _X___; XX_XX pede __X__; X_XX_ pede ____X; X___X pede XX___; _XX_X pede X____; _X_X_ pede X__X_; e __XXX pede ___X_. Depois do segundo ciclo de perseguição, o tabuleiro fica escuro.",
+        ],
+      },
+      {
+        heading: "Dicas para gastar menos toques",
+        paragraphs: [
+          "Perseguir as luzes sempre funciona, mas raramente é o caminho mais curto. Para chegar perto da meta, procure formas que se resolvem com um toque só: uma cruz de cinco luzes acesas some com um toque no centro, e um canto com três luzes some com um toque no próprio canto.",
+          "Também ajuda lembrar que tocar duas vezes na mesma casa desfaz o que foi feito. Se perceber que um toque piorou o tabuleiro, toque de novo na mesma casa em vez de tentar consertar em outro lugar. E, quando a contagem estiver longe da meta, use o botão Recomeçar para voltar ao início da fase e tentar outra ordem de raciocínio.",
         ],
       },
     ],

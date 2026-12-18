@@ -1,0 +1,79 @@
+{
+  "title": "Juego de memoria",
+  "card": {
+    "description": "Voltea las cartas y encuentra todas las parejas con el menor número de jugadas."
+  },
+  "privacyItem": "Configuración, récords de tiempo y jugadas y resultado reciente del Juego de memoria.",
+  "menu": {
+    "subtitle": "Voltea dos cartas a la vez y recuerda dónde está cada figura.\n¡Encuentra todas las parejas en el menor tiempo y con el menor número de jugadas!",
+    "tagline": "Encuentra todas las parejas con el menor número de jugadas.",
+    "play": "Jugar",
+    "settings": "Ajustes",
+    "share": "Compartir resultado",
+    "bestTime": "Mejor tiempo {value}",
+    "bestMoves": "Menos jugadas {value}"
+  },
+  "levels": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "expert": "Experto"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "level": "Nivel (tamaño del tablero)",
+    "pairs": "{count} parejas",
+    "sound": "Sonidos",
+    "animations": "Animaciones",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "board": {
+    "card": "Carta {n}",
+    "hidden": "boca abajo"
+  },
+  "symbols": ["manzana", "ancla", "campana", "pájaro", "pastel", "coche", "gato", "nube", "corona", "perro", "pez", "flor", "gema", "fantasma", "corazón", "llave", "hoja", "luna", "nota musical", "avión", "cohete", "estrella", "sol", "paraguas"],
+  "hud": {
+    "time": "Tiempo {value}",
+    "moves": "Jugadas {value}"
+  },
+  "records": {
+    "title": "Récords",
+    "none": "--"
+  },
+  "help": {
+    "line1": "Haz clic o toca una carta para voltearla. En cada jugada, voltea dos cartas.",
+    "line2": "Si las figuras son iguales, la pareja queda boca arriba. Si son distintas, las cartas vuelven a quedar boca abajo.",
+    "line3": "Cada par de cartas volteadas cuenta como una jugada. El reloj empieza con la primera carta."
+  },
+  "victory": {
+    "title": "¡Encontraste todas las parejas!",
+    "description": "Encontraste las {count} parejas del tablero.",
+    "newRecord": "Récord",
+    "retry": "Jugar de nuevo",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "message": "Terminé el Juego de memoria {size} en {time} con {moves} jugadas.",
+    "copied": "Texto copiado al portapapeles; pulsa Ctrl + V o usa \"Pegar\" donde quieras compartirlo."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia del juego de memoria",
+    "time": "Tiempo",
+    "moves": "Jugadas",
+    "pairs": "Parejas",
+    "newGame": "Nuevo juego",
+    "menu": "Menú",
+    "keyClick": "Clic",
+    "keyTap": "Toque",
+    "share": "Compartir",
+    "settings": "Ajustes"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Four in a Row",
+  "card": {
+    "description": "Line up 4 pieces before your opponent. Against the computer or a friend."
+  },
+  "menu": {
+    "subtitle": "Drop your pieces, block your opponent's lines and connect four horizontally, vertically or diagonally.\nTake on the computer at three levels or play with someone on the same device.",
+    "tagline": "Line up four pieces before your opponent.",
+    "play": "Play",
+    "settings": "Settings",
+    "share": "Share result"
+  },
+  "mode": {
+    "cpu": "Vs computer",
+    "local": "2 players"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "starter": {
+    "player": "I go first",
+    "cpu": "Computer goes first",
+    "alternate": "Alternate"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "mode": "Game mode",
+    "difficulty": "Difficulty",
+    "starter": "Who goes first",
+    "sound": "Piece sounds",
+    "animations": "Drop animation",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "board": {
+    "label": "Four in a Row board, 7 columns and 6 rows",
+    "column": "Drop a piece in column {n}"
+  },
+  "hud": {
+    "vsCpu": "Computer · {difficulty}",
+    "wins": "{name} won!",
+    "draw": "Draw: the board is full",
+    "thinking": "The computer is thinking…",
+    "yourTurn": "Your turn",
+    "turnOf": "{name}'s turn",
+    "ready": "Pick a mode and start",
+    "moves": "{value} pieces on the board"
+  },
+  "players": {
+    "p1": "Player 1",
+    "p2": "Player 2",
+    "you": "You",
+    "cpu": "Computer"
+  },
+  "records": {
+    "title": "Records · {difficulty}",
+    "wins": "Wins {value}",
+    "bestStreak": "Best streak {value}",
+    "summary": "{wins} wins · {losses} losses · {draws} draws",
+    "summaryWithLevel": "{difficulty}: {wins} W · {losses} L · {draws} D",
+    "fastestWin": "Fastest win {value}",
+    "pieces": "{count} pieces",
+    "none": "--",
+    "session": "This session's score",
+    "playerWins": "{name}: {value}",
+    "draws": "Draws: {value}"
+  },
+  "share": {
+    "invite": "Come play Four in a Row with me on Puzzled!",
+    "win": "I beat the computer at Four in a Row ({difficulty}) with {moves} pieces on the board.",
+    "loss": "The computer beat me at Four in a Row ({difficulty}). Want to try?",
+    "draw": "I drew with the computer at Four in a Row ({difficulty}).",
+    "p1": "A Four in a Row match decided in {moves} moves. Who's up for a rematch?",
+    "p2": "A Four in a Row match decided in {moves} moves. Who's up for a rematch?",
+    "copied": "Share text copied to the clipboard; press Ctrl + V or use \"Paste\" wherever you want to share it!"
+  },
+  "help": {
+    "line1": "Click or tap a column to drop your piece. It falls to the lowest free space.",
+    "keyboard": "On a keyboard, pick the column with the arrows and drop with ↓ or Enter; keys 1 to 7 drop right away.",
+    "line2": "The first to line up four pieces of their colour horizontally, vertically or diagonally wins. If the board fills up, it's a draw.",
+    "line3": "Against the computer, choose Easy, Medium or Hard. In 2-player mode you take turns on the same device and the session score stays in the panel."
+  },
+  "result": {
+    "win": { "title": "You won!", "description": "Four in a row. The computer didn't see that one coming." },
+    "loss": { "title": "The computer won", "description": "See where the line came together and try again. Blocking early makes a difference." },
+    "draw": { "title": "Draw", "description": "The board filled up without anyone connecting four." },
+    "p1": { "title": "", "description": "Good game! The session score has been updated." },
+    "p2": { "title": "", "description": "Good game! The session score has been updated." },
+    "retry": "Play again",
+    "viewBoard": "View board",
+    "menu": "Back to menu"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history and strategy of Four in a Row",
+    "moves": "Moves",
+    "streak": "Streak",
+    "score": "Score",
+    "undo": "Undo",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu",
+    "newGame": "New game",
+    "keyClick": "Click",
+    "keyTap": "Tap"
+  }
+}

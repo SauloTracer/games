@@ -43,23 +43,23 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
     pt: {
       title: "Puzzled | Jogos online de lógica, sudoku e clássicos",
       description:
-        "Jogue Sudoku, Snake, Racha Cuca e Tetris online. Leia guias de estratégia, aprenda técnicas de sudoku e descubra a história dos jogos clássicos.",
+        "Mais de 20 jogos online grátis: Sudoku, Paciência, Campo minado, Mahjong, Tetris, 2048 e outros. Leia guias de estratégia e a história dos jogos clássicos.",
       ogTitle: "Puzzled | Jogos online de lógica",
-      ogDescription: "Sudoku, Snake, Racha Cuca, Tetris e artigos para pensar melhor enquanto joga.",
+      ogDescription: "Jogos de lógica e de reflexo, com artigos para pensar melhor enquanto joga.",
     },
     en: {
       title: "Puzzled | Online logic games, sudoku and classics",
       description:
-        "Play Sudoku, Snake, Sliding Puzzle and Tetris online. Read strategy guides, learn sudoku techniques and discover the history of classic games.",
+        "Over 20 free online games: Sudoku, Solitaire, Minesweeper, Mahjong, Tetris, 2048 and more. Read strategy guides and the history of classic games.",
       ogTitle: "Puzzled | Online logic games",
-      ogDescription: "Sudoku, Snake, Sliding Puzzle, Tetris and articles to think better while you play.",
+      ogDescription: "Logic and reflex games, with articles to think better while you play.",
     },
     es: {
       title: "Puzzled | Juegos de lógica online, sudoku y clásicos",
       description:
-        "Juega Sudoku, Snake, Rompecabezas deslizante y Tetris online. Lee guías de estrategia, aprende técnicas de sudoku y descubre la historia de los juegos clásicos.",
+        "Más de 20 juegos online gratis: Sudoku, Solitario, Buscaminas, Mahjong, Tetris, 2048 y más. Lee guías de estrategia y la historia de los juegos clásicos.",
       ogTitle: "Puzzled | Juegos de lógica online",
-      ogDescription: "Sudoku, Snake, Rompecabezas deslizante, Tetris y artículos para pensar mejor mientras juegas.",
+      ogDescription: "Juegos de lógica y de reflejos, con artículos para pensar mejor mientras juegas.",
     },
   },
   sudoku: {
@@ -566,21 +566,21 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
       description:
-        "Leia artigos do Puzzled sobre a história do Sudoku, Snake, Racha Cuca e Tetris, além de tutoriais de sudoku do básico ao X-Wing, X-Y-Wing e Swordfish.",
+        "Leia artigos do Puzzled sobre a história de mais de 20 jogos clássicos, do Sudoku ao Mahjong, além de tutoriais de sudoku do básico ao X-Wing, XY-Wing e Swordfish.",
       ogTitle: "Puzzled | Artigos",
       ogDescription: "Histórias de jogos clássicos e guias e estratégias.",
     },
     en: {
       title: "Puzzled | Articles | Game stories and tutorials",
       description:
-        "Read Puzzled articles about the history of Sudoku, Snake, the sliding puzzle and Tetris, plus sudoku tutorials from the basics to X-Wing, XY-Wing and Swordfish.",
+        "Read Puzzled articles about the history of over 20 classic games, from Sudoku to Mahjong, plus sudoku tutorials from the basics to X-Wing, XY-Wing and Swordfish.",
       ogTitle: "Puzzled | Articles",
       ogDescription: "Stories of classic games, guides and strategies.",
     },
     es: {
       title: "Puzzled | Artículos | Historias de juegos y tutoriales",
       description:
-        "Lee artículos de Puzzled sobre la historia del Sudoku, Snake, el rompecabezas deslizante y Tetris, además de tutoriales de sudoku desde lo básico hasta X-Wing, XY-Wing y Swordfish.",
+        "Lee artículos de Puzzled sobre la historia de más de 20 juegos clásicos, del Sudoku al Mahjong, además de tutoriales de sudoku desde lo básico hasta X-Wing, XY-Wing y Swordfish.",
       ogTitle: "Puzzled | Artículos",
       ogDescription: "Historias de juegos clásicos, guías y estrategias.",
     },
@@ -589,21 +589,21 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
     pt: {
       title: "Sobre o Puzzled | Jogos online, lógica e estratégia",
       description:
-        "Conheça o Puzzled: um site com Sudoku, Snake, Racha Cuca, Tetris, artigos sobre jogos clássicos e tutoriais de sudoku para iniciantes e jogadores avançados.",
+        "Conheça o Puzzled: mais de 20 jogos de lógica e reflexo no navegador, artigos sobre a história dos jogos clássicos e tutoriais de sudoku.",
       ogTitle: "Sobre o Puzzled",
       ogDescription: "Jogos online e artigos para quem gosta de resolver problemas, reconhecer padrões e aprender estratégias.",
     },
     en: {
       title: "About Puzzled | Online games, logic and strategy",
       description:
-        "Meet Puzzled: a site with Sudoku, Snake, the sliding puzzle, Tetris, articles about classic games and sudoku tutorials for beginners and advanced players.",
+        "Meet Puzzled: over 20 logic and reflex games in your browser, articles about the history of classic games and sudoku tutorials.",
       ogTitle: "About Puzzled",
       ogDescription: "Online games and articles for people who enjoy solving problems, spotting patterns and learning strategies.",
     },
     es: {
       title: "Acerca de Puzzled | Juegos online, lógica y estrategia",
       description:
-        "Conoce Puzzled: un sitio con Sudoku, Snake, rompecabezas deslizante, Tetris, artículos sobre juegos clásicos y tutoriales de sudoku para principiantes y jugadores avanzados.",
+        "Conoce Puzzled: más de 20 juegos de lógica y reflejos en el navegador, artículos sobre la historia de los juegos clásicos y tutoriales de sudoku.",
       ogTitle: "Acerca de Puzzled",
       ogDescription: "Juegos online y artículos para quien disfruta resolver problemas, reconocer patrones y aprender estrategias.",
     },
@@ -625,17 +625,17 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   privacy: {
     pt: {
-      title: "Privacidade | Puzzled",
+      title: "Política de Privacidade | Puzzled",
       description:
-        "Entenda como o Puzzled usa armazenamento local do navegador para idioma, progresso, configurações e recordes dos jogos.",
+        "Como o Puzzled usa o armazenamento do navegador, cookies de anúncios do Google AdSense, estatísticas de acesso e links de afiliado, e como controlar esses dados.",
     },
     en: {
-      title: "Privacy | Puzzled",
-      description: "Learn how Puzzled uses your browser's local storage for language, progress, settings and game records.",
+      title: "Privacy Policy | Puzzled",
+      description: "How Puzzled uses browser storage, Google AdSense advertising cookies, visit statistics and affiliate links, and how to control that data.",
     },
     es: {
-      title: "Privacidad | Puzzled",
-      description: "Entiende cómo Puzzled usa el almacenamiento local del navegador para idioma, progreso, configuración y récords de los juegos.",
+      title: "Política de Privacidad | Puzzled",
+      description: "Cómo Puzzled usa el almacenamiento del navegador, las cookies publicitarias de Google AdSense, estadísticas de visitas y enlaces de afiliado, y cómo controlar esos datos.",
     },
   },
 };

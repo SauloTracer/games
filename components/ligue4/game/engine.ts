@@ -171,9 +171,13 @@ function negamax(board: Board, depth: number, alpha: number, beta: number, playe
   return best;
 }
 
-const SEARCH_DEPTH: Record<Ligue4Difficulty, number> = { easy: 2, medium: 4, hard: 8 };
-/** Chance de o nível fácil jogar uma coluna qualquer (sem deixar de ganhar ou bloquear). */
-const EASY_RANDOMNESS = 0.45;
+const SEARCH_DEPTH: Record<Ligue4Difficulty, number> = { easy: 1, medium: 4, hard: 8 };
+/** Nível fácil: joga uma coluna qualquer na maior parte das vezes... */
+const EASY_RANDOMNESS = 0.7;
+/** ...só enxerga a própria vitória às vezes... */
+const EASY_SEES_WIN = 0.75;
+/** ...e só bloqueia a sua vitória em metade das vezes. */
+const EASY_SEES_BLOCK = 0.5;
 
 function immediateWin(board: Board, player: Player, columns: number[]) {
   return columns.find((column) => {
@@ -189,12 +193,13 @@ export function chooseCpuColumn(board: Board, player: Player, difficulty: Ligue4
     return columns[0];
   }
 
+  const easy = difficulty === "easy";
   const winning = immediateWin(board, player, columns);
-  if (winning !== undefined) {
+  if (winning !== undefined && (!easy || random() < EASY_SEES_WIN)) {
     return winning;
   }
   const blocking = immediateWin(board, other(player), columns);
-  if (blocking !== undefined) {
+  if (blocking !== undefined && (!easy || random() < EASY_SEES_BLOCK)) {
     return blocking;
   }
   if (difficulty === "easy" && random() < EASY_RANDOMNESS) {

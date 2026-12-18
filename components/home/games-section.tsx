@@ -112,9 +112,9 @@ export function GamesSection() {
                 <Thumb />
               </span>
               <div className="flex flex-1 flex-col gap-0.5 px-3.5 pb-3.5 pt-3 sm:gap-2 sm:px-5 sm:pb-5 sm:pt-[18px]">
-                <div className="flex flex-col gap-0.5 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                  <h3 className="font-display text-lg font-extrabold text-ink sm:text-[22px]">{t(nameKey)}</h3>
-                  <span className={`self-start rounded-md text-[13px] text-subtle sm:self-auto sm:px-2 sm:py-1 sm:text-xs sm:font-bold ${tagClass}`}>
+                <div className="flex flex-col gap-0.5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-x-2 sm:gap-y-1">
+                  <h3 className="min-w-0 break-words font-display text-lg font-extrabold text-ink sm:text-[22px]">{t(nameKey)}</h3>
+                  <span className={`shrink-0 self-start rounded-md text-[13px] text-subtle sm:self-auto sm:px-2 sm:py-1 sm:text-xs sm:font-bold ${tagClass}`}>
                     {t(CATEGORY_LABEL[category])}
                   </span>
                 </div>

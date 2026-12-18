@@ -305,6 +305,34 @@ export function ActionGrid({ children, cols = 4 }: { children: ReactNode; cols?:
   return <div className={`grid ${colClass} gap-2`}>{children}</div>;
 }
 
+const VOWELS = "aeiouáàâãéêíóôõúü";
+const UNSPLIT = ["lh", "nh", "ch", "qu", "gu"];
+
+/**
+ * Põe um hífen opcional (U+00AD) numa fronteira de sílaba perto do meio de palavras longas
+ * ("Compar·tilhar"), para o rótulo quebrar em duas linhas só se não couber.
+ */
+function softHyphenate(word: string) {
+  if (word.includes(" ")) return word;
+  const lower = word.toLowerCase();
+  const isVowel = (ch: string | undefined) => ch !== undefined && VOWELS.includes(ch);
+  const ok = (i: number) => {
+    const a = lower[i - 1];
+    const b = lower[i];
+    if (UNSPLIT.includes(a + b)) return false;
+    // consoante|consoante ("r|t"), ou vogal|consoante+vogal ("a|ra")
+    if (!isVowel(a) && !isVowel(b)) return !"lr".includes(b) || "rlsn".includes(a);
+    return isVowel(a) && !isVowel(b) && isVowel(lower[i + 1]);
+  };
+  const mid = Math.floor(word.length / 2);
+  for (let d = 0; d <= mid - 3; d++) {
+    for (const i of [mid + d, mid - d]) {
+      if (i >= 3 && i <= word.length - 3 && ok(i)) return `${word.slice(0, i)}\u00AD${word.slice(i)}`;
+    }
+  }
+  return word;
+}
+
 /** Botão de ação com ícone em cima e rótulo embaixo. */
 export function ActionButton({
   icon,
@@ -324,6 +352,10 @@ export function ActionButton({
   className?: string;
 }) {
   const active = pressed === true;
+  // Rótulos longos ("Embaralhar", "Compartilhar") não cabem a 12px numa grade de 4 colunas:
+  // a fonte diminui um pouco e, a partir de 11 letras, a palavra pode quebrar com hífen.
+  const long = label.length >= 11;
+  const labelSize = label.length >= 9 ? "text-[10px] tracking-tighter" : label.length >= 8 ? "text-[11px]" : "text-xs";
   return (
     <button
       type="button"
@@ -331,7 +363,7 @@ export function ActionButton({
       aria-pressed={pressed}
       disabled={disabled}
       title={title}
-      className={`flex min-h-16 flex-col items-center justify-center gap-1 rounded-xl border px-1 py-2 text-center text-xs font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`flex min-h-16 min-w-0 flex-col items-center justify-center gap-1 rounded-xl border px-0.5 py-2 text-center ${labelSize} font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
         active
           ? "border-ink bg-ink text-white"
           : "border-line-strong bg-surface text-ink hover:border-ink/40 hover:bg-chip"
@@ -340,7 +372,7 @@ export function ActionButton({
       <span aria-hidden="true" className="flex h-5 items-center">
         {icon}
       </span>
-      {label}
+      <span className={long ? "max-w-full" : "whitespace-nowrap"}>{long ? softHyphenate(label) : label}</span>
     </button>
   );
 }
@@ -369,7 +401,7 @@ export function ToolButton({
       aria-pressed={pressed}
       disabled={disabled}
       title={title}
-      className={`flex min-h-11 items-center gap-2 rounded-xl border px-3 py-2 text-left text-[13px] font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`flex min-h-11 min-w-0 items-center gap-1.5 rounded-xl border px-2 py-2 text-left text-[13px] font-semibold leading-tight transition disabled:cursor-not-allowed disabled:opacity-40 ${
         active
           ? "border-ink bg-ink text-white"
           : "border-line-strong bg-surface text-ink hover:border-ink/40 hover:bg-chip"
@@ -378,7 +410,7 @@ export function ToolButton({
       <span aria-hidden="true" className="shrink-0">
         {icon}
       </span>
-      <span className="min-w-0">{label}</span>
+      <span className="min-w-0 break-words">{label}</span>
     </button>
   );
 }

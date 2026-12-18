@@ -1,7 +1,7 @@
 "use client";
 
 import { LocalizedLink as Link } from "@/components/localized-link";
-import { useState, type ComponentType } from "react";
+import { useEffect, useState, type ComponentType } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { BoxesThumb, CalcudokuThumb, FloodThumb, LightsThumb, MahjongThumb, MinesweeperThumb, NonogramThumb, SlideThumb, SnakeThumb, SolitaireThumb, SudokuThumb, TetrisThumb, WordsearchThumb } from "@/components/home/game-thumbs";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
@@ -18,7 +18,9 @@ import { DiagonalSudokuThumb, KillerSudokuThumb } from "@/components/sudoku-vari
 
 // A game can carry several tags. The first one is the main category shown on its card.
 type Tag = "logic" | "reflex" | "numbers" | "words" | "cards" | "board" | "arcade" | "visual" | "twoPlayers" | "daily" | "quick";
-type Filter = "all" | Tag;
+type Filter = "all" | "favorites" | Tag;
+
+const FAVORITES_KEY = "puzzled-favorite-games";
 
 type Game = {
   id: string;
@@ -73,20 +75,60 @@ const TAG_LABEL: Record<Tag, string> = {
   quick: "home.filterQuick",
 };
 
-const FILTER_ORDER: Filter[] = ["all", "logic", "reflex", "numbers", "words", "cards", "board", "arcade", "visual", "twoPlayers", "daily", "quick"];
+const FILTER_ORDER: Filter[] = ["all", "favorites", "logic", "reflex", "numbers", "words", "cards", "board", "arcade", "visual", "twoPlayers", "daily", "quick"];
 
-const countFor = (filter: Filter) => (filter === "all" ? GAMES.length : GAMES.filter((game) => game.tags.includes(filter)).length);
+const FILTER_LABEL = (filter: Filter) =>
+  filter === "all" ? "home.filterAll" : filter === "favorites" ? "home.filterFavorites" : TAG_LABEL[filter];
 
-const FILTERS: Array<{ value: Filter; labelKey: string; count: number }> = FILTER_ORDER.map((value) => ({
-  value,
-  labelKey: value === "all" ? "home.filterAll" : TAG_LABEL[value],
-  count: countFor(value),
-})).filter((option) => option.count > 0);
+function readFavorites(): string[] {
+  try {
+    const parsed: unknown = JSON.parse(window.localStorage.getItem(FAVORITES_KEY) ?? "[]");
+    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+function StarIcon({ filled }: { filled: boolean }) {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+      <path
+        d="M12 3.2l2.7 5.5 6 .9-4.35 4.25 1.03 6-5.38-2.83-5.38 2.83 1.03-6L3.3 9.6l6-.9L12 3.2z"
+        fill={filled ? "currentColor" : "none"}
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 export function GamesSection() {
   const { t } = useLanguage();
   const [filter, setFilter] = useState<Filter>("all");
-  const visible = GAMES.filter((game) => filter === "all" || game.tags.includes(filter));
+  const [favorites, setFavorites] = useState<string[]>([]);
+
+  useEffect(() => {
+    setFavorites(readFavorites());
+  }, []);
+
+  const toggleFavorite = (id: string) => {
+    setFavorites((current) => {
+      const next = current.includes(id) ? current.filter((item) => item !== id) : [...current, id];
+      try {
+        window.localStorage.setItem(FAVORITES_KEY, JSON.stringify(next));
+      } catch {
+        // Storage can be unavailable (private mode); favorites then last only for this visit.
+      }
+      return next;
+    });
+  };
+
+  const matches = (game: Game, value: Filter) =>
+    value === "all" || (value === "favorites" ? favorites.includes(game.id) : game.tags.includes(value));
+  const filters = FILTER_ORDER.map((value) => ({ value, labelKey: FILTER_LABEL(value), count: GAMES.filter((game) => matches(game, value)).length }))
+    .filter((option) => option.count > 0 || option.value === "favorites");
+  const visible = GAMES.filter((game) => matches(game, filter));
 
   return (
     <section
@@ -103,7 +145,7 @@ export function GamesSection() {
           aria-label={t("home.filterLabel")}
           className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
         >
-          {FILTERS.map((option) => {
+          {filters.map((option) => {
             const active = option.value === filter;
             return (
               <button
@@ -125,7 +167,7 @@ export function GamesSection() {
 
       <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
         {visible.map(({ id, href, nameKey, descriptionKey, tags, Thumb, thumbClass, tagClass }) => (
-          <li key={id} className="flex">
+          <li key={id} className="relative flex">
             <Link
               href={href}
               className="group flex w-full flex-col overflow-hidden rounded-[18px] border border-line bg-surface transition hover:-translate-y-0.5 hover:shadow-card sm:rounded-[20px]"
@@ -146,9 +188,26 @@ export function GamesSection() {
                 </span>
               </div>
             </Link>
+            <button
+              type="button"
+              aria-pressed={favorites.includes(id)}
+              aria-label={t(favorites.includes(id) ? "home.removeFavorite" : "home.addFavorite").replace("{game}", t(nameKey))}
+              title={t(favorites.includes(id) ? "home.removeFavorite" : "home.addFavorite").replace("{game}", t(nameKey))}
+              onClick={() => toggleFavorite(id)}
+              className={`absolute right-2 top-2 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 shadow-sm transition hover:scale-105 sm:right-3 sm:top-3 ${
+                favorites.includes(id) ? "text-amber-500" : "text-ink/60 hover:text-ink"
+              }`}
+            >
+              <StarIcon filled={favorites.includes(id)} />
+            </button>
           </li>
         ))}
       </ul>
+      {filter === "favorites" && visible.length === 0 ? (
+        <p className="rounded-[18px] border border-dashed border-line-strong bg-surface px-5 py-8 text-center text-[15px] text-muted">
+          {t("home.favoritesEmpty")}
+        </p>
+      ) : null}
     </section>
   );
 }

@@ -71,6 +71,7 @@
     "gamesTitle": "Elige tu juego",
     "filterLabel": "Filtrar juegos",
     "filterAll": "Todos",
+    "filterFavorites": "Favoritos",
     "filterLogic": "Lógica",
     "filterReflex": "Reflejos",
     "filterNumbers": "Números",
@@ -118,7 +119,10 @@
     "playFlood": "Marea de Colores",
     "floodDescription": "Elige un color a la vez y extiende la marea hasta pintar todo el tablero.",
     "playBreakout": "Rompebloques",
-    "breakoutDescription": "Rebota la pelota con la paleta y rompe todos los ladrillos de 12 niveles."
+    "breakoutDescription": "Rebota la pelota con la paleta y rompe todos los ladrillos de 12 niveles.",
+    "addFavorite": "Añadir {game} a favoritos",
+    "removeFavorite": "Quitar {game} de favoritos",
+    "favoritesEmpty": "Todavía no tienes favoritos. Toca la estrella de un juego para guardarlo aquí."
   },
   "articlesIndex": {
     "kicker": "Artículos",

@@ -71,6 +71,7 @@
     "gamesTitle": "Choose your game",
     "filterLabel": "Filter games",
     "filterAll": "All",
+    "filterFavorites": "Favorites",
     "filterLogic": "Logic",
     "filterReflex": "Reflex",
     "filterNumbers": "Numbers",
@@ -118,7 +119,10 @@
     "playFlood": "Color Tide",
     "floodDescription": "Pick one color at a time and spread the tide until the whole board is painted.",
     "playBreakout": "Brick Breaker",
-    "breakoutDescription": "Bounce the ball off your paddle and smash every brick across 12 levels."
+    "breakoutDescription": "Bounce the ball off your paddle and smash every brick across 12 levels.",
+    "addFavorite": "Add {game} to favorites",
+    "removeFavorite": "Remove {game} from favorites",
+    "favoritesEmpty": "You have no favorites yet. Tap the star on a game to keep it here."
   },
   "articlesIndex": {
     "kicker": "Articles",

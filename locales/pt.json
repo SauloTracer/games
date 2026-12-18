@@ -71,6 +71,7 @@
     "gamesTitle": "Escolha seu jogo",
     "filterLabel": "Filtrar jogos",
     "filterAll": "Todos",
+    "filterFavorites": "Favoritos",
     "filterLogic": "Lógica",
     "filterReflex": "Reflexo",
     "filterNumbers": "Números",
@@ -118,7 +119,10 @@
     "playFlood": "Maré de Cores",
     "floodDescription": "Escolha uma cor por vez e espalhe a maré até pintar o tabuleiro inteiro.",
     "playBreakout": "Quebra-blocos",
-    "breakoutDescription": "Rebata a bolinha com a raquete e quebre todos os tijolos de 12 fases."
+    "breakoutDescription": "Rebata a bolinha com a raquete e quebre todos os tijolos de 12 fases.",
+    "addFavorite": "Adicionar {game} aos favoritos",
+    "removeFavorite": "Remover {game} dos favoritos",
+    "favoritesEmpty": "Você ainda não tem favoritos. Toque na estrela de um jogo para guardá-lo aqui."
   },
   "articlesIndex": {
     "kicker": "Artigos",

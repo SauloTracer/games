@@ -567,6 +567,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-ludo",
+    title: "A história do Ludo: do Pachisi indiano à mesa da família",
+    description:
+      "Conheça a origem do Ludo no Pachisi indiano, os parentes do jogo pelo mundo e as contas simples que ajudam a decidir qual peça mover.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readingMinutes: 5,
+    keywords: ["história do ludo", "ludo", "pachisi", "estratégia ludo", "regras do ludo", "barreira no ludo"],
+    callToAction: {
+      href: "/ludo",
+      label: "Jogar Ludo",
+    },
+    sections: [
+      {
+        heading: "Um jogo indiano em forma de cruz",
+        paragraphs: [
+          "O Ludo descende do Pachisi, um jogo indiano disputado em um tabuleiro em forma de cruz, muitas vezes bordado em tecido. A ideia central já estava lá: cada jogador leva suas peças por uma volta completa, tenta capturar as dos outros e termina no centro.",
+          "Em vez de um dado, os jogadores lançavam conchas de cauri e contavam quantas caíam com a abertura para cima. O nome vem da palavra hindi para vinte e cinco, uma das pontuações mais altas do lançamento. Conta-se que o imperador mogol Akbar gostava tanto do jogo que o disputava em escala gigante, nos pátios de seus palácios.",
+        ],
+      },
+      {
+        heading: "Da Índia para a Inglaterra",
+        paragraphs: [
+          "Em 1896, uma versão simplificada começou a ser vendida na Inglaterra com o nome de Ludo, que em latim significa \"eu jogo\". As conchas deram lugar a um dado comum, o tabuleiro virou um quadrado com quatro bases coloridas e as regras couberam em uma folha.",
+          "Foi essa versão que se espalhou e virou presença comum nas casas brasileiras, muitas vezes no verso do tabuleiro de damas. Como não exige leitura nem contas difíceis, ela junta na mesma mesa crianças pequenas e adultos.",
+        ],
+      },
+      {
+        heading: "Os parentes pelo mundo",
+        paragraphs: [
+          "Quase todo país tem o seu Ludo. Na Espanha, ele se chama Parchís; na Colômbia, Parqués; nos Estados Unidos, Parcheesi. Na Alemanha, o sucesso é o Mensch ärgere Dich nicht, que quer dizer algo como \"não se irrite, homem\", um conselho útil para quem acabou de ver uma peça voltar para a base.",
+          "As regras mudam de casa para casa, e isso faz parte da tradição. Há quem saia da base só com 6, quem aceite também o 1, quem use barreiras e quem não use. Por isso, no Puzzled essas regras podem ser ligadas e desligadas nos Ajustes antes de começar a partida.",
+        ],
+      },
+      {
+        heading: "As contas por trás do dado",
+        paragraphs: [
+          "Com um dado, a chance de tirar 6 é de 1 em 6. Em três tentativas, a chance de não aparecer nenhum 6 ainda é de quase 58%, então ficar preso na base no começo é normal. Quem prefere uma partida mais solta pode aceitar também o 1 para sair: a chance por lançamento dobra para 1 em 3.",
+          "A mesma conta ajuda na defesa. Uma peça adversária que está de 1 a 6 casas atrás da sua tem 1 chance em 6 de acertar você em um lançamento. A partir de 7 casas, ela precisa tirar um 6 e jogar de novo, e o risco cai para 1 em 36 ou menos. Se for deixar uma peça exposta, tente deixá-la a mais de 6 casas de quem vem atrás.",
+        ],
+      },
+      {
+        heading: "Estratégias que fazem diferença",
+        paragraphs: [
+          "Tenha mais de uma peça em jogo. Com uma só na trilha, todo dado obriga você a movê-la, mesmo para um lugar ruim. Com duas ou três, quase sempre existe uma alternativa. Por isso, usar o 6 para tirar uma peça da base costuma valer mais do que andar seis casas.",
+          "Pare nas casas seguras. As saídas coloridas e as estrelas protegem a peça de qualquer captura e são bons lugares para esperar enquanto um adversário passa. Se a regra das barreiras estiver ligada, duas peças suas na mesma casa também ficam protegidas e ainda seguram quem vem atrás.",
+          "Pense no quanto cada peça já andou. Perder uma peça recém-saída custa pouco; perder uma que estava quase no corredor final custa a volta inteira. Entre avançar a peça da frente para um lugar seguro e mexer na de trás, proteger a mais adiantada costuma ser a melhor escolha. E, se der para capturar uma peça adversária que já andou bastante, a troca quase sempre compensa.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-campo-minado",
     title: "A história do Campo minado: das minas do Windows à lógica pura",
     description:

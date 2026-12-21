@@ -1,0 +1,126 @@
+{
+  "title": "Ludo",
+  "card": {
+    "description": "Roll the die, capture pieces and bring yours home. For 1 to 4 people on one device."
+  },
+  "menu": {
+    "subtitle": "Get your pieces out of the base, go around the board and reach the center before everyone else. Play with up to 4 people on the same device, or let the computer fill the table.",
+    "people": "How many people are playing?",
+    "needPlayers": "Choose at least one person and two players in total.",
+    "play": "Play",
+    "resume": "Continue game",
+    "newGame": "Start a new game",
+    "rules": "Rules and settings"
+  },
+  "seat": {
+    "human": "Person",
+    "cpu": "Computer",
+    "empty": "Empty"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "hard": "Hard"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "difficulty": "Computer difficulty",
+    "rules": "Rules",
+    "rulesNote": "Rule changes apply from the next game on.",
+    "pieces": "Pieces per player",
+    "pieces4": "4 (full game)",
+    "pieces2": "2 (short game)",
+    "exit": "Leave the base with",
+    "exitSix": "6 only",
+    "exitOneOrSix": "1 or 6",
+    "barriers": "Blocks",
+    "barriersHint": "Two pieces of the same color on one square stop the other colors from passing.",
+    "bonus": "Extra roll",
+    "bonusHint": "Capturing a piece or reaching the center gives you another roll.",
+    "pace": "Pace and sound",
+    "speed": "Speed",
+    "normal": "Normal",
+    "fast": "Fast",
+    "autoMove": "Move automatically when there is only one move",
+    "sound": "Sounds"
+  },
+  "board": {
+    "label": "Ludo board",
+    "move": "Move piece {n}, {color}"
+  },
+  "hud": {
+    "cpuLevel": "Computer · {difficulty}",
+    "sameDevice": "Same device",
+    "yourTurn": "Your turn",
+    "turnOf": "{color}'s turn",
+    "roll": "Tap the die to roll.",
+    "rolling": "Rolling the die…",
+    "choose": "You rolled {dice}. Choose a piece.",
+    "rolled": "Rolled {dice}.",
+    "cpuThinking": "The computer is about to play…",
+    "rollButton": "Roll the die",
+    "dieShows": "Die: {dice}"
+  },
+  "event": {
+    "exit": "{color} left the base and rolls again.",
+    "capture": "{color} captured {victim}!",
+    "home": "{color} brought a piece home!",
+    "noMove": "No possible move.",
+    "threeSixes": "Three 6s in a row: turn lost.",
+    "finished": "{color} finished!"
+  },
+  "panel": {
+    "players": "Players",
+    "you": "You",
+    "place": "#{n}",
+    "home": "{count}/{total} home"
+  },
+  "records": {
+    "title": "You vs. the computer",
+    "summary": "Wins: {wins} · Losses: {losses}",
+    "bestStreak": "Best streak: {value}"
+  },
+  "share": {
+    "invite": "Come play Ludo with me on Puzzled!",
+    "win": "I beat the computer at Ludo on Puzzled. Want to try?",
+    "loss": "The computer beat me at Ludo on Puzzled. Want to try?",
+    "local": "{color} won our Ludo game on Puzzled!",
+    "copied": "Text copied. Paste it wherever you want to share."
+  },
+  "help": {
+    "die": "Die",
+    "line1": "On your turn, tap the die and then the piece you want to move. Pieces that can move will pulse.",
+    "line2": "A piece only leaves the base with a 6. Every 6 gives you another roll, but three 6s in a row cost you the turn.",
+    "line3": "Landing on an opponent's square sends that piece back to its base. Nobody can be captured on the colored start squares or on the stars.",
+    "line4": "Two pieces of the same color on one square form a block that other colors cannot pass. Start squares and stars never form blocks.",
+    "line5": "After a full lap, a piece enters the lane of its own color and needs the exact number to reach the center. The first to bring every piece home wins.",
+    "space": "Space",
+    "keyboard": "Space rolls the die; Tab picks a piece and Enter moves it."
+  },
+  "result": {
+    "youWin": "You won!",
+    "wins": "{color} won!",
+    "rolls": "The game took {value} rolls.",
+    "retry": "Play again",
+    "playOn": "Play on for the other places",
+    "menu": "Back to menu"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history and strategy of Ludo",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu"
+  },
+  "colors": {
+    "0": "Red",
+    "1": "Green",
+    "2": "Yellow",
+    "3": "Blue"
+  }
+}

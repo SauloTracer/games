@@ -1,0 +1,126 @@
+{
+  "title": "Ludo",
+  "card": {
+    "description": "Lanza el dado, captura fichas y lleva las tuyas al centro. De 1 a 4 personas en un dispositivo."
+  },
+  "menu": {
+    "subtitle": "Saca tus fichas de la base, da la vuelta al tablero y llega al centro antes que los demás. Jueguen hasta 4 personas en el mismo dispositivo o completen la mesa con la computadora.",
+    "people": "¿Cuántas personas van a jugar?",
+    "needPlayers": "Elige al menos una persona y dos participantes en total.",
+    "play": "Jugar",
+    "resume": "Continuar partida",
+    "newGame": "Empezar partida nueva",
+    "rules": "Reglas y ajustes"
+  },
+  "seat": {
+    "human": "Persona",
+    "cpu": "Computadora",
+    "empty": "Vacío"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "hard": "Difícil"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "difficulty": "Dificultad de la computadora",
+    "rules": "Reglas",
+    "rulesNote": "Los cambios en las reglas valen a partir de la próxima partida.",
+    "pieces": "Fichas por jugador",
+    "pieces4": "4 (completa)",
+    "pieces2": "2 (partida corta)",
+    "exit": "Salir de la base con",
+    "exitSix": "Solo 6",
+    "exitOneOrSix": "1 o 6",
+    "barriers": "Barreras",
+    "barriersHint": "Dos fichas del mismo color en una casilla cierran el paso a los otros colores.",
+    "bonus": "Tirada extra",
+    "bonusHint": "Capturar una ficha o llegar al centro da otra tirada.",
+    "pace": "Ritmo y sonido",
+    "speed": "Velocidad",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "autoMove": "Mover solo cuando hay una única jugada",
+    "sound": "Sonidos"
+  },
+  "board": {
+    "label": "Tablero de Ludo",
+    "move": "Mover ficha {n}, {color}"
+  },
+  "hud": {
+    "cpuLevel": "Computadora · {difficulty}",
+    "sameDevice": "En el mismo dispositivo",
+    "yourTurn": "Tu turno",
+    "turnOf": "Turno del {color}",
+    "roll": "Toca el dado para jugar.",
+    "rolling": "Lanzando el dado…",
+    "choose": "Salió {dice}. Elige una ficha.",
+    "rolled": "Salió {dice}.",
+    "cpuThinking": "La computadora va a jugar…",
+    "rollButton": "Lanzar el dado",
+    "dieShows": "Dado: {dice}"
+  },
+  "event": {
+    "exit": "{color} salió de la base y tira de nuevo.",
+    "capture": "¡{color} capturó a {victim}!",
+    "home": "¡{color} llevó una ficha al centro!",
+    "noMove": "Ninguna jugada posible.",
+    "threeSixes": "Tres 6 seguidos: pierde el turno.",
+    "finished": "¡{color} terminó!"
+  },
+  "panel": {
+    "players": "Jugadores",
+    "you": "Tú",
+    "place": "{n}.º",
+    "home": "{count}/{total} en el centro"
+  },
+  "records": {
+    "title": "Tú contra la computadora",
+    "summary": "Victorias: {wins} · Derrotas: {losses}",
+    "bestStreak": "Mejor racha: {value}"
+  },
+  "share": {
+    "invite": "¡Ven a jugar Ludo conmigo en Puzzled!",
+    "win": "Le gané a la computadora en el Ludo de Puzzled. ¿Quieres probar?",
+    "loss": "La computadora me ganó en el Ludo de Puzzled. ¿Quieres probar?",
+    "local": "¡El {color} ganó nuestra partida de Ludo en Puzzled!",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "die": "Dado",
+    "line1": "En tu turno, toca el dado y luego la ficha que quieres mover. Las fichas que pueden jugar laten.",
+    "line2": "Una ficha solo sale de la base con un 6. Cada 6 da otra tirada, pero tres 6 seguidos hacen perder el turno.",
+    "line3": "Caer en la casilla de un rival manda su ficha de vuelta a la base. En las salidas de color y en las estrellas nadie es capturado.",
+    "line4": "Dos fichas del mismo color en una casilla forman una barrera que los otros colores no atraviesan. Las salidas y las estrellas no forman barrera.",
+    "line5": "Tras la vuelta completa, la ficha entra en el pasillo de su color y necesita el número exacto para llegar al centro. Gana quien lleve todas primero.",
+    "space": "Espacio",
+    "keyboard": "Espacio lanza el dado; Tab elige la ficha y Enter la mueve."
+  },
+  "result": {
+    "youWin": "¡Ganaste!",
+    "wins": "¡{color} ganó!",
+    "rolls": "La partida tuvo {value} tiradas.",
+    "retry": "Jugar de nuevo",
+    "playOn": "Seguir por los otros puestos",
+    "menu": "Volver al menú"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia y la estrategia del Ludo",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú"
+  },
+  "colors": {
+    "0": "Rojo",
+    "1": "Verde",
+    "2": "Amarillo",
+    "3": "Azul"
+  }
+}

@@ -29,6 +29,7 @@ export const pagePaths = {
   breakout: "/breakout",
   kakuro: "/kakuro",
   mahjong: "/mahjong",
+  ludo: "/ludo",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -562,6 +563,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Fichas en capas, parejas iguales y montajes que siempre tienen solución, con pista, deshacer y barajar.",
     },
   },
+  ludo: {
+    pt: {
+      title: "Ludo online grátis | 1 a 4 jogadores no mesmo aparelho | Puzzled",
+      description:
+        "Jogue Ludo online grátis, sem cadastro. De 1 a 4 pessoas no mesmo aparelho ou contra o computador, com barreiras, casas seguras e partida curta.",
+      ogDescription: "O clássico de dado e peças coloridas no navegador: até 4 pessoas no mesmo aparelho ou contra o computador.",
+    },
+    en: {
+      title: "Free online Ludo | 1 to 4 players on one device | Puzzled",
+      description:
+        "Play Ludo online for free, no sign-up. For 1 to 4 people on the same device or against the computer, with blocks, safe squares and a short game mode.",
+      ogDescription: "The classic dice and pieces race in your browser: up to 4 people on one device or against the computer.",
+    },
+    es: {
+      title: "Ludo online gratis | 1 a 4 jugadores en un dispositivo | Puzzled",
+      description:
+        "Juega Ludo online gratis, sin registro. De 1 a 4 personas en el mismo dispositivo o contra la computadora, con barreras, casillas seguras y partida corta.",
+      ogDescription: "El clásico de dado y fichas de colores en el navegador: hasta 4 personas en un dispositivo o contra la computadora.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -667,6 +688,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
+  ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };

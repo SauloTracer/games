@@ -1514,7 +1514,7 @@
   "solitaire": {
     "title": "Solitaire",
     "menu": {
-      "subtitle": "The classic card game, just the way you remember it.\nMove all 52 cards to the four foundations, Ace to King, alternating colors on the tableau.",
+      "subtitle": "The classic card game, just the way you remember it.\nMove all 52 cards to the four foundations, Ace to King, alternating colors on the tableau. Every game can be solved.",
       "tagline": "Build the four piles, from Ace to King.",
       "play": "New game",
       "continue": "Continue game",

@@ -1514,7 +1514,7 @@
   "solitaire": {
     "title": "Solitario",
     "menu": {
-      "subtitle": "El clásico juego de cartas, tal como lo recuerdas.\nLleva las 52 cartas a las cuatro fundaciones, del As al Rey, alternando colores en el tablero.",
+      "subtitle": "El clásico juego de cartas, tal como lo recuerdas.\nLleva las 52 cartas a las cuatro fundaciones, del As al Rey, alternando colores en el tablero. Todas las partidas tienen solución.",
       "tagline": "Arma las cuatro pilas, del As al Rey.",
       "play": "Nueva partida",
       "continue": "Continuar partida",

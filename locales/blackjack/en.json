@@ -1,0 +1,130 @@
+{
+  "title": "Blackjack",
+  "card": {
+    "description": "Get closer to 21 than the dealer, with play chips and strategy tips."
+  },
+  "menu": {
+    "subtitle": "Draw cards, stop at the right time and get closer to 21 than the dealer without going over.",
+    "chips": "You have {value} chips.",
+    "play": "Play",
+    "resume": "Back to the table",
+    "restart": "Start over with {value} chips",
+    "rules": "Rules and settings",
+    "notice": "Chips are fictional and free. There is no real-money betting, no chip purchases and no prizes."
+  },
+  "hud": {
+    "playChips": "Play chips only",
+    "chips": "Chips",
+    "bet": "Bet",
+    "atStake": "On the table"
+  },
+  "table": {
+    "dealer": "Dealer",
+    "you": "You",
+    "hand": "Hand {n}",
+    "bet": "Bet {value}",
+    "hidden": "face-down card",
+    "pays": "Blackjack pays 3 to 2",
+    "stand17": "Dealer stands on 17",
+    "hit17": "Dealer hits soft 17",
+    "empty": "Choose your bet to get your cards."
+  },
+  "outcome": {
+    "blackjack": "Blackjack!",
+    "win": "Won",
+    "push": "Push",
+    "lose": "Lost",
+    "bust": "Bust",
+    "surrender": "Surrendered"
+  },
+  "actions": {
+    "hit": "Hit",
+    "stand": "Stand",
+    "double": "Double",
+    "split": "Split",
+    "surrender": "Surrender"
+  },
+  "controls": {
+    "chooseBet": "Choose your bet",
+    "addChip": "Add {value} to the bet",
+    "clear": "Clear",
+    "deal": "Deal (bet {value})",
+    "insurance": "Take insurance ({value})",
+    "noInsurance": "No insurance",
+    "tip": "Tip",
+    "refill": "Get {value} more chips"
+  },
+  "status": {
+    "bet": "Tap the chips to bet.",
+    "insurance": "The dealer shows an Ace. Do you want insurance?",
+    "insuranceLost": "The dealer has no blackjack, so the insurance is lost. Your turn.",
+    "turn": "Your turn.",
+    "shuffled": "Cards shuffled. Your turn.",
+    "splitTurn": "Playing hand {n} of {total}.",
+    "dealer": "Dealer's turn…",
+    "tip": "Basic strategy says: {action}.",
+    "won": "You won {value} chips!",
+    "lost": "You lost {value} chips.",
+    "even": "Nobody wins this round. You got your chips back.",
+    "broke": "You are out of chips, but getting more is free."
+  },
+  "records": {
+    "title": "Your history",
+    "wins": "Wins",
+    "rounds": "Rounds",
+    "summary": "Losses: {losses} · Pushes: {pushes}",
+    "blackjacks": "Blackjacks: {value}",
+    "bestStreak": "Best winning streak: {value}",
+    "bestChips": "Highest balance: {value}"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "rules": "Rules",
+    "rulesNote": "Rule changes apply from the next round on.",
+    "decks": "Number of decks",
+    "hitSoft17": "Dealer hits soft 17",
+    "hitSoft17Hint": "With an Ace counted as 11 and a total of 17, the dealer draws another card. This makes it slightly harder for you.",
+    "pace": "Pace and sound",
+    "speed": "Speed",
+    "normal": "Normal",
+    "fast": "Fast",
+    "sound": "Sounds"
+  },
+  "share": {
+    "message": "I reached {chips} chips at Blackjack on Puzzled, with a streak of {streak} wins. Want to try?",
+    "invite": "Come play Blackjack on Puzzled, with play chips!",
+    "copied": "Text copied. Paste it wherever you want to share."
+  },
+  "help": {
+    "goal": "You play only against the dealer. Whoever gets closer to 21 without going over wins. Going over 21 is a bust and loses right away.",
+    "values": "Cards 2 to 10 are worth their number, J, Q and K are worth 10, and an Ace is worth 1 or 11, whichever suits the hand better.",
+    "hit": "Take one more card. You can take as many as you like until you reach 21.",
+    "stand": "Keep your total and end your turn.",
+    "double": "Double the bet, take exactly one more card and stop. Only with two cards in hand.",
+    "split": "With two cards of the same value, separate them into two hands, each with its own bet. You can have up to 4 hands. Split Aces get one card each.",
+    "surrender": "Give up the hand right at the start and get half of the bet back.",
+    "insurance": "If the dealer shows an Ace, you can take insurance for half of your bet. It pays 2 to 1 if the dealer has blackjack. In the long run, insurance loses.",
+    "pays": "An Ace with a 10-value card right from the deal is a blackjack and pays 3 to 2. A regular win pays 1 to 1 and a push returns the bet. The dealer draws up to 17.",
+    "tip": "Not sure? Tap Tip: it shows the basic strategy play for your hand and the dealer's face-up card.",
+    "keyboard": "Enter deals the cards; numbers 1 to 5 are Hit, Stand, Double, Split and Surrender."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of Blackjack and basic strategy",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu"
+  },
+  "suits": {
+    "spades": "of spades",
+    "hearts": "of hearts",
+    "diamonds": "of diamonds",
+    "clubs": "of clubs"
+  }
+}

@@ -28,6 +28,7 @@ export function SiteFooter() {
         { href: "/kakuro", label: t("chrome.kakuro") },
         { href: "/ludo", label: t("ludo.title") },
         { href: "/buraco", label: t("buraco.title") },
+        { href: "/blackjack", label: t("blackjack.title") },
       ],
     },
     {

@@ -674,6 +674,59 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-blackjack",
+    title: "A história do Blackjack: do vinte e um à estratégia básica",
+    description:
+      "Conheça a origem do Blackjack no antigo vinte e um, a história do nome e as contas que mostram quando pedir, parar, dobrar ou dividir.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingMinutes: 5,
+    keywords: ["história do blackjack", "blackjack", "vinte e um", "estratégia básica", "regras do blackjack", "quando pedir carta"],
+    callToAction: {
+      href: "/blackjack",
+      label: "Jogar Blackjack",
+    },
+    sections: [
+      {
+        heading: "Um jogo mais velho que os cassinos",
+        paragraphs: [
+          "Muito antes das mesas de feltro, já se jogava vinte e um na Europa. Uma das primeiras menções está em Rinconete y Cortadillo, novela de Miguel de Cervantes publicada em 1613, em que dois malandros de Sevilha ganham a vida trapaceando na veintiuna. A meta era a mesma de hoje: somar 21 sem passar.",
+          "Na França, o jogo era conhecido como vingt-et-un, que também quer dizer vinte e um. A versão inglesa, chamada de vingt-un, teve suas regras publicadas em 1800 e chegou impressa aos Estados Unidos em 1825.",
+        ],
+      },
+      {
+        heading: "De onde vem o nome",
+        paragraphs: [
+          "A explicação mais repetida diz que algumas casas americanas davam um prêmio extra para quem recebesse um Ás de espadas com um valete preto, o black jack. É uma boa história, mas o historiador Thierry Depaulis não encontrou provas dela. Segundo ele, o nome surgiu por volta de 1899, entre os garimpeiros da corrida do ouro no Klondike, para a mão de Ás com uma carta de valor 10.",
+          "Hoje, blackjack é qualquer Ás com uma carta de valor 10 nas duas primeiras cartas. Com seis baralhos, isso acontece em cerca de 4,7% das mãos, ou uma vez a cada 21 rodadas.",
+        ],
+      },
+      {
+        heading: "Os matemáticos entram na mesa",
+        paragraphs: [
+          "Em 1956, quatro matemáticos que serviam no exército americano, liderados por Roger Baldwin, publicaram um estudo com a melhor jogada para cada situação, calculada em máquinas de mesa. Nascia a estratégia básica, uma tabela que cruza a sua mão com a carta aberta do crupiê.",
+          "Poucos anos depois, no início da década de 1960, o professor Edward Thorp partiu dessas contas para escrever o livro Beat the Dealer, que tornou o jogo famoso entre os curiosos por matemática. O botão Dica do Puzzled usa a estratégia básica.",
+        ],
+      },
+      {
+        heading: "A carta aberta conta quase tudo",
+        paragraphs: [
+          "O crupiê não escolhe: ele compra até chegar a 17. Por isso a carta aberta dele diz muito. Mostrando um 5 ou um 6, ele estoura em cerca de 42% das vezes. Mostrando um 7, a chance cai para 26%, e com um 10, para 23%.",
+          "Daí vem a regra mais útil do jogo. Se o crupiê mostra de 2 a 6 e você tem de 13 a 16, pare e deixe o risco com ele. Se ele mostra 7 ou mais, continue pedindo até chegar a pelo menos 17. Com 12, pare só contra 4, 5 e 6.",
+        ],
+      },
+      {
+        heading: "Quando dobrar, dividir e dizer não",
+        paragraphs: [
+          "Dobre quando a chance está do seu lado. Com 11, quase sempre vale a pena; com 10, dobre se o crupiê mostrar 9 ou menos. Dividir segue a mesma ideia: sempre separe Ases e oitos, e nunca separe duas cartas de valor 10, porque 20 já é uma mão excelente.",
+          "Recuse o seguro. Ele só paga quando a carta fechada vale 10, o que acontece em 4 de cada 13 cartas, menos de um terço, e seria preciso um terço para empatar. É uma aposta à parte que perde aos poucos.",
+          "Nem a estratégia perfeita vence sempre. Jogando pela tabela, você ganha perto de 42% das rodadas, empata umas 8% e perde o resto, e nos cassinos a vantagem é sempre da casa. No Puzzled, as fichas são fictícias: o que vale é o desafio de escolher a melhor jogada.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-campo-minado",
     title: "A história do Campo minado: das minas do Windows à lógica pura",
     description:

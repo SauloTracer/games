@@ -215,7 +215,7 @@ export function useMahjongGame() {
       return;
     }
     const next = reshuffle(tiles);
-    if (availablePairs(next).length === 0) {
+    if (!next) {
       // As peças que sobraram estão empilhadas de um jeito que nenhuma troca resolve.
       setNotice("stuck");
       return;

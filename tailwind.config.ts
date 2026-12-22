@@ -47,6 +47,7 @@ const config: Config = {
         ludo: { DEFAULT: "#22B8AE", soft: "#D9F5F2", ink: "#0B4F4B" },
         buraco: { DEFAULT: "#B23A5B", soft: "#FBE3E8", ink: "#7A1230" },
         blackjack: { DEFAULT: "#1E6B45", soft: "#DDF0E5", ink: "#0E452B" },
+        freecell: { DEFAULT: "#8C5A3C", soft: "#F3E6DC", ink: "#51301B" },
         mahjong: { DEFAULT: "#A78BFA", soft: "#EFE9FE", ink: "#4C2A93" },
       },
       fontFamily: {

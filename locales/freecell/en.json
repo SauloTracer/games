@@ -1,0 +1,94 @@
+{
+  "title": "FreeCell",
+  "card": {
+    "description": "Solitaire with every card face up and four free cells. Every deal can be solved."
+  },
+  "menu": {
+    "subtitle": "Every card is face up from the start, so this one is nearly all strategy.\nUse the four free cells as a helping hand and take all 52 cards to the foundations, Ace to King.",
+    "tagline": "Every card face up, four free cells and always a solution.",
+    "play": "New game",
+    "continue": "Continue game",
+    "deal": "Pick a deal by number",
+    "dealHint": "The same number always deals the same cards. Handy for challenging someone to the same game.",
+    "dealOpen": "Open"
+  },
+  "settings": {
+    "back": "Back",
+    "autoFoundation": "Move safe cards up automatically",
+    "autoFoundationHint": "When a card is no longer needed in the columns, it goes straight to its foundation.",
+    "tapToMove": "Tap a card to move it to the best spot",
+    "sound": "Sound",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "hud": {
+    "deal": "Deal #{value}",
+    "time": "Time {value}",
+    "moves": "{value} moves"
+  },
+  "records": {
+    "title": "Records",
+    "wins": "Wins {wins} of {played}",
+    "bestTime": "Best time {value}",
+    "bestMoves": "Fewest moves {value}",
+    "none": "--"
+  },
+  "board": {
+    "cell": "Free cell {n}",
+    "foundation": "Foundation",
+    "column": "Column {n}",
+    "cells": "Free cells",
+    "foundations": "Foundations"
+  },
+  "status": {
+    "preparing": "Looking for a deal with a solution…",
+    "badDeal": "Enter a number from 1 to 999999.",
+    "unsolvedDeal": "We couldn't find a solution for that deal. Try another number.",
+    "tooMany": "With the empty spaces you have now, up to {n} card(s) can move there at once.",
+    "thinking": "Looking for the best move…",
+    "impossible": "There is no solution from here. Undo a few moves and ask for another hint.",
+    "unknown": "We couldn't find a solution from here. Undoing a few moves may help.",
+    "stuck": "No moves left. Undo or restart this deal.",
+    "copied": "Text copied. Paste it wherever you want to share."
+  },
+  "help": {
+    "controls": "Drag a card or a sequence to wherever it fits. If you prefer, tap the card and it moves to the best spot on its own.",
+    "goal": "The goal is to build the four foundations, one per suit, from Ace to King. A card that goes up to a foundation stays there.",
+    "columns": "In the columns, cards go down in order and alternate colors: a black 7 goes on a red 8. An empty column takes any card.",
+    "cells": "The four free cells, at the top left, hold one card each. Take it easy with them: once they are all full, there are few ways out.",
+    "sequences": "The more empty cells and columns you have, the longer the sequence you can move at once. Four free cells allow 5 cards, and each empty column doubles that number.",
+    "solvable": "Every deal is checked before it starts, so there is always a solution. The Hint shows the next move on a path that leads to a win, or tells you if that path is gone."
+  },
+  "victory": {
+    "title": "You won!",
+    "description": "Every card from deal #{deal} is on the foundations.",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "message": "I won FreeCell deal #{deal} in {time} with {moves} moves. Can you do better?",
+    "challenge": "I'm playing FreeCell deal #{deal} on Puzzled. Try to win the same one!",
+    "invite": "Come play FreeCell on Puzzled. Every deal can be solved!"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of FreeCell and how to win almost every time",
+    "time": "Time",
+    "moves": "Moves",
+    "progress": "Progress",
+    "cardsHome": "{count} of 52 cards on the foundations",
+    "undo": "Undo",
+    "hint": "Hint",
+    "restart": "Restart",
+    "restartTitle": "Restart this deal",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu",
+    "keyDrag": "Drag",
+    "keyTap": "Tap"
+  }
+}

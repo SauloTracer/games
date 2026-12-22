@@ -1,0 +1,94 @@
+{
+  "title": "FreeCell",
+  "card": {
+    "description": "Solitario con todas las cartas a la vista y cuatro celdas libres. Toda partida tiene solución."
+  },
+  "menu": {
+    "subtitle": "Todas las cartas están a la vista desde el comienzo: aquí casi todo es estrategia.\nUsa las cuatro celdas libres como apoyo y lleva las 52 cartas a las fundaciones, del As al Rey.",
+    "tagline": "Todas las cartas a la vista, cuatro celdas libres y siempre una solución.",
+    "play": "Nueva partida",
+    "continue": "Continuar partida",
+    "deal": "Elegir por número",
+    "dealHint": "El mismo número reparte siempre las mismas cartas. Ideal para retar a alguien en la misma partida.",
+    "dealOpen": "Abrir"
+  },
+  "settings": {
+    "back": "Volver",
+    "autoFoundation": "Subir solas las cartas seguras",
+    "autoFoundationHint": "Cuando una carta ya no hace falta en las columnas, va directo a la fundación.",
+    "tapToMove": "Tocar una carta la mueve al mejor lugar",
+    "sound": "Sonidos",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "hud": {
+    "deal": "Partida n.º {value}",
+    "time": "Tiempo {value}",
+    "moves": "{value} jugadas"
+  },
+  "records": {
+    "title": "Récords",
+    "wins": "Victorias {wins} de {played}",
+    "bestTime": "Mejor tiempo {value}",
+    "bestMoves": "Menos jugadas {value}",
+    "none": "--"
+  },
+  "board": {
+    "cell": "Celda libre {n}",
+    "foundation": "Fundación",
+    "column": "Columna {n}",
+    "cells": "Celdas libres",
+    "foundations": "Fundaciones"
+  },
+  "status": {
+    "preparing": "Buscando una partida con solución…",
+    "badDeal": "Escribe un número del 1 al 999999.",
+    "unsolvedDeal": "No encontramos solución para esa partida. Prueba con otro número.",
+    "tooMany": "Con los espacios vacíos de ahora, puedes llevar hasta {n} carta(s) a la vez a ese lugar.",
+    "thinking": "Buscando la mejor jugada…",
+    "impossible": "Desde aquí ya no hay solución. Deshaz algunas jugadas y pide otra pista.",
+    "unknown": "No encontramos una solución desde aquí. Deshacer algunas jugadas puede ayudar.",
+    "stuck": "No quedan jugadas posibles. Deshaz o reinicia esta partida.",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "controls": "Arrastra una carta o una secuencia hasta donde encaje. Si prefieres, toca la carta y va sola al mejor lugar.",
+    "goal": "El objetivo es armar las cuatro fundaciones, una por palo, del As al Rey. La carta que sube a la fundación no vuelve.",
+    "columns": "En las columnas, las cartas bajan en orden y alternan colores: un 7 negro va sobre un 8 rojo. Una columna vacía acepta cualquier carta.",
+    "cells": "Las cuatro celdas libres, arriba a la izquierda, guardan una carta cada una. Úsalas con calma: con todas llenas quedan pocas salidas.",
+    "sequences": "Cuantas más celdas y columnas vacías, más larga es la secuencia que puedes mover a la vez. Con cuatro celdas libres son 5 cartas, y cada columna vacía duplica ese número.",
+    "solvable": "Cada partida se comprueba antes de empezar, así que siempre existe una solución. La Pista muestra la próxima jugada de un camino que lleva a la victoria, o avisa si ese camino se perdió."
+  },
+  "victory": {
+    "title": "¡Partida ganada!",
+    "description": "Todas las cartas de la partida n.º {deal} están en las fundaciones.",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "message": "Gané la partida n.º {deal} de FreeCell en {time}, con {moves} jugadas. ¿Puedes hacerlo mejor?",
+    "challenge": "Estoy jugando la partida n.º {deal} de FreeCell en Puzzled. ¡Intenta ganar la misma!",
+    "invite": "Ven a jugar FreeCell en Puzzled. ¡Toda partida tiene solución!"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia del FreeCell y cómo ganar casi siempre",
+    "time": "Tiempo",
+    "moves": "Jugadas",
+    "progress": "Progreso",
+    "cardsHome": "{count} de 52 cartas en las fundaciones",
+    "undo": "Deshacer",
+    "hint": "Pista",
+    "restart": "Reiniciar",
+    "restartTitle": "Reiniciar esta partida",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú",
+    "keyDrag": "Arrastra",
+    "keyTap": "Toca"
+  }
+}

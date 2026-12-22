@@ -33,6 +33,7 @@ export const pagePaths = {
   poker: "/poker",
   buraco: "/buraco",
   blackjack: "/blackjack",
+  freecell: "/freecell",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -626,6 +627,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  freecell: {
+    pt: {
+      title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
+      description:
+        "Jogue FreeCell online grátis no computador ou no celular, sem cadastro. Todas as partidas têm solução, com dicas, desfazer e número para repetir ou desafiar.",
+      ogDescription: "A paciência de cartas abertas e quatro células livres, com dicas de verdade e partidas que sempre têm solução.",
+    },
+    en: {
+      title: "Free online FreeCell | Every deal can be solved | Puzzled",
+      description:
+        "Play FreeCell online for free on your computer or phone, no sign-up. Every deal has a solution, with hints, undo and deal numbers to replay or share.",
+      ogDescription: "The open-card solitaire with four free cells, real hints and deals that always have a solution.",
+    },
+    es: {
+      title: "FreeCell online gratis | Toda partida tiene solución | Puzzled",
+      description:
+        "Juega FreeCell online gratis en la computadora o el celular, sin registro. Todas las partidas tienen solución, con pistas, deshacer y número para repetir o retar.",
+      ogDescription: "El solitario de cartas a la vista y cuatro celdas libres, con pistas de verdad y partidas que siempre tienen solución.",
+    },
+  },
   poker: {
     pt: {
       title: "Poker Texas Hold'em grátis | Contra o computador | Puzzled",
@@ -755,6 +776,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };

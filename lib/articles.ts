@@ -987,6 +987,60 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-freecell",
+    title: "A história do FreeCell: a paciência em que quase nada é sorte",
+    description:
+      "Da paciência de Baker ao computador PLATO e ao Windows: conheça a história do FreeCell, a partida que ninguém venceu e as estratégias para ganhar mais.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingMinutes: 5,
+    keywords: ["história do freecell", "freecell", "como ganhar no freecell", "estratégia freecell", "paciência", "partida 11982"],
+    callToAction: {
+      href: "/freecell",
+      label: "Jogar FreeCell",
+    },
+    sections: [
+      {
+        heading: "Uma paciência de cartas abertas",
+        paragraphs: [
+          "Na maioria das paciências, parte das cartas fica escondida e a sorte decide muita coisa. No FreeCell, as 52 cartas são distribuídas abertas em oito colunas. Você vê tudo desde o primeiro segundo, então ganhar ou perder depende quase só das suas escolhas.",
+          "A ideia tem parentes mais velhos. Um deles é o Eight Off, que também guarda cartas em espaços de apoio. Outro é o Baker's Game, apresentado por Martin Gardner na revista Scientific American em junho de 1968. Quem o ensinou a Gardner foi C. L. Baker, que tinha aprendido com o pai, que por sua vez aprendeu com um inglês na década de 1920.",
+        ],
+      },
+      {
+        heading: "Uma mudança pequena, um jogo novo",
+        paragraphs: [
+          "No Baker's Game, as colunas são montadas com cartas do mesmo naipe, e muitas partidas ficam sem saída. Em 1978, Paul Alfille, então estudante de medicina na Universidade de Illinois, trocou essa regra: as cartas passaram a alternar cores, como na Paciência tradicional. Ele programou o jogo no PLATO, um sistema de computadores usado em ensino, e assim nasceu o FreeCell.",
+          "A troca parece pequena, mas mudou tudo. Com o dobro de encaixes possíveis, quase toda distribuição passou a ter solução, sem que o jogo ficasse fácil.",
+        ],
+      },
+      {
+        heading: "O Windows e a partida 11982",
+        paragraphs: [
+          "O grande público conheceu o FreeCell pelas versões de Jim Horne para DOS e para Windows. A do Windows saiu em um pacote de jogos no começo dos anos 1990 e, desde 1995, acompanha o sistema. Ela trazia 32 mil partidas numeradas, o que permitia comparar resultados com os amigos.",
+          "Entre 1994 e 1995, Dave Ring organizou pela internet um mutirão para resolver todas elas. Os voluntários venceram uma por uma, menos a de número 11982. Mais tarde, programas de computador confirmaram que ela não tem solução. É a única entre as 32 mil.",
+          "Em 2018, um levantamento com 8,6 bilhões de distribuições encontrou cerca de uma sem solução a cada 84 mil. Ou seja, mais de 99,99% podem ser vencidas. No Puzzled, cada partida é conferida antes de aparecer na tela, então a sua sempre tem saída. A numeração é nossa: o mesmo número em outro site dá cartas diferentes.",
+        ],
+      },
+      {
+        heading: "A conta das células livres",
+        paragraphs: [
+          "Pela regra, só uma carta se move por vez. Quando você leva uma sequência inteira, o jogo está usando os espaços vazios como apoio. Por isso o tamanho tem limite: conte as células livres, some um e dobre para cada coluna vazia. Com três células livres são quatro cartas; com três células e uma coluna vazia, oito.",
+          "Se o destino for a própria coluna vazia, ela não entra na conta. Essa fórmula explica a regra de ouro do jogo: espaço vazio é força. Quem enche as quatro células cedo perde a liberdade de mexer nas sequências.",
+        ],
+      },
+      {
+        heading: "Estratégias para vencer mais",
+        paragraphs: [
+          "Antes da primeira jogada, procure os Ases e os 2. Se estiverem no fundo das colunas, abrir caminho até eles é a prioridade. Depois, escolha uma coluna para esvaziar, de preferência uma curta e sem cartas baixas presas.",
+          "Prefira jogadas entre colunas às que ocupam uma célula, e só guarde uma carta quando já souber como ela vai sair de lá. Uma coluna vazia vale mais do que uma célula: evite gastá-la com uma carta solta e use-a para receber um Rei ou uma sequência longa.",
+          "Tome cuidado também com as fundações. Subir uma carta cedo demais pode tirar o apoio de outra que ainda precisaria dela na coluna. E use o botão Desfazer sem culpa: como não há nada escondido, voltar e testar outro caminho faz parte do raciocínio.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-nonograma",
     title: "A história do Nonograma: janelas acesas, jornais de domingo e Picross",
     description:

@@ -1,0 +1,233 @@
+{
+  "title": "Buraco",
+  "card": {
+    "description": "Baja escaleras, cierra canastas y toma el muerto. 1 contra 1 o en pareja con la computadora."
+  },
+  "menu": {
+    "subtitle": "El pariente brasileño de la Canasta: arma escaleras, cierra canastas, toma el muerto y sal antes que los rivales. Juega solo contra la computadora o en pareja con ella.",
+    "mode": "¿Quién juega?",
+    "soloHint": "Tú contra la computadora.",
+    "pairsHint": "Tú y un compañero contra dos rivales, todos de la computadora.",
+    "variant": "Tipo de Buraco",
+    "openHint": "Pozo libre y todo a la vista, sin tríos. Para salir, la canasta debe ser limpia.",
+    "closedHint": "Solo se ve la carta de arriba del pozo y hay que usarla para tomarlo. Valen los tríos y cualquier canasta sirve para salir.",
+    "stblHint": "Sin tríos y con salida limpia. El pozo es cerrado, hay que usar la carta de arriba, y solo los 2 son comodines.",
+    "customHint": "Reglas personalizadas en Ajustes.",
+    "play": "Jugar",
+    "resume": "Continuar partida",
+    "newGame": "Empezar otra partida",
+    "rules": "Reglas y ajustes"
+  },
+  "mode": {
+    "solo": "1 vs. 1",
+    "pairs": "2 vs. 2 (parejas)"
+  },
+  "variant": {
+    "open": "Abierto",
+    "closed": "Cerrado",
+    "stbl": "STBL",
+    "custom": "Personalizado"
+  },
+  "target": {
+    "0": "1 ronda",
+    "1500": "1500",
+    "3000": "3000"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "hard": "Difícil"
+  },
+  "sort": {
+    "suit": "Por palo",
+    "rank": "Por valor"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "rules": "Reglas",
+    "rulesNote": "Los cambios de reglas valen desde la próxima partida.",
+    "target": "Puntos de la partida",
+    "difficulty": "Computadora",
+    "pile": "Tomar el pozo",
+    "pile_free": "Libre",
+    "pile_table": "Justificado (mano o mesa)",
+    "pile_hand": "Justificado (solo con la mano)",
+    "pileVisible": "Cartas del pozo",
+    "visibleAll": "Todas a la vista",
+    "visibleTop": "Solo la de arriba",
+    "sets": "Tríos",
+    "sets_none": "Sin tríos",
+    "sets_aces": "Solo de ases",
+    "sets_all": "Todos",
+    "goOut": "Para salir hace falta",
+    "goOut_clean": "Una canasta limpia",
+    "goOut_any": "Cualquier canasta",
+    "jokers": "Jokers",
+    "jokersHint": "Agrega cuatro jokers a la baraja. Los 2 siempre son comodines.",
+    "royal": "Canasta real y de as a as",
+    "royalHint": "La limpia de 13 cartas vale 500; la de 14, de as a as, vale 1000.",
+    "vulnerable": "Mínimo de 75 puntos",
+    "vulnerableHint": "Quien ya tiene la mitad de los puntos de la partida debe sumar 75 la primera vez que baja en la ronda.",
+    "pace": "Ritmo y sonido",
+    "speed": "Velocidad de la computadora",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "sound": "Sonidos"
+  },
+  "seat": {
+    "you": "Tú",
+    "cpu": "Computadora",
+    "partner": "Compañero",
+    "rival1": "Rival 1",
+    "rival2": "Rival 2"
+  },
+  "team": {
+    "us": "Nosotros",
+    "them": "Ellos"
+  },
+  "cards": {
+    "joker": "Joker",
+    "name": "{rank} de {suit}",
+    "suit0": "picas",
+    "suit1": "corazones",
+    "suit2": "tréboles",
+    "suit3": "diamantes"
+  },
+  "canasta": {
+    "clean": "Limpia",
+    "dirty": "Sucia",
+    "real": "Real",
+    "aceToAce": "As a as"
+  },
+  "table": {
+    "players": "Jugadores",
+    "handCount": "{count} cartas en la mano",
+    "ourMelds": "Nuestros juegos",
+    "myMelds": "Tus juegos",
+    "theirMelds": "Juegos de ellos",
+    "cpuMelds": "Juegos de la computadora",
+    "points": "{value} puntos",
+    "mortoTaken": "tomó el muerto",
+    "mortoPending": "sin el muerto",
+    "empty": "Ningún juego en la mesa.",
+    "stock": "Mazo",
+    "mortos": "Muertos",
+    "pile": "Pozo",
+    "pileEmpty": "Vacío",
+    "hand": "Tu mano",
+    "addTo": "Agregar las cartas marcadas a {cards}"
+  },
+  "actions": {
+    "draw": "Robar del mazo",
+    "takePile": "Tomar el pozo",
+    "meld": "Bajar",
+    "discard": "Descartar",
+    "undo": "Deshacer"
+  },
+  "hud": {
+    "yourTurn": "Tu turno",
+    "turnOf": "Turno: {name}",
+    "roundOver": "Fin de la ronda",
+    "drawStock": "Roba una carta del mazo.",
+    "drawFree": "Roba del mazo o toma el pozo entero.",
+    "drawJustified": "Roba del mazo o toma el pozo usando la carta de arriba.",
+    "play": "Marca cartas para bajar o una sola para descartar.",
+    "opening": "Tu primera bajada debe sumar 75 puntos.",
+    "openingPending": "Faltan {missing} puntos para el mínimo. Baja más o deshaz."
+  },
+  "event": {
+    "draw": "{name} robó del mazo.",
+    "pile": "{name} tomó el pozo ({count}).",
+    "meld": "{name} bajó un juego.",
+    "add": "{name} amplió un juego.",
+    "canasta": "¡{name} cerró una canasta!",
+    "discard": "{name} descartó {card}.",
+    "morto": "¡{name} tomó el muerto!",
+    "out": "¡{name} salió!",
+    "stockOut": "Se acabó el mazo."
+  },
+  "you": {
+    "canasta": "¡Canasta!",
+    "morto": "¡Tomaste el muerto!",
+    "out": "¡Saliste!",
+    "stockOut": "Se acabó el mazo."
+  },
+  "error": {
+    "phase": "Esa jugada no vale ahora.",
+    "invalidMeld": "Esas cartas no forman un juego ahí.",
+    "needCanasta": "Te quedarías sin cartas y para salir falta: {canasta}.",
+    "needMinimum": "Faltan {missing} puntos para el mínimo de la primera bajada. Baja más o deshaz.",
+    "justify": "La carta de arriba del pozo debe entrar en un juego ahora mismo.",
+    "pileEmpty": "El pozo está vacío.",
+    "pileBlocked": "Devolviste el pozo. Roba del mazo.",
+    "returnBlocked": "No puedes devolver la única carta que tomaste del pozo."
+  },
+  "pileDialog": {
+    "title": "¿Cómo usar la carta del pozo?",
+    "text": "Elige el juego que justifica tomar el pozo.",
+    "newMeld": "Juego nuevo",
+    "addMeld": "Ya en la mesa",
+    "close": "Cerrar"
+  },
+  "panel": {
+    "scoreTo": "Ronda {round} · hasta {target}",
+    "singleRound": "Partida de una ronda",
+    "vulnerable": "Mínimo de 75",
+    "canGoOut": "Puede salir",
+    "needsCanasta": "Falta canasta"
+  },
+  "records": {
+    "title": "Tus partidas",
+    "summary": "Victorias: {wins} · Derrotas: {losses}",
+    "bestStreak": "Mejor racha: {value}",
+    "bestScore": "Mayor puntuación: {value}"
+  },
+  "result": {
+    "win": "¡Ganaste!",
+    "winPairs": "¡Tu pareja ganó!",
+    "loss": "Ganó la computadora.",
+    "lossPairs": "Ganó la pareja rival.",
+    "youOut": "¡Saliste!",
+    "out": "Salida",
+    "stockOut": "Se acabó el mazo.",
+    "round": "Ronda {n}",
+    "cards": "Cartas en la mesa",
+    "canastas": "Canastas",
+    "hand": "Cartas en la mano",
+    "morto": "Muerto",
+    "roundTotal": "Total de la ronda",
+    "score": "Marcador hasta {target}",
+    "nextRound": "Próxima ronda",
+    "retry": "Jugar otra vez",
+    "menu": "Volver al menú",
+    "wentOut": "{name} salió."
+  },
+  "share": {
+    "invite": "¡Ven a jugar Buraco conmigo en Puzzled!",
+    "win": "Gané al Buraco en Puzzled por {ours} a {theirs}. ¿Quieres probar?",
+    "loss": "Perdí al Buraco en Puzzled por {ours} a {theirs}. ¿Tú puedes?",
+    "copied": "Texto copiado. Ahora pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "line1": "En tu turno, roba una carta del mazo o toma el pozo entero. Después baja juegos, si quieres, y termina descartando una carta.",
+    "line2": "Un juego es una escalera de tres o más cartas del mismo palo. El as va antes del 2 o después del rey. Si la regla lo permite, tres cartas del mismo valor forman un trío.",
+    "line3": "Toca las cartas para marcarlas y usa Bajar. Para ampliar un juego, marca las cartas y tócalo. Para descartar, marca una sola.",
+    "line4": "Los 2 y los jokers reemplazan cualquier carta, uno por juego. El 2 del mismo palo, en su lugar, no ensucia la escalera.",
+    "line5": "Siete cartas o más hacen una canasta: 200 puntos la limpia, 100 la sucia. La limpia de 13 cartas vale 500 y la de as a as, con 14, vale 1000.",
+    "line6": "Con pozo justificado, solo puedes tomarlo si la carta de arriba entra enseguida en un juego. Con pozo libre, basta con querer.",
+    "line7": "El primero de cada lado que se queda sin cartas toma el muerto, con 11 cartas nuevas. Si bajó la última carta, sigue jugando en el mismo turno.",
+    "line8": "Después del muerto, la ronda termina cuando alguien sale con la canasta exigida. Salir vale 100, no tomar el muerto cuesta 100 y las cartas en la mano se descuentan."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia del Buraco y cómo jugar mejor",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú"
+  }
+}

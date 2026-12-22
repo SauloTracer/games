@@ -1,0 +1,233 @@
+{
+  "title": "Buraco",
+  "card": {
+    "description": "Baixe sequências, feche canastras e pegue o morto. 1x1 ou em dupla com o computador."
+  },
+  "menu": {
+    "subtitle": "Monte sequências, feche canastras, pegue o morto e bata antes dos adversários. Jogue sozinho contra o computador ou em dupla com ele.",
+    "mode": "Quem joga?",
+    "soloHint": "Você contra o computador.",
+    "pairsHint": "Você e um parceiro contra dois adversários, todos do computador.",
+    "variant": "Tipo de buraco",
+    "openHint": "Lixo livre e todo à vista, sem trincas. Para bater, a canastra precisa ser limpa.",
+    "closedHint": "Só a carta de cima do lixo aparece, e ela precisa ser justificada. Valem trincas e qualquer canastra serve para bater.",
+    "stblHint": "Sem trinca e com batida limpa. O lixo é fechado e justificado, e só os 2 são curingas.",
+    "customHint": "Regras personalizadas nos Ajustes.",
+    "play": "Jogar",
+    "resume": "Continuar partida",
+    "newGame": "Começar nova partida",
+    "rules": "Regras e ajustes"
+  },
+  "mode": {
+    "solo": "1x1",
+    "pairs": "2x2 (duplas)"
+  },
+  "variant": {
+    "open": "Aberto",
+    "closed": "Fechado",
+    "stbl": "STBL",
+    "custom": "Personalizado"
+  },
+  "target": {
+    "0": "1 rodada",
+    "1500": "1500",
+    "3000": "3000"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "hard": "Difícil"
+  },
+  "sort": {
+    "suit": "Por naipe",
+    "rank": "Por valor"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "rules": "Regras",
+    "rulesNote": "Mudanças nas regras valem a partir da próxima partida.",
+    "target": "Pontos da partida",
+    "difficulty": "Computador",
+    "pile": "Pegar o lixo",
+    "pile_free": "Livre",
+    "pile_table": "Justificado (mão ou mesa)",
+    "pile_hand": "Justificado (só com a mão)",
+    "pileVisible": "Cartas do lixo",
+    "visibleAll": "Todas à vista",
+    "visibleTop": "Só a de cima",
+    "sets": "Trincas",
+    "sets_none": "Sem trinca",
+    "sets_aces": "Só de ás",
+    "sets_all": "Todas",
+    "goOut": "Para bater, a dupla precisa de",
+    "goOut_clean": "Canastra limpa",
+    "goOut_any": "Qualquer canastra",
+    "jokers": "Curingões",
+    "jokersHint": "Quatro curingões entram no baralho. Os 2 são sempre curingas.",
+    "royal": "Canastra real e de ás a ás",
+    "royalHint": "Limpa com 13 cartas vale 500; com 14, de ás a ás, vale 1000.",
+    "vulnerable": "Mínimo de 75 pontos",
+    "vulnerableHint": "Quem já tem metade dos pontos da partida precisa somar 75 na primeira descida da rodada.",
+    "pace": "Ritmo e som",
+    "speed": "Velocidade do computador",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "sound": "Sons"
+  },
+  "seat": {
+    "you": "Você",
+    "cpu": "Computador",
+    "partner": "Parceiro",
+    "rival1": "Rival 1",
+    "rival2": "Rival 2"
+  },
+  "team": {
+    "us": "Nós",
+    "them": "Eles"
+  },
+  "cards": {
+    "joker": "Curingão",
+    "name": "{rank} de {suit}",
+    "suit0": "espadas",
+    "suit1": "copas",
+    "suit2": "paus",
+    "suit3": "ouros"
+  },
+  "canasta": {
+    "clean": "Limpa",
+    "dirty": "Suja",
+    "real": "Real",
+    "aceToAce": "Ás a ás"
+  },
+  "table": {
+    "players": "Jogadores",
+    "handCount": "{count} cartas na mão",
+    "ourMelds": "Nossos jogos",
+    "myMelds": "Seus jogos",
+    "theirMelds": "Jogos deles",
+    "cpuMelds": "Jogos do computador",
+    "points": "{value} pontos",
+    "mortoTaken": "pegou o morto",
+    "mortoPending": "sem o morto",
+    "empty": "Nenhum jogo na mesa.",
+    "stock": "Monte",
+    "mortos": "Mortos",
+    "pile": "Lixo",
+    "pileEmpty": "Vazio",
+    "hand": "Sua mão",
+    "addTo": "Colocar as cartas marcadas em {cards}"
+  },
+  "actions": {
+    "draw": "Comprar do monte",
+    "takePile": "Pegar o lixo",
+    "meld": "Baixar",
+    "discard": "Descartar",
+    "undo": "Desfazer"
+  },
+  "hud": {
+    "yourTurn": "Sua vez",
+    "turnOf": "Vez: {name}",
+    "roundOver": "Fim da rodada",
+    "drawStock": "Compre uma carta do monte.",
+    "drawFree": "Compre do monte ou pegue o lixo inteiro.",
+    "drawJustified": "Compre do monte ou pegue o lixo usando a carta de cima.",
+    "play": "Marque cartas para baixar ou uma só para descartar.",
+    "opening": "Sua primeira descida precisa somar 75 pontos.",
+    "openingPending": "Faltam {missing} pontos para o mínimo. Baixe mais ou desfaça."
+  },
+  "event": {
+    "draw": "{name} comprou do monte.",
+    "pile": "{name} pegou o lixo ({count}).",
+    "meld": "{name} baixou um jogo.",
+    "add": "{name} completou um jogo.",
+    "canasta": "{name} fechou uma canastra!",
+    "discard": "{name} descartou {card}.",
+    "morto": "{name} pegou o morto!",
+    "out": "{name} bateu!",
+    "stockOut": "O monte acabou."
+  },
+  "you": {
+    "canasta": "Canastra!",
+    "morto": "Você pegou o morto!",
+    "out": "Você bateu!",
+    "stockOut": "O monte acabou."
+  },
+  "error": {
+    "phase": "Essa jogada não vale agora.",
+    "invalidMeld": "Essas cartas não formam um jogo aí.",
+    "needCanasta": "Você ficaria sem cartas, e para bater falta: {canasta}.",
+    "needMinimum": "Faltam {missing} pontos para o mínimo da primeira descida. Baixe mais ou desfaça.",
+    "justify": "A carta de cima do lixo precisa entrar em um jogo agora.",
+    "pileEmpty": "O lixo está vazio.",
+    "pileBlocked": "Você devolveu o lixo. Compre do monte.",
+    "returnBlocked": "Não dá para devolver a única carta que você pegou do lixo."
+  },
+  "pileDialog": {
+    "title": "Como usar a carta do lixo?",
+    "text": "Escolha o jogo que justifica pegar o lixo.",
+    "newMeld": "Jogo novo",
+    "addMeld": "Já na mesa",
+    "close": "Fechar"
+  },
+  "panel": {
+    "scoreTo": "Rodada {round} · até {target}",
+    "singleRound": "Partida de uma rodada",
+    "vulnerable": "Mínimo de 75",
+    "canGoOut": "Pode bater",
+    "needsCanasta": "Falta canastra"
+  },
+  "records": {
+    "title": "Suas partidas",
+    "summary": "Vitórias: {wins} · Derrotas: {losses}",
+    "bestStreak": "Melhor sequência: {value}",
+    "bestScore": "Maior pontuação: {value}"
+  },
+  "result": {
+    "win": "Você venceu!",
+    "winPairs": "Sua dupla venceu!",
+    "loss": "O computador venceu.",
+    "lossPairs": "A dupla adversária venceu.",
+    "youOut": "Você bateu!",
+    "out": "Batida",
+    "stockOut": "O monte acabou.",
+    "round": "Rodada {n}",
+    "cards": "Cartas na mesa",
+    "canastas": "Canastras",
+    "hand": "Cartas na mão",
+    "morto": "Morto",
+    "roundTotal": "Total da rodada",
+    "score": "Placar até {target}",
+    "nextRound": "Próxima rodada",
+    "retry": "Jogar novamente",
+    "menu": "Voltar ao menu",
+    "wentOut": "{name} bateu."
+  },
+  "share": {
+    "invite": "Vem jogar Buraco comigo no Puzzled!",
+    "win": "Venci no Buraco do Puzzled por {ours} a {theirs}. Quer tentar?",
+    "loss": "Perdi no Buraco do Puzzled por {ours} a {theirs}. Você consegue?",
+    "copied": "Texto copiado. Agora é só colar onde quiser compartilhar."
+  },
+  "help": {
+    "line1": "Na sua vez, compre uma carta do monte ou pegue o lixo inteiro. Depois baixe jogos, se quiser, e termine descartando uma carta.",
+    "line2": "Um jogo é uma sequência de três ou mais cartas do mesmo naipe. O ás vale antes do 2 ou depois do rei. Se a regra permitir, três cartas iguais formam uma trinca.",
+    "line3": "Toque nas cartas para marcá-las e use Baixar. Para aumentar um jogo da mesa, marque as cartas e toque nele. Para descartar, marque uma só.",
+    "line4": "Os 2 e os curingões substituem qualquer carta, um por jogo. O 2 do próprio naipe, no lugar dele, não suja a sequência.",
+    "line5": "Sete cartas ou mais fazem uma canastra: 200 pontos a limpa, 100 a suja. Limpa com 13 cartas vale 500 e a de ás a ás, com 14, vale 1000.",
+    "line6": "No lixo justificado, só dá para pegar se a carta de cima entrar na hora em um jogo. No livre, basta querer.",
+    "line7": "Quem fica sem cartas primeiro pega o morto, com 11 cartas novas. Se a última carta foi baixada, continua jogando na mesma vez.",
+    "line8": "Depois do morto, a rodada acaba quando alguém bate com a canastra exigida. A batida vale 100, não pegar o morto custa 100, e as cartas na mão são descontadas."
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história do Buraco e como jogar melhor",
+    "settings": "Ajustes",
+    "share": "Compartilhar",
+    "menu": "Menu"
+  }
+}

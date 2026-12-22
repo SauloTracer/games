@@ -1,0 +1,233 @@
+{
+  "title": "Buraco",
+  "card": {
+    "description": "Lay down runs, build canastas and grab the dead hand. 1v1 or teamed up with the computer."
+  },
+  "menu": {
+    "subtitle": "The Brazilian cousin of Canasta: build runs, complete canastas, take the dead hand and go out first. Play one on one or in pairs with a computer partner.",
+    "mode": "Who is playing?",
+    "soloHint": "You against the computer.",
+    "pairsHint": "You and a partner against two opponents, all played by the computer.",
+    "variant": "Style of Buraco",
+    "openHint": "Free discard pile, all cards visible, no sets. You need a clean canasta to go out.",
+    "closedHint": "Only the top discard is visible and you must use it to take the pile. Sets are allowed and any canasta lets you go out.",
+    "stblHint": "No sets and a clean canasta to go out. Closed pile, top card must be used, and only 2s are wild.",
+    "customHint": "Custom rules from Settings.",
+    "play": "Play",
+    "resume": "Resume match",
+    "newGame": "Start a new match",
+    "rules": "Rules and settings"
+  },
+  "mode": {
+    "solo": "1v1",
+    "pairs": "2v2 (pairs)"
+  },
+  "variant": {
+    "open": "Open",
+    "closed": "Closed",
+    "stbl": "STBL",
+    "custom": "Custom"
+  },
+  "target": {
+    "0": "1 round",
+    "1500": "1500",
+    "3000": "3000"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "hard": "Hard"
+  },
+  "sort": {
+    "suit": "By suit",
+    "rank": "By rank"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "rules": "Rules",
+    "rulesNote": "Rule changes apply from the next match.",
+    "target": "Points to win",
+    "difficulty": "Computer",
+    "pile": "Taking the discard pile",
+    "pile_free": "Free",
+    "pile_table": "Must use top card (hand or table)",
+    "pile_hand": "Must use top card (hand only)",
+    "pileVisible": "Discard pile cards",
+    "visibleAll": "All visible",
+    "visibleTop": "Top card only",
+    "sets": "Sets",
+    "sets_none": "No sets",
+    "sets_aces": "Aces only",
+    "sets_all": "All",
+    "goOut": "To go out you need",
+    "goOut_clean": "A clean canasta",
+    "goOut_any": "Any canasta",
+    "jokers": "Jokers",
+    "jokersHint": "Adds four jokers to the deck. The 2s are always wild.",
+    "royal": "Royal and ace-to-ace canastas",
+    "royalHint": "A clean 13-card run is worth 500; 14 cards, ace to ace, is worth 1000.",
+    "vulnerable": "75-point minimum",
+    "vulnerableHint": "A side with half the points to win must lay down at least 75 points the first time in each round.",
+    "pace": "Pace and sound",
+    "speed": "Computer speed",
+    "normal": "Normal",
+    "fast": "Fast",
+    "sound": "Sounds"
+  },
+  "seat": {
+    "you": "You",
+    "cpu": "Computer",
+    "partner": "Partner",
+    "rival1": "Rival 1",
+    "rival2": "Rival 2"
+  },
+  "team": {
+    "us": "Us",
+    "them": "Them"
+  },
+  "cards": {
+    "joker": "Joker",
+    "name": "{rank} of {suit}",
+    "suit0": "spades",
+    "suit1": "hearts",
+    "suit2": "clubs",
+    "suit3": "diamonds"
+  },
+  "canasta": {
+    "clean": "Clean",
+    "dirty": "Dirty",
+    "real": "Royal",
+    "aceToAce": "Ace to ace"
+  },
+  "table": {
+    "players": "Players",
+    "handCount": "{count} cards in hand",
+    "ourMelds": "Our melds",
+    "myMelds": "Your melds",
+    "theirMelds": "Their melds",
+    "cpuMelds": "Computer's melds",
+    "points": "{value} points",
+    "mortoTaken": "took the dead hand",
+    "mortoPending": "no dead hand yet",
+    "empty": "No melds on the table.",
+    "stock": "Stock",
+    "mortos": "Dead hands",
+    "pile": "Discards",
+    "pileEmpty": "Empty",
+    "hand": "Your hand",
+    "addTo": "Add the selected cards to {cards}"
+  },
+  "actions": {
+    "draw": "Draw a card",
+    "takePile": "Take the pile",
+    "meld": "Lay down",
+    "discard": "Discard",
+    "undo": "Undo"
+  },
+  "hud": {
+    "yourTurn": "Your turn",
+    "turnOf": "Turn: {name}",
+    "roundOver": "Round over",
+    "drawStock": "Draw a card from the stock.",
+    "drawFree": "Draw from the stock or take the whole pile.",
+    "drawJustified": "Draw from the stock, or take the pile by using its top card.",
+    "play": "Select cards to lay down, or a single one to discard.",
+    "opening": "Your first melds must add up to 75 points.",
+    "openingPending": "{missing} points short of the minimum. Lay down more or undo."
+  },
+  "event": {
+    "draw": "{name} drew from the stock.",
+    "pile": "{name} took the pile ({count}).",
+    "meld": "{name} laid down a meld.",
+    "add": "{name} added to a meld.",
+    "canasta": "{name} completed a canasta!",
+    "discard": "{name} discarded the {card}.",
+    "morto": "{name} took the dead hand!",
+    "out": "{name} went out!",
+    "stockOut": "The stock ran out."
+  },
+  "you": {
+    "canasta": "Canasta!",
+    "morto": "You took the dead hand!",
+    "out": "You went out!",
+    "stockOut": "The stock ran out."
+  },
+  "error": {
+    "phase": "You can't do that right now.",
+    "invalidMeld": "Those cards don't make a meld there.",
+    "needCanasta": "That would empty your hand, and to go out you still need: {canasta}.",
+    "needMinimum": "{missing} points short of the opening minimum. Lay down more or undo.",
+    "justify": "The top discard must go into a meld right away.",
+    "pileEmpty": "The discard pile is empty.",
+    "pileBlocked": "You put the pile back. Draw from the stock.",
+    "returnBlocked": "You can't give back the single card you took from the pile."
+  },
+  "pileDialog": {
+    "title": "How will you use the top card?",
+    "text": "Choose the meld that lets you take the pile.",
+    "newMeld": "New meld",
+    "addMeld": "On the table",
+    "close": "Close"
+  },
+  "panel": {
+    "scoreTo": "Round {round} · to {target}",
+    "singleRound": "Single-round match",
+    "vulnerable": "75 minimum",
+    "canGoOut": "Can go out",
+    "needsCanasta": "Needs a canasta"
+  },
+  "records": {
+    "title": "Your matches",
+    "summary": "Wins: {wins} · Losses: {losses}",
+    "bestStreak": "Best streak: {value}",
+    "bestScore": "Highest score: {value}"
+  },
+  "result": {
+    "win": "You won!",
+    "winPairs": "Your team won!",
+    "loss": "The computer won.",
+    "lossPairs": "The other team won.",
+    "youOut": "You went out!",
+    "out": "Going out",
+    "stockOut": "The stock ran out.",
+    "round": "Round {n}",
+    "cards": "Cards on the table",
+    "canastas": "Canastas",
+    "hand": "Cards in hand",
+    "morto": "Dead hand",
+    "roundTotal": "Round total",
+    "score": "Score to {target}",
+    "nextRound": "Next round",
+    "retry": "Play again",
+    "menu": "Back to menu",
+    "wentOut": "{name} went out."
+  },
+  "share": {
+    "invite": "Come play Buraco with me on Puzzled!",
+    "win": "I won at Buraco on Puzzled, {ours} to {theirs}. Want to try?",
+    "loss": "I lost at Buraco on Puzzled, {ours} to {theirs}. Can you do better?",
+    "copied": "Text copied. Paste it wherever you want to share it."
+  },
+  "help": {
+    "line1": "On your turn, draw a card from the stock or take the whole discard pile. Then lay down melds if you like, and end by discarding one card.",
+    "line2": "A meld is a run of three or more cards of the same suit. The ace goes before the 2 or after the king. If the rules allow it, three cards of the same rank make a set.",
+    "line3": "Tap cards to select them and press Lay down. To extend a meld, select cards and tap it. To discard, select a single card.",
+    "line4": "The 2s and jokers stand in for any card, one per meld. A 2 of the run's own suit, in its own place, keeps the run clean.",
+    "line5": "Seven or more cards make a canasta: 200 points if clean, 100 if dirty. A clean 13-card run is worth 500, and ace to ace, with 14, is worth 1000.",
+    "line6": "With the must-use rule, you can only take the pile if its top card goes into a meld right away. With the free rule, just take it.",
+    "line7": "The first player on each side to run out of cards takes a dead hand of 11 new cards. If the last card was laid down, that player keeps playing the same turn.",
+    "line8": "After that, the round ends when someone goes out with the required canasta. Going out is worth 100, missing the dead hand costs 100, and cards left in hand are subtracted."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of Buraco and how to play better",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu"
+  }
+}

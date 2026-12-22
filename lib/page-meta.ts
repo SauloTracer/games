@@ -30,6 +30,7 @@ export const pagePaths = {
   kakuro: "/kakuro",
   mahjong: "/mahjong",
   ludo: "/ludo",
+  buraco: "/buraco",
   blackjack: "/blackjack",
   articles: "/articles",
   about: "/about",
@@ -584,6 +585,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico de dado y fichas de colores en el navegador: hasta 4 personas en un dispositivo o contra la computadora.",
     },
   },
+  buraco: {
+    pt: {
+      title: "Buraco online grátis contra o computador | Aberto, fechado e STBL | Puzzled",
+      description:
+        "Jogue Buraco online grátis, sem cadastro, contra o computador. 1x1 ou em duplas, aberto, fechado ou STBL, com lixo justificado, trincas e curingão ajustáveis.",
+      ogDescription: "Buraco no navegador contra o computador: 1x1 ou duplas, aberto, fechado ou STBL, com as regras do seu jeito.",
+    },
+    en: {
+      title: "Free online Buraco against the computer | 1v1 or pairs | Puzzled",
+      description:
+        "Play Buraco, the Brazilian cousin of Canasta, online for free with no sign-up. 1v1 or in pairs against the computer, open or closed, with adjustable rules.",
+      ogDescription: "Buraco in your browser against the computer: 1v1 or pairs, open or closed, with the rules you like.",
+    },
+    es: {
+      title: "Buraco online gratis contra la computadora | 1 vs. 1 o parejas | Puzzled",
+      description:
+        "Juega Buraco online gratis, sin registro, contra la computadora. 1 contra 1 o en parejas, abierto o cerrado, con pozo justificado, tríos y jokers ajustables.",
+      ogDescription: "Buraco en el navegador contra la computadora: 1 contra 1 o parejas, abierto o cerrado, con tus reglas.",
+    },
+  },
   blackjack: {
     pt: {
       title: "Blackjack online grátis | Jogue 21 sem dinheiro real | Puzzled",
@@ -709,6 +730,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
+  buraco: ["buraco", "buraco online", "jogar buraco", "buraco grátis", "buraco contra o computador", "buraco fechado", "buraco aberto", "canastra", "jogo de cartas"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],

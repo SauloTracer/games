@@ -567,6 +567,60 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-buraco",
+    title: "A história do Buraco: da Canastra ao jogo de cartas da família brasileira",
+    description:
+      "De onde veio o Buraco, o que muda entre aberto, fechado e STBL e quais decisões ajudam a fechar canastras e bater na hora certa.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readingMinutes: 6,
+    keywords: ["história do buraco", "buraco aberto", "buraco fechado", "STBL", "canastra", "estratégia buraco", "regras do buraco"],
+    callToAction: {
+      href: "/buraco",
+      label: "Jogar Buraco",
+    },
+    sections: [
+      {
+        heading: "Um parente sul-americano da Canastra",
+        paragraphs: [
+          "O Buraco pertence à família da Canastra, por sua vez um ramo dos jogos de combinar cartas, como o Rummy e o Pife. Essa família tomou forma no Uruguai e na Argentina nos anos 1940 e logo se espalhou pelo continente. No Brasil, o jogo ganhou regras e apelidos próprios e virou presença garantida em mesas de família, clubes e férias na praia.",
+          "Uma explicação comum para o nome está no placar: a dupla que ficava com pontos negativos estava no buraco. Na Itália existe um primo muito popular, o Burraco, com regras parecidas e federação própria.",
+        ],
+      },
+      {
+        heading: "O que faz o Buraco ser Buraco",
+        paragraphs: [
+          "A marca do jogo é o morto: dois montes de 11 cartas separados no começo. O primeiro de cada lado a ficar sem cartas pega um deles e segue jogando. Isso muda o ritmo da rodada, que começa com pressa para esvaziar a mão e recomeça com 11 cartas novas.",
+          "A outra marca é a canastra, um jogo de sete cartas ou mais. A limpa, sem curinga, vale 200 pontos; a suja, com curinga, vale 100. A sequência limpa de 13 cartas vale 500, e a de 14, de ás a ás, chega a 1000. É difícil, mas uma só pode virar a partida.",
+        ],
+      },
+      {
+        heading: "Aberto, fechado e STBL",
+        paragraphs: [
+          "No Buraco aberto, todas as cartas do lixo ficam à vista e qualquer um pode levá-lo inteiro, sem justificar. Só valem sequências, e a batida exige canastra limpa. É a versão mais solta, com mãos grandes e muita carta na mesa.",
+          "No fechado, só a carta de cima aparece, e quem quer o lixo precisa usá-la na hora em um jogo. É o que se chama de lixo justificado. Em compensação, valem trincas e qualquer canastra serve para bater. O STBL, comum nos jogos online, junta as duas ideias: lixo fechado, sem trinca e com batida limpa.",
+          "Cada casa tem o seu acordo. Por isso, no Puzzled dá para começar de uma dessas versões e trocar só o que for diferente na sua mesa: trinca só de ás, justificar apenas com cartas da mão, jogar sem curingão ou dispensar o mínimo de 75 pontos.",
+        ],
+      },
+      {
+        heading: "As contas que ajudam a decidir",
+        paragraphs: [
+          "São dois baralhos, então existem só duas cópias de cada carta. Se você espera o 7 de copas e já viu um deles no lixo, resta no máximo um. Se viu os dois, aquele jogo limpo não fecha mais por ali, e pode ser hora de usar um curinga.",
+          "Sequências abertas dos dois lados têm o dobro de chances: com 5, 6 e 7, servem o 4 e o 8, quatro cartas ao todo. Com 5 e 7, só o 6 resolve, e são duas. Na hora de escolher o descarte, prefira desfazer os pares com buraco no meio.",
+        ],
+      },
+      {
+        heading: "Estratégias que fazem diferença",
+        paragraphs: [
+          "Cuide da primeira canastra limpa. Onde ela é exigida para bater, sujar cedo o seu melhor jogo pode prender a dupla até o fim da rodada. Guarde os curingas para fechar a segunda canastra ou para esvaziar a mão quando o morto estiver perto.",
+          "Olhe a mesa deles antes de descartar. Uma carta que encaixa em um jogo adversário entrega pontos e, no lixo justificado, também a justificativa para levar tudo. Quanto maior o lixo, mais caro fica esse erro.",
+          "Não demore para pegar o morto. Além de perder 100 pontos se a rodada acabar sem ele, você fica com 11 cartas a menos para trabalhar. E, com os adversários prontos para bater, desça o que puder: cartas na mão são descontadas do seu total.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-ludo",
     title: "A história do Ludo: do Pachisi indiano à mesa da família",
     description:

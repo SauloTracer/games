@@ -43,6 +43,7 @@ const config: Config = {
         flood: { DEFAULT: "#9D85F5", soft: "#EDE7FE", ink: "#45288F" },
         breakout: { DEFAULT: "#A78BFA", soft: "#EDE9FE", ink: "#4C1D95" },
         kakuro: { DEFAULT: "#9B83E8", soft: "#ECE6FC", ink: "#3D2482" },
+        poker: { DEFAULT: "#1C6E7D", soft: "#DCEFF2", ink: "#0C3F49" },
         ludo: { DEFAULT: "#22B8AE", soft: "#D9F5F2", ink: "#0B4F4B" },
         buraco: { DEFAULT: "#B23A5B", soft: "#FBE3E8", ink: "#7A1230" },
         blackjack: { DEFAULT: "#1E6B45", soft: "#DDF0E5", ink: "#0E452B" },

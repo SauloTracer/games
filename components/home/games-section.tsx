@@ -10,6 +10,7 @@ import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
+import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
 import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
@@ -49,6 +50,7 @@ const GAMES: Game[] = [
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", tags: ["words", "logic"], Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
   { id: "ligue4", href: "/ligue4", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
   { id: "ludo", href: "/ludo", nameKey: "ludo.title", descriptionKey: "ludo.card.description", tags: ["board", "twoPlayers"], Thumb: LudoThumb, thumbClass: "bg-ludo", tagClass: "sm:bg-ludo-soft sm:text-ludo-ink" },
+  { id: "poker", href: "/poker", nameKey: "poker.title", descriptionKey: "poker.card.description", tags: ["cards", "logic"], Thumb: PokerThumb, thumbClass: "bg-poker", tagClass: "sm:bg-poker-soft sm:text-poker-ink" },
   { id: "minesweeper", href: "/minesweeper", nameKey: "home.playMinesweeper", descriptionKey: "home.minesweeperDescription", tags: ["visual", "logic", "quick"], Thumb: MinesweeperThumb, thumbClass: "bg-minesweeper", tagClass: "sm:bg-minesweeper-soft sm:text-minesweeper-ink" },
   { id: "paddle", href: "/paddle", nameKey: "home.playPaddle", descriptionKey: "home.paddleDescription", tags: ["arcade", "reflex", "twoPlayers", "quick"], Thumb: PaddleThumb, thumbClass: "bg-paddle", tagClass: "sm:bg-paddle-soft sm:text-paddle-ink" },
   { id: "senha", href: "/senha", nameKey: "home.playSenha", descriptionKey: "home.senhaDescription", tags: ["visual", "logic", "quick"], Thumb: SenhaThumb, thumbClass: "bg-senha", tagClass: "sm:bg-senha-soft sm:text-senha-ink" },

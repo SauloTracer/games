@@ -27,6 +27,7 @@ export function SiteFooter() {
         { href: "/flood", label: t("chrome.flood") },
         { href: "/kakuro", label: t("chrome.kakuro") },
         { href: "/ludo", label: t("ludo.title") },
+        { href: "/poker", label: t("poker.title") },
         { href: "/buraco", label: t("buraco.title") },
         { href: "/blackjack", label: t("blackjack.title") },
       ],

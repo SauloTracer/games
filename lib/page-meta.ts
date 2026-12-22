@@ -30,6 +30,7 @@ export const pagePaths = {
   kakuro: "/kakuro",
   mahjong: "/mahjong",
   ludo: "/ludo",
+  poker: "/poker",
   buraco: "/buraco",
   blackjack: "/blackjack",
   articles: "/articles",
@@ -625,6 +626,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  poker: {
+    pt: {
+      title: "Poker Texas Hold'em grátis | Contra o computador | Puzzled",
+      description:
+        "Jogue Poker Texas Hold'em grátis contra 1 a 5 adversários do computador. Só fichas de brincadeira: sem dinheiro real, sem cadastro e sem prêmios.",
+      ogDescription: "Texas Hold'em no navegador contra 1 a 5 adversários do computador, só com fichas de brincadeira.",
+    },
+    en: {
+      title: "Free Texas Hold'em Poker | Against the computer | Puzzled",
+      description:
+        "Play Texas Hold'em poker for free against 1 to 5 computer opponents. Play chips only: no real money, no sign-up and no prizes.",
+      ogDescription: "Texas Hold'em in your browser against 1 to 5 computer opponents, with play chips only.",
+    },
+    es: {
+      title: "Póker Texas Hold'em gratis | Contra la computadora | Puzzled",
+      description:
+        "Juega Póker Texas Hold'em gratis contra 1 a 5 rivales de la computadora. Solo fichas de juguete: sin dinero real, sin registro y sin premios.",
+      ogDescription: "Texas Hold'em en el navegador contra 1 a 5 rivales de la computadora, solo con fichas de juguete.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -731,6 +752,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
   buraco: ["buraco", "buraco online", "jogar buraco", "buraco grátis", "buraco contra o computador", "buraco fechado", "buraco aberto", "canastra", "jogo de cartas"],
+  poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],

@@ -1,0 +1,177 @@
+{
+  "title": "Texas Hold'em Poker",
+  "card": {
+    "description": "Build the best hand, read the table and win every chip. Against 1 to 5 computer opponents, no money involved."
+  },
+  "menu": {
+    "subtitle": "Everyone starts with 1,000 chips. Win by being the last one at the table with chips.",
+    "opponents": "How many opponents?",
+    "difficulty": "Difficulty",
+    "play": "Play",
+    "resume": "Resume match",
+    "newGame": "Start a new match",
+    "noMoney": "The chips are just for play: there is no real money, no chip purchases and no prizes."
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "rules": "Match",
+    "rulesNote": "Changes here apply from the next match.",
+    "blinds": "Blind increases",
+    "blindPace": {
+      "fast": "Every 5 hands",
+      "normal": "Every 10 hands",
+      "fixed": "Never"
+    },
+    "pace": "Pace and help",
+    "speed": "Speed",
+    "normal": "Normal",
+    "fast": "Fast",
+    "showHandName": "Show my hand name",
+    "showHandNameHint": "Writes the hand you currently hold next to your cards.",
+    "sound": "Sounds"
+  },
+  "table": {
+    "label": "Poker table",
+    "you": "You",
+    "board": "Community cards",
+    "pot": "Pot",
+    "bet": "Bet",
+    "dealer": "Dealer",
+    "card": "{rank} of {suit}"
+  },
+  "suits": {
+    "spades": "spades",
+    "hearts": "hearts",
+    "diamonds": "diamonds",
+    "clubs": "clubs"
+  },
+  "move": {
+    "smallBlind": "Blind",
+    "bigBlind": "Blind",
+    "fold": "Folded",
+    "check": "Checked",
+    "call": "Called",
+    "bet": "Bet",
+    "raise": "Raised",
+    "allIn": "All-in",
+    "out": "Out"
+  },
+  "actions": {
+    "fold": "Fold",
+    "check": "Check",
+    "call": "Call",
+    "bet": "Bet",
+    "raise": "Raise",
+    "raiseTo": "Raise to",
+    "allIn": "All-in",
+    "cancel": "Back",
+    "less": "Decrease amount",
+    "more": "Increase amount",
+    "amount": "Bet amount",
+    "nextHand": "Next hand",
+    "skip": "Skip to the end of the hand"
+  },
+  "presets": {
+    "min": "Min",
+    "half": "½ pot",
+    "pot": "Pot",
+    "allIn": "All-in"
+  },
+  "status": {
+    "yourTurn": "Your turn: check or bet.",
+    "yourTurnCall": "Your turn: {amount} to stay in the hand.",
+    "thinking": "{name} is thinking…",
+    "dealing": "Dealing the community cards…",
+    "allIn": "All-in! The hands are face up.",
+    "youWon": "You win {amount} chips: everyone folded.",
+    "otherWon": "{name} wins {amount} chips without showing.",
+    "youWonWith": "You win {amount} chips with {hand}.",
+    "otherWonWith": "{name} wins {amount} chips with {hand}."
+  },
+  "hands": {
+    "highCard": "High card",
+    "pair": "Pair",
+    "twoPair": "Two pair",
+    "trips": "Three of a kind",
+    "straight": "Straight",
+    "flush": "Flush",
+    "fullHouse": "Full house",
+    "quads": "Four of a kind",
+    "straightFlush": "Straight flush",
+    "royalFlush": "Royal flush"
+  },
+  "handNames": {
+    "highCard": "High card: {high}",
+    "pair": "Pair of {high}s",
+    "twoPair": "Two pair: {high}s and {low}s",
+    "trips": "Three {high}s",
+    "straight": "{high}-high straight",
+    "flush": "{high}-high flush",
+    "fullHouse": "Full house: {high}s over {low}s",
+    "quads": "Four {high}s",
+    "straightFlush": "{high}-high straight flush",
+    "royalFlush": "Royal flush"
+  },
+  "ranking": {
+    "title": "Hand rankings"
+  },
+  "hud": {
+    "cpuLevel": "Computer · {difficulty}"
+  },
+  "panel": {
+    "blinds": "Blinds",
+    "hand": "Hand",
+    "nextLevel": "They go up in {count} hands.",
+    "nextLevelOne": "They go up next hand.",
+    "fixedLevel": "They no longer go up."
+  },
+  "records": {
+    "title": "Your results",
+    "summary": "Wins: {wins} · Losses: {losses}",
+    "bestStreak": "Best streak: {value}",
+    "biggestPot": "Most won in one hand: {value}"
+  },
+  "share": {
+    "invite": "Come play Texas Hold'em on Puzzled, with play chips only!",
+    "win": "I won every chip at the Puzzled poker table, against {count} computer opponent(s). Want to try?",
+    "loss": "I finished {place} out of {total} at the Puzzled poker table. Want to try?",
+    "copied": "Text copied. Paste it wherever you want to share."
+  },
+  "help": {
+    "line1": "Everyone gets two hidden cards, and five shared cards appear in the middle: three on the flop, one on the turn and one on the river. Your hand is the best five cards out of those seven.",
+    "line2": "There is a betting round before the flop and another after each reveal. On your turn, check if nobody has bet, call to match the bet, raise, or fold the hand.",
+    "line3": "The D marks the dealer. The player to their left posts the small blind and the next one posts the big blind: forced bets that move around the table each hand. With two players, the dealer posts the small blind.",
+    "line4": "Going all-in means betting every chip you have. An all-in player only competes for the part of the pot they matched; the rest goes to a side pot among the others.",
+    "line5": "If everyone else folds, you take the pot without showing your cards. Equal hands split the pot.",
+    "line6": "Opponents decide only with what they would see at a real table: their own cards, the shared cards and the bets.",
+    "space": "Space",
+    "keyboard": "F folds, C checks or calls, R opens the raise panel and Space moves on to the next hand."
+  },
+  "result": {
+    "win": "You won every chip!",
+    "loss": "You are out of chips",
+    "place": "Final position: {place} of {total}",
+    "hands": "The match lasted {value} hands.",
+    "retry": "Play again",
+    "review": "Review the table",
+    "menu": "Back to menu"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history and math of Poker",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu"
+  }
+}

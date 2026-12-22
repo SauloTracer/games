@@ -9,7 +9,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "killer-sudoku" | "sudoku-diagonal", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "killer-sudoku" | "sudoku-diagonal", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   "killer-sudoku": { pt: "Killer Sudoku", en: "Killer Sudoku", es: "Killer Sudoku" },
   "sudoku-diagonal": { pt: "Sudoku Diagonal", en: "Diagonal Sudoku", es: "Sudoku Diagonal" },
@@ -36,6 +36,7 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   kakuro: { pt: "Kakuro", en: "Kakuro", es: "Kakuro" },
   mahjong: { pt: "Mahjong Paciência", en: "Mahjong Solitaire", es: "Mahjong Solitario" },
   ludo: { pt: "Ludo", en: "Ludo", es: "Ludo" },
+  poker: { pt: "Poker Texas Hold'em", en: "Texas Hold'em Poker", es: "Póker Texas Hold'em" },
 };
 
 export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; language: Language }) {

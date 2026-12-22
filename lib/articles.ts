@@ -567,6 +567,60 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-poker",
+    title: "A história do Poker: dos barcos do Mississippi à matemática do Texas Hold'em",
+    description:
+      "Conheça a origem do Poker, como nasceu o Texas Hold'em e as contas simples de probabilidade que ajudam a decidir quando seguir na mão.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingMinutes: 5,
+    keywords: ["história do poker", "texas hold'em", "regras do poker", "probabilidade no poker", "ordem das mãos do poker"],
+    callToAction: {
+      href: "/poker",
+      label: "Jogar Poker",
+    },
+    sections: [
+      {
+        heading: "Um jogo que desceu o rio",
+        paragraphs: [
+          "O Poker tomou forma no começo do século 19, na região de Nova Orleans, uma cidade de forte influência francesa. A explicação mais aceita para o nome é o jogo francês poque, em que os participantes já apostavam em quem tinha a melhor combinação e podiam blefar.",
+          "Dali ele subiu o rio Mississippi nos barcos a vapor. As primeiras partidas usavam só 20 cartas, do 10 ao ás, cinco para cada um de quatro jogadores. Com a chegada do baralho completo de 52 cartas, coube mais gente na mesa e surgiram combinações novas, como o flush.",
+        ],
+      },
+      {
+        heading: "O nascimento do Texas Hold'em",
+        paragraphs: [
+          "O Texas Hold'em apareceu no início do século 20, e a pequena cidade de Robstown, no Texas, é reconhecida pelo estado como seu berço. A novidade eram as cartas comunitárias: cada um segura só duas cartas, e as cinco abertas no centro servem para todos.",
+          "Isso muda o jogo. Como boa parte da informação está à vista, dá para raciocinar sobre o que os outros podem ter. A variação chegou a Las Vegas nos anos 1960 e, na década seguinte, virou o formato principal do campeonato mundial de Poker, disputado desde 1970.",
+        ],
+      },
+      {
+        heading: "Por que a ordem das mãos é essa",
+        paragraphs: [
+          "A ordem das combinações não é arbitrária: quanto mais rara a mão, mais ela vale. Entre as 2.598.960 mãos possíveis de cinco cartas, mais de um milhão têm exatamente um par, 10.200 são sequências, 5.108 são flushes e 3.744 são full houses. Só quatro são royal flush, uma para cada naipe.",
+          "Por isso o flush vence a sequência, mesmo que a sequência pareça mais difícil de montar. E quando duas pessoas têm a mesma combinação, decidem os valores das cartas: um par de reis vence um par de noves, e um empate no par vai para a carta mais alta entre as restantes.",
+        ],
+      },
+      {
+        heading: "As contas que cabem na cabeça",
+        paragraphs: [
+          "Comece contando as cartas que melhoram a sua mão. Com quatro cartas do mesmo naipe depois do flop, restam nove que completam o flush. Uma regra prática: multiplique esse número por 2 para estimar a chance em porcentagem na próxima carta, ou por 4 se ainda faltam duas. Nove cartas dão perto de 35% até o river.",
+          "Depois compare com o preço. Se o pote tem 150 fichas e faltam 50 para continuar, você põe 50 para disputar 200, ou seja, um quarto do total. Pagar só vale a pena se a chance de vencer for maior que 25%. No Puzzled, os adversários no nível difícil fazem essa mesma conta a cada jogada.",
+          "Outra referência útil: um par nas duas cartas iniciais aparece uma vez a cada 17 mãos, em média. Se ele vier baixo, a chance de virar trinca já no flop é de cerca de 12%.",
+        ],
+      },
+      {
+        heading: "Posição, paciência e leitura",
+        paragraphs: [
+          "Quem fala por último decide com mais informação. Perto do dealer, dá para jogar mais mãos; falando primeiro, prefira só as boas. Muitas mãos iniciais devem ser descartadas antes do flop, principalmente em mesas cheias.",
+          "Preste atenção na história que as apostas contam. Quem só passa e paga costuma ter uma mão média; quem aumenta duas vezes seguidas quase sempre tem algo forte. O blefe funciona melhor contra uma única pessoa e quando a mesa combina com a mão que você está fingindo ter.",
+          "No Puzzled, tudo isso é treino de raciocínio: as fichas são de brincadeira, não podem ser compradas e não valem prêmio. A partida termina quando alguém fica com todas.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-ludo",
     title: "A história do Ludo: do Pachisi indiano à mesa da família",
     description:

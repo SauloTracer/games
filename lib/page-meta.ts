@@ -30,6 +30,7 @@ export const pagePaths = {
   kakuro: "/kakuro",
   mahjong: "/mahjong",
   ludo: "/ludo",
+  poker: "/poker",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -583,6 +584,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico de dado y fichas de colores en el navegador: hasta 4 personas en un dispositivo o contra la computadora.",
     },
   },
+  poker: {
+    pt: {
+      title: "Poker Texas Hold'em grátis | Contra o computador | Puzzled",
+      description:
+        "Jogue Poker Texas Hold'em grátis contra 1 a 5 adversários do computador. Só fichas de brincadeira: sem dinheiro real, sem cadastro e sem prêmios.",
+      ogDescription: "Texas Hold'em no navegador contra 1 a 5 adversários do computador, só com fichas de brincadeira.",
+    },
+    en: {
+      title: "Free Texas Hold'em Poker | Against the computer | Puzzled",
+      description:
+        "Play Texas Hold'em poker for free against 1 to 5 computer opponents. Play chips only: no real money, no sign-up and no prizes.",
+      ogDescription: "Texas Hold'em in your browser against 1 to 5 computer opponents, with play chips only.",
+    },
+    es: {
+      title: "Póker Texas Hold'em gratis | Contra la computadora | Puzzled",
+      description:
+        "Juega Póker Texas Hold'em gratis contra 1 a 5 rivales de la computadora. Solo fichas de juguete: sin dinero real, sin registro y sin premios.",
+      ogDescription: "Texas Hold'em en el navegador contra 1 a 5 rivales de la computadora, solo con fichas de juguete.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -688,6 +709,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
+  poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],

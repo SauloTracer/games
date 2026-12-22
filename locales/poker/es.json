@@ -1,0 +1,177 @@
+{
+  "title": "Póker Texas Hold'em",
+  "card": {
+    "description": "Arma la mejor mano, lee la mesa y quédate con todas las fichas. Contra 1 a 5 rivales de la computadora, sin dinero."
+  },
+  "menu": {
+    "subtitle": "Todos empiezan con 1.000 fichas. Ganas si eres la última persona con fichas en la mesa.",
+    "opponents": "¿Cuántos rivales?",
+    "difficulty": "Dificultad",
+    "play": "Jugar",
+    "resume": "Continuar partida",
+    "newGame": "Empezar nueva partida",
+    "noMoney": "Las fichas son de juguete: no hay dinero real, compra de fichas ni premios."
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "rules": "Partida",
+    "rulesNote": "Los cambios valen a partir de la próxima partida.",
+    "blinds": "Aumento de las ciegas",
+    "blindPace": {
+      "fast": "Cada 5 manos",
+      "normal": "Cada 10 manos",
+      "fixed": "Nunca"
+    },
+    "pace": "Ritmo y ayuda",
+    "speed": "Velocidad",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "showHandName": "Mostrar mi combinación",
+    "showHandNameHint": "Escribe junto a tus cartas la mano que tienes en ese momento.",
+    "sound": "Sonidos"
+  },
+  "table": {
+    "label": "Mesa de póker",
+    "you": "Tú",
+    "board": "Cartas comunitarias",
+    "pot": "Bote",
+    "bet": "Apuesta",
+    "dealer": "Repartidor",
+    "card": "{rank} de {suit}"
+  },
+  "suits": {
+    "spades": "picas",
+    "hearts": "corazones",
+    "diamonds": "diamantes",
+    "clubs": "tréboles"
+  },
+  "move": {
+    "smallBlind": "Ciega",
+    "bigBlind": "Ciega",
+    "fold": "Se retiró",
+    "check": "Pasó",
+    "call": "Igualó",
+    "bet": "Apostó",
+    "raise": "Subió",
+    "allIn": "All-in",
+    "out": "Eliminado"
+  },
+  "actions": {
+    "fold": "Retirarse",
+    "check": "Pasar",
+    "call": "Igualar",
+    "bet": "Apostar",
+    "raise": "Subir",
+    "raiseTo": "Subir a",
+    "allIn": "All-in",
+    "cancel": "Volver",
+    "less": "Bajar el valor",
+    "more": "Subir el valor",
+    "amount": "Valor de la apuesta",
+    "nextHand": "Siguiente mano",
+    "skip": "Saltar al final de la mano"
+  },
+  "presets": {
+    "min": "Mín.",
+    "half": "½ bote",
+    "pot": "Bote",
+    "allIn": "All-in"
+  },
+  "status": {
+    "yourTurn": "Tu turno: pasa o apuesta.",
+    "yourTurnCall": "Tu turno: faltan {amount} para seguir en la mano.",
+    "thinking": "{name} está pensando…",
+    "dealing": "Abriendo las cartas comunitarias…",
+    "allIn": "¡All-in! Las manos están a la vista.",
+    "youWon": "Ganaste {amount} fichas: todos se retiraron.",
+    "otherWon": "{name} ganó {amount} fichas sin mostrar las cartas.",
+    "youWonWith": "Ganaste {amount} fichas con {hand}.",
+    "otherWonWith": "{name} ganó {amount} fichas con {hand}."
+  },
+  "hands": {
+    "highCard": "Carta alta",
+    "pair": "Pareja",
+    "twoPair": "Doble pareja",
+    "trips": "Trío",
+    "straight": "Escalera",
+    "flush": "Color",
+    "fullHouse": "Full",
+    "quads": "Póker",
+    "straightFlush": "Escalera de color",
+    "royalFlush": "Escalera real"
+  },
+  "handNames": {
+    "highCard": "Carta alta: {high}",
+    "pair": "Pareja de {high}",
+    "twoPair": "Doble pareja: {high} y {low}",
+    "trips": "Trío de {high}",
+    "straight": "Escalera al {high}",
+    "flush": "Color al {high}",
+    "fullHouse": "Full: {high} con {low}",
+    "quads": "Póker de {high}",
+    "straightFlush": "Escalera de color al {high}",
+    "royalFlush": "Escalera real"
+  },
+  "ranking": {
+    "title": "Orden de las manos"
+  },
+  "hud": {
+    "cpuLevel": "Computadora · {difficulty}"
+  },
+  "panel": {
+    "blinds": "Ciegas",
+    "hand": "Mano",
+    "nextLevel": "Suben en {count} manos.",
+    "nextLevelOne": "Suben en la próxima mano.",
+    "fixedLevel": "Ya no suben."
+  },
+  "records": {
+    "title": "Tus resultados",
+    "summary": "Victorias: {wins} · Derrotas: {losses}",
+    "bestStreak": "Mejor racha: {value}",
+    "biggestPot": "Mayor ganancia en una mano: {value}"
+  },
+  "share": {
+    "invite": "¡Ven a jugar Póker Texas Hold'em en Puzzled, solo con fichas de juguete!",
+    "win": "Me quedé con todas las fichas en el Póker de Puzzled, contra {count} de la computadora. ¿Quieres probar?",
+    "loss": "Terminé {place}.º de {total} en la mesa de Póker de Puzzled. ¿Quieres probar?",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "line1": "Cada persona recibe dos cartas ocultas y en el centro aparecen cinco comunitarias: tres en el flop, una en el turn y una en el river. Cuenta la mejor combinación de cinco cartas entre las siete.",
+    "line2": "Hay una ronda de apuestas antes del flop y otra después de cada apertura. En tu turno, pasa si nadie apostó, iguala la apuesta, sube o retírate.",
+    "line3": "La D marca al repartidor. Quien está a su izquierda pone la ciega chica y el siguiente la grande: apuestas obligatorias que cambian de lugar en cada mano. Entre dos, el repartidor pone la ciega chica.",
+    "line4": "All-in es apostar todas las fichas. Quien está all-in solo disputa la parte del bote que cubrió; el resto va a un bote paralelo entre los demás.",
+    "line5": "Si todos los demás se retiran, te llevas el bote sin mostrar las cartas. Las manos iguales se reparten el bote.",
+    "line6": "Los rivales deciden solo con lo que verían en una mesa real: sus propias cartas, las comunitarias y las apuestas.",
+    "space": "Espacio",
+    "keyboard": "F se retira, C pasa o iguala, R abre el panel para subir y Espacio sigue a la próxima mano."
+  },
+  "result": {
+    "win": "¡Te quedaste con todas las fichas!",
+    "loss": "Te quedaste sin fichas",
+    "place": "Puesto: {place}.º de {total}",
+    "hands": "La partida tuvo {value} manos.",
+    "retry": "Jugar de nuevo",
+    "review": "Revisar la mesa",
+    "menu": "Volver al menú"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia y las matemáticas del Póker",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú"
+  }
+}

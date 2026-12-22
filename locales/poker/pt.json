@@ -1,0 +1,177 @@
+{
+  "title": "Poker Texas Hold'em",
+  "card": {
+    "description": "Monte a melhor mão, leia a mesa e fique com todas as fichas. Contra 1 a 5 adversários do computador, sem dinheiro."
+  },
+  "menu": {
+    "subtitle": "Todos começam com 1.000 fichas. Vença quando for a última pessoa com fichas na mesa.",
+    "opponents": "Quantos adversários?",
+    "difficulty": "Dificuldade",
+    "play": "Jogar",
+    "resume": "Continuar partida",
+    "newGame": "Começar nova partida",
+    "noMoney": "As fichas são de brincadeira: não há dinheiro real, compra de fichas nem prêmios."
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "rules": "Partida",
+    "rulesNote": "Mudanças aqui valem a partir da próxima partida.",
+    "blinds": "Aumento dos blinds",
+    "blindPace": {
+      "fast": "A cada 5 mãos",
+      "normal": "A cada 10 mãos",
+      "fixed": "Nunca"
+    },
+    "pace": "Ritmo e ajuda",
+    "speed": "Velocidade",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "showHandName": "Mostrar minha combinação",
+    "showHandNameHint": "Escreve ao lado das suas cartas a mão que você tem no momento.",
+    "sound": "Sons"
+  },
+  "table": {
+    "label": "Mesa de poker",
+    "you": "Você",
+    "board": "Cartas da mesa",
+    "pot": "Pote",
+    "bet": "Aposta",
+    "dealer": "Dealer",
+    "card": "{rank} de {suit}"
+  },
+  "suits": {
+    "spades": "espadas",
+    "hearts": "copas",
+    "diamonds": "ouros",
+    "clubs": "paus"
+  },
+  "move": {
+    "smallBlind": "Blind",
+    "bigBlind": "Blind",
+    "fold": "Desistiu",
+    "check": "Passou",
+    "call": "Pagou",
+    "bet": "Apostou",
+    "raise": "Aumentou",
+    "allIn": "All-in",
+    "out": "Eliminado"
+  },
+  "actions": {
+    "fold": "Desistir",
+    "check": "Passar",
+    "call": "Pagar",
+    "bet": "Apostar",
+    "raise": "Aumentar",
+    "raiseTo": "Aumentar para",
+    "allIn": "All-in",
+    "cancel": "Voltar",
+    "less": "Diminuir o valor",
+    "more": "Aumentar o valor",
+    "amount": "Valor da aposta",
+    "nextHand": "Próxima mão",
+    "skip": "Pular para o fim da mão"
+  },
+  "presets": {
+    "min": "Mín.",
+    "half": "½ pote",
+    "pot": "Pote",
+    "allIn": "All-in"
+  },
+  "status": {
+    "yourTurn": "Sua vez: passe ou aposte.",
+    "yourTurnCall": "Sua vez: faltam {amount} para continuar na mão.",
+    "thinking": "{name} está pensando…",
+    "dealing": "Abrindo as cartas da mesa…",
+    "allIn": "All-in! As mãos estão abertas.",
+    "youWon": "Você ganhou {amount} fichas: todos desistiram.",
+    "otherWon": "{name} ganhou {amount} fichas sem mostrar as cartas.",
+    "youWonWith": "Você ganhou {amount} fichas com {hand}.",
+    "otherWonWith": "{name} ganhou {amount} fichas com {hand}."
+  },
+  "hands": {
+    "highCard": "Carta alta",
+    "pair": "Par",
+    "twoPair": "Dois pares",
+    "trips": "Trinca",
+    "straight": "Sequência",
+    "flush": "Flush",
+    "fullHouse": "Full house",
+    "quads": "Quadra",
+    "straightFlush": "Straight flush",
+    "royalFlush": "Royal flush"
+  },
+  "handNames": {
+    "highCard": "Carta alta: {high}",
+    "pair": "Par de {high}",
+    "twoPair": "Dois pares: {high} e {low}",
+    "trips": "Trinca de {high}",
+    "straight": "Sequência até {high}",
+    "flush": "Flush: {high} na ponta",
+    "fullHouse": "Full house: {high} com {low}",
+    "quads": "Quadra de {high}",
+    "straightFlush": "Straight flush até {high}",
+    "royalFlush": "Royal flush"
+  },
+  "ranking": {
+    "title": "Ordem das mãos"
+  },
+  "hud": {
+    "cpuLevel": "Computador · {difficulty}"
+  },
+  "panel": {
+    "blinds": "Blinds",
+    "hand": "Mão",
+    "nextLevel": "Sobem daqui a {count} mãos.",
+    "nextLevelOne": "Sobem na próxima mão.",
+    "fixedLevel": "Não sobem mais."
+  },
+  "records": {
+    "title": "Seus resultados",
+    "summary": "Vitórias: {wins} · Derrotas: {losses}",
+    "bestStreak": "Melhor sequência: {value}",
+    "biggestPot": "Maior ganho em uma mão: {value}"
+  },
+  "share": {
+    "invite": "Vem jogar Poker Texas Hold'em comigo no Puzzled, só com fichas de brincadeira!",
+    "win": "Fiquei com todas as fichas da mesa no Poker do Puzzled, contra {count} do computador. Quer tentar?",
+    "loss": "Terminei em {place}º de {total} na mesa de Poker do Puzzled. Quer tentar?",
+    "copied": "Texto copiado. Agora é só colar onde quiser compartilhar."
+  },
+  "help": {
+    "line1": "Cada um recebe duas cartas fechadas, e cinco cartas abertas vão aparecendo no centro: três no flop, uma no turn e uma no river. Vale a melhor combinação de cinco cartas entre as sete.",
+    "line2": "Há uma rodada de apostas antes do flop e outra depois de cada abertura. Na sua vez, passe se ninguém apostou, pague para igualar a aposta, aumente ou desista da mão.",
+    "line3": "O D marca o dealer. Quem está à esquerda dele paga o small blind, e o próximo paga o big blind: são apostas obrigatórias que mudam de lugar a cada mão. A dois, o dealer paga o small blind.",
+    "line4": "All-in é apostar todas as fichas. Quem está all-in só disputa a parte do pote que conseguiu cobrir; o resto vai para um pote paralelo entre os outros.",
+    "line5": "Se todos os outros desistirem, você leva o pote sem mostrar as cartas. Mãos iguais dividem o pote.",
+    "line6": "Os adversários decidem só com o que veriam em uma mesa de verdade: as próprias cartas, as cartas abertas e as apostas.",
+    "space": "Espaço",
+    "keyboard": "F desiste, C passa ou paga, R abre o aumento e Espaço segue para a próxima mão."
+  },
+  "result": {
+    "win": "Você ficou com todas as fichas!",
+    "loss": "Suas fichas acabaram",
+    "place": "Colocação: {place}º de {total}",
+    "hands": "A partida teve {value} mãos.",
+    "retry": "Jogar novamente",
+    "review": "Rever a mesa",
+    "menu": "Voltar ao menu"
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história e a matemática do Poker",
+    "settings": "Ajustes",
+    "share": "Compartilhar",
+    "menu": "Menu"
+  }
+}

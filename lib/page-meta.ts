@@ -30,6 +30,7 @@ export const pagePaths = {
   kakuro: "/kakuro",
   mahjong: "/mahjong",
   ludo: "/ludo",
+  blackjack: "/blackjack",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -583,6 +584,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico de dado y fichas de colores en el navegador: hasta 4 personas en un dispositivo o contra la computadora.",
     },
   },
+  blackjack: {
+    pt: {
+      title: "Blackjack online grátis | Jogue 21 sem dinheiro real | Puzzled",
+      description:
+        "Jogue Blackjack (21) online grátis contra o crupiê, sem cadastro e só com fichas fictícias. Dobre, divida pares e aprenda a estratégia básica com dicas.",
+      ogDescription: "O clássico 21 contra o crupiê, com fichas fictícias e dica da estratégia básica a cada jogada.",
+    },
+    en: {
+      title: "Free online Blackjack | Play 21 with no real money | Puzzled",
+      description:
+        "Play Blackjack (21) online for free against the dealer, no sign-up and play chips only. Double, split pairs and learn basic strategy with tips.",
+      ogDescription: "The classic 21 against the dealer, with play chips and a basic strategy tip for every move.",
+    },
+    es: {
+      title: "Blackjack online gratis | Juega al 21 sin dinero real | Puzzled",
+      description:
+        "Juega Blackjack (21) online gratis contra el crupier, sin registro y solo con fichas ficticias. Dobla, divide pares y aprende la estrategia básica con pistas.",
+      ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
+    },
+  },
   articles: {
     pt: {
       title: "Puzzled | Artigos | Histórias de jogos e tutoriais",
@@ -689,6 +710,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
+  blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
 };

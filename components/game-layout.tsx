@@ -17,7 +17,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "killerSudoku" | "diagonalSudoku";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -47,6 +47,7 @@ const accentTag: Record<GameNamespace, string> = {
   mahjong: "bg-mahjong text-ink",
   ludo: "bg-ludo text-ink",
   poker: "bg-poker text-white",
+  buraco: "bg-buraco text-white",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -146,6 +147,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     mahjong: "bg-mahjong-soft text-mahjong-ink",
     ludo: "bg-ludo-soft text-ludo-ink",
     poker: "bg-poker-soft text-poker-ink",
+    buraco: "bg-buraco-soft text-buraco-ink",
   };
   return (
     <span

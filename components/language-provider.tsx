@@ -11,6 +11,9 @@ import memoryPt from "@/locales/memory/pt.json";
 import ligue4En from "@/locales/ligue4/en.json";
 import ligue4Es from "@/locales/ligue4/es.json";
 import ligue4Pt from "@/locales/ligue4/pt.json";
+import buracoEn from "@/locales/buraco/en.json";
+import buracoEs from "@/locales/buraco/es.json";
+import buracoPt from "@/locales/buraco/pt.json";
 import ludoEn from "@/locales/ludo/en.json";
 import ludoEs from "@/locales/ludo/es.json";
 import ludoPt from "@/locales/ludo/pt.json";
@@ -22,7 +25,7 @@ import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 export type { Language } from "@/lib/i18n";
 
 // Jogos com textos em arquivo próprio (locales/<jogo>/) entram como mais um namespace.
-type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En; ludo: typeof ludoEn; poker: typeof pokerEn };
+type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En; ludo: typeof ludoEn; poker: typeof pokerEn; buraco: typeof buracoEn };
 
 type LanguageContextValue = {
   language: Language;
@@ -36,9 +39,9 @@ type LanguageContextValue = {
 
 const STORAGE_KEY = "puzzled-language";
 const dictionaries: Record<Language, Messages> = {
-  en: { ...en, memory: memoryEn, ligue4: ligue4En, ludo: ludoEn, poker: pokerEn },
-  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt, ludo: ludoPt, poker: pokerPt },
-  es: { ...es, memory: memoryEs, ligue4: ligue4Es, ludo: ludoEs, poker: pokerEs },
+  en: { ...en, memory: memoryEn, ligue4: ligue4En, ludo: ludoEn, poker: pokerEn, buraco: buracoEn },
+  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt, ludo: ludoPt, poker: pokerPt, buraco: buracoPt },
+  es: { ...es, memory: memoryEs, ligue4: ligue4Es, ludo: ludoEs, poker: pokerEs, buraco: buracoEs },
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);

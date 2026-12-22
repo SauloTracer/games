@@ -139,7 +139,7 @@
   },
   "share": {
     "invite": "Come play Texas Hold'em on Puzzled, with play chips only!",
-    "win": "I won every chip at the Puzzled poker table, against {count} computer opponent(s). Want to try?",
+    "win": "I beat the computer and won every chip at the Puzzled poker table (opponents: {count}). Want to try?",
     "loss": "I finished {place} out of {total} at the Puzzled poker table. Want to try?",
     "copied": "Text copied. Paste it wherever you want to share."
   },

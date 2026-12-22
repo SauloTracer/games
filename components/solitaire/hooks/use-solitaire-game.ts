@@ -12,6 +12,7 @@ import {
   moveCards,
   type Hint,
 } from "@/components/solitaire/game/engine";
+import { dealSolvableGame } from "@/components/solitaire/game/solver";
 import type {
   CardSource,
   CardTarget,
@@ -143,7 +144,7 @@ export function useSolitaireGame() {
   const startGame = useCallback(async () => {
     await audioRef.current?.unlock();
     const drawCount = settingsRef.current.drawCount;
-    const next = dealGame(drawCount);
+    const next = dealSolvableGame(drawCount);
     gameRef.current = next;
     setGame(next);
     setHistory([]);

@@ -129,9 +129,10 @@ export function createDeal(slots: readonly TileSlot[], random: Random = Math.ran
 
 /**
  * Embaralha as peças que sobraram mantendo os mesmos rostos e as mesmas posições, de novo com
- * solução garantida a partir do estado atual.
+ * solução garantida a partir do estado atual. Devolve null quando nenhuma troca de rostos resolve
+ * (peças empilhadas que não dá para separar).
  */
-export function reshuffle(tiles: readonly MahjongTile[], random: Random = Math.random): MahjongTile[] {
+export function reshuffle(tiles: readonly MahjongTile[], random: Random = Math.random): MahjongTile[] | null {
   const counts = new Map<number, number>();
   for (const tile of tiles) {
     counts.set(tile.face, (counts.get(tile.face) ?? 0) + 1);
@@ -144,7 +145,7 @@ export function reshuffle(tiles: readonly MahjongTile[], random: Random = Math.r
   }
   const dealt = dealSolvable(tiles, pairFaces, random);
   if (!dealt) {
-    return [...tiles];
+    return null;
   }
   return dealt.map(({ slot, face }) => ({ ...slot, face }));
 }

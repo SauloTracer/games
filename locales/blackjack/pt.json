@@ -1,0 +1,130 @@
+{
+  "title": "Blackjack",
+  "card": {
+    "description": "Chegue mais perto de 21 do que o crupiê, com fichas fictícias e dica de estratégia."
+  },
+  "menu": {
+    "subtitle": "Peça cartas, pare na hora certa e chegue mais perto de 21 do que o crupiê, sem estourar.",
+    "chips": "Você tem {value} fichas.",
+    "play": "Jogar",
+    "resume": "Voltar à mesa",
+    "restart": "Recomeçar com {value} fichas",
+    "rules": "Regras e ajustes",
+    "notice": "As fichas são fictícias e grátis. Aqui não há apostas com dinheiro, compra de fichas nem prêmios."
+  },
+  "hud": {
+    "playChips": "Fichas fictícias",
+    "chips": "Fichas",
+    "bet": "Aposta",
+    "atStake": "Na mesa"
+  },
+  "table": {
+    "dealer": "Crupiê",
+    "you": "Você",
+    "hand": "Mão {n}",
+    "bet": "Aposta {value}",
+    "hidden": "carta fechada",
+    "pays": "Blackjack paga 3 para 2",
+    "stand17": "Crupiê para em 17",
+    "hit17": "Crupiê pede no 17 mole",
+    "empty": "Escolha a aposta para receber as cartas."
+  },
+  "outcome": {
+    "blackjack": "Blackjack!",
+    "win": "Ganhou",
+    "push": "Empate",
+    "lose": "Perdeu",
+    "bust": "Estourou",
+    "surrender": "Desistiu"
+  },
+  "actions": {
+    "hit": "Pedir",
+    "stand": "Parar",
+    "double": "Dobrar",
+    "split": "Dividir",
+    "surrender": "Desistir"
+  },
+  "controls": {
+    "chooseBet": "Escolha a aposta",
+    "addChip": "Somar {value} à aposta",
+    "clear": "Limpar",
+    "deal": "Distribuir (aposta {value})",
+    "insurance": "Fazer seguro ({value})",
+    "noInsurance": "Sem seguro",
+    "tip": "Dica",
+    "refill": "Pegar mais {value} fichas"
+  },
+  "status": {
+    "bet": "Toque nas fichas para apostar.",
+    "insurance": "O crupiê mostra um Ás. Quer fazer o seguro?",
+    "insuranceLost": "O crupiê não tem blackjack: o seguro foi perdido. Sua vez.",
+    "turn": "Sua vez.",
+    "shuffled": "Cartas embaralhadas. Sua vez.",
+    "splitTurn": "Jogando a mão {n} de {total}.",
+    "dealer": "Vez do crupiê…",
+    "tip": "A estratégia básica recomenda: {action}.",
+    "won": "Você ganhou {value} fichas!",
+    "lost": "Você perdeu {value} fichas.",
+    "even": "Rodada empatada. Suas fichas voltaram.",
+    "broke": "As fichas acabaram, mas pegar mais é grátis."
+  },
+  "records": {
+    "title": "Seu histórico",
+    "wins": "Vitórias",
+    "rounds": "Rodadas",
+    "summary": "Derrotas: {losses} · Empates: {pushes}",
+    "blackjacks": "Blackjacks: {value}",
+    "bestStreak": "Melhor sequência de vitórias: {value}",
+    "bestChips": "Maior saldo: {value}"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "rules": "Regras",
+    "rulesNote": "As mudanças nas regras valem a partir da próxima rodada.",
+    "decks": "Quantidade de baralhos",
+    "hitSoft17": "Crupiê pede no 17 mole",
+    "hitSoft17Hint": "Com um Ás valendo 11 e total 17, o crupiê compra mais uma carta. Fica um pouco mais difícil para você.",
+    "pace": "Ritmo e som",
+    "speed": "Velocidade",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "sound": "Sons"
+  },
+  "share": {
+    "message": "Cheguei a {chips} fichas no Blackjack do Puzzled, com {streak} vitórias seguidas. Quer tentar?",
+    "invite": "Venha jogar Blackjack no Puzzled, com fichas fictícias!",
+    "copied": "Texto copiado. Cole onde quiser compartilhar."
+  },
+  "help": {
+    "goal": "Você joga só contra o crupiê. Ganha quem chegar mais perto de 21 sem passar. Quem passa de 21 estoura e perde na hora.",
+    "values": "As cartas de 2 a 10 valem o número, J, Q e K valem 10 e o Ás vale 1 ou 11, o que for melhor para a mão.",
+    "hit": "Recebe mais uma carta. Você pode pedir quantas quiser enquanto não chegar a 21.",
+    "stand": "Fica com o total que tem e passa a vez.",
+    "double": "Dobra a aposta, recebe só mais uma carta e para. Só vale com duas cartas na mão.",
+    "split": "Com duas cartas de mesmo valor, separa em duas mãos, cada uma com a sua aposta. Dá para chegar a 4 mãos. Ases divididos recebem uma carta cada.",
+    "surrender": "Abandona a mão logo no começo e recebe metade da aposta de volta.",
+    "insurance": "Se o crupiê mostra um Ás, você pode fazer um seguro de metade da aposta, que paga 2 para 1 se ele tiver blackjack. No longo prazo, o seguro dá prejuízo.",
+    "pays": "Ás com uma carta de valor 10 logo de saída é blackjack e paga 3 para 2. Vitória comum paga 1 para 1 e empate devolve a aposta. O crupiê compra até chegar a 17.",
+    "tip": "Na dúvida, toque em Dica: ela mostra a jogada da estratégia básica para a sua mão e a carta aberta do crupiê.",
+    "keyboard": "Enter distribui as cartas; os números de 1 a 5 são Pedir, Parar, Dobrar, Dividir e Desistir."
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história do Blackjack e a estratégia básica",
+    "settings": "Ajustes",
+    "share": "Compartilhar",
+    "menu": "Menu"
+  },
+  "suits": {
+    "spades": "de espadas",
+    "hearts": "de copas",
+    "diamonds": "de ouros",
+    "clubs": "de paus"
+  }
+}

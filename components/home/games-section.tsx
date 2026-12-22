@@ -8,6 +8,7 @@ import { BuracoThumb } from "@/components/buraco/components/buraco-thumb";
 import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
+import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
@@ -57,6 +58,7 @@ const GAMES: Game[] = [
   { id: "lights", href: "/lights", nameKey: "home.playLights", descriptionKey: "home.lightsDescription", tags: ["visual", "logic", "quick"], Thumb: LightsThumb, thumbClass: "bg-lights", tagClass: "sm:bg-lights-soft sm:text-lights-ink" },
   { id: "solitaire", href: "/solitaire", nameKey: "home.playSolitaire", descriptionKey: "home.solitaireDescription", tags: ["cards", "logic"], Thumb: SolitaireThumb, thumbClass: "bg-solitaire", tagClass: "sm:bg-solitaire-soft sm:text-solitaire-ink" },
   { id: "buraco", href: "/buraco", nameKey: "buraco.title", descriptionKey: "buraco.card.description", tags: ["cards", "logic"], Thumb: BuracoThumb, thumbClass: "bg-buraco", tagClass: "sm:bg-buraco-soft sm:text-buraco-ink" },
+  { id: "blackjack", href: "/blackjack", nameKey: "blackjack.title", descriptionKey: "blackjack.card.description", tags: ["cards", "logic", "quick"], Thumb: BlackjackThumb, thumbClass: "bg-blackjack", tagClass: "sm:bg-blackjack-soft sm:text-blackjack-ink" },
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", tags: ["visual", "logic", "daily"], Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", tags: ["board", "logic", "twoPlayers"], Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
   { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", tags: ["numbers", "logic"], Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },

@@ -29,6 +29,7 @@ export function SiteFooter() {
         { href: "/ludo", label: t("ludo.title") },
         { href: "/poker", label: t("poker.title") },
         { href: "/buraco", label: t("buraco.title") },
+        { href: "/blackjack", label: t("blackjack.title") },
       ],
     },
     {

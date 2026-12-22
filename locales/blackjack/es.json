@@ -1,0 +1,130 @@
+{
+  "title": "Blackjack",
+  "card": {
+    "description": "Acércate a 21 más que el crupier, con fichas ficticias y consejos de estrategia."
+  },
+  "menu": {
+    "subtitle": "Pide cartas, plántate a tiempo y acércate a 21 más que el crupier, sin pasarte.",
+    "chips": "Tienes {value} fichas.",
+    "play": "Jugar",
+    "resume": "Volver a la mesa",
+    "restart": "Empezar de nuevo con {value} fichas",
+    "rules": "Reglas y ajustes",
+    "notice": "Las fichas son ficticias y gratis. Aquí no hay apuestas con dinero, compra de fichas ni premios."
+  },
+  "hud": {
+    "playChips": "Fichas ficticias",
+    "chips": "Fichas",
+    "bet": "Apuesta",
+    "atStake": "En la mesa"
+  },
+  "table": {
+    "dealer": "Crupier",
+    "you": "Tú",
+    "hand": "Mano {n}",
+    "bet": "Apuesta {value}",
+    "hidden": "carta tapada",
+    "pays": "Blackjack paga 3 a 2",
+    "stand17": "El crupier se planta en 17",
+    "hit17": "El crupier pide con 17 blando",
+    "empty": "Elige la apuesta para recibir las cartas."
+  },
+  "outcome": {
+    "blackjack": "¡Blackjack!",
+    "win": "Ganaste",
+    "push": "Empate",
+    "lose": "Perdiste",
+    "bust": "Te pasaste",
+    "surrender": "Rendición"
+  },
+  "actions": {
+    "hit": "Pedir",
+    "stand": "Plantarse",
+    "double": "Doblar",
+    "split": "Dividir",
+    "surrender": "Rendirse"
+  },
+  "controls": {
+    "chooseBet": "Elige la apuesta",
+    "addChip": "Sumar {value} a la apuesta",
+    "clear": "Borrar",
+    "deal": "Repartir (apuesta {value})",
+    "insurance": "Tomar seguro ({value})",
+    "noInsurance": "Sin seguro",
+    "tip": "Pista",
+    "refill": "Tomar {value} fichas más"
+  },
+  "status": {
+    "bet": "Toca las fichas para apostar.",
+    "insurance": "El crupier muestra un As. ¿Quieres el seguro?",
+    "insuranceLost": "El crupier no tiene blackjack: perdiste el seguro. Tu turno.",
+    "turn": "Tu turno.",
+    "shuffled": "Cartas barajadas. Tu turno.",
+    "splitTurn": "Jugando la mano {n} de {total}.",
+    "dealer": "Turno del crupier…",
+    "tip": "La estrategia básica recomienda: {action}.",
+    "won": "¡Ganaste {value} fichas!",
+    "lost": "Perdiste {value} fichas.",
+    "even": "Ronda empatada. Recuperaste tus fichas.",
+    "broke": "Te quedaste sin fichas, pero tomar más es gratis."
+  },
+  "records": {
+    "title": "Tu historial",
+    "wins": "Victorias",
+    "rounds": "Rondas",
+    "summary": "Derrotas: {losses} · Empates: {pushes}",
+    "blackjacks": "Blackjacks: {value}",
+    "bestStreak": "Mejor racha de victorias: {value}",
+    "bestChips": "Mayor saldo: {value}"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "rules": "Reglas",
+    "rulesNote": "Los cambios en las reglas valen a partir de la próxima ronda.",
+    "decks": "Cantidad de barajas",
+    "hitSoft17": "El crupier pide con 17 blando",
+    "hitSoft17Hint": "Con un As que vale 11 y total 17, el crupier toma otra carta. Es un poco más difícil para ti.",
+    "pace": "Ritmo y sonido",
+    "speed": "Velocidad",
+    "normal": "Normal",
+    "fast": "Rápida",
+    "sound": "Sonidos"
+  },
+  "share": {
+    "message": "Llegué a {chips} fichas en el Blackjack de Puzzled, con {streak} victorias seguidas. ¿Te animas?",
+    "invite": "¡Ven a jugar Blackjack en Puzzled, con fichas ficticias!",
+    "copied": "Texto copiado. Pégalo donde quieras compartir."
+  },
+  "help": {
+    "goal": "Juegas solo contra el crupier. Gana quien se acerque más a 21 sin pasarse. Quien pasa de 21 pierde en el acto.",
+    "values": "Las cartas del 2 al 10 valen su número, J, Q y K valen 10 y el As vale 1 u 11, lo que más convenga a la mano.",
+    "hit": "Recibes una carta más. Puedes pedir cuantas quieras hasta llegar a 21.",
+    "stand": "Te quedas con tu total y terminas tu turno.",
+    "double": "Doblas la apuesta, recibes solo una carta más y te plantas. Solo con dos cartas en la mano.",
+    "split": "Con dos cartas del mismo valor, las separas en dos manos, cada una con su apuesta. Puedes llegar a 4 manos. Los Ases divididos reciben una carta cada uno.",
+    "surrender": "Abandonas la mano al comienzo y recuperas la mitad de la apuesta.",
+    "insurance": "Si el crupier muestra un As, puedes tomar un seguro por la mitad de la apuesta, que paga 2 a 1 si tiene blackjack. A la larga, el seguro da pérdidas.",
+    "pays": "Un As con una carta de valor 10 de entrada es blackjack y paga 3 a 2. Una victoria normal paga 1 a 1 y el empate devuelve la apuesta. El crupier toma cartas hasta llegar a 17.",
+    "tip": "Si dudas, toca Pista: muestra la jugada de la estrategia básica para tu mano y la carta visible del crupier.",
+    "keyboard": "Enter reparte las cartas; los números del 1 al 5 son Pedir, Plantarse, Doblar, Dividir y Rendirse."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia del Blackjack y la estrategia básica",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú"
+  },
+  "suits": {
+    "spades": "de picas",
+    "hearts": "de corazones",
+    "diamonds": "de diamantes",
+    "clubs": "de tréboles"
+  }
+}

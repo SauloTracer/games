@@ -6,6 +6,7 @@ import { useLanguage } from "@/components/language-provider";
 import {
   ActionButton,
   ActionGrid,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -256,9 +257,7 @@ export function PaddleGame() {
                           </button>
                         </>
                       )}
-                      <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                        {t("paddle.gameOver.menu")}
-                      </button>
+                      <EndGameLinks menuLabel={t("paddle.gameOver.menu")} onMenu={goToMenu} onSettings={screen === "game-over" ? openSettings : undefined} />
                     </div>
                   </div>
                 </div>

@@ -146,6 +146,7 @@ export function BlackjackGame() {
                   onInsurance={game.insure}
                   onTip={game.showTip}
                   onRefill={game.getMoreChips}
+                  onSettings={game.toggleSettings}
                 />
               </div>
             </div>

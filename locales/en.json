@@ -41,7 +41,8 @@
     "reversi": "Reversi",
     "flood": "Color Tide",
     "kakuro": "Kakuro",
-    "reviewBoard": "Review board"
+    "reviewBoard": "Review board",
+    "settings": "Settings"
   },
   "home": {
     "title": "Classic games to keep your mind sharp.",

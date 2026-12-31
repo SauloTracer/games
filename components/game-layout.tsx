@@ -1,7 +1,7 @@
 "use client";
 
 import { LocalizedLink as Link } from "@/components/localized-link";
-import { ArrowRight, CircleHelp } from "lucide-react";
+import { ArrowRight, CircleHelp, Settings } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AdCard } from "@/components/ad-card";
@@ -466,6 +466,36 @@ export function SecondaryButton({
     >
       {children}
     </button>
+  );
+}
+
+/**
+ * Última linha do menu de fim de jogo: atalho para os ajustes ao lado da volta ao menu.
+ * Sem `onSettings` (partida só pausada, por exemplo) sobra apenas a volta ao menu.
+ */
+export function EndGameLinks({
+  menuLabel,
+  onMenu,
+  onSettings,
+}: {
+  menuLabel: string;
+  onMenu: () => void;
+  onSettings?: () => void;
+}) {
+  const { t } = useLanguage();
+  const button = "min-h-12 rounded-xl bg-chip px-2 py-3 text-[15px] font-semibold text-ink";
+  return (
+    <div className={`grid gap-2 ${onSettings ? "grid-cols-2" : ""}`}>
+      {onSettings ? (
+        <button type="button" onClick={onSettings} className={`${button} inline-flex items-center justify-center gap-2`}>
+          <Settings size={18} aria-hidden="true" className="shrink-0" />
+          {t("chrome.settings")}
+        </button>
+      ) : null}
+      <button type="button" onClick={onMenu} className={button}>
+        {menuLabel}
+      </button>
+    </div>
   );
 }
 

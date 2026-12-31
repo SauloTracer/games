@@ -7,6 +7,7 @@ const renamedPaths = [
   ["/ligue4", "/four-in-a-row"],
   ["/articles/historia-do-tetris", "/articles/historia-dos-jogos-de-blocos-em-queda"],
   ["/articles/historia-do-ligue-4", "/articles/historia-do-quatro-em-linha"],
+  ["/articles/historia-do-flood-it", "/articles/historia-dos-jogos-de-inundar-cores"],
 ];
 
 // Jogos fora do ar por enquanto: temporário, para os endereços voltarem a valer quando o jogo voltar.

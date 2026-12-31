@@ -211,12 +211,12 @@ const allArticles: Article[] = [
       "Do quebra-cabeça de 15 peças aos tabuleiros digitais, veja por que o Slide Puzzle continua sendo um exercício direto de ordem, espaço e planejamento.",
     category: "História dos jogos",
     publishedAt: "2026-04-09",
-    updatedAt: "2026-04-09",
+    updatedAt: "2026-12-31",
     readingMinutes: 5,
-    keywords: ["história do slide puzzle", "racha cuca", "quebra-cabeça de 15", "puzzle deslizante"],
+    keywords: ["história do slide puzzle", "quebra-cabeça deslizante", "quebra-cabeça de 15", "puzzle deslizante"],
     callToAction: {
       href: "/slide",
-      label: "Jogar Racha Cuca",
+      label: "Jogar Quebra-cabeça deslizante",
     },
     sections: [
       {
@@ -230,7 +230,7 @@ const allArticles: Article[] = [
         heading: "Do bolso para a tela",
         paragraphs: [
           "A versão física depende de trilhos e peças que deslizam. A versão digital preserva o raciocínio e acrescenta cronômetro, contador de movimentos, tamanhos variados de tabuleiro e reinícios rápidos. O jogador pode tentar um método tranquilo ou perseguir uma solução cada vez mais curta.",
-          "No Brasil, nomes como Racha Cuca e quebra-cabeça deslizante aparecem para descrever a mesma sensação: olhar uma ordem quase correta e descobrir qual pequeno movimento desfaz ou resolve o nó.",
+          "No Brasil, nomes como jogo do 15 e quebra-cabeça deslizante aparecem para descrever a mesma sensação: olhar uma ordem quase correta e descobrir qual pequeno movimento desfaz ou resolve o nó.",
         ],
       },
       {
@@ -1099,14 +1099,14 @@ const allArticles: Article[] = [
   },
   {
     slug: "historia-do-nonograma",
-    title: "A história do Nonograma: janelas acesas, jornais de domingo e Picross",
+    title: "A história do Nonograma: janelas acesas, jornais de domingo e videogames",
     description:
       "Saiba como o Nonograma nasceu no Japão, ganhou o mundo pelos jornais britânicos e pelos videogames, e aprenda as técnicas para resolver qualquer grade sem chutar.",
     category: "História dos jogos",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["história do nonograma", "nonograma", "picross", "griddlers", "como resolver nonograma", "jogo de lógica"],
+    keywords: ["história do nonograma", "nonograma", "como resolver nonograma", "jogo de lógica"],
     callToAction: {
       href: "/nonogram",
       label: "Jogar Nonograma",
@@ -1127,9 +1127,9 @@ const allArticles: Article[] = [
         ],
       },
       {
-        heading: "Picross e a era dos videogames",
+        heading: "A era dos videogames",
         paragraphs: [
-          "Nos anos 1990 o Nonograma chegou aos consoles portáteis com o nome Picross, junção de picture e crossword. A tela em grade dos portáteis combinava com o jogo, e a versão eletrônica acrescentou cronômetro, marcação de casas vazias e a satisfação de ver a figura aparecer no fim.",
+          "Nos anos 1990 o Nonograma chegou aos consoles portáteis. A tela em grade dos portáteis combinava com o jogo, e a versão eletrônica acrescentou cronômetro, marcação de casas vazias e a satisfação de ver a figura aparecer no fim.",
           "Desde então o formato nunca saiu de cena: existe em revistas, aplicativos, sites e livros com centenas de grades. Matemáticos também se interessaram por ele, porque resolver nonogramas grandes em geral é um problema computacionalmente difícil, mesmo que as grades bem construídas possam ser resolvidas só com dedução.",
         ],
       },
@@ -1302,15 +1302,15 @@ const allArticles: Article[] = [
     ],
   },
   {
-    slug: "historia-do-flood-it",
+    slug: "historia-dos-jogos-de-inundar-cores",
     title: "Jogos de inundar cores: a história e a estratégia por trás da Maré de Cores",
     description:
       "De quebra-cabeças de navegador a problema estudado por cientistas da computação, veja de onde vêm os jogos de inundar o tabuleiro com cores e como jogar melhor.",
     category: "História dos jogos",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["flood it", "jogo de inundar cores", "maré de cores", "estratégia flood it", "jogos de lógica", "NP-difícil"],
+    keywords: ["jogo de inundar cores", "maré de cores", "estratégia de jogo de cores", "jogos de lógica", "NP-difícil"],
     callToAction: {
       href: "/flood",
       label: "Jogar Maré de Cores",
@@ -1327,7 +1327,7 @@ const allArticles: Article[] = [
         heading: "Dos duelos de dois jogadores ao passatempo de bolso",
         paragraphs: [
           "Antes da versão solitária ficar conhecida, já existiam variantes competitivas: dois jogadores começam em cantos opostos e disputam casas trocando de cor, sem poder escolher a cor que o adversário está usando. Quem dominar mais da metade do tabuleiro vence. Essas versões mostram que a mesma regra serve tanto para corrida contra o relógio quanto para disputa territorial.",
-          "No fim dos anos 2000, uma versão para um jogador chamada Flood-It se espalhou por navegadores e pelos primeiros smartphones, com tabuleiro de 14x14, seis cores e 25 jogadas. O formato era ideal para o celular: partidas de um ou dois minutos, controles de um toque só e a vontade imediata de tentar de novo depois de perder por uma jogada.",
+          "No fim dos anos 2000, uma versão para um jogador se espalhou por navegadores e pelos primeiros smartphones, com tabuleiro de 14x14, seis cores e 25 jogadas. O formato era ideal para o celular: partidas de um ou dois minutos, controles de um toque só e a vontade imediata de tentar de novo depois de perder por uma jogada.",
         ],
       },
       {
@@ -1736,14 +1736,14 @@ const allArticles: Article[] = [
   },
   {
     slug: "historia-do-apague-as-luzes",
-    title: "Apague as luzes: a história do Lights Out e como resolver qualquer fase",
+    title: "Apague as luzes: a história do jogo e como resolver qualquer fase",
     description:
-      "Conheça a origem do Lights Out, entenda por que nem todo tabuleiro tem solução e aprenda o método de perseguir as luzes, linha por linha, até o tabuleiro ficar escuro.",
+      "Conheça a origem do jogo, entenda por que nem todo tabuleiro tem solução e aprenda o método de perseguir as luzes, linha por linha, até o tabuleiro ficar escuro.",
     category: "História dos jogos",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-31",
     readingMinutes: 7,
-    keywords: ["apague as luzes", "lights out", "como resolver lights out", "jogo de lógica", "álgebra linear"],
+    keywords: ["apague as luzes", "como resolver apague as luzes", "jogo de lógica", "álgebra linear"],
     callToAction: {
       href: "/lights",
       label: "Jogar Apague as luzes",
@@ -1759,8 +1759,8 @@ const allArticles: Article[] = [
       {
         heading: "De brinquedo eletrônico a clássico de bolso",
         paragraphs: [
-          "A ideia apareceu antes do nome que a deixou famosa. No fim dos anos 1970, brinquedos eletrônicos de botões luminosos, como o Merlin da Parker Brothers, já traziam um modo em que cada botão invertia um grupo de luzes. Nos anos 1980 surgiram outras versões portáteis com grades de luzes que seguiam a mesma lógica.",
-          "O nome Lights Out veio com o brinquedo lançado pela Tiger Electronics em 1995: uma grade de 5x5 botões, fases prontas na memória e um contador de jogadas. O aparelho fez sucesso, ganhou continuações com mais cores e tabuleiros maiores e virou referência para as versões digitais que vieram depois, em celulares, navegadores e coletâneas de quebra-cabeças.",
+          "A ideia é mais antiga do que parece. No fim dos anos 1970, brinquedos eletrônicos de botões luminosos, como o Merlin da Parker Brothers, já traziam um modo em que cada botão invertia um grupo de luzes. Nos anos 1980 surgiram outras versões portáteis com grades de luzes que seguiam a mesma lógica.",
+          "A forma mais conhecida veio com um brinquedo lançado em 1995: uma grade de 5x5 botões, fases prontas na memória e um contador de jogadas. O aparelho fez sucesso, ganhou continuações com mais cores e tabuleiros maiores e virou referência para as versões digitais que vieram depois, em celulares, navegadores e coletâneas de quebra-cabeças.",
         ],
       },
       {

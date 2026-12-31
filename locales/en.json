@@ -280,8 +280,8 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "description": "This page explains what data Puzzled (puzzled.com.br) uses, why, who else may receive it (such as Google, which serves ads on the site) and how you can control it.",
-    "updated": "Last updated: December 18, 2026",
+    "description": "This page explains what data Puzzled (puzzled.com.br) uses, why, who else may receive it (such as Google and Playgama, which serve ads on the site) and how you can control it.",
+    "updated": "Last updated: December 31, 2026",
     "contactLink": "Contact us about privacy",
     "sections": [
       {
@@ -331,7 +331,12 @@
       },
       {
         "title": "Playgama ads",
-        "body": "Puzzled also shows ads from Playgama, an ad network for game sites. To deliver and measure ads and prevent fraud, Playgama and its advertising partners may receive technical data about your visit, such as IP address, browser and device type and the page you opened, and may use cookies or similar identifiers. This data is processed under Playgama's privacy policy.",
+        "body": "Puzzled also shows ads from Playgama, an ad network for game sites. With each ad request, Playgama receives technical data about your visit: IP address, browser, system and device type, the page you opened, approximate country and city (derived from the IP), privacy choices and whether the ad was seen or clicked. It may use cookies or similar identifiers and advertising profiles, and may share this data with advertisers, ad platforms and service providers to choose, deliver and measure ads and prevent fraud. Playgama is responsible for its own use of this data, which may be processed outside your country, including in the United Arab Emirates and the United States.",
+        "items": [
+          "If your browser sends the Global Privacy Control (GPC) signal, Playgama ads are not loaded.",
+          "They are also not loaded when your device's time zone indicates that you are in Europe.",
+          "For requests about this data, contact us through the contact page; we will forward to Playgama what concerns it."
+        ],
         "links": [
           {
             "label": "Playgama Privacy Policy",

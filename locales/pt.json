@@ -280,8 +280,8 @@
   },
   "privacy": {
     "title": "Política de Privacidade",
-    "description": "Esta página explica quais dados o Puzzled (puzzled.com.br) usa, por que usa, quem mais pode receber esses dados (como o Google, que exibe anúncios no site) e como você pode controlá-los.",
-    "updated": "Última atualização: 18 de dezembro de 2026",
+    "description": "Esta página explica quais dados o Puzzled (puzzled.com.br) usa, por que usa, quem mais pode receber esses dados (como o Google e a Playgama, que exibem anúncios no site) e como você pode controlá-los.",
+    "updated": "Última atualização: 31 de dezembro de 2026",
     "contactLink": "Falar sobre privacidade",
     "sections": [
       {
@@ -331,7 +331,12 @@
       },
       {
         "title": "Anúncios da Playgama",
-        "body": "O Puzzled também exibe anúncios da Playgama, uma rede de anúncios para sites de jogos. Para entregar e medir os anúncios e evitar fraudes, a Playgama e os anunciantes parceiros dela podem receber dados técnicos da visita, como endereço IP, tipo de navegador e aparelho e a página aberta, e podem usar cookies ou identificadores parecidos. Esses dados são tratados conforme a política de privacidade da Playgama.",
+        "body": "O Puzzled também exibe anúncios da Playgama, uma rede de anúncios para sites de jogos. A cada pedido de anúncio, a Playgama recebe dados técnicos da visita: endereço IP, navegador, sistema e tipo de aparelho, página aberta, país e cidade aproximados (a partir do IP), escolhas de privacidade e se o anúncio foi visto ou clicado. Ela pode usar cookies ou identificadores parecidos e perfis de publicidade, e pode compartilhar esses dados com anunciantes, plataformas de anúncios e prestadores de serviço para escolher, entregar e medir os anúncios e evitar fraudes. A Playgama responde pelo próprio uso desses dados, que podem ser tratados fora do seu país, inclusive nos Emirados Árabes Unidos e nos Estados Unidos.",
+        "items": [
+          "Se o seu navegador enviar o sinal Global Privacy Control (GPC), os anúncios da Playgama não são carregados.",
+          "Eles também não são carregados quando o fuso horário do aparelho indica que você está na Europa.",
+          "Para pedidos sobre esses dados, fale conosco pela página de contato; encaminharemos à Playgama o que for dela."
+        ],
         "links": [
           {
             "label": "Política de Privacidade da Playgama",

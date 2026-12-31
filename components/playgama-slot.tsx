@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/components/language-provider";
-import { loadPlaygama, PLAYGAMA_UNITS, playgamaAllowed, type PlaygamaPlacement } from "@/lib/playgama";
+import { loadPlaygama, PLAYGAMA_UNITS, playgamaAllowed, playgamaAllowedForVisitor, type PlaygamaBanner, type PlaygamaPlacement } from "@/lib/playgama";
 
 /**
  * Espaço de anúncio da Playgama. Só pede o anúncio quando ele está visível, reserva a
@@ -27,9 +27,21 @@ function Slot({ placement, path, className }: { placement: PlaygamaPlacement; pa
     const box = boxRef.current;
     const target = targetRef.current;
     if (!box || !target) return;
+    if (!playgamaAllowedForVisitor()) {
+      setHidden(true);
+      return;
+    }
     let cancelled = false;
+    let banner: PlaygamaBanner | undefined;
+    // Sem isso, o SDK seguiria tentando atualizar um anúncio que já saiu da página.
+    const destroy = () => {
+      banner?.destroy?.();
+      banner = undefined;
+    };
     const hide = () => {
-      if (!cancelled) setHidden(true);
+      if (cancelled) return;
+      destroy();
+      setHidden(true);
     };
 
     const request = async () => {
@@ -39,7 +51,11 @@ function Slot({ placement, path, className }: { placement: PlaygamaPlacement; pa
         sdk.setGameId(placement === "game" ? path.slice(1) : undefined);
         // O id é dado aqui, e não com useId, que pode sair diferente no HTML do servidor.
         target.id = `playgama-ad-${(nextId += 1)}`;
-        const banner = await sdk.requestPageAd({ el: target.id, type, sizes: [[width, height]] });
+        banner = await sdk.requestPageAd({ el: target.id, type, sizes: [[width, height]] });
+        if (cancelled) {
+          destroy();
+          return;
+        }
         banner.addEventListener("empty", hide);
         banner.addEventListener("closed", hide);
         if (banner.state === "empty" || banner.state === "closed") hide();
@@ -69,6 +85,7 @@ function Slot({ placement, path, className }: { placement: PlaygamaPlacement; pa
 
     return () => {
       cancelled = true;
+      destroy();
       window.clearInterval(timer);
       observer.disconnect();
     };

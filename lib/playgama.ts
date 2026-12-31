@@ -1,11 +1,10 @@
 /**
  * Anúncios da Playgama (https://wiki.playgama.com/playgama-ad/integration/standalone-sdk).
  *
- * Para ativar: preencha PLAYGAMA_CLID com o Client ID da conta em ads.playgama.com, confira
- * em PLAYGAMA_UNITS os nomes liberados na conta e cole em public/ads.txt as linhas que ela
- * fornece. Com o CLID vazio nada muda no site: nenhum script é carregado e nenhum espaço aparece.
+ * O CLID é o Client ID da conta em ads.playgama.com (é público: também aparece no ads.txt).
+ * Para desligar os anúncios, deixe-o vazio: nenhum script é carregado e nenhum espaço aparece.
  */
-const PLAYGAMA_CLID = "";
+const PLAYGAMA_CLID = "p_8fc2fb45-6ab0-436c-8070-404de55d347a";
 
 /** A variável de ambiente só existe para testar sem mexer no código. */
 const clid = (process.env.NEXT_PUBLIC_PLAYGAMA_CLID || PLAYGAMA_CLID).trim();
@@ -14,7 +13,7 @@ export const playgamaEnabled = clid !== "";
 
 export type PlaygamaPlacement = "game" | "content";
 
-/** `type` é o nome do bloco criado na conta da Playgama; os tamanhos precisam caber no espaço reservado. */
+/** `type` é o nome do bloco na conta da Playgama (há banner_1 a banner_4); os tamanhos precisam caber no espaço reservado. */
 export const PLAYGAMA_UNITS: Record<PlaygamaPlacement, { type: string; width: number; height: number }> = {
   /** Painel lateral dos jogos (abaixo do painel no celular). */
   game: { type: "banner_1", width: 300, height: 250 },
@@ -26,15 +25,41 @@ export const PLAYGAMA_UNITS: Record<PlaygamaPlacement, { type: string; width: nu
  * Páginas sem anúncios da Playgama: os termos proíbem anúncios em conteúdo de jogos de azar e
  * não dizem se fichas fictícias contam. Só libere depois de confirmar com eles.
  */
-const EXCLUDED_PATHS = ["/poker", "/blackjack"];
+const EXCLUDED_PATHS = ["/poker", "/blackjack", "/articles/historia-do-poker", "/articles/historia-do-blackjack"];
 
 /** `path` sem o prefixo de idioma. */
 export function playgamaAllowed(path: string) {
   return playgamaEnabled && !EXCLUDED_PATHS.some((excluded) => path === excluded || path.startsWith(`${excluded}/`));
 }
 
+/** Os termos só permitem anúncios no site aprovado, não nos endereços de teste da Vercel. */
+const APPROVED_HOSTS = ["puzzled.com.br", "www.puzzled.com.br"];
+
+/** Territórios sob o GDPR (ou regra equivalente) cujo fuso não começa com "Europe/". */
+const GDPR_TIME_ZONES = new Set([
+  "Atlantic/Azores", "Atlantic/Madeira", "Atlantic/Canary", "Atlantic/Reykjavik", "Iceland",
+  "Atlantic/Faroe", "Atlantic/Faeroe", "Arctic/Longyearbyen", "Atlantic/Jan_Mayen", "Africa/Ceuta",
+  "Asia/Nicosia", "Asia/Famagusta", "America/Guadeloupe", "America/Martinique", "America/Cayenne",
+  "America/Marigot", "Indian/Reunion", "Indian/Mayotte", "GB", "Eire", "Portugal", "Poland", "WET", "CET", "MET", "EET",
+]);
+
+/**
+ * Regras que dependem do visitante, então só rodam no navegador. Enquanto o site não tiver uma
+ * mensagem de consentimento (CMP) própria, a Playgama não é carregada para quem parece estar na
+ * Europa (pelo fuso horário, uma aproximação) nem para quem liga o Global Privacy Control.
+ */
+export function playgamaAllowedForVisitor() {
+  const testing = Boolean(process.env.NEXT_PUBLIC_PLAYGAMA_CLID);
+  if (!testing && !APPROVED_HOSTS.includes(window.location.hostname)) return false;
+  if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) return false;
+  const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
+  return !timeZone.startsWith("Europe/") && !GDPR_TIME_ZONES.has(timeZone);
+}
+
 export type PlaygamaBanner = {
   state?: string;
+  /** Existe no SDK v0.3, mas não está na documentação; por isso é opcional. */
+  destroy?: () => void;
   addEventListener: (event: "ready" | "rendered" | "empty" | "closed", listener: () => void) => void;
 };
 

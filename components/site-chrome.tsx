@@ -6,11 +6,17 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useLanguage, type Language } from "@/components/language-provider";
 import { PuzzleLogo } from "@/components/puzzle-logo";
 import { SiteFooter } from "@/components/site-footer";
+import { isHiddenGame } from "@/lib/hidden-games";
 
 const LANGUAGES: Language[] = ["pt", "en", "es"];
 
 type GameId = "sudoku" | "snake" | "slide" | "tetris" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "solitaire" | "nonogram" | "reversi" | "flood" | "kakuro";
-const GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch", "ligue4", "minesweeper", "solitaire", "nonogram", "reversi", "flood", "kakuro"];
+const ALL_GAMES: GameId[] = ["sudoku", "snake", "slide", "tetris", "2048", "wordsearch", "ligue4", "minesweeper", "solitaire", "nonogram", "reversi", "flood", "kakuro"];
+
+// Jogos cujo endereço é diferente do id interno; os demais ficam em /<id>.
+const GAME_PATHS: Partial<Record<GameId, string>> = { tetris: "/falling-blocks", ligue4: "/four-in-a-row" };
+const gamePath = (game: GameId) => GAME_PATHS[game] ?? `/${game}`;
+const GAMES = ALL_GAMES.filter((game) => !isHiddenGame(gamePath(game)));
 
 // Classes completas (o Tailwind precisa enxergar os nomes literalmente).
 const GAME_ACTIVE: Record<GameId, string> = {
@@ -37,7 +43,7 @@ function isUnder(pathname: string, href: string) {
 }
 
 function currentGame(pathname: string): GameId | null {
-  return GAMES.find((game) => isUnder(pathname, `/${game}`)) ?? null;
+  return GAMES.find((game) => isUnder(pathname, gamePath(game))) ?? null;
 }
 
 function LanguageSelect({ id }: { id: string }) {
@@ -207,7 +213,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
                 return (
                   <Link
                     key={id}
-                    href={`/${id}`}
+                    href={gamePath(id)}
                     aria-current={active ? "page" : undefined}
                     className={`${navLinkBase} shrink-0 ${active ? `${GAME_ACTIVE[id]} font-bold` : "text-muted hover:bg-chip hover:text-ink"}`}
                   >

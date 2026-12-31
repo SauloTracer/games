@@ -6,6 +6,7 @@ import { useLanguage } from "@/components/language-provider";
 import {
   ActionButton,
   ActionGrid,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -201,7 +202,7 @@ export function PaddleGame() {
               onFieldChange={updateSettingsField}
             />
           ) : (
-            <div ref={boardRef} className="relative flex w-full items-center justify-center overflow-hidden rounded-2xl">
+            <div ref={boardRef} className="relative grid w-full grid-cols-[minmax(0,1fr)] place-items-center overflow-hidden rounded-2xl">
               <canvas
                 ref={canvasRef}
                 role="img"
@@ -211,12 +212,13 @@ export function PaddleGame() {
                 onPointerUp={handlePointerEnd}
                 onPointerCancel={handlePointerEnd}
                 onPointerLeave={handlePointerEnd}
-                className="max-w-full cursor-none rounded-xl"
+                className="col-start-1 row-start-1 max-w-full cursor-none rounded-xl"
                 style={{ touchAction: "none" }}
               />
 
+              {/* Na mesma célula do quadro: em tela pequena, o quadro cresce para o menu caber inteiro. */}
               {screen === "paused" || screen === "game-over" ? (
-                <div className="absolute inset-0 flex items-center justify-center rounded-2xl bg-ink/50 p-3">
+                <div className="relative col-start-1 row-start-1 flex h-full w-full items-center justify-center rounded-2xl bg-ink/50 p-3">
                   <div className="w-full max-w-sm rounded-[20px] bg-surface p-5 text-center shadow-card sm:p-6">
                     <h2 className="font-display text-2xl font-extrabold text-ink">
                       {screen === "paused" ? t("paddle.pause.title") : resultTitle}
@@ -256,9 +258,7 @@ export function PaddleGame() {
                           </button>
                         </>
                       )}
-                      <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                        {t("paddle.gameOver.menu")}
-                      </button>
+                      <EndGameLinks menuLabel={t("paddle.gameOver.menu")} onMenu={goToMenu} onSettings={screen === "game-over" ? openSettings : undefined} />
                     </div>
                   </div>
                 </div>

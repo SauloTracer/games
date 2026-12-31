@@ -3,6 +3,7 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useLanguage } from "@/components/language-provider";
 import { PuzzleLogo } from "@/components/puzzle-logo";
+import { isHiddenGame } from "@/lib/hidden-games";
 
 export function SiteFooter() {
   const { t } = useLanguage();
@@ -14,11 +15,11 @@ export function SiteFooter() {
         { href: "/sudoku", label: t("chrome.sudoku") },
         { href: "/snake", label: t("chrome.snake") },
         { href: "/slide", label: t("chrome.slide") },
-        { href: "/tetris", label: t("chrome.tetris") },
+        { href: "/falling-blocks", label: t("chrome.tetris") },
         { href: "/memory", label: t("memory.title") },
         { href: "/2048", label: t("chrome.2048") },
         { href: "/wordsearch", label: t("chrome.wordsearch") },
-        { href: "/ligue4", label: t("chrome.ligue4") },
+        { href: "/four-in-a-row", label: t("chrome.ligue4") },
         { href: "/minesweeper", label: t("chrome.minesweeper") },
         { href: "/lights", label: t("chrome.lights") },
         { href: "/solitaire", label: t("chrome.solitaire") },
@@ -31,6 +32,7 @@ export function SiteFooter() {
         { href: "/buraco", label: t("buraco.title") },
         { href: "/blackjack", label: t("blackjack.title") },
         { href: "/freecell", label: t("freecell.title") },
+        { href: "/naval", label: t("naval.title") },
       ],
     },
     {
@@ -59,7 +61,7 @@ export function SiteFooter() {
           {columns.map((column) => (
             <div key={column.title} className="flex flex-col gap-1">
               <span className="mb-1 font-bold text-white">{column.title}</span>
-              {column.links.map((link) => (
+              {column.links.filter((link) => !isHiddenGame(link.href)).map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}

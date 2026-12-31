@@ -1,5 +1,5 @@
 {
-  "title": "Ligue 4",
+  "title": "Quatro em linha",
   "card": {
     "description": "Alinhe 4 peças antes do adversário. Contra o computador ou com um amigo."
   },
@@ -36,7 +36,7 @@
     "soundOff": "Som desligado"
   },
   "board": {
-    "label": "Tabuleiro do Ligue 4, 7 colunas e 6 linhas",
+    "label": "Tabuleiro do Quatro em linha, 7 colunas e 6 linhas",
     "column": "Soltar peça na coluna {n}"
   },
   "hud": {
@@ -69,12 +69,12 @@
     "draws": "Empates: {value}"
   },
   "share": {
-    "invite": "Vem jogar Ligue 4 comigo no Puzzled!",
-    "win": "Venci o computador no Ligue 4 ({difficulty}) com {moves} peças no tabuleiro.",
-    "loss": "O computador me venceu no Ligue 4 ({difficulty}). Quer tentar?",
-    "draw": "Empatei com o computador no Ligue 4 ({difficulty}).",
-    "p1": "Partida de Ligue 4 decidida em {moves} jogadas. Quem encara a revanche?",
-    "p2": "Partida de Ligue 4 decidida em {moves} jogadas. Quem encara a revanche?",
+    "invite": "Vem jogar Quatro em linha comigo no Puzzled!",
+    "win": "Venci o computador no Quatro em linha ({difficulty}) com {moves} peças no tabuleiro.",
+    "loss": "O computador me venceu no Quatro em linha ({difficulty}). Quer tentar?",
+    "draw": "Empatei com o computador no Quatro em linha ({difficulty}).",
+    "p1": "Partida de Quatro em linha decidida em {moves} jogadas. Quem encara a revanche?",
+    "p2": "Partida de Quatro em linha decidida em {moves} jogadas. Quem encara a revanche?",
     "copied": "Texto de compartilhamento copiado para a área de transferência; use o atalho Ctrl + V ou o menu de contexto \"Colar\" no local onde deseja compartilhar!"
   },
   "help": {
@@ -100,7 +100,7 @@
     "nextStep": "Próximo passo",
     "minutes": "{count} min",
     "readArticle": "Ler o artigo",
-    "nextStepTitle": "A história e a estratégia do Ligue 4",
+    "nextStepTitle": "A história e a estratégia do Quatro em linha",
     "moves": "Jogadas",
     "streak": "Sequência",
     "score": "Placar",

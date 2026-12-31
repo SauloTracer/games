@@ -1,23 +1,24 @@
 "use client";
 
 import { LocalizedLink as Link } from "@/components/localized-link";
-import { ArrowRight, CircleHelp } from "lucide-react";
+import { ArrowRight, CircleHelp, Settings } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AdCard } from "@/components/ad-card";
 import { useLanguage } from "@/components/language-provider";
+import { PlaygamaSlot } from "@/components/playgama-slot";
 import { pickRandomAds } from "@/lib/ads";
 import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
 
 /**
- * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Tetris, 2048).
+ * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Blocos em queda, 2048).
  * Só cuidam de estrutura e estilo; a lógica de cada jogo continua no próprio componente.
  *
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "killerSudoku" | "diagonalSudoku";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -50,6 +51,7 @@ const accentTag: Record<GameNamespace, string> = {
   buraco: "bg-buraco text-white",
   blackjack: "bg-blackjack text-white",
   freecell: "bg-freecell text-white",
+  naval: "bg-naval text-white",
 };
 
 export function GamePage({ children }: { children: ReactNode }) {
@@ -152,6 +154,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     buraco: "bg-buraco-soft text-buraco-ink",
     blackjack: "bg-blackjack-soft text-blackjack-ink",
     freecell: "bg-freecell-soft text-freecell-ink",
+    naval: "bg-naval-soft text-naval-ink",
   };
   return (
     <span
@@ -269,6 +272,7 @@ export function GameBody({ board, panel, below }: { board: ReactNode; panel: Rea
       <aside className="flex min-w-0 flex-col gap-4 min-[900px]:col-start-2 min-[900px]:row-span-2 min-[900px]:row-start-1">
         <div ref={panelRef} className="flex min-w-0 flex-col gap-4">
           {panel}
+          <PlaygamaSlot placement="game" />
         </div>
         {adPool.length ? (
           adPool.slice(0, adCount).map((ad) => <AdCard key={ad.id} ad={ad} />)
@@ -466,6 +470,36 @@ export function SecondaryButton({
     >
       {children}
     </button>
+  );
+}
+
+/**
+ * Última linha do menu de fim de jogo: atalho para os ajustes ao lado da volta ao menu.
+ * Sem `onSettings` (partida só pausada, por exemplo) sobra apenas a volta ao menu.
+ */
+export function EndGameLinks({
+  menuLabel,
+  onMenu,
+  onSettings,
+}: {
+  menuLabel: string;
+  onMenu: () => void;
+  onSettings?: () => void;
+}) {
+  const { t } = useLanguage();
+  const button = "min-h-12 rounded-xl bg-chip px-2 py-3 text-[15px] font-semibold text-ink";
+  return (
+    <div className={`grid gap-2 ${onSettings ? "grid-cols-2" : ""}`}>
+      {onSettings ? (
+        <button type="button" onClick={onSettings} className={`${button} inline-flex items-center justify-center gap-2`}>
+          <Settings size={18} aria-hidden="true" className="shrink-0" />
+          {t("chrome.settings")}
+        </button>
+      ) : null}
+      <button type="button" onClick={onMenu} className={button}>
+        {menuLabel}
+      </button>
+    </div>
   );
 }
 

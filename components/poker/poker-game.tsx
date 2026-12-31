@@ -6,6 +6,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -256,9 +257,7 @@ export function PokerGame() {
                     {t("poker.layout.share")}
                   </button>
                 </div>
-                <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl px-4 py-2 text-sm font-semibold text-muted hover:text-ink">
-                  {t("poker.result.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("poker.result.menu")} onMenu={game.goToMenu} onSettings={game.toggleSettings} />
               </div>
             </div>
           </div>

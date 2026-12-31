@@ -1,5 +1,6 @@
 import type { Ligue4Difficulty, Ligue4Record, Ligue4Result, Ligue4Settings } from "@/components/ligue4/game/types";
 
+// As chaves mantêm o nome antigo do jogo para não perder os recordes já salvos.
 const SETTINGS_KEY = "ligue4-settings";
 const RECORDS_KEY = "ligue4-records";
 const LAST_RESULT_KEY = "ligue4-last-result";

@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
+import { isHiddenGame } from "@/lib/hidden-games";
 import { absoluteUrl, htmlLang, locales, ogLocale, SITE_URL, type Language } from "@/lib/i18n";
 
-/** Páginas fixas do site e seus caminhos (sem prefixo de idioma). */
-export const pagePaths = {
+/** Páginas fixas do site e seus caminhos (sem prefixo de idioma), incluindo os jogos escondidos. */
+export const allPagePaths = {
   home: "/",
   sudoku: "/sudoku",
   "killer-sudoku": "/killer-sudoku",
   "sudoku-diagonal": "/sudoku-diagonal",
   snake: "/snake",
   slide: "/slide",
-  tetris: "/tetris",
+  tetris: "/falling-blocks",
   boxes: "/boxes",
   memory: "/memory",
   "2048": "/2048",
   wordsearch: "/wordsearch",
-  ligue4: "/ligue4",
+  ligue4: "/four-in-a-row",
   minesweeper: "/minesweeper",
   paddle: "/paddle",
   senha: "/senha",
@@ -34,12 +35,18 @@ export const pagePaths = {
   buraco: "/buraco",
   blackjack: "/blackjack",
   freecell: "/freecell",
+  naval: "/naval",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
   privacy: "/privacy",
 } as const;
-export type PageKey = keyof typeof pagePaths;
+export type PageKey = keyof typeof allPagePaths;
+
+/** Só as páginas no ar (sem os jogos de lib/hidden-games.ts): é a lista que alimenta o sitemap. */
+export const pagePaths: Record<string, string> = Object.fromEntries(
+  Object.entries(allPagePaths).filter(([, path]) => !isHiddenGame(path)),
+);
 
 type PageText = { title: string; description: string; ogTitle?: string; ogDescription?: string };
 
@@ -48,21 +55,21 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
     pt: {
       title: "Puzzled | Jogos online de lógica, sudoku e clássicos",
       description:
-        "Mais de 20 jogos online grátis: Sudoku, Paciência, Campo minado, Mahjong, Tetris, 2048 e outros. Leia guias de estratégia e a história dos jogos clássicos.",
+        "Mais de 20 jogos online grátis: Sudoku, Paciência, Campo minado, Mahjong, Quebra-blocos, 2048 e outros. Leia guias de estratégia e a história dos jogos clássicos.",
       ogTitle: "Puzzled | Jogos online de lógica",
       ogDescription: "Jogos de lógica e de reflexo, com artigos para pensar melhor enquanto joga.",
     },
     en: {
       title: "Puzzled | Online logic games, sudoku and classics",
       description:
-        "Over 20 free online games: Sudoku, Solitaire, Minesweeper, Mahjong, Tetris, 2048 and more. Read strategy guides and the history of classic games.",
+        "Over 20 free online games: Sudoku, Solitaire, Minesweeper, Mahjong, Brick Breaker, 2048 and more. Read strategy guides and the history of classic games.",
       ogTitle: "Puzzled | Online logic games",
       ogDescription: "Logic and reflex games, with articles to think better while you play.",
     },
     es: {
       title: "Puzzled | Juegos de lógica online, sudoku y clásicos",
       description:
-        "Más de 20 juegos online gratis: Sudoku, Solitario, Buscaminas, Mahjong, Tetris, 2048 y más. Lee guías de estrategia y la historia de los juegos clásicos.",
+        "Más de 20 juegos online gratis: Sudoku, Solitario, Buscaminas, Mahjong, Rompebloques, 2048 y más. Lee guías de estrategia y la historia de los juegos clásicos.",
       ogTitle: "Puzzled | Juegos de lógica online",
       ogDescription: "Juegos de lógica y de reflejos, con artículos para pensar mejor mientras juegas.",
     },
@@ -169,22 +176,22 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   tetris: {
     pt: {
-      title: "Tetris online | Puzzle de ação grátis | Puzzled",
+      title: "Blocos em queda online | Puzzle de ação grátis | Puzzled",
       description:
-        "Jogue Tetris online no navegador. Rotacione tetrominós, limpe linhas, use hold, acompanhe as próximas peças e treine decisões sob pressão.",
-      ogDescription: "Tetrominós, linhas, hold, preview e pressão progressiva em uma versão online do clássico puzzle de ação.",
+        "Jogue Blocos em queda online no navegador. Gire as peças, limpe linhas, use hold, acompanhe as próximas peças e treine decisões sob pressão.",
+      ogDescription: "Peças, linhas, hold, preview e pressão progressiva em um puzzle de ação online.",
     },
     en: {
-      title: "Online Tetris | Free action puzzle | Puzzled",
+      title: "Falling Blocks online | Free action puzzle | Puzzled",
       description:
-        "Play Tetris online in your browser. Rotate tetrominoes, clear lines, use hold, watch the next pieces and train decisions under pressure.",
-      ogDescription: "Tetrominoes, lines, hold, preview and rising pressure in an online version of the classic action puzzle.",
+        "Play Falling Blocks online in your browser. Rotate the pieces, clear lines, use hold, watch the next pieces and train decisions under pressure.",
+      ogDescription: "Pieces, lines, hold, preview and rising pressure in an online action puzzle.",
     },
     es: {
-      title: "Tetris online | Puzzle de acción gratis | Puzzled",
+      title: "Bloques en caída online | Puzzle de acción gratis | Puzzled",
       description:
-        "Juega Tetris online en el navegador. Gira tetrominós, limpia líneas, usa hold, sigue las próximas piezas y entrena decisiones bajo presión.",
-      ogDescription: "Tetrominós, líneas, hold, vista previa y presión creciente en una versión online del clásico puzzle de acción.",
+        "Juega Bloques en caída online en el navegador. Gira las piezas, limpia líneas, usa hold, sigue las próximas piezas y entrena decisiones bajo presión.",
+      ogDescription: "Piezas, líneas, hold, vista previa y presión creciente en un puzzle de acción online.",
     },
   },
   boxes: {
@@ -269,16 +276,16 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   ligue4: {
     pt: {
-      title: "Ligue 4 online grátis | Contra o computador ou 2 jogadores | Puzzled",
+      title: "Quatro em linha online grátis | Contra o computador ou 2 jogadores | Puzzled",
       description:
-        "Jogue Ligue 4 online grátis. Alinhe quatro peças contra o computador em três níveis de dificuldade ou desafie um amigo no mesmo aparelho.",
+        "Jogue Quatro em linha online grátis. Alinhe quatro peças contra o computador em três níveis de dificuldade ou desafie um amigo no mesmo aparelho.",
       ogDescription: "O clássico de alinhar quatro peças no navegador, com computador em três níveis, modo 2 jogadores e recordes.",
     },
     en: {
       title: "Free online Four in a Row | Vs computer or 2 players | Puzzled",
       description:
-        "Play Four in a Row online for free. Connect four pieces against the computer at three difficulty levels or challenge a friend on the same device.",
-      ogDescription: "The classic connect-four-pieces game in your browser, with a three-level computer, 2-player mode and records.",
+        "Play Four in a Row online for free. Line up four pieces against the computer at three difficulty levels or challenge a friend on the same device.",
+      ogDescription: "The classic four-in-a-line game in your browser, with a three-level computer, 2-player mode and records.",
     },
     es: {
       title: "Cuatro en raya online gratis | Contra la computadora o 2 jugadores | Puzzled",
@@ -627,6 +634,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  naval: {
+    pt: {
+      title: "Batalha naval online grátis | Contra o computador | Puzzled",
+      description:
+        "Jogue Batalha naval online grátis contra o computador, em três níveis de dificuldade. Posicione os navios, atire e afunde a frota inimiga, no celular ou no computador.",
+      ogDescription: "Posicione a frota, atire e afunde os cinco navios do computador, em três níveis de dificuldade.",
+    },
+    en: {
+      title: "Free online Sea Battle | Play against the computer | Puzzled",
+      description:
+        "Play Sea Battle online for free against the computer at three difficulty levels. Place your ships, fire and sink the enemy fleet, on your phone or computer.",
+      ogDescription: "Place your fleet, fire and sink the computer's five ships, at three difficulty levels.",
+    },
+    es: {
+      title: "Batalla naval online gratis | Contra la computadora | Puzzled",
+      description:
+        "Juega a la Batalla naval online gratis contra la computadora, en tres niveles de dificultad. Coloca tus barcos, dispara y hunde la flota enemiga, en el celular o la computadora.",
+      ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -747,18 +774,18 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
 
 /** Palavras-chave em português (as páginas já existiam assim). */
 const ptKeywords: Partial<Record<PageKey, string[]>> = {
-  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "tetris", "tutoriais de sudoku"],
+  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "tutoriais de sudoku"],
   sudoku: ["sudoku", "free sudoku online", "math game", "numbers game", "organize os números", "técnicas de sudoku"],
   "killer-sudoku": ["killer sudoku", "killer sudoku online", "sudoku de soma", "sudoku com gaiolas", "regra dos 45"],
   "sudoku-diagonal": ["sudoku diagonal", "sudoku x", "sudoku diagonal online", "variante de sudoku"],
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
   slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
-  tetris: ["tetris online", "jogar tetris", "tetrominos", "puzzle de ação", "jogos clássicos"],
+  tetris: ["blocos em queda", "jogo de blocos", "jogo de encaixar peças", "puzzle de ação", "jogos clássicos"],
   boxes: ["sokoban online", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "sokoban grátis"],
   memory: ["jogo da memória", "jogo da memória online", "jogo de pares", "memória", "concentração", "jogo de cartas"],
   "2048": ["2048", "2048 online", "jogo 2048", "jogo de juntar números", "puzzle de números", "jogos de lógica"],
   wordsearch: ["caça-palavras", "caça palavras online", "jogo de palavras", "sopa de letras", "passatempo", "caça-palavras grátis"],
-  ligue4: ["ligue 4", "ligue 4 online", "jogo de alinhar 4", "quatro em linha", "jogo contra o computador", "jogo para 2 jogadores"],
+  ligue4: ["quatro em linha", "quatro em linha online", "jogo de alinhar 4", "jogo contra o computador", "jogo para 2 jogadores"],
   minesweeper: ["campo minado", "campo minado online", "jogar campo minado", "minesweeper", "jogo de lógica", "jogos clássicos"],
   paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
   senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
@@ -776,6 +803,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
@@ -797,7 +825,7 @@ export function languageAlternates(path: string) {
 
 export function buildPageMetadata(page: PageKey, language: Language): Metadata {
   const text = pageText[page][language];
-  const path = pagePaths[page];
+  const path = allPagePaths[page];
   const url = absoluteUrl(path, language);
   return {
     title: text.title,

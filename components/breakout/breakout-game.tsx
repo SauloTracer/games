@@ -13,6 +13,7 @@ import { useBreakoutGame } from "@/components/breakout/hooks/use-breakout-game";
 import {
   ActionButton,
   ActionGrid,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -158,9 +159,7 @@ export function BreakoutGame() {
                           </button>
                         </>
                       ) : null}
-                      <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                        {t("breakout.gameOver.menu")}
-                      </button>
+                      <EndGameLinks menuLabel={t("breakout.gameOver.menu")} onMenu={goToMenu} onSettings={(screen === "game-over" || screen === "victory") ? openSettings : undefined} />
                     </div>
                   </div>
                 </div>

@@ -6,6 +6,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -305,9 +306,7 @@ export function ReversiGame() {
                 <button type="button" onClick={share} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("reversi.menu.share")}
                 </button>
-                <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                  {t("reversi.result.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("reversi.result.menu")} onMenu={game.goToMenu} onSettings={game.openSettings} />
               </div>
             </div>
           </div>

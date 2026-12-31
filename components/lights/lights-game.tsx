@@ -6,6 +6,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -290,9 +291,7 @@ export function LightsGame() {
                 <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("chrome.reviewBoard")}
                 </button>
-                <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                  {t("lights.victory.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("lights.victory.menu")} onMenu={goToMenu} onSettings={openSettings} />
               </div>
             </div>
           </div>

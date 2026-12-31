@@ -1,6 +1,6 @@
 "use client";
 
-import { Lightbulb } from "lucide-react";
+import { Lightbulb, Settings } from "lucide-react";
 import { useLanguage } from "@/components/language-provider";
 import { BlackjackChip } from "@/components/blackjack/components/blackjack-chip";
 import { canBet, canDeal, CHIP_VALUES, clampBet, isBroke, START_CHIPS } from "@/components/blackjack/game/engine";
@@ -18,6 +18,7 @@ type BlackjackControlsProps = {
   onInsurance: (accept: boolean) => void;
   onTip: () => void;
   onRefill: () => void;
+  onSettings: () => void;
 };
 
 const primary =
@@ -26,14 +27,25 @@ const secondary =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-3 text-[15px] font-semibold text-ink transition hover:bg-chip disabled:cursor-not-allowed disabled:opacity-40";
 
 /** Embaixo da mesa: apostar, jogar a mão ou responder ao seguro, conforme a fase da rodada. */
-export function BlackjackControls({ state, actions, tip, onBet, onDeal, onAction, onInsurance, onTip, onRefill }: BlackjackControlsProps) {
+export function BlackjackControls({ state, actions, tip, onBet, onDeal, onAction, onInsurance, onTip, onRefill, onSettings }: BlackjackControlsProps) {
   const { t } = useLanguage();
+
+  // Entre uma rodada e outra, os ajustes ficam ao lado do botão principal.
+  const settingsButton = (
+    <button type="button" onClick={onSettings} className={`${secondary} shrink-0`}>
+      <Settings size={18} aria-hidden="true" />
+      {t("chrome.settings")}
+    </button>
+  );
 
   if (isBroke(state)) {
     return (
-      <button type="button" onClick={onRefill} className={`${primary} w-full`}>
-        {t("blackjack.controls.refill").replace("{value}", String(START_CHIPS))}
-      </button>
+      <div className="flex gap-2">
+        <button type="button" onClick={onRefill} className={`${primary} min-w-0 flex-1`}>
+          {t("blackjack.controls.refill").replace("{value}", String(START_CHIPS))}
+        </button>
+        {settingsButton}
+      </div>
     );
   }
 
@@ -58,9 +70,12 @@ export function BlackjackControls({ state, actions, tip, onBet, onDeal, onAction
             {t("blackjack.controls.clear")}
           </button>
         </div>
-        <button type="button" onClick={onDeal} disabled={!canDeal(state)} className={`${primary} w-full`}>
-          {state.bet ? t("blackjack.controls.deal").replace("{value}", String(state.bet)) : t("blackjack.controls.chooseBet")}
-        </button>
+        <div className="flex gap-2">
+          <button type="button" onClick={onDeal} disabled={!canDeal(state)} className={`${primary} min-w-0 flex-1`}>
+            {state.bet ? t("blackjack.controls.deal").replace("{value}", String(state.bet)) : t("blackjack.controls.chooseBet")}
+          </button>
+          {settingsButton}
+        </div>
       </div>
     );
   }

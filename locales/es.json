@@ -41,7 +41,8 @@
     "reversi": "Reversi",
     "flood": "Marea de Colores",
     "kakuro": "Kakuro",
-    "reviewBoard": "Revisar tablero"
+    "reviewBoard": "Revisar tablero",
+    "settings": "Ajustes"
   },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",

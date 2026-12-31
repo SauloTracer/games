@@ -4,7 +4,7 @@
     "sudoku": "Sudoku",
     "snake": "Snake",
     "slide": "Slide",
-    "tetris": "Tetris",
+    "tetris": "Falling Blocks",
     "ligue4": "Four in a Row",
     "articles": "Articles",
     "about": "About",
@@ -49,7 +49,7 @@
     "play": "Sudoku",
     "playSnake": "Snake",
     "playSlide": "Slide",
-    "playTetris": "Tetris",
+    "playTetris": "Falling Blocks",
     "articles": "Articles",
     "contact": "Contact",
     "featuredArticlesKicker": "Reading",
@@ -66,7 +66,7 @@
     "continueTitle": "Pick up where you left off",
     "continueSudoku": "Sudoku · saved game ({difficulty})",
     "continueSnake": "Snake · best {score}",
-    "continueTetris": "Tetris · best {score}",
+    "continueTetris": "Falling Blocks · best {score}",
     "continueSlide": "Slide · best {size}: {moves} moves",
     "gamesTitle": "Choose your game",
     "filterLabel": "Filter games",
@@ -228,7 +228,7 @@
   "about": {
     "title": "About Puzzled",
     "intro": "Puzzled is a straight-to-the-point site for people who enjoy puzzles and classic games.",
-    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a Minesweeper deduction, a well-planned Solitaire move, or a calmer Tetris decision.",
+    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a Minesweeper deduction, a well-planned Solitaire move, or a calmer decision in Falling Blocks.",
     "games": {
       "title": "What you can find here",
       "body": "Each game was chosen because it combines simple rules with depth. They all run right in the browser, on a computer or a phone, with no sign-up, and each one has an article about its history and strategy.",
@@ -237,7 +237,7 @@
         "Logic and deduction: Minesweeper, Nonogram, Color Code, Lights Out, Color Tide, Sliding Puzzle and Box Pusher",
         "Cards and tiles: Buraco (against the computer), Blackjack (play chips only), Solitaire, FreeCell, Mahjong Solitaire, Memory Game and Texas Hold'em Poker (play chips only)",
         "Strategy against the computer or a friend: Reversi, Four in a Row and Ludo (up to 4 people)",
-        "Reflex: Tetris, Snake, Brick Breaker, Meteors and Paddle Rally",
+        "Reflex: Falling Blocks, Snake, Brick Breaker, Meteors and Paddle Rally",
         "Themed Word Search"
       ]
     },
@@ -715,9 +715,9 @@
     }
   },
   "tetris": {
-    "title": "Tetris",
+    "title": "Falling Blocks",
     "menu": {
-      "subtitle": "Sometimes life feels like a game of Tetris: pieces fall fast, out of order, and not always the way we want.\n\nBut every fit is a chance to organize the chaos, turning pressure into strategy.\n\nNot every piece will be perfect, and that is okay.\n\nThe secret is not waiting for the ideal piece, it is learning to play well with what you have.\n\nTake a breath, focus, rotate the possibilities, and keep playing.",
+      "subtitle": "Sometimes life feels like a game of falling blocks: pieces fall fast, out of order, and not always the way we want.\n\nBut every fit is a chance to organize the chaos, turning pressure into strategy.\n\nNot every piece will be perfect, and that is okay.\n\nThe secret is not waiting for the ideal piece, it is learning to play well with what you have.\n\nTake a breath, focus, rotate the possibilities, and keep playing.",
       "tagline": "Fit the pieces, clear lines and beat your record.",
       "play": "Play",
       "settings": "Settings",
@@ -780,7 +780,7 @@
     },
     "game": {
       "kicker": "Arcade Canvas",
-      "title": "Tetris Canvas",
+      "title": "Falling Blocks",
       "menu": "Menu",
       "settings": "Settings",
       "controlsTitle": "Controls",
@@ -812,7 +812,7 @@
     },
     "share": {
       "action": "Share",
-      "message": "I scored {score} points in Tetris, cleared {lines} lines, and reached level {level}.",
+      "message": "I scored {score} points in Falling Blocks, cleared {lines} lines, and reached level {level}.",
       "copied": "Share text copied to the clipboard (Ctrl + C)."
     },
     "layout": {
@@ -822,7 +822,7 @@
       "nextStep": "Next step",
       "minutes": "{count} min",
       "readArticle": "Read the article",
-      "nextStepTitle": "The history of Tetris: the puzzle that conquered the world",
+      "nextStepTitle": "The history of falling block games",
       "newGame": "New game",
       "keySpace": "Space",
       "keySwipe": "Swipe",
@@ -929,7 +929,7 @@
     "sudoku": "Free online Sudoku | Puzzled",
     "snake": "Free online Snake | Classic snake game | Puzzled",
     "slide": "Online sliding puzzle | Free 15 puzzle | Puzzled",
-    "tetris": "Online Tetris | Free action puzzle | Puzzled",
+    "tetris": "Falling Blocks online | Free action puzzle | Puzzled",
     "boxes": "Box Pusher online | Free Sokoban-style game | Puzzled",
     "articles": "Puzzled | Articles | Game stories and tutorials",
     "about": "About Puzzled | Online games, logic and strategy",

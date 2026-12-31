@@ -4,7 +4,7 @@
     "sudoku": "Sudoku",
     "snake": "Snake",
     "slide": "Slide",
-    "tetris": "Tetris",
+    "tetris": "Bloques en caída",
     "ligue4": "Cuatro en raya",
     "articles": "Artículos",
     "about": "Acerca",
@@ -49,7 +49,7 @@
     "play": "Sudoku",
     "playSnake": "Snake",
     "playSlide": "Slide",
-    "playTetris": "Tetris",
+    "playTetris": "Bloques en caída",
     "articles": "Artículos",
     "contact": "Contacto",
     "featuredArticlesKicker": "Lectura",
@@ -66,7 +66,7 @@
     "continueTitle": "Sigue donde lo dejaste",
     "continueSudoku": "Sudoku · partida guardada ({difficulty})",
     "continueSnake": "Snake · récord {score}",
-    "continueTetris": "Tetris · récord {score}",
+    "continueTetris": "Bloques en caída · récord {score}",
     "continueSlide": "Slide · mejor {size}: {moves} movimientos",
     "gamesTitle": "Elige tu juego",
     "filterLabel": "Filtrar juegos",
@@ -228,7 +228,7 @@
   "about": {
     "title": "Acerca de Puzzled",
     "intro": "Puzzled es un sitio directo al punto para quienes disfrutan puzzles y juegos clásicos.",
-    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una deducción en Buscaminas, una jugada pensada en el Solitario o una decisión más tranquila en Tetris.",
+    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una deducción en Buscaminas, una jugada pensada en el Solitario o una decisión más tranquila en Bloques en caída.",
     "games": {
       "title": "Qué encuentras aquí",
       "body": "Cada juego fue elegido por combinar reglas simples con profundidad. Todos funcionan directo en el navegador, en la computadora o el celular, sin registro, y cada uno tiene un artículo sobre su historia y estrategia.",
@@ -237,7 +237,7 @@
         "Lógica y deducción: Buscaminas, Nonograma, Código de colores, Apaga las luces, Marea de Colores, Rompecabezas deslizante y Empuja Cajas",
         "Cartas y fichas: Buraco (contra la computadora), Blackjack (con fichas ficticias), Solitario, FreeCell, Mahjong Solitario, Juego de memoria y Póker Texas Hold'em (solo con fichas de juguete)",
         "Estrategia contra la computadora o entre dos: Reversi, Cuatro en raya y Ludo (hasta 4 personas)",
-        "Reflejos: Tetris, Snake, Rompebloques, Meteoros y Rebote",
+        "Reflejos: Bloques en caída, Snake, Rompebloques, Meteoros y Rebote",
         "Sopa de letras por temas"
       ]
     },
@@ -715,9 +715,9 @@
     }
   },
   "tetris": {
-    "title": "Tetris",
+    "title": "Bloques en caída",
     "menu": {
-      "subtitle": "A veces la vida parece un juego de Tetris: las piezas caen rápido, fuera de orden, y no siempre como queremos.\n\nPero cada encaje es una oportunidad para organizar el caos, transformando la presión en estrategia.\n\nNo todas las piezas van a ser perfectas, y está bien.\n\nEl secreto no es esperar la pieza ideal, sino aprender a jugar bien con lo que tienes.\n\nRespira, enfócate, gira las posibilidades... y sigue jugando.",
+      "subtitle": "A veces la vida parece un juego de bloques en caída: las piezas caen rápido, fuera de orden, y no siempre como queremos.\n\nPero cada encaje es una oportunidad para organizar el caos, transformando la presión en estrategia.\n\nNo todas las piezas van a ser perfectas, y está bien.\n\nEl secreto no es esperar la pieza ideal, sino aprender a jugar bien con lo que tienes.\n\nRespira, enfócate, gira las posibilidades... y sigue jugando.",
       "tagline": "Encaja las piezas, limpia líneas y supera tu récord.",
       "play": "Jugar",
       "settings": "Ajustes",
@@ -780,7 +780,7 @@
     },
     "game": {
       "kicker": "Arcade Canvas",
-      "title": "Tetris Canvas",
+      "title": "Bloques en caída",
       "menu": "Menú",
       "settings": "Ajustes",
       "controlsTitle": "Controles",
@@ -812,7 +812,7 @@
     },
     "share": {
       "action": "Compartir",
-      "message": "Hice {score} puntos en Tetris, limpié {lines} líneas y llegué al nivel {level}.",
+      "message": "Hice {score} puntos en Bloques en caída, limpié {lines} líneas y llegué al nivel {level}.",
       "copied": "Texto para compartir copiado al portapapeles (Ctrl + C)."
     },
     "layout": {
@@ -822,7 +822,7 @@
       "nextStep": "Siguiente paso",
       "minutes": "{count} min",
       "readArticle": "Leer el artículo",
-      "nextStepTitle": "La historia de Tetris: el rompecabezas que conquistó el mundo",
+      "nextStepTitle": "La historia de los juegos de bloques en caída",
       "newGame": "Nuevo juego",
       "keySpace": "Espacio",
       "keySwipe": "Deslizar",
@@ -929,7 +929,7 @@
     "sudoku": "Sudoku online gratis | Puzzled",
     "snake": "Snake online gratis | Juego de la serpiente | Puzzled",
     "slide": "Rompecabezas deslizante online | Slide Puzzle gratis | Puzzled",
-    "tetris": "Tetris online | Puzzle de acción gratis | Puzzled",
+    "tetris": "Bloques en caída online | Puzzle de acción gratis | Puzzled",
     "boxes": "Empuja Cajas online | Juego tipo Sokoban gratis | Puzzled",
     "articles": "Puzzled | Artículos | Historias de juegos y tutoriales",
     "about": "Acerca de Puzzled | Juegos online, lógica y estrategia",

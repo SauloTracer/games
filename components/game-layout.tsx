@@ -12,7 +12,7 @@ import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
 
 /**
- * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Tetris, 2048).
+ * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Blocos em queda, 2048).
  * Só cuidam de estrutura e estilo; a lógica de cada jogo continua no próprio componente.
  *
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem

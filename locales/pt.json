@@ -229,16 +229,16 @@
   "about": {
     "title": "Sobre o Puzzled",
     "intro": "O Puzzled é um site direto ao ponto para quem curte puzzles e jogos clássicos.",
-    "introDetail": "Reunimos versões acessíveis de jogos clássicos e artigos que explicam suas histórias, regras, técnicas e estratégias. A ideia é utilizar jogos para estimular o raciocínio lógico, foco e concentração: seja com uma eliminação no Sudoku, uma dedução no Campo minado, uma jogada pensada na Paciência ou uma decisão mais calma no Blocos em queda.",
+    "introDetail": "Reunimos versões acessíveis de jogos clássicos e artigos que explicam suas histórias, regras, técnicas e estratégias. A ideia é utilizar jogos para estimular o raciocínio lógico, foco e concentração: seja com uma eliminação no Sudoku, uma dedução no Campo minado, uma jogada pensada na Paciência ou uma decisão rápida no Snake.",
     "games": {
       "title": "O que você encontra aqui",
       "body": "Cada jogo foi escolhido por combinar regras simples com profundidade. Todos rodam direto no navegador, no computador ou no celular, sem cadastro, e cada um tem um artigo sobre sua história e estratégia.",
       "items": [
         "Quebra-cabeças de números: Sudoku, Killer Sudoku, Sudoku Diagonal, Kakuro, Calcudoku, Binário (Takuzu) e 2048",
         "Lógica e dedução: Campo minado, Nonograma, Senha, Apague as luzes, Maré de Cores, Racha Cuca e Empurra Caixas",
-        "Cartas e peças: Buraco (contra o computador), Blackjack (com fichas fictícias), Paciência, FreeCell, Mahjong Paciência, Jogo da memória e Poker Texas Hold'em (só com fichas de brincadeira)",
+        "Cartas e peças: Buraco (contra o computador), Paciência, FreeCell, Mahjong Paciência e Jogo da memória",
         "Estratégia contra o computador ou a dois: Batalha naval (contra o computador), Reversi, Quatro em linha e Ludo (até 4 pessoas)",
-        "Reflexo: Blocos em queda, Snake, Quebra-blocos, Meteoros e Rebatida",
+        "Reflexo: Snake, Quebra-blocos, Meteoros e Rebatida",
         "Caça-palavras por tema"
       ]
     },

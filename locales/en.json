@@ -229,16 +229,16 @@
   "about": {
     "title": "About Puzzled",
     "intro": "Puzzled is a straight-to-the-point site for people who enjoy puzzles and classic games.",
-    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a Minesweeper deduction, a well-planned Solitaire move, or a calmer decision in Falling Blocks.",
+    "introDetail": "We bring together accessible versions of classic games and articles that explain their history, rules, techniques, and strategies. The idea is to use games to stimulate logical reasoning, focus, and concentration: with a Sudoku elimination, a Minesweeper deduction, a well-planned Solitaire move, or a quick decision in Snake.",
     "games": {
       "title": "What you can find here",
       "body": "Each game was chosen because it combines simple rules with depth. They all run right in the browser, on a computer or a phone, with no sign-up, and each one has an article about its history and strategy.",
       "items": [
         "Number puzzles: Sudoku, Killer Sudoku, Diagonal Sudoku, Kakuro, Calcudoku, Binary Puzzle (Takuzu) and 2048",
         "Logic and deduction: Minesweeper, Nonogram, Color Code, Lights Out, Color Tide, Sliding Puzzle and Box Pusher",
-        "Cards and tiles: Buraco (against the computer), Blackjack (play chips only), Solitaire, FreeCell, Mahjong Solitaire, Memory Game and Texas Hold'em Poker (play chips only)",
+        "Cards and tiles: Buraco (against the computer), Solitaire, FreeCell, Mahjong Solitaire and Memory Game",
         "Strategy against the computer or a friend: Sea Battle (against the computer), Reversi, Four in a Row and Ludo (up to 4 people)",
-        "Reflex: Falling Blocks, Snake, Brick Breaker, Meteors and Paddle Rally",
+        "Reflex: Snake, Brick Breaker, Meteors and Paddle Rally",
         "Themed Word Search"
       ]
     },

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { isHiddenGame } from "@/lib/hidden-games";
 import { absoluteUrl, htmlLang, locales, ogLocale, SITE_URL, type Language } from "@/lib/i18n";
 
-/** Páginas fixas do site e seus caminhos (sem prefixo de idioma). */
-export const pagePaths = {
+/** Páginas fixas do site e seus caminhos (sem prefixo de idioma), incluindo os jogos escondidos. */
+export const allPagePaths = {
   home: "/",
   sudoku: "/sudoku",
   "killer-sudoku": "/killer-sudoku",
@@ -40,7 +41,12 @@ export const pagePaths = {
   contact: "/contact",
   privacy: "/privacy",
 } as const;
-export type PageKey = keyof typeof pagePaths;
+export type PageKey = keyof typeof allPagePaths;
+
+/** Só as páginas no ar (sem os jogos de lib/hidden-games.ts): é a lista que alimenta o sitemap. */
+export const pagePaths: Record<string, string> = Object.fromEntries(
+  Object.entries(allPagePaths).filter(([, path]) => !isHiddenGame(path)),
+);
 
 type PageText = { title: string; description: string; ogTitle?: string; ogDescription?: string };
 
@@ -49,21 +55,21 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
     pt: {
       title: "Puzzled | Jogos online de lógica, sudoku e clássicos",
       description:
-        "Mais de 20 jogos online grátis: Sudoku, Paciência, Campo minado, Mahjong, Blocos em queda, 2048 e outros. Leia guias de estratégia e a história dos jogos clássicos.",
+        "Mais de 20 jogos online grátis: Sudoku, Paciência, Campo minado, Mahjong, Quebra-blocos, 2048 e outros. Leia guias de estratégia e a história dos jogos clássicos.",
       ogTitle: "Puzzled | Jogos online de lógica",
       ogDescription: "Jogos de lógica e de reflexo, com artigos para pensar melhor enquanto joga.",
     },
     en: {
       title: "Puzzled | Online logic games, sudoku and classics",
       description:
-        "Over 20 free online games: Sudoku, Solitaire, Minesweeper, Mahjong, Falling Blocks, 2048 and more. Read strategy guides and the history of classic games.",
+        "Over 20 free online games: Sudoku, Solitaire, Minesweeper, Mahjong, Brick Breaker, 2048 and more. Read strategy guides and the history of classic games.",
       ogTitle: "Puzzled | Online logic games",
       ogDescription: "Logic and reflex games, with articles to think better while you play.",
     },
     es: {
       title: "Puzzled | Juegos de lógica online, sudoku y clásicos",
       description:
-        "Más de 20 juegos online gratis: Sudoku, Solitario, Buscaminas, Mahjong, Bloques en caída, 2048 y más. Lee guías de estrategia y la historia de los juegos clásicos.",
+        "Más de 20 juegos online gratis: Sudoku, Solitario, Buscaminas, Mahjong, Rompebloques, 2048 y más. Lee guías de estrategia y la historia de los juegos clásicos.",
       ogTitle: "Puzzled | Juegos de lógica online",
       ogDescription: "Juegos de lógica y de reflejos, con artículos para pensar mejor mientras juegas.",
     },
@@ -768,7 +774,7 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
 
 /** Palavras-chave em português (as páginas já existiam assim). */
 const ptKeywords: Partial<Record<PageKey, string[]>> = {
-  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "blocos em queda", "tutoriais de sudoku"],
+  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "tutoriais de sudoku"],
   sudoku: ["sudoku", "free sudoku online", "math game", "numbers game", "organize os números", "técnicas de sudoku"],
   "killer-sudoku": ["killer sudoku", "killer sudoku online", "sudoku de soma", "sudoku com gaiolas", "regra dos 45"],
   "sudoku-diagonal": ["sudoku diagonal", "sudoku x", "sudoku diagonal online", "variante de sudoku"],
@@ -819,7 +825,7 @@ export function languageAlternates(path: string) {
 
 export function buildPageMetadata(page: PageKey, language: Language): Metadata {
   const text = pageText[page][language];
-  const path = pagePaths[page];
+  const path = allPagePaths[page];
   const url = absoluteUrl(path, language);
   return {
     title: text.title,

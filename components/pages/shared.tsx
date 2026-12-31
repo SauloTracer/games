@@ -1,5 +1,5 @@
 import { absoluteUrl, htmlLang, SITE_URL, type Language } from "@/lib/i18n";
-import { getPageText, pagePaths } from "@/lib/page-meta";
+import { allPagePaths, getPageText } from "@/lib/page-meta";
 
 /**
  * Peças compartilhadas pelas páginas em components/pages/*. Cada página fica em um arquivo
@@ -51,7 +51,7 @@ export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; l
         "@type": "Game",
         name: gameNames[game][language],
         description: getPageText(game, language).description,
-        url: absoluteUrl(pagePaths[game], language),
+        url: absoluteUrl(allPagePaths[game], language),
         inLanguage: htmlLang[language],
         applicationCategory: "Game",
         operatingSystem: "All",

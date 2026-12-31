@@ -6,6 +6,7 @@ import { useLanguage } from "@/components/language-provider";
 import { loadSlideRecords, loadSlideSettings } from "@/components/slide/services/storage";
 import { loadBestSnakeScore } from "@/components/snake/services/storage";
 import { loadTetrisHighScore } from "@/components/tetris/services/storage";
+import { isHiddenGame } from "@/lib/hidden-games";
 import { fill } from "@/components/home/format";
 import { isSolved } from "@/lib/sudoku";
 import type { Cell, Difficulty } from "@/lib/types";
@@ -65,7 +66,7 @@ function readProgress(): SavedProgress {
   return {
     sudoku: readSudokuSave(),
     snake: safe(loadBestSnakeScore),
-    tetris: safe(loadTetrisHighScore),
+    tetris: isHiddenGame("/falling-blocks") ? 0 : safe(loadTetrisHighScore),
     slide: readSlideRecord(),
   };
 }

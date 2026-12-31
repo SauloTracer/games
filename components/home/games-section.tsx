@@ -21,6 +21,7 @@ import { MeteorosThumb } from "@/components/meteoros/components/meteoros-thumb";
 import { BreakoutThumb } from "@/components/breakout/components/breakout-thumb";
 import { KakuroThumb } from "@/components/kakuro/components/kakuro-thumb";
 import { DiagonalSudokuThumb, KillerSudokuThumb } from "@/components/sudoku-variants/components/thumbs";
+import { isHiddenGame } from "@/lib/hidden-games";
 
 // A game can carry several tags. The first one is the main category shown on its card.
 type Tag = "logic" | "reflex" | "numbers" | "words" | "cards" | "board" | "arcade" | "visual" | "twoPlayers" | "daily" | "quick";
@@ -39,7 +40,7 @@ type Game = {
   tagClass: string;
 };
 
-const GAMES: Game[] = [
+const ALL_GAMES: Game[] = [
   { id: "sudoku", href: "/sudoku", nameKey: "home.play", descriptionKey: "home.sudokuDescription", tags: ["numbers", "logic", "daily"], Thumb: SudokuThumb, thumbClass: "bg-sudoku", tagClass: "sm:bg-sudoku-soft sm:text-sudoku-ink" },
   { id: "killer-sudoku", href: "/killer-sudoku", nameKey: "killerSudoku.title", descriptionKey: "killerSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: KillerSudokuThumb, thumbClass: "bg-killerSudoku", tagClass: "sm:bg-killerSudoku-soft sm:text-killerSudoku-ink" },
   { id: "sudoku-diagonal", href: "/sudoku-diagonal", nameKey: "diagonalSudoku.title", descriptionKey: "diagonalSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: DiagonalSudokuThumb, thumbClass: "bg-diagonalSudoku", tagClass: "sm:bg-diagonalSudoku-soft sm:text-diagonalSudoku-ink" },
@@ -72,6 +73,8 @@ const GAMES: Game[] = [
   { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", tags: ["numbers", "logic"], Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },
   { id: "mahjong", href: "/mahjong", nameKey: "mahjong.title", descriptionKey: "mahjong.homeDescription", tags: ["cards", "logic"], Thumb: MahjongThumb, thumbClass: "bg-mahjong", tagClass: "sm:bg-mahjong-soft sm:text-mahjong-ink" },
 ];
+
+const GAMES = ALL_GAMES.filter((game) => !isHiddenGame(game.href));
 
 const TAG_LABEL: Record<Tag, string> = {
   logic: "home.filterLogic",

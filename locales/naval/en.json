@@ -22,12 +22,17 @@
     "rules": "Rules",
     "rulesNote": "Changes to the difficulty and rules apply from the next game.",
     "hitAgain": "Hit and shoot again",
-    "hitAgainHint": "Whoever hits a ship keeps firing until they miss. It applies to both sides.",
+    "hitAgainHint": "Whoever hits a ship keeps firing until they miss. It applies to both sides, and only with 1 shot per turn.",
     "touching": "Ships may touch",
     "touchingHint": "When this is off, there is always water around each ship, and it is marked for you when the ship sinks.",
     "sound": "Sounds",
     "soundOn": "Sound on",
-    "soundOff": "Sound off"
+    "soundOff": "Sound off",
+    "shots": "Shots per turn",
+    "shots1": "1 shot",
+    "shots3": "3 shots",
+    "showHits": "Show which shot hit",
+    "showHitsHint": "When this is off, you are only told how many of the 3 shots hit. The computer plays the same way. Only applies with 3 shots per turn."
   },
   "placing": {
     "title": "Place your fleet",
@@ -46,19 +51,28 @@
     "turnCpu": "The computer is aiming…",
     "yourShots": "Your shots",
     "cpuShots": "Computer",
-    "hits": "Hits: {value}"
+    "hits": "Hits: {value}",
+    "turnYouMany": "Your turn: pick {value} squares.",
+    "turnYouLast": "Your turn: pick the last square.",
+    "hits0": "water",
+    "hits1": "1 hit",
+    "hitsN": "{value} hits"
   },
   "events": {
     "human": {
       "miss": "You fired at {cell}: water.",
       "hit": "You fired at {cell}: hit!",
-      "sunk": "You fired at {cell} and sank: {ship}!"
+      "sunk": "You fired at {cell} and sank: {ship}!",
+      "volley": "You fired at {cells}: {result}."
     },
     "cpu": {
       "miss": "The computer fired at {cell}: water.",
       "hit": "The computer fired at {cell}: hit.",
-      "sunk": "The computer fired at {cell} and sank: {ship}."
-    }
+      "sunk": "The computer fired at {cell} and sank: {ship}.",
+      "volley": "The computer fired at {cells}: {result}."
+    },
+    "sunkNames": "Sunk: {ship}.",
+    "inspect": "Round {round} ({cells}): {result}."
   },
   "ships": {
     "carrier": "Aircraft carrier",
@@ -74,7 +88,9 @@
     "miss": "water",
     "hit": "hit",
     "clear": "water, next to a sunk ship",
-    "sunk": "sunk"
+    "sunk": "sunk",
+    "unsure": "fired at, not known if it hit",
+    "target": "picked for this turn"
   },
   "records": {
     "title": "Records · {difficulty}",
@@ -99,7 +115,8 @@
     "shoot": "On your turn, pick a square in the enemy sea. A white dot is water; a red circle is a hit. Then the computer fires at your sea.",
     "sunk": "A ship sinks when all of its squares are hit. Ships never touch, not even diagonally, so the water around a sunk ship is marked for you. You can change this rule in Settings.",
     "win": "There are five ships: aircraft carrier (5 squares), battleship (4), cruiser (3), submarine (3) and destroyer (2). The first to sink the whole enemy fleet wins.",
-    "keyboard": "On the keyboard, the arrow keys move around the sea and Enter fires. While placing, the arrow keys move the selected ship and Enter rotates it."
+    "keyboard": "On the keyboard, the arrow keys move around the sea and Enter fires. While placing, the arrow keys move the selected ship and Enter rotates it.",
+    "volley": "In Settings you can play with 3 shots per turn: pick three squares and the shots go off together on the third tap. Until then, tapping a square again cancels it. If you hide which shot hit, the uncertain shots turn yellow and show how many of them are hits; tap one to review its round. A ship that sinks is always revealed."
   },
   "layout": {
     "games": "Games",

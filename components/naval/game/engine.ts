@@ -1,4 +1,4 @@
-import type { NavalRules, Sea, Ship, ShipId, ShotMark, ShotResult } from "@/components/naval/game/types";
+import type { Knowledge, KnownMark, NavalRules, Sea, Ship, ShipId, ShotMark, VolleyResult } from "@/components/naval/game/types";
 
 export const BOARD_SIZE = 10;
 export const CELL_COUNT = BOARD_SIZE * BOARD_SIZE;
@@ -127,7 +127,7 @@ export function clampShip(ship: Ship): Ship {
 }
 
 export function createSea(ships: Ship[]): Sea {
-  return { ships, shots: Array.from({ length: CELL_COUNT }, (): ShotMark => "none") };
+  return { ships, shots: Array.from({ length: CELL_COUNT }, (): ShotMark => "none"), volleys: [] };
 }
 
 export function shipAt(ships: Ship[], index: number) {
@@ -148,26 +148,72 @@ export function countShots(sea: Sea) {
   return { hits, total: hits + sea.shots.filter((mark) => mark === "miss").length };
 }
 
-/** Atira em `index`; devolve null se a casa já foi atingida ou já se sabe que é água. */
-export function shoot(sea: Sea, index: number, rules: Pick<NavalRules, "allowTouching">): ShotResult | null {
-  if (sea.shots[index] !== "none") {
+/**
+ * Regras que valem de fato: atirar de novo ao acertar só faz sentido com um tiro por vez, e com
+ * um tiro por vez não há como esconder qual deles acertou.
+ */
+export function effectiveRules(rules: NavalRules): NavalRules {
+  const single = rules.shotsPerTurn === 1;
+  return {
+    allowTouching: rules.allowTouching,
+    shotsPerTurn: rules.shotsPerTurn,
+    hitAgain: single && rules.hitAgain,
+    showHits: single || rules.showHits,
+  };
+}
+
+/** Quantos tiros cabem na rodada: no fim da partida podem sobrar menos casas do que tiros. */
+export function volleySize(sea: Sea, rules: Pick<NavalRules, "shotsPerTurn">) {
+  return Math.min(rules.shotsPerTurn, sea.shots.filter((mark) => mark === "none").length);
+}
+
+/** Dá todos os tiros da rodada de uma vez; devolve null se alguma casa se repete ou já foi usada. */
+export function shootVolley(sea: Sea, cells: number[], rules: Pick<NavalRules, "allowTouching">): VolleyResult | null {
+  if (cells.length === 0 || new Set(cells).size !== cells.length || cells.some((index) => sea.shots[index] !== "none")) {
     return null;
   }
   const shots = [...sea.shots];
-  const target = shipAt(sea.ships, index);
-  if (!target) {
-    shots[index] = "miss";
-    return { sea: { ...sea, shots }, outcome: "miss", sunk: null };
+  for (const index of cells) {
+    shots[index] = shipAt(sea.ships, index) ? "hit" : "miss";
   }
-  shots[index] = "hit";
-  if (!isSunk(target, shots)) {
-    return { sea: { ...sea, shots }, outcome: "hit", sunk: null };
-  }
+  const hits = cells.filter((index) => shots[index] === "hit").length;
+  const sunk = sea.ships.filter((ship) => isSunk(ship, shots) && !isSunk(ship, sea.shots));
   // Navios não se encostam: quando um afunda, tudo em volta dele é água.
   if (!rules.allowTouching) {
-    for (const around of shipBorder(target)) {
+    for (const around of sunk.flatMap(shipBorder)) {
       if (shots[around] === "none") shots[around] = "clear";
     }
   }
-  return { sea: { ...sea, shots }, outcome: "sunk", sunk: target };
+  return { sea: { ...sea, shots, volleys: [...sea.volleys, { cells, hits }] }, hits, sunk };
+}
+
+/**
+ * O que quem atira neste mar pode saber. Com os acertos escondidos, uma casa só deixa de ser
+ * dúvida quando o navio dela afunda (e aparece) ou quando a contagem da rodada não deixa outra
+ * saída: nenhum acerto, todos acertos, ou os acertos que faltavam já explicados.
+ */
+export function knowledgeOf(sea: Sea, rules: Pick<NavalRules, "allowTouching" | "showHits">): Knowledge {
+  if (rules.showHits) {
+    return { marks: sea.shots, doubts: [] };
+  }
+  const sunkShips = sea.ships.filter((ship) => isSunk(ship, sea.shots));
+  const sunkCells = new Set(sunkShips.flatMap(shipCells));
+  const border = new Set(rules.allowTouching ? [] : sunkShips.flatMap(shipBorder));
+  const marks = sea.shots.map((mark, index): KnownMark => {
+    if (mark === "none" || mark === "clear") return mark;
+    if (sunkCells.has(index)) return "hit";
+    return border.has(index) ? "miss" : "unsure";
+  });
+  const doubts: Knowledge["doubts"] = [];
+  sea.volleys.forEach(({ cells, hits }, volley) => {
+    const unsure = cells.filter((index) => marks[index] === "unsure");
+    const left = hits - cells.filter((index) => marks[index] === "hit").length;
+    if (unsure.length === 0) return;
+    if (left === 0 || left === unsure.length) {
+      for (const index of unsure) marks[index] = left === 0 ? "miss" : "hit";
+    } else {
+      doubts.push({ volley, cells: unsure, hits: left });
+    }
+  });
+  return { marks, doubts };
 }

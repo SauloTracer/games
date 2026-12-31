@@ -1,8 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { chooseShot, viewOf } from "@/components/naval/game/ai";
-import { canPlace, countShots, createSea, isFleetSunk, isValidFleet, randomFleet, rotateShip, shoot } from "@/components/naval/game/engine";
+import { chooseVolley, viewOf } from "@/components/naval/game/ai";
+import { canPlace, countShots, createSea, effectiveRules, isFleetSunk, isValidFleet, randomFleet, rotateShip, shootVolley, volleySize } from "@/components/naval/game/engine";
 import type {
   NavalEvent,
   NavalMatch,
@@ -33,7 +33,9 @@ export function useNavalGame() {
   const [screen, setScreen] = useState<NavalScreen>("menu");
   const [fleet, setFleet] = useState<Ship[]>([]);
   const [match, setMatch] = useState<NavalMatch | null>(null);
-  /** Últimos tiros de cada lado, para o aviso acima dos tabuleiros. */
+  /** Casas já escolhidas para a rodada, quando ela tem mais de um tiro. */
+  const [targets, setTargets] = useState<number[]>([]);
+  /** Última rodada de cada lado, para o aviso acima dos tabuleiros. */
   const [lastShots, setLastShots] = useState<Partial<Record<NavalPlayer, NavalEvent>>>({});
   const [records, setRecords] = useState<NavalRecords>({});
   const [statusMessage, setStatusMessage] = useState("");
@@ -42,8 +44,14 @@ export function useNavalGame() {
   const returnTo = useRef<NavalScreen>("menu");
   // Os tiros leem e gravam aqui na hora, para dois toques seguidos não valerem por uma vez só.
   const matchRef = useRef<NavalMatch | null>(null);
+  const targetsRef = useRef<number[]>([]);
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
+
+  const commitTargets = useCallback((next: number[]) => {
+    targetsRef.current = next;
+    setTargets(next);
+  }, []);
 
   const commitMatch = useCallback((next: NavalMatch | null) => {
     matchRef.current = next;
@@ -78,18 +86,18 @@ export function useNavalGame() {
   }, []);
 
   const fire = useCallback(
-    (by: NavalPlayer, index: number) => {
+    (by: NavalPlayer, cells: number[]) => {
       const current = matchRef.current;
       if (!current || current.winner || current.turn !== by) {
         return;
       }
       const targetSide: NavalPlayer = by === "human" ? "cpu" : "human";
-      const result = shoot(current[targetSide], index, current.rules);
+      const result = shootVolley(current[targetSide], cells, current.rules);
       if (!result) {
         return;
       }
       const won = isFleetSunk(result.sea);
-      const keepsTurn = current.rules.hitAgain && result.outcome !== "miss";
+      const keepsTurn = current.rules.hitAgain && result.hits > 0;
       const next: NavalMatch = {
         ...current,
         [targetSide]: result.sea,
@@ -97,11 +105,11 @@ export function useNavalGame() {
         winner: won ? by : null,
       };
       commitMatch(next);
-      setLastShots((shots) => ({ ...shots, [by]: { by, index, outcome: result.outcome, ship: result.sunk?.id ?? null } }));
+      setLastShots((shots) => ({ ...shots, [by]: { by, cells, hits: result.hits, ships: result.sunk.map((ship) => ship.id) } }));
 
       const sound = settingsRef.current.soundEnabled ? audioRef.current : null;
-      if (result.outcome === "miss") sound?.playMiss();
-      else if (result.outcome === "hit") sound?.playHit();
+      if (result.hits === 0) sound?.playMiss();
+      else if (result.sunk.length === 0) sound?.playHit();
       else sound?.playSunk();
 
       if (won) {
@@ -112,21 +120,38 @@ export function useNavalGame() {
           else sound?.playLose();
         }, 600);
       }
-      if (typeof navigator !== "undefined" && "vibrate" in navigator && result.outcome !== "miss") {
-        navigator.vibrate?.(result.outcome === "sunk" ? 100 : 40);
+      if (typeof navigator !== "undefined" && "vibrate" in navigator && result.hits > 0) {
+        navigator.vibrate?.(result.sunk.length > 0 ? 100 : 40);
       }
     },
     [commitMatch, recordResult],
   );
 
-  const fireHuman = useCallback((index: number) => fire("human", index), [fire]);
+  /** Escolhe uma casa. O último tiro da rodada dispara todos; antes disso, tocar de novo desfaz a escolha. */
+  const aim = useCallback(
+    (index: number) => {
+      const current = matchRef.current;
+      if (!current || current.winner || current.turn !== "human" || current.cpu.shots[index] !== "none") {
+        return;
+      }
+      const chosen = targetsRef.current;
+      const next = chosen.includes(index) ? chosen.filter((cell) => cell !== index) : [...chosen, index];
+      if (next.length < volleySize(current.cpu, current.rules)) {
+        commitTargets(next);
+        return;
+      }
+      commitTargets([]);
+      fire("human", next);
+    },
+    [commitTargets, fire],
+  );
 
   useEffect(() => {
     if (screen !== "playing" || !match || match.winner || match.turn !== "cpu") {
       return;
     }
     const timer = window.setTimeout(() => {
-      fire("cpu", chooseShot(viewOf(match.human, match.rules.allowTouching), match.difficulty));
+      fire("cpu", chooseVolley(viewOf(match.human, match.rules), match.difficulty, volleySize(match.human, match.rules)));
     }, CPU_DELAY_MS);
     return () => window.clearTimeout(timer);
   }, [fire, match, screen]);
@@ -167,21 +192,24 @@ export function useNavalGame() {
 
   const startBattle = useCallback(() => {
     void audioRef.current?.unlock();
-    const { allowTouching, hitAgain, difficulty } = settingsRef.current;
+    const { difficulty } = settingsRef.current;
+    const rules = effectiveRules(settingsRef.current);
+    const { allowTouching } = rules;
     if (!isValidFleet(fleet, allowTouching)) {
       return;
     }
     setLastShots({});
+    commitTargets([]);
     commitMatch({
       difficulty,
-      rules: { allowTouching, hitAgain },
+      rules,
       human: createSea(fleet),
       cpu: createSea(randomFleet(allowTouching)),
       turn: "human",
       winner: null,
     });
     setScreen("playing");
-  }, [commitMatch, fleet]);
+  }, [commitMatch, commitTargets, fleet]);
 
   const canResume = match !== null && !match.winner;
 
@@ -240,6 +268,7 @@ export function useNavalGame() {
     fleet,
     match,
     lastShots,
+    targets,
     records,
     statusMessage,
     canResume,
@@ -249,7 +278,7 @@ export function useNavalGame() {
     turnShip,
     startBattle,
     resume,
-    fireHuman,
+    aim,
     goToMenu,
     openSettings,
     closeSettings,

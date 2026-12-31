@@ -4,7 +4,7 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import { SeaFrame } from "@/components/naval/components/sea-frame";
 import { ShipShape, shipBox } from "@/components/naval/components/ship-shape";
 import { BOARD_SIZE, cellName, isSunk } from "@/components/naval/game/engine";
-import type { Sea, ShotMark } from "@/components/naval/game/types";
+import type { Knowledge, KnownMark, Sea } from "@/components/naval/game/types";
 
 const keyframes = `
 @keyframes naval-splash { 0% { transform: scale(0.2); opacity: 0; } 60% { transform: scale(1.35); } 100% { transform: scale(1); opacity: 1; } }
@@ -13,17 +13,32 @@ const keyframes = `
 
 type SeaBoardProps = {
   sea: Sea;
+  /** O que mostrar de cada casa. */
+  knowledge: Knowledge;
   /** "own": mostra todos os navios; "enemy": só os afundados; "reveal": fim de jogo, mostra também os que sobraram. */
   view: "own" | "enemy" | "reveal";
-  lastIndex: number | null;
+  /** Casas com o anel amarelo: a última rodada, ou a rodada que a pessoa tocou para conferir. */
+  highlighted: number[];
+  /** Casas escolhidas para a rodada que ainda não foi disparada. */
+  targets?: number[];
   active?: boolean;
   compact?: boolean;
   /** Presente quando dá para atirar neste mar. */
   onFire?: (index: number) => void;
-  labels: { board: string; none: string; miss: string; hit: string; clear: string };
+  /** Toque numa casa em dúvida: mostra a rodada dela. */
+  onInspect?: (volley: number) => void;
+  labels: { board: string; none: string; miss: string; hit: string; clear: string; unsure: string; target: string };
 };
 
-function Mark({ mark, isLast }: { mark: ShotMark; isLast: boolean }) {
+function Mark({ mark, isLast, isTarget, hint }: { mark: KnownMark; isLast: boolean; isTarget: boolean; hint: number | null }) {
+  if (isTarget) {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 20 20" className="pointer-events-none h-full w-full" fill="none" stroke="#FFD166" strokeWidth="1.8" strokeLinecap="round">
+        <circle cx="10" cy="10" r="5.4" />
+        <path d="M10 1.8v5M10 13.2v5M1.8 10h5M13.2 10h5" />
+      </svg>
+    );
+  }
   if (mark === "none") return null;
   const animation = isLast ? { animation: "naval-splash 320ms ease-out" } : undefined;
   return (
@@ -31,6 +46,14 @@ function Mark({ mark, isLast }: { mark: ShotMark; isLast: boolean }) {
       {isLast ? <circle cx="10" cy="10" r="8.6" fill="none" stroke="#FFD166" strokeWidth="1.8" /> : null}
       {mark === "miss" ? <circle cx="10" cy="10" r="3.6" fill="#FFFFFF" /> : null}
       {mark === "clear" ? <circle cx="10" cy="10" r="1.7" fill="#FFFFFF" opacity="0.6" /> : null}
+      {mark === "unsure" ? (
+        <>
+          <circle cx="10" cy="10" r="6.4" fill="#F5B83D" stroke="#16233F" strokeWidth="1" />
+          <text x="10" y="13.4" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#16233F">
+            {hint}
+          </text>
+        </>
+      ) : null}
       {mark === "hit" ? (
         <>
           <circle cx="10" cy="10" r="6.4" fill="#E5384F" stroke="#FFFFFF" strokeWidth="1" />
@@ -41,7 +64,7 @@ function Mark({ mark, isLast }: { mark: ShotMark; isLast: boolean }) {
   );
 }
 
-export function SeaBoard({ sea, view, lastIndex, active = false, compact = false, onFire, labels }: SeaBoardProps) {
+export function SeaBoard({ sea, knowledge, view, highlighted, targets = [], active = false, compact = false, onFire, onInspect, labels }: SeaBoardProps) {
   const [cursor, setCursor] = useState(0);
   const cellsRef = useRef<Array<HTMLButtonElement | null>>([]);
 
@@ -65,6 +88,8 @@ export function SeaBoard({ sea, view, lastIndex, active = false, compact = false
     }
   };
 
+  const doubtAt = (index: number) => knowledge.doubts.find((doubt) => doubt.cells.includes(index));
+
   const ships = sea.ships
     .map((ship) => ({ ship, sunk: isSunk(ship, sea.shots) }))
     .filter(({ sunk }) => view !== "enemy" || sunk);
@@ -84,8 +109,10 @@ export function SeaBoard({ sea, view, lastIndex, active = false, compact = false
         className="absolute inset-0 grid grid-cols-10 grid-rows-[repeat(10,minmax(0,1fr))]"
         style={{ touchAction: "manipulation" }}
       >
-        {sea.shots.map((mark, index) => {
-          const content = <Mark mark={mark} isLast={index === lastIndex} />;
+        {knowledge.marks.map((mark, index) => {
+          const isTarget = targets.includes(index);
+          const doubt = mark === "unsure" ? doubtAt(index) : undefined;
+          const content = <Mark mark={mark} isLast={highlighted.includes(index)} isTarget={isTarget} hint={doubt?.hits ?? null} />;
           if (!onFire) {
             return <span key={index}>{content}</span>;
           }
@@ -99,14 +126,16 @@ export function SeaBoard({ sea, view, lastIndex, active = false, compact = false
               }}
               type="button"
               tabIndex={index === cursor ? 0 : -1}
-              aria-disabled={!playable}
-              aria-label={`${cellName(index)}, ${labels[mark]}`}
+              aria-disabled={!playable && !doubt}
+              aria-pressed={isTarget || undefined}
+              aria-label={`${cellName(index)}, ${isTarget ? labels.target : labels[mark]}`}
               onFocus={() => setCursor(index)}
               onClick={() => {
                 if (playable) onFire(index);
+                else if (doubt) onInspect?.(doubt.volley);
               }}
               className={`flex min-h-0 min-w-0 items-center justify-center focus-visible:outline focus-visible:outline-[3px] focus-visible:-outline-offset-2 focus-visible:outline-sudoku ${
-                playable ? "cursor-crosshair [@media(hover:hover)]:hover:bg-white/30" : "cursor-default"
+                playable ? "cursor-crosshair [@media(hover:hover)]:hover:bg-white/30" : doubt ? "cursor-help" : "cursor-default"
               }`}
             >
               {content}

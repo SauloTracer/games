@@ -1020,7 +1020,7 @@ export const articles: Article[] = [
         heading: "Regras que mudam de casa para casa",
         paragraphs: [
           "Como nasceu no papel, a Batalha naval tem muitas variações. O tamanho da grade, a lista de navios e o número de tiros por vez mudam de um grupo para outro. Duas dúvidas são clássicas: os navios podem se encostar? E quem acerta joga de novo?",
-          "No Puzzled, a grade é de 10 por 10 e cada lado tem cinco navios, que ocupam 17 casas no total. A partida padrão tem um tiro por vez e navios que não se encostam, nem na diagonal. As duas regras podem ser trocadas nos Ajustes, para jogar do jeito que você aprendeu.",
+          "No Puzzled, a grade é de 10 por 10 e cada lado tem cinco navios, que ocupam 17 casas no total. A partida padrão tem um tiro por vez e navios que não se encostam, nem na diagonal. Tudo isso pode ser trocado nos Ajustes, para jogar do jeito que você aprendeu. Dá até para dar 3 tiros por rodada e saber só quantos acertaram, sem saber quais, o que transforma a partida em um jogo de dedução.",
         ],
       },
       {

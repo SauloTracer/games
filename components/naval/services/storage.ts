@@ -1,4 +1,4 @@
-import { CELL_COUNT, isFleetSunk, isValidFleet } from "@/components/naval/game/engine";
+import { CELL_COUNT, effectiveRules, isFleetSunk, isValidFleet } from "@/components/naval/game/engine";
 import type { NavalDifficulty, NavalMatch, NavalRecord, NavalSettings, Sea } from "@/components/naval/game/types";
 
 const SETTINGS_KEY = "naval-settings";
@@ -11,6 +11,8 @@ export const defaultNavalSettings: NavalSettings = {
   difficulty: "medium",
   allowTouching: false,
   hitAgain: false,
+  shotsPerTurn: 1,
+  showHits: true,
   soundEnabled: true,
 };
 
@@ -47,7 +49,11 @@ function write(key: string, value: unknown) {
 
 export function loadNavalSettings(): NavalSettings {
   const settings = { ...defaultNavalSettings, ...(read<Partial<NavalSettings>>(SETTINGS_KEY) ?? {}) };
-  return DIFFICULTIES.includes(settings.difficulty) ? settings : { ...settings, difficulty: defaultNavalSettings.difficulty };
+  return {
+    ...settings,
+    difficulty: DIFFICULTIES.includes(settings.difficulty) ? settings.difficulty : defaultNavalSettings.difficulty,
+    shotsPerTurn: settings.shotsPerTurn === 3 ? 3 : 1,
+  };
 }
 
 export function saveNavalSettings(settings: NavalSettings) {
@@ -70,6 +76,8 @@ function isValidSea(sea: Sea | undefined, allowTouching: boolean) {
     Array.isArray(sea.shots) &&
     sea.shots.length === CELL_COUNT &&
     sea.shots.every((mark) => mark === "none" || mark === "miss" || mark === "hit" || mark === "clear") &&
+    Array.isArray(sea.volleys) &&
+    sea.volleys.every((volley) => Array.isArray(volley.cells) && typeof volley.hits === "number") &&
     isValidFleet(sea.ships, allowTouching) &&
     !isFleetSunk(sea)
   );
@@ -78,6 +86,11 @@ function isValidSea(sea: Sea | undefined, allowTouching: boolean) {
 /** Partida guardada, ou null se não houver ou se os dados não fizerem sentido. */
 export function loadNavalMatch(): NavalMatch | null {
   const match = read<NavalMatch>(CURRENT_MATCH_KEY);
+  // Partidas guardadas antes da opção de 3 tiros não têm rodadas nem as regras novas.
+  if (match?.human && match.cpu) {
+    match.human.volleys ??= [];
+    match.cpu.volleys ??= [];
+  }
   try {
     if (
       !match ||
@@ -92,7 +105,8 @@ export function loadNavalMatch(): NavalMatch | null {
   } catch {
     return null;
   }
-  return { ...match, winner: null };
+  const rules = effectiveRules({ ...match.rules, shotsPerTurn: match.rules.shotsPerTurn === 3 ? 3 : 1, showHits: match.rules.showHits !== false });
+  return { ...match, rules, winner: null };
 }
 
 export function saveNavalMatch(match: NavalMatch | null) {

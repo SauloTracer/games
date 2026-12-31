@@ -18,10 +18,23 @@ export type Ship = {
 /** O que já se sabe de cada casa: nada, tiro na água, acerto, ou água deduzida ao redor de um navio afundado. */
 export type ShotMark = "none" | "miss" | "hit" | "clear";
 
+/** Tiros de uma mesma rodada e quantos deles acertaram. */
+export type Volley = { cells: number[]; hits: number };
+
 /** O mar de um dos lados: os navios dele e os tiros que recebeu. */
 export type Sea = {
   ships: Ship[];
   shots: ShotMark[];
+  volleys: Volley[];
+};
+
+/** O que quem atira sabe de uma casa. "unsure": já atirou ali, mas não sabe se foi um dos tiros que acertaram. */
+export type KnownMark = ShotMark | "unsure";
+
+export type Knowledge = {
+  marks: KnownMark[];
+  /** Rodadas ainda com dúvida: as casas "unsure" de cada uma e quantas delas são acertos. */
+  doubts: Array<{ volley: number; cells: number[]; hits: number }>;
 };
 
 export type NavalRules = {
@@ -29,6 +42,10 @@ export type NavalRules = {
   allowTouching: boolean;
   /** Quem acerta atira de novo. */
   hitAgain: boolean;
+  /** Tiros por rodada. */
+  shotsPerTurn: 1 | 3;
+  /** Mostra quais tiros acertaram. Desligado, só se sabe quantos acertaram na rodada. */
+  showHits: boolean;
 };
 
 export type NavalSettings = NavalRules & {
@@ -48,18 +65,18 @@ export type NavalMatch = {
   winner: NavalPlayer | null;
 };
 
-export type ShotResult = {
+export type VolleyResult = {
   sea: Sea;
-  outcome: "miss" | "hit" | "sunk";
-  /** Navio afundado por este tiro. */
-  sunk: Ship | null;
+  hits: number;
+  /** Navios afundados nesta rodada. */
+  sunk: Ship[];
 };
 
 export type NavalEvent = {
   by: NavalPlayer;
-  index: number;
-  outcome: ShotResult["outcome"];
-  ship: ShipId | null;
+  cells: number[];
+  hits: number;
+  ships: ShipId[];
 };
 
 export type NavalRecord = {

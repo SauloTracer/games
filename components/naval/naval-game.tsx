@@ -25,7 +25,7 @@ import { NavalMenu } from "@/components/naval/components/naval-menu";
 import { NavalSettingsPanel } from "@/components/naval/components/naval-settings-panel";
 import { PlacementBoard } from "@/components/naval/components/placement-board";
 import { SeaBoard } from "@/components/naval/components/sea-board";
-import { cellName, countShots } from "@/components/naval/game/engine";
+import { cellName, countShots, knowledgeOf, volleySize } from "@/components/naval/game/engine";
 import type { NavalDifficulty, NavalEvent, ShipId } from "@/components/naval/game/types";
 import { useNavalGame } from "@/components/naval/hooks/use-naval-game";
 import { emptyNavalRecord } from "@/components/naval/services/storage";
@@ -41,7 +41,7 @@ function fill(template: string, values: Record<string, string | number>) {
 export function NavalGame() {
   const { t } = useLanguage();
   const game = useNavalGame();
-  const { settings, screen, match, fleet, lastShots, records, statusMessage } = game;
+  const { settings, screen, match, fleet, lastShots, targets, records, statusMessage } = game;
 
   const [resultOpen, setResultOpen] = useState(false);
   const [blocked, setBlocked] = useState(false);
@@ -54,6 +54,11 @@ export function NavalGame() {
     const timer = window.setTimeout(() => setResultOpen(true), RESULT_DELAY_MS);
     return () => window.clearTimeout(timer);
   }, [screen]);
+
+  // Rodada que a pessoa tocou para conferir (só com os acertos escondidos); vale até a próxima rodada.
+  const [inspected, setInspected] = useState<number | null>(null);
+  const volleyCount = match?.cpu.volleys.length ?? 0;
+  useEffect(() => setInspected(null), [volleyCount, screen]);
 
   // No celular o título ocupa boa parte da tela: a batalha começa já com os dois mares à vista.
   const battleRef = useRef<HTMLDivElement | null>(null);
@@ -76,19 +81,36 @@ export function NavalGame() {
   const humanShots = match ? countShots(match.cpu) : { hits: 0, total: 0 };
   const cpuShots = match ? countShots(match.human) : { hits: 0, total: 0 };
 
-  const describe = (event: NavalEvent | undefined) =>
-    event
-      ? fill(t(`naval.events.${event.by}.${event.outcome}`), {
-          cell: cellName(event.index),
-          ship: event.ship ? shipName(event.ship) : "",
-        })
-      : "";
+  const cellList = (cells: number[]) => cells.map(cellName).join(", ");
+  const hitText = (value: number) => fill(t(value === 0 ? "naval.hud.hits0" : value === 1 ? "naval.hud.hits1" : "naval.hud.hitsN"), { value });
+
+  const describe = (event: NavalEvent | undefined) => {
+    if (!event) return "";
+    const ship = event.ships.map(shipName).join(", ");
+    if (event.cells.length === 1) {
+      const outcome = event.ships.length > 0 ? "sunk" : event.hits > 0 ? "hit" : "miss";
+      return fill(t(`naval.events.${event.by}.${outcome}`), { cell: cellName(event.cells[0]), ship });
+    }
+    const text = fill(t(`naval.events.${event.by}.volley`), { cells: cellList(event.cells), result: hitText(event.hits) });
+    return event.ships.length > 0 ? `${text} ${fill(t("naval.events.sunkNames"), { ship })}` : text;
+  };
+
+  const inspectedVolley = inspected !== null ? match?.cpu.volleys[inspected] : undefined;
+  const humanLine =
+    inspectedVolley && inspected !== null
+      ? fill(t("naval.events.inspect"), { round: inspected + 1, cells: cellList(inspectedVolley.cells), result: hitText(inspectedVolley.hits) })
+      : describe(lastShots.human);
+  const shotsLeft = match ? volleySize(match.cpu, match.rules) - targets.length : 0;
 
   const turnText = !match
     ? ""
     : match.winner
       ? t(won ? "naval.result.win" : "naval.result.lose")
-      : t(match.turn === "human" ? "naval.hud.turnYou" : "naval.hud.turnCpu");
+      : match.turn === "cpu"
+        ? t("naval.hud.turnCpu")
+        : match.rules.shotsPerTurn === 1
+          ? t("naval.hud.turnYou")
+          : fill(t(shotsLeft === 1 ? "naval.hud.turnYouLast" : "naval.hud.turnYouMany"), { value: shotsLeft });
 
   const share = () => {
     const text = won
@@ -97,7 +119,7 @@ export function NavalGame() {
     void game.shareResult(text, t("naval.share.copied"));
   };
 
-  const boardLabels = { none: t("naval.board.none"), miss: t("naval.board.miss"), hit: t("naval.board.hit"), clear: t("naval.board.clear") };
+  const boardLabels = { none: t("naval.board.none"), miss: t("naval.board.miss"), hit: t("naval.board.hit"), clear: t("naval.board.clear"), unsure: t("naval.board.unsure"), target: t("naval.board.target") };
 
   let board: ReactNode;
   if (screen === "settings") {
@@ -110,6 +132,13 @@ export function NavalGame() {
           difficulty: t("naval.settings.difficulty"),
           rules: t("naval.settings.rules"),
           rulesNote: t("naval.settings.rulesNote"),
+          shots: t("naval.settings.shots"),
+          shotsOptions: [
+            { value: 1, label: t("naval.settings.shots1") },
+            { value: 3, label: t("naval.settings.shots3") },
+          ],
+          showHits: t("naval.settings.showHits"),
+          showHitsHint: t("naval.settings.showHitsHint"),
           hitAgain: t("naval.settings.hitAgain"),
           hitAgainHint: t("naval.settings.hitAgainHint"),
           touching: t("naval.settings.touching"),
@@ -156,12 +185,13 @@ export function NavalGame() {
       </div>
     );
   } else if (inMatch) {
+    const showAll = { allowTouching: match.rules.allowTouching, showHits: true };
     const sunkLabel = t("naval.board.sunk");
     board = (
       <div ref={battleRef} className="flex w-full scroll-mt-20 flex-col gap-3">
-        <div role="status" aria-live="polite" className="min-h-[84px] text-sm leading-5 text-muted min-[1180px]:min-h-[64px] min-[1180px]:text-center">
+        <div role="status" aria-live="polite" className={`${match.rules.shotsPerTurn === 1 ? "min-h-[84px]" : "min-h-[104px]"} text-sm leading-5 text-muted min-[1180px]:min-h-[64px] min-[1180px]:text-center`}>
           <p className="font-display text-lg font-extrabold leading-6 text-ink">{turnText}</p>
-          <p>{describe(lastShots.human)}</p>
+          <p>{humanLine}</p>
           <p>{describe(lastShots.cpu)}</p>
         </div>
         <div className="flex flex-col items-center gap-5 min-[1180px]:flex-row min-[1180px]:items-start">
@@ -173,9 +203,12 @@ export function NavalGame() {
             <SeaBoard
               sea={match.cpu}
               view={match.winner ? "reveal" : "enemy"}
-              lastIndex={lastShots.human?.index ?? null}
+              knowledge={knowledgeOf(match.cpu, match.winner ? showAll : match.rules)}
+              highlighted={inspectedVolley?.cells ?? lastShots.human?.cells ?? []}
+              targets={targets}
               active={screen === "playing" && match.turn === "human" && !match.winner}
-              onFire={game.fireHuman}
+              onFire={game.aim}
+              onInspect={setInspected}
               labels={{ board: t("naval.board.enemy"), ...boardLabels }}
             />
           </section>
@@ -189,7 +222,8 @@ export function NavalGame() {
                 sea={match.human}
                 view="own"
                 compact
-                lastIndex={lastShots.cpu?.index ?? null}
+                knowledge={knowledgeOf(match.human, showAll)}
+                highlighted={lastShots.cpu?.cells ?? []}
                 active={match.turn === "cpu" && !match.winner}
                 labels={{ board: t("naval.board.own"), ...boardLabels }}
               />
@@ -296,6 +330,7 @@ export function NavalGame() {
               }
               text={t("naval.help.shoot")}
             />
+            <HowToRow text={t("naval.help.volley")} />
             <HowToRow text={t("naval.help.sunk")} />
             <HowToRow text={t("naval.help.win")} />
             <HowToRow device="pointer" text={t("naval.help.keyboard")} />

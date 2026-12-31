@@ -34,6 +34,7 @@ export const pagePaths = {
   buraco: "/buraco",
   blackjack: "/blackjack",
   freecell: "/freecell",
+  naval: "/naval",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -627,6 +628,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  naval: {
+    pt: {
+      title: "Batalha naval online grátis | Contra o computador | Puzzled",
+      description:
+        "Jogue Batalha naval online grátis contra o computador, em três níveis de dificuldade. Posicione os navios, atire e afunde a frota inimiga, no celular ou no computador.",
+      ogDescription: "Posicione a frota, atire e afunde os cinco navios do computador, em três níveis de dificuldade.",
+    },
+    en: {
+      title: "Free online Sea Battle | Play against the computer | Puzzled",
+      description:
+        "Play Sea Battle online for free against the computer at three difficulty levels. Place your ships, fire and sink the enemy fleet, on your phone or computer.",
+      ogDescription: "Place your fleet, fire and sink the computer's five ships, at three difficulty levels.",
+    },
+    es: {
+      title: "Batalla naval online gratis | Contra la computadora | Puzzled",
+      description:
+        "Juega a la Batalla naval online gratis contra la computadora, en tres niveles de dificultad. Coloca tus barcos, dispara y hunde la flota enemiga, en el celular o la computadora.",
+      ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -776,6 +797,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],

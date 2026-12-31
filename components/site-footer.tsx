@@ -31,6 +31,7 @@ export function SiteFooter() {
         { href: "/buraco", label: t("buraco.title") },
         { href: "/blackjack", label: t("blackjack.title") },
         { href: "/freecell", label: t("freecell.title") },
+        { href: "/naval", label: t("naval.title") },
       ],
     },
     {

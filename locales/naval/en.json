@@ -1,0 +1,118 @@
+{
+  "title": "Sea Battle",
+  "card": {
+    "description": "Hide your fleet and sink the computer's first, at three difficulty levels."
+  },
+  "menu": {
+    "subtitle": "Place your five ships, fire at the enemy sea and sink the computer's fleet before it sinks yours.",
+    "tagline": "Sink the computer's fleet before it sinks yours.",
+    "play": "Play",
+    "resume": "Resume game",
+    "easyHint": "The computer fires at random and often loses track of a ship it has hit.",
+    "mediumHint": "The computer searches at random, but chases every ship it hits until it sinks.",
+    "hardHint": "The computer works out where a ship is most likely to be. It never peeks at your fleet."
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "difficulty": "Difficulty",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "rules": "Rules",
+    "rulesNote": "Changes to the difficulty and rules apply from the next game.",
+    "hitAgain": "Hit and shoot again",
+    "hitAgainHint": "Whoever hits a ship keeps firing until they miss. It applies to both sides.",
+    "touching": "Ships may touch",
+    "touchingHint": "When this is off, there is always water around each ship, and it is marked for you when the ship sinks.",
+    "sound": "Sounds",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "placing": {
+    "title": "Place your fleet",
+    "hint": "Drag a ship to move it and tap it to rotate.",
+    "blocked": "The ship does not fit there. Try another spot.",
+    "blockedTouching": "The ship does not fit there: there must be water between ships.",
+    "shuffle": "Shuffle",
+    "start": "Start battle",
+    "shipLabel": "{ship} at {cell}. Arrow keys move, Enter rotates."
+  },
+  "hud": {
+    "level": "{difficulty} level",
+    "enemySea": "Enemy sea",
+    "ownSea": "Your sea",
+    "turnYou": "Your turn: fire at the enemy sea.",
+    "turnCpu": "The computer is aiming…",
+    "yourShots": "Your shots",
+    "cpuShots": "Computer",
+    "hits": "Hits: {value}"
+  },
+  "events": {
+    "human": {
+      "miss": "You fired at {cell}: water.",
+      "hit": "You fired at {cell}: hit!",
+      "sunk": "You fired at {cell} and sank: {ship}!"
+    },
+    "cpu": {
+      "miss": "The computer fired at {cell}: water.",
+      "hit": "The computer fired at {cell}: hit.",
+      "sunk": "The computer fired at {cell} and sank: {ship}."
+    }
+  },
+  "ships": {
+    "carrier": "Aircraft carrier",
+    "battleship": "Battleship",
+    "cruiser": "Cruiser",
+    "submarine": "Submarine",
+    "destroyer": "Destroyer"
+  },
+  "board": {
+    "enemy": "Enemy sea",
+    "own": "Your sea",
+    "none": "not fired at yet",
+    "miss": "water",
+    "hit": "hit",
+    "clear": "water, next to a sunk ship",
+    "sunk": "sunk"
+  },
+  "records": {
+    "title": "Records · {difficulty}",
+    "line": "Wins {wins} · Losses {losses}",
+    "best": "Fastest win: {value} shots",
+    "noBest": "Fastest win: --"
+  },
+  "result": {
+    "win": "You won the battle!",
+    "lose": "The computer won",
+    "summary": "You fired {shots} shots and hit {hits}.",
+    "retry": "Play again",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "win": "I sank the computer's fleet in {shots} shots in Sea Battle on Puzzled ({difficulty} level). Want to try?",
+    "invite": "Come and play Sea Battle against the computer on Puzzled!",
+    "copied": "Text copied. Paste it wherever you want to share it."
+  },
+  "help": {
+    "place": "Your fleet starts already laid out. Drag ships to move them, tap one to rotate it, or use Shuffle to rearrange everything.",
+    "shoot": "On your turn, pick a square in the enemy sea. A white dot is water; a red circle is a hit. Then the computer fires at your sea.",
+    "sunk": "A ship sinks when all of its squares are hit. Ships never touch, not even diagonally, so the water around a sunk ship is marked for you. You can change this rule in Settings.",
+    "win": "There are five ships: aircraft carrier (5 squares), battleship (4), cruiser (3), submarine (3) and destroyer (2). The first to sink the whole enemy fleet wins.",
+    "keyboard": "On the keyboard, the arrow keys move around the sea and Enter fires. While placing, the arrow keys move the selected ship and Enter rotates it."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of Sea Battle and how to hit more",
+    "newGame": "New game",
+    "menu": "Menu",
+    "share": "Share",
+    "keyClick": "Click",
+    "keyTap": "Tap"
+  }
+}

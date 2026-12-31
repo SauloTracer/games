@@ -189,7 +189,7 @@ export function useTetrisGame() {
       .replace("{score}", String(localBoard.score))
       .replace("{lines}", String(localBoard.lines))
       .replace("{level}", String(localBoard.level));
-    const url = typeof window !== "undefined" ? `${window.location.origin}/tetris` : "";
+    const url = typeof window !== "undefined" ? `${window.location.origin}/falling-blocks` : "";
 
     try {
       if (navigator.share) {

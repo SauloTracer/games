@@ -11,6 +11,7 @@ import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { FreecellThumb } from "@/components/freecell/components/freecell-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
+import { NavalThumb } from "@/components/naval/components/naval-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
@@ -20,6 +21,7 @@ import { MeteorosThumb } from "@/components/meteoros/components/meteoros-thumb";
 import { BreakoutThumb } from "@/components/breakout/components/breakout-thumb";
 import { KakuroThumb } from "@/components/kakuro/components/kakuro-thumb";
 import { DiagonalSudokuThumb, KillerSudokuThumb } from "@/components/sudoku-variants/components/thumbs";
+import { isHiddenGame } from "@/lib/hidden-games";
 
 // A game can carry several tags. The first one is the main category shown on its card.
 type Tag = "logic" | "reflex" | "numbers" | "words" | "cards" | "board" | "arcade" | "visual" | "twoPlayers" | "daily" | "quick";
@@ -38,19 +40,20 @@ type Game = {
   tagClass: string;
 };
 
-const GAMES: Game[] = [
+const ALL_GAMES: Game[] = [
   { id: "sudoku", href: "/sudoku", nameKey: "home.play", descriptionKey: "home.sudokuDescription", tags: ["numbers", "logic", "daily"], Thumb: SudokuThumb, thumbClass: "bg-sudoku", tagClass: "sm:bg-sudoku-soft sm:text-sudoku-ink" },
   { id: "killer-sudoku", href: "/killer-sudoku", nameKey: "killerSudoku.title", descriptionKey: "killerSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: KillerSudokuThumb, thumbClass: "bg-killerSudoku", tagClass: "sm:bg-killerSudoku-soft sm:text-killerSudoku-ink" },
   { id: "sudoku-diagonal", href: "/sudoku-diagonal", nameKey: "diagonalSudoku.title", descriptionKey: "diagonalSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: DiagonalSudokuThumb, thumbClass: "bg-diagonalSudoku", tagClass: "sm:bg-diagonalSudoku-soft sm:text-diagonalSudoku-ink" },
   { id: "snake", href: "/snake", nameKey: "home.playSnake", descriptionKey: "home.snakeDescription", tags: ["arcade", "reflex", "quick"], Thumb: SnakeThumb, thumbClass: "bg-snake", tagClass: "sm:bg-snake-soft sm:text-snake-ink" },
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", tags: ["visual", "logic", "quick"], Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
-  { id: "tetris", href: "/tetris", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", tags: ["arcade", "reflex"], Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
+  { id: "tetris", href: "/falling-blocks", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", tags: ["arcade", "reflex"], Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", tags: ["visual", "logic"], Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },
   { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", tags: ["cards", "logic", "quick"], Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
   { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", tags: ["numbers", "logic"], Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", tags: ["words", "logic"], Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
-  { id: "ligue4", href: "/ligue4", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
+  { id: "ligue4", href: "/four-in-a-row", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
   { id: "ludo", href: "/ludo", nameKey: "ludo.title", descriptionKey: "ludo.card.description", tags: ["board", "twoPlayers"], Thumb: LudoThumb, thumbClass: "bg-ludo", tagClass: "sm:bg-ludo-soft sm:text-ludo-ink" },
+  { id: "naval", href: "/naval", nameKey: "naval.title", descriptionKey: "naval.card.description", tags: ["board", "logic", "quick"], Thumb: NavalThumb, thumbClass: "bg-naval", tagClass: "sm:bg-naval-soft sm:text-naval-ink" },
   { id: "poker", href: "/poker", nameKey: "poker.title", descriptionKey: "poker.card.description", tags: ["cards", "logic"], Thumb: PokerThumb, thumbClass: "bg-poker", tagClass: "sm:bg-poker-soft sm:text-poker-ink" },
   { id: "minesweeper", href: "/minesweeper", nameKey: "home.playMinesweeper", descriptionKey: "home.minesweeperDescription", tags: ["visual", "logic", "quick"], Thumb: MinesweeperThumb, thumbClass: "bg-minesweeper", tagClass: "sm:bg-minesweeper-soft sm:text-minesweeper-ink" },
   { id: "paddle", href: "/paddle", nameKey: "home.playPaddle", descriptionKey: "home.paddleDescription", tags: ["arcade", "reflex", "twoPlayers", "quick"], Thumb: PaddleThumb, thumbClass: "bg-paddle", tagClass: "sm:bg-paddle-soft sm:text-paddle-ink" },
@@ -70,6 +73,8 @@ const GAMES: Game[] = [
   { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", tags: ["numbers", "logic"], Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },
   { id: "mahjong", href: "/mahjong", nameKey: "mahjong.title", descriptionKey: "mahjong.homeDescription", tags: ["cards", "logic"], Thumb: MahjongThumb, thumbClass: "bg-mahjong", tagClass: "sm:bg-mahjong-soft sm:text-mahjong-ink" },
 ];
+
+const GAMES = ALL_GAMES.filter((game) => !isHiddenGame(game.href));
 
 const TAG_LABEL: Record<Tag, string> = {
   logic: "home.filterLogic",

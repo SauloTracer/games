@@ -12,6 +12,7 @@ import { House, Pause, Play, Settings, Share2 } from "lucide-react";
 import {
   ActionButton,
   ActionGrid,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -251,13 +252,14 @@ export function SnakeGame() {
               onTouchMove={handleTouchMove}
               onTouchEnd={handleTouchEnd}
               onTouchCancel={handleTouchCancel}
-              className="relative flex w-full items-center justify-center overflow-hidden rounded-2xl"
+              className="relative grid w-full grid-cols-[minmax(0,1fr)] place-items-center overflow-hidden rounded-2xl"
               style={{ touchAction: "none" }}
             >
-              <canvas ref={canvasRef} className="max-w-full rounded-xl" />
+              <canvas ref={canvasRef} className="col-start-1 row-start-1 max-w-full rounded-xl" />
 
+              {/* Na mesma célula do quadro: em tela pequena, o quadro cresce para o menu caber inteiro. */}
               {screen === "paused" || screen === "game-over" ? (
-                <div className="absolute inset-0 flex items-center justify-center rounded-2xl bg-ink/50 p-4">
+                <div className="relative col-start-1 row-start-1 flex h-full w-full items-center justify-center rounded-2xl bg-ink/50 p-4">
                   <div className="w-full max-w-sm rounded-[20px] bg-surface p-6 text-center shadow-card">
                     <h2 className="font-display text-2xl font-extrabold text-ink">{overlayTitle}</h2>
                     <p className="mt-3 text-sm leading-6 text-muted">
@@ -290,13 +292,7 @@ export function SnakeGame() {
                       >
                         {t("snake.gameOver.retry")}
                       </button>
-                      <button
-                        type="button"
-                        onClick={goToMenu}
-                        className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink"
-                      >
-                        {t("snake.gameOver.menu")}
-                      </button>
+                      <EndGameLinks menuLabel={t("snake.gameOver.menu")} onMenu={goToMenu} onSettings={screen === "game-over" ? openSettings : undefined} />
                     </div>
                   </div>
                 </div>

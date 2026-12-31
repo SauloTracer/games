@@ -6,6 +6,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -329,9 +330,7 @@ function NonogramGameContent() {
                 <button type="button" onClick={() => setReviewing(true)} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
                   {t("chrome.reviewBoard")}
                 </button>
-                <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                  {t("nonogram.victory.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("nonogram.victory.menu")} onMenu={game.goToMenu} onSettings={game.openSettings} />
               </div>
             </div>
           </div>

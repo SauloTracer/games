@@ -230,7 +230,7 @@ export function useLigue4Game() {
 
   const shareResult = useCallback(
     async (text: string, copiedMessage: string) => {
-      const url = typeof window !== "undefined" ? `${window.location.origin}/ligue4` : "";
+      const url = typeof window !== "undefined" ? `${window.location.origin}/four-in-a-row` : "";
       try {
         if (navigator.share) {
           await navigator.share({ text, url });

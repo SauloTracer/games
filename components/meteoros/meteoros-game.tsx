@@ -7,6 +7,7 @@ import { numberLocale } from "@/lib/i18n";
 import {
   ActionButton,
   ActionGrid,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -131,9 +132,7 @@ export function MeteorosGame() {
             {t("meteoros.hud.share")}
           </span>
         </button>
-        <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-          {t("meteoros.gameOver.menu")}
-        </button>
+        <EndGameLinks menuLabel={t("meteoros.gameOver.menu")} onMenu={goToMenu} onSettings={openSettings} />
       </Overlay>
     ) : null;
 

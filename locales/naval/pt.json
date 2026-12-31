@@ -1,0 +1,135 @@
+{
+  "title": "Batalha naval",
+  "card": {
+    "description": "Esconda a sua frota e afunde a do computador antes, em três níveis de dificuldade."
+  },
+  "menu": {
+    "subtitle": "Posicione os seus cinco navios, atire no mar inimigo e afunde a frota do computador antes que ele afunde a sua.",
+    "tagline": "Afunde a frota do computador antes que ele afunde a sua.",
+    "play": "Jogar",
+    "resume": "Continuar partida",
+    "easyHint": "O computador atira ao acaso e muitas vezes perde o rastro do navio que acertou.",
+    "mediumHint": "O computador procura ao acaso, mas persegue cada navio que acerta até afundar.",
+    "hardHint": "O computador calcula onde é mais provável haver um navio. Ele não espia a sua frota."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "difficulty": "Dificuldade",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "rules": "Regras",
+    "rulesNote": "Mudanças na dificuldade e nas regras valem a partir da próxima partida.",
+    "hitAgain": "Acertou, atira de novo",
+    "hitAgainHint": "Quem acerta um navio continua atirando até errar. Vale para os dois lados e só com 1 tiro por rodada.",
+    "touching": "Navios podem se encostar",
+    "touchingHint": "Sem esta opção, há sempre água em volta de cada navio, e ela é marcada sozinha quando ele afunda.",
+    "sound": "Sons",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado",
+    "shots": "Tiros por rodada",
+    "shots1": "1 tiro",
+    "shots3": "3 tiros",
+    "showHits": "Mostrar qual tiro acertou",
+    "showHitsHint": "Sem esta opção, você só fica sabendo quantos dos 3 tiros acertaram. O computador também joga assim. Só vale com 3 tiros por rodada."
+  },
+  "placing": {
+    "title": "Posicione a sua frota",
+    "hint": "Arraste um navio para mover e toque nele para girar.",
+    "blocked": "O navio não cabe ali. Tente outro lugar.",
+    "blockedTouching": "O navio não cabe ali: precisa haver água entre um navio e outro.",
+    "shuffle": "Sortear",
+    "start": "Começar batalha",
+    "shipLabel": "{ship} em {cell}. Setas movem, Enter gira."
+  },
+  "hud": {
+    "level": "Nível {difficulty}",
+    "enemySea": "Mar inimigo",
+    "ownSea": "Seu mar",
+    "turnYou": "Sua vez: atire no mar inimigo.",
+    "turnCpu": "O computador está mirando…",
+    "yourShots": "Seus tiros",
+    "cpuShots": "Computador",
+    "hits": "Acertos: {value}",
+    "turnYouMany": "Sua vez: escolha {value} casas.",
+    "turnYouLast": "Sua vez: escolha a última casa.",
+    "hits0": "água",
+    "hits1": "1 acerto",
+    "hitsN": "{value} acertos"
+  },
+  "events": {
+    "human": {
+      "miss": "Você atirou em {cell}: água.",
+      "hit": "Você atirou em {cell}: acertou!",
+      "sunk": "Você atirou em {cell} e afundou: {ship}!",
+      "volley": "Você atirou em {cells}: {result}."
+    },
+    "cpu": {
+      "miss": "O computador atirou em {cell}: água.",
+      "hit": "O computador atirou em {cell}: acertou.",
+      "sunk": "O computador atirou em {cell} e afundou: {ship}.",
+      "volley": "O computador atirou em {cells}: {result}."
+    },
+    "sunkNames": "Afundou: {ship}.",
+    "inspect": "Rodada {round} ({cells}): {result}."
+  },
+  "ships": {
+    "carrier": "Porta-aviões",
+    "battleship": "Encouraçado",
+    "cruiser": "Cruzador",
+    "submarine": "Submarino",
+    "destroyer": "Contratorpedeiro"
+  },
+  "board": {
+    "enemy": "Mar inimigo",
+    "own": "Seu mar",
+    "none": "ainda sem tiro",
+    "miss": "água",
+    "hit": "acerto",
+    "clear": "água, perto de navio afundado",
+    "sunk": "afundado",
+    "unsure": "tiro dado, sem saber se acertou",
+    "target": "escolhida para esta rodada"
+  },
+  "records": {
+    "title": "Recordes · {difficulty}",
+    "line": "Vitórias {wins} · Derrotas {losses}",
+    "best": "Vitória mais rápida: {value} tiros",
+    "noBest": "Vitória mais rápida: --"
+  },
+  "result": {
+    "win": "Você venceu a batalha!",
+    "lose": "O computador venceu",
+    "summary": "Você deu {shots} tiros e acertou {hits}.",
+    "retry": "Jogar novamente",
+    "menu": "Voltar ao menu"
+  },
+  "share": {
+    "win": "Afundei a frota do computador em {shots} tiros na Batalha naval do Puzzled, no nível {difficulty}. Quer tentar?",
+    "invite": "Venha jogar Batalha naval contra o computador no Puzzled!",
+    "copied": "Texto copiado. Cole onde quiser compartilhar."
+  },
+  "help": {
+    "place": "A frota já começa espalhada. Arraste os navios para mudar de lugar, toque em um deles para girar ou use Sortear para embaralhar tudo.",
+    "shoot": "Na sua vez, escolha uma casa do mar inimigo. Ponto branco é água; círculo vermelho é acerto. Depois é a vez do computador atirar no seu mar.",
+    "sunk": "Um navio afunda quando todas as casas dele são atingidas. Os navios não se encostam, nem na diagonal, por isso a água em volta de um navio afundado é marcada sozinha. Dá para mudar essa regra nos Ajustes.",
+    "win": "São cinco navios: porta-aviões (5 casas), encouraçado (4), cruzador (3), submarino (3) e contratorpedeiro (2). Vence quem afundar toda a frota do outro primeiro.",
+    "keyboard": "No teclado, as setas andam pelo mar e Enter atira. Na montagem, as setas movem o navio escolhido e Enter gira.",
+    "volley": "Nos Ajustes dá para jogar com 3 tiros por rodada: escolha três casas e os tiros saem juntos no terceiro toque. Até lá, tocar de novo em uma casa desfaz a escolha. Se você esconder qual tiro acertou, os tiros em dúvida ficam em amarelo, com o número de acertos entre eles; toque em um para rever a rodada. Um navio que afunda sempre aparece."
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história da Batalha naval e como acertar mais",
+    "newGame": "Novo jogo",
+    "menu": "Menu",
+    "share": "Compartilhar",
+    "keyClick": "Clique",
+    "keyTap": "Toque"
+  }
+}

@@ -5,6 +5,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -210,7 +211,7 @@ export function Ligue4Game() {
           </PanelCard>
         }
         below={
-          <GameFooter ns="ligue4" articleSlug="historia-do-ligue-4">
+          <GameFooter ns="ligue4" articleSlug="historia-do-quatro-em-linha">
             <HowToRow
               keys={
                 <>
@@ -291,9 +292,7 @@ export function Ligue4Game() {
                     {t("ligue4.layout.share")}
                   </button>
                 </div>
-                <button type="button" onClick={game.goToMenu} className="min-h-12 rounded-xl px-4 py-2 text-sm font-semibold text-muted hover:text-ink">
-                  {t("ligue4.result.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("ligue4.result.menu")} onMenu={game.goToMenu} onSettings={game.openSettings} />
               </div>
             </div>
           </div>

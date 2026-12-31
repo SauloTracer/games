@@ -2,6 +2,7 @@
 
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useLanguage } from "@/components/language-provider";
+import { playgamaEnabled } from "@/lib/playgama";
 
 type PrivacySection = {
   title: string;
@@ -9,11 +10,15 @@ type PrivacySection = {
   items?: string[];
   note?: string;
   links?: { label: string; href: string }[];
+  /** Seção que só vale com os anúncios da Playgama ligados. */
+  playgama?: boolean;
 };
 
 export function PrivacyPageContent() {
   const { messages, t } = useLanguage();
-  const sections = messages.privacy.sections as PrivacySection[];
+  const sections = (messages.privacy.sections as PrivacySection[]).filter(
+    (section) => !section.playgama || playgamaEnabled,
+  );
 
   return (
     <article className="mx-auto max-w-4xl space-y-10 rounded-3xl border border-white/60 bg-white/90 px-6 py-12 shadow-card md:px-10">

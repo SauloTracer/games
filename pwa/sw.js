@@ -46,11 +46,15 @@ async function storePage(path, response) {
   await (await caches.open(PAGES)).put(keyFor(path), response);
 }
 
-/** Apaga os arquivos de versões antigas que nenhuma página guardada usa mais. */
+/** Apaga as páginas que saíram do ar e os arquivos que nenhuma página guardada usa mais. */
 async function prune() {
   const pages = await caches.open(PAGES);
   const used = new Set();
   for (const request of await pages.keys()) {
+    if (!knownPages.has(pagePath(new URL(request.url)))) {
+      await pages.delete(request);
+      continue;
+    }
     const page = await pages.match(request);
     for (const key of assetsIn(await page.text())) used.add(key);
   }

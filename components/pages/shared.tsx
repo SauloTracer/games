@@ -1,5 +1,5 @@
 import { absoluteUrl, htmlLang, SITE_URL, type Language } from "@/lib/i18n";
-import { getPageText } from "@/lib/page-meta";
+import { allPagePaths, getPageText } from "@/lib/page-meta";
 
 /**
  * Peças compartilhadas pelas páginas em components/pages/*. Cada página fica em um arquivo
@@ -9,18 +9,18 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
-const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "killer-sudoku" | "sudoku-diagonal", Record<Language, string>> = {
+const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "killer-sudoku" | "sudoku-diagonal", Record<Language, string>> = {
   sudoku: { pt: "Sudoku", en: "Sudoku", es: "Sudoku" },
   "killer-sudoku": { pt: "Killer Sudoku", en: "Killer Sudoku", es: "Killer Sudoku" },
   "sudoku-diagonal": { pt: "Sudoku Diagonal", en: "Diagonal Sudoku", es: "Sudoku Diagonal" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
-  tetris: { pt: "Tetris", en: "Tetris", es: "Tetris" },
+  tetris: { pt: "Blocos em queda", en: "Falling Blocks", es: "Bloques en caída" },
   boxes: { pt: "Empurra Caixas", en: "Box Pusher", es: "Empuja Cajas" },
   memory: { pt: "Jogo da memória", en: "Memory Game", es: "Juego de memoria" },
   "2048": { pt: "2048", en: "2048", es: "2048" },
   wordsearch: { pt: "Caça-palavras", en: "Word Search", es: "Sopa de letras" },
-  ligue4: { pt: "Ligue 4", en: "Four in a Row", es: "Cuatro en raya" },
+  ligue4: { pt: "Quatro em linha", en: "Four in a Row", es: "Cuatro en raya" },
   minesweeper: { pt: "Campo minado", en: "Minesweeper", es: "Buscaminas" },
   paddle: { pt: "Rebatida", en: "Paddle Rally", es: "Rebote" },
   senha: { pt: "Senha", en: "Color Code", es: "Código de colores" },
@@ -39,6 +39,7 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   poker: { pt: "Poker Texas Hold'em", en: "Texas Hold'em Poker", es: "Póker Texas Hold'em" },
   buraco: { pt: "Buraco", en: "Buraco", es: "Buraco" },
   blackjack: { pt: "Blackjack", en: "Blackjack", es: "Blackjack" },
+  naval: { pt: "Batalha naval", en: "Sea Battle", es: "Batalla naval" },
   freecell: { pt: "FreeCell", en: "FreeCell", es: "FreeCell" },
 };
 
@@ -50,7 +51,7 @@ export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; l
         "@type": "Game",
         name: gameNames[game][language],
         description: getPageText(game, language).description,
-        url: absoluteUrl(`/${game}`, language),
+        url: absoluteUrl(allPagePaths[game], language),
         inLanguage: htmlLang[language],
         applicationCategory: "Game",
         operatingSystem: "All",

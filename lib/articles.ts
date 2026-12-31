@@ -1,3 +1,5 @@
+import { isHiddenArticle } from "@/lib/hidden-games";
+
 export type Article = {
   slug: string;
   title: string;
@@ -18,7 +20,7 @@ export type Article = {
   }[];
 };
 
-export const articles: Article[] = [
+const allArticles: Article[] = [
   {
     slug: "mude-sua-vida-controlando-seus-habitos",
     title: "Mude sua Vida Controlando seus Hábitos",
@@ -332,38 +334,38 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "historia-do-tetris",
-    title: "A história do Tetris: peças, pressão e uma ideia que encaixou no mundo",
+    slug: "historia-dos-jogos-de-blocos-em-queda",
+    title: "A história dos jogos de blocos em queda: peças, pressão e uma ideia que encaixou no mundo",
     description:
-      "Conheça a origem do Tetris, por que os tetrominós funcionam tão bem e como o jogo virou um dos símbolos mais duradouros da cultura dos games.",
+      "Conheça a origem dos jogos de blocos em queda, por que os tetrominós funcionam tão bem e como o gênero virou um dos símbolos mais duradouros da cultura dos games.",
     category: "História dos jogos",
     publishedAt: "2026-04-09",
-    updatedAt: "2026-04-09",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["história do tetris", "tetrominós", "jogos clássicos", "puzzle de ação", "arcade"],
+    keywords: ["jogos de blocos em queda", "tetrominós", "jogos clássicos", "puzzle de ação", "arcade"],
     callToAction: {
-      href: "/tetris",
-      label: "Jogar Tetris",
+      href: "/falling-blocks",
+      label: "Jogar Blocos em queda",
     },
     sections: [
       {
         heading: "A força dos tetrominós",
         paragraphs: [
-          "Tetris é construído com tetrominós, formas feitas por quatro quadrados conectados. Elas caem em uma matriz, podem ser movidas e rotacionadas, e desaparecem quando completam linhas. A regra cabe em uma frase; a pressão nasce porque o jogo não espera o jogador terminar de pensar.",
+          "O jogo é construído com tetrominós, formas geométricas feitas por quatro quadrados conectados. Elas caem em uma matriz, podem ser movidas e rotacionadas, e desaparecem quando completam linhas. A regra cabe em uma frase; a pressão nasce porque o jogo não espera o jogador terminar de pensar.",
           "O brilho do design está no conflito entre geometria e tempo. Uma peça ruim pode virar oportunidade se preparar uma cavidade correta. Uma peça esperada pode chegar tarde demais. A pontuação recompensa limpar linhas, mas a sobrevivência exige manter o poço organizado.",
         ],
       },
       {
         heading: "De experimento a fenômeno",
         paragraphs: [
-          "Criado nos anos 1980, Tetris circulou por computadores, arcades, consoles e portáteis. Sua identidade não dependia de personagens ou cenários; bastavam peças caindo, uma grade e a vontade imediata de consertar o espaço vazio.",
+          "O gênero nasceu nos anos 1980 e circulou por computadores, arcades, consoles e portáteis. Sua identidade não dependia de personagens ou cenários; bastavam peças caindo, uma grade e a vontade imediata de consertar o espaço vazio.",
           "Essa portabilidade ajudou o jogo a cruzar fronteiras técnicas e culturais. Mesmo com variações de regras, velocidade, rotação e pontuação, a experiência central continua reconhecível: organizar o caos antes que ele alcance o topo.",
         ],
       },
       {
         heading: "O que aprender jogando",
         paragraphs: [
-          "Tetris treina antecipação. A fila de próximas peças permite planejar; o hold permite guardar uma peça crítica; o hard drop troca margem de erro por velocidade. Quanto maior o nível, mais o jogador precisa decidir com antecedência.",
+          "Encaixar blocos em queda treina antecipação. A fila de próximas peças permite planejar; o hold permite guardar uma peça crítica; o hard drop troca margem de erro por velocidade. Quanto maior o nível, mais o jogador precisa decidir com antecedência.",
           "Na versão do Puzzled, o objetivo é manter esse ciclo legível: mover, rotacionar, limpar linhas, observar a próxima peça e recuperar a estrutura depois de um erro. Uma partida curta já mostra por que o jogo permanece intenso depois de décadas.",
         ],
       },
@@ -507,32 +509,32 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "historia-do-ligue-4",
-    title: "A história do Ligue 4: quatro peças em linha e um jogo que a matemática resolveu",
+    slug: "historia-do-quatro-em-linha",
+    title: "A história do Quatro em linha: quatro peças em linha e um jogo que a matemática resolveu",
     description:
-      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Ligue 4 e as ideias de estratégia que fazem diferença em cada partida.",
+      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Quatro em linha e as ideias de estratégia que fazem diferença em cada partida.",
     category: "História dos jogos",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["história do ligue 4", "ligue 4", "estratégia ligue 4", "quatro em linha", "jogo resolvido"],
+    keywords: ["história do quatro em linha", "quatro em linha", "estratégia quatro em linha", "jogo resolvido"],
     callToAction: {
-      href: "/ligue4",
-      label: "Jogar Ligue 4",
+      href: "/four-in-a-row",
+      label: "Jogar Quatro em linha",
     },
     sections: [
       {
         heading: "Uma ideia antiga em uma grade vertical",
         paragraphs: [
-          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Ligue 4 pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
+          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Quatro em linha pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
           "Essa gravidade reduz as escolhas a sete colunas por jogada, mas cria um problema novo. Não basta ver onde você quer jogar; é preciso pensar em qual casa ficará disponível depois. Uma jogada inocente pode abrir, logo acima, exatamente a casa de que o adversário precisava.",
         ],
       },
       {
         heading: "Do brinquedo de 1974 aos computadores",
         paragraphs: [
-          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes diferentes. Em português, o jogo ficou conhecido como Ligue 4, Lig 4 ou simplesmente quatro em linha; em espanhol, é o Cuatro en raya.",
-          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Ligue 4 é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
+          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes comerciais diferentes. O nome descritivo é o mesmo em várias línguas: quatro em linha em português, four in a row em inglês e cuatro en raya em espanhol.",
+          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Quatro em linha é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
           "Isso não tira a graça do jogo. Saber que existe uma vitória perfeita é bem diferente de encontrá-la no meio da partida, quando o tabuleiro tem trilhões de posições possíveis e cada peça mexe com várias linhas ao mesmo tempo.",
         ],
       },
@@ -546,7 +548,7 @@ export const articles: Article[] = [
       {
         heading: "Ameaças, ameaças duplas e a casa de baixo",
         paragraphs: [
-          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Ligue 4 é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
+          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Quatro em linha é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
           "Igualmente importante é olhar para baixo. Se o adversário tem uma ameaça esperando em uma casa que ainda está no ar, nunca jogue na casa logo abaixo dela, porque você estaria entregando o apoio da peça vencedora. Muitas partidas são decididas assim: o tabuleiro vai enchendo, e alguém é obrigado a jogar justamente embaixo da ameaça do outro.",
         ],
       },
@@ -982,6 +984,61 @@ export const articles: Article[] = [
           "Com um baralho de verdade, nem toda partida tem solução, mas estudos feitos com computador indicam que a maioria das distribuições da Klondike pode ser vencida quando se joga sem errar. No Puzzled, toda partida nova é conferida antes de abrir e sempre tem pelo menos uma solução. A diferença entre ganhar e perder costuma estar em poucas decisões. A primeira regra é priorizar as cartas viradas para baixo: sempre que puder, faça a jogada que revela uma carta nova, de preferência nas colunas que escondem mais cartas.",
           "Ases e dois podem subir para as fundações sem medo. Já as cartas médias, como um 5 ou um 6, às vezes são mais úteis no tabuleiro, servindo de base para outra sequência. Antes de esvaziar uma coluna, confira se há um Rei pronto para ocupá-la; uma coluna vazia sem Rei não ajuda em nada. E prefira jogadas do tabuleiro às do monte: o monte continua lá, mas uma carta escondida no tabuleiro só aparece se você abrir caminho.",
           "No modo virar 3, a ordem do monte importa muito. Tirar uma carta do descarte muda quais cartas vão aparecer na próxima volta, então pense antes de usar a carta de cima só porque ela encaixa. Por fim, use o botão Desfazer para explorar: na Paciência, testar um caminho e voltar atrás é a melhor forma de aprender a ler o tabuleiro.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-da-batalha-naval",
+    title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
+    description:
+      "Conheça a história da Batalha naval, das partidas em papel do começo do século XX ao tabuleiro de plástico de 1967, e aprenda a acertar mais navios.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-31",
+    updatedAt: "2026-12-31",
+    readingMinutes: 5,
+    keywords: ["história da batalha naval", "batalha naval", "como ganhar na batalha naval", "estratégia batalha naval", "jogo de navios", "jogos de papel e lápis"],
+    callToAction: {
+      href: "/naval",
+      label: "Jogar Batalha naval",
+    },
+    sections: [
+      {
+        heading: "Um jogo que cabia em uma folha de papel",
+        paragraphs: [
+          "Antes de virar brinquedo, a Batalha naval era um jogo de papel e lápis. Cada pessoa desenhava duas grades, escondia os seus navios em uma delas e usava a outra para anotar os tiros que dava no adversário. Bastavam uma folha quadriculada e alguém disposto a cantar “água” ou “acertou”.",
+          "Ninguém sabe ao certo quem inventou a brincadeira. A origem costuma ser ligada à época da Primeira Guerra Mundial, mas há sinais mais antigos: conta-se que oficiais russos já jogavam antes da guerra, e o poeta Riurik Ivnev citou o jogo no seu diário em 1907. Também há quem veja semelhanças com o Basilinda, publicado nos Estados Unidos em 1890.",
+        ],
+      },
+      {
+        heading: "Dos blocos de papel ao tabuleiro de plástico",
+        paragraphs: [
+          "A primeira versão comercial foi o Salvo, lançado em 1931 nos Estados Unidos pela empresa Starex. Nas décadas de 1930 e 1940 surgiram várias outras, quase sempre blocos de folhas já impressas com as grades, prontas para rabiscar e jogar fora.",
+          "O formato que muita gente tem na memória chegou em 1967, quando a Milton Bradley trocou o papel por maletas de plástico com navios em miniatura e pinos. Dez anos depois, em 1977, a mesma empresa lançou uma edição eletrônica com sons, um dos primeiros brinquedos com microprocessador. Em 1979 já havia uma versão para computador.",
+          "Em 2025, o jogo entrou para o National Toy Hall of Fame, o hall da fama dos brinquedos dos Estados Unidos.",
+        ],
+      },
+      {
+        heading: "Regras que mudam de casa para casa",
+        paragraphs: [
+          "Como nasceu no papel, a Batalha naval tem muitas variações. O tamanho da grade, a lista de navios e o número de tiros por vez mudam de um grupo para outro. Duas dúvidas são clássicas: os navios podem se encostar? E quem acerta joga de novo?",
+          "No Puzzled, a grade é de 10 por 10 e cada lado tem cinco navios, que ocupam 17 casas no total. A partida padrão tem um tiro por vez e navios que não se encostam, nem na diagonal. Tudo isso pode ser trocado nos Ajustes, para jogar do jeito que você aprendeu. Dá até para dar 3 tiros por rodada e saber só quantos acertaram, sem saber quais, o que transforma a partida em um jogo de dedução.",
+        ],
+      },
+      {
+        heading: "Como acertar mais tiros",
+        paragraphs: [
+          "Atirar ao acaso é um péssimo negócio. Uma análise publicada pelo site DataGenetics mostrou que, só na sorte, metade das partidas passa de 95 tiros em uma grade de 100 casas. Com um pouco de método, esse número despenca.",
+          "O primeiro truque é pensar na grade como um tabuleiro de xadrez. O menor navio ocupa duas casas, então qualquer navio sempre passa por uma casa “clara” e uma “escura”. Enquanto procura, atire só em uma das cores e você corta a busca pela metade. Depois de um acerto, teste as casas vizinhas e, com dois acertos em linha, siga pelas pontas.",
+          "O segundo passo é contar possibilidades. Um navio de cinco casas cabe de muitas maneiras no meio do mar e de poucas nos cantos, por isso os primeiros tiros rendem mais no centro. Conforme a água aparece, os espaços encolhem: se o porta-aviões ainda flutua, não perca tempo em um vão de três casas. Na mesma análise, a estratégia de atirar sempre na casa mais provável terminou metade das partidas em até 42 tiros.",
+        ],
+      },
+      {
+        heading: "Como o computador joga em cada nível",
+        paragraphs: [
+          "No Fácil, o computador atira ao acaso e só às vezes insiste perto de um acerto. No Médio, ele ainda procura sem método, mas depois de acertar persegue o navio até afundar. No Difícil, ele faz a conta das possibilidades a cada tiro e escolhe a casa mais provável.",
+          "Em nenhum nível ele espia a sua frota: só usa o resultado dos próprios tiros, como faria uma pessoa. Nos nossos testes, com as regras padrão e navios sorteados, ele precisou em média de 62 tiros no Fácil, 50 no Médio e 38 no Difícil para afundar tudo.",
+          "Para se defender, evite padrões fáceis de adivinhar. Varie entre navios deitados e em pé, use também as bordas, que recebem menos tiros de quem começa pelo centro, e mude a formação de uma partida para outra.",
         ],
       },
     ],
@@ -1733,6 +1790,9 @@ export const articles: Article[] = [
   },
 ];
 
+/** Artigos publicados: ficam de fora os dos jogos escondidos (lib/hidden-games.ts). */
+export const articles = allArticles.filter((article) => !isHiddenArticle(article.slug));
+
 export function getArticle(slug: string) {
-  return articles.find((article) => article.slug === slug);
+  return allArticles.find((article) => article.slug === slug);
 }

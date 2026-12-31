@@ -6,12 +6,13 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AdCard } from "@/components/ad-card";
 import { useLanguage } from "@/components/language-provider";
+import { PlaygamaSlot } from "@/components/playgama-slot";
 import { pickRandomAds } from "@/lib/ads";
 import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
 
 /**
- * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Tetris, 2048).
+ * Peças compartilhadas do layout das páginas de jogo (Sudoku, Snake, Racha Cuca, Blocos em queda, 2048).
  * Só cuidam de estrutura e estilo; a lógica de cada jogo continua no próprio componente.
  *
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
@@ -269,6 +270,7 @@ export function GameBody({ board, panel, below }: { board: ReactNode; panel: Rea
       <aside className="flex min-w-0 flex-col gap-4 min-[900px]:col-start-2 min-[900px]:row-span-2 min-[900px]:row-start-1">
         <div ref={panelRef} className="flex min-w-0 flex-col gap-4">
           {panel}
+          <PlaygamaSlot placement="game" />
         </div>
         {adPool.length ? (
           adPool.slice(0, adCount).map((ad) => <AdCard key={ad.id} ad={ad} />)

@@ -211,7 +211,7 @@ export function Ligue4Game() {
           </PanelCard>
         }
         below={
-          <GameFooter ns="ligue4" articleSlug="historia-do-ligue-4">
+          <GameFooter ns="ligue4" articleSlug="historia-do-quatro-em-linha">
             <HowToRow
               keys={
                 <>

@@ -383,7 +383,7 @@ export function TetrisGame() {
           </>
         }
         below={
-          <GameFooter ns="tetris" articleSlug="historia-do-tetris">
+          <GameFooter ns="tetris" articleSlug="historia-dos-jogos-de-blocos-em-queda">
             <p className="text-[15px] leading-relaxed text-muted">{t("tetris.menu.goalBody")}</p>
             <HowToRow
               keys={

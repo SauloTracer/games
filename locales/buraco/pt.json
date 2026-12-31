@@ -12,11 +12,14 @@
     "openHint": "Lixo livre e todo à vista, sem trincas. Para bater, a canastra precisa ser limpa.",
     "closedHint": "Só a carta de cima do lixo aparece, e ela precisa ser justificada. Valem trincas e qualquer canastra serve para bater.",
     "stblHint": "Sem trinca e com batida limpa. O lixo é fechado e justificado, e só os 2 são curingas.",
-    "customHint": "Regras personalizadas nos Ajustes.",
+    "customHint": "Regras escolhidas por você. Toque em um tipo pronto para voltar a ele.",
     "play": "Jogar",
     "resume": "Continuar partida",
     "newGame": "Começar nova partida",
-    "rules": "Regras e ajustes"
+    "rules": "Ajustes",
+    "matchRules": "Regras da partida",
+    "customize": "Mudar regras",
+    "closeRules": "Fechar regras"
   },
   "mode": {
     "solo": "1x1",
@@ -62,8 +65,8 @@
     "goOut": "Para bater, a dupla precisa de",
     "goOut_clean": "Canastra limpa",
     "goOut_any": "Qualquer canastra",
-    "jokers": "Curingões",
-    "jokersHint": "Quatro curingões entram no baralho. Os 2 são sempre curingas.",
+    "jokers": "Jokers como curinga",
+    "jokersHint": "Quatro jokers entram no baralho. Os 2 são sempre curingas.",
     "royal": "Canastra real e de ás a ás",
     "royalHint": "Limpa com 13 cartas vale 500; com 14, de ás a ás, vale 1000.",
     "vulnerable": "Mínimo de 75 pontos",
@@ -72,7 +75,23 @@
     "speed": "Velocidade do computador",
     "normal": "Normal",
     "fast": "Rápida",
-    "sound": "Sons"
+    "sound": "Sons",
+    "preset": "Começar de um tipo pronto",
+    "groupPile": "Lixo e compra",
+    "groupMelds": "Jogos na mesa",
+    "groupMorto": "Morto",
+    "groupGoOut": "Batida e pontos",
+    "goOut_none": "Nenhuma canastra",
+    "bothMortos": "A mesma dupla pode pegar os dois mortos",
+    "bothMortosHint": "Quem fica sem cartas pega outro morto enquanto houver. Só dá para bater quando eles acabam.",
+    "mortoPenalty": "Perde 100 pontos se não pegar o morto",
+    "mortoPenaltyHint": "Também vale para o morto pego no descarte que ninguém chegou a jogar.",
+    "mortoBonus": "Ganha 100 pontos por morto pego",
+    "mortoBonusHint": "Com os dois mortos, são 200.",
+    "mortoToStock": "O morto vira monte quando o monte acaba",
+    "mortoToStockHint": "Desligado, a rodada termina com o fim do monte.",
+    "firstRefusal": "Trocar a primeira carta",
+    "firstRefusalHint": "Quem abre a rodada pode mandar a primeira carta comprada para o lixo e comprar outra."
   },
   "seat": {
     "you": "Você",
@@ -115,14 +134,16 @@
     "pile": "Lixo",
     "pileEmpty": "Vazio",
     "hand": "Sua mão",
-    "addTo": "Colocar as cartas marcadas em {cards}"
+    "addTo": "Colocar as cartas marcadas em {cards}",
+    "mortosTaken": "pegou os 2 mortos"
   },
   "actions": {
     "draw": "Comprar do monte",
     "takePile": "Pegar o lixo",
     "meld": "Baixar",
     "discard": "Descartar",
-    "undo": "Desfazer"
+    "undo": "Desfazer",
+    "refuse": "Trocar carta"
   },
   "hud": {
     "yourTurn": "Sua vez",
@@ -133,7 +154,8 @@
     "drawJustified": "Compre do monte ou pegue o lixo usando a carta de cima.",
     "play": "Marque cartas para baixar ou uma só para descartar.",
     "opening": "Sua primeira descida precisa somar 75 pontos.",
-    "openingPending": "Faltam {missing} pontos para o mínimo. Baixe mais ou desfaça."
+    "openingPending": "Faltam {missing} pontos para o mínimo. Baixe mais ou desfaça.",
+    "refuse": "Fique com a carta comprada ou troque por outra. Depois, baixe ou descarte."
   },
   "event": {
     "draw": "{name} comprou do monte.",
@@ -144,7 +166,8 @@
     "discard": "{name} descartou {card}.",
     "morto": "{name} pegou o morto!",
     "out": "{name} bateu!",
-    "stockOut": "O monte acabou."
+    "stockOut": "O monte acabou.",
+    "refuse": "{name} recusou {card} e comprou outra."
   },
   "you": {
     "canasta": "Canastra!",
@@ -216,7 +239,7 @@
     "line5": "Sete cartas ou mais fazem uma canastra: 200 pontos a limpa, 100 a suja. Limpa com 13 cartas vale 500 e a de ás a ás, com 14, vale 1000.",
     "line6": "No lixo justificado, só dá para pegar se a carta de cima entrar na hora em um jogo. No livre, basta querer.",
     "line7": "Quem fica sem cartas primeiro pega o morto, com 11 cartas novas. Se a última carta foi baixada, continua jogando na mesma vez.",
-    "line8": "Depois do morto, a rodada acaba quando alguém bate com a canastra exigida. A batida vale 100, não pegar o morto custa 100, e as cartas na mão são descontadas."
+    "line8": "Depois do morto, a rodada acaba quando alguém bate com a canastra exigida, o que vale 100 pontos. As cartas na mão são descontadas. Quanto o morto desconta ou soma, e se dá para pegar os dois, você escolhe nas regras."
   },
   "layout": {
     "games": "Jogos",
@@ -229,5 +252,27 @@
     "settings": "Ajustes",
     "share": "Compartilhar",
     "menu": "Menu"
+  },
+  "rule": {
+    "pileOpen": "Lixo aberto",
+    "pileClosed": "Lixo fechado",
+    "pile_free": "Lixo livre",
+    "pile_table": "Justificado (mão ou mesa)",
+    "pile_hand": "Justificado (só mão)",
+    "sets_none": "Sem trinca",
+    "sets_aces": "Trinca de ás",
+    "sets_all": "Com trincas",
+    "goOut_clean": "Bate com limpa",
+    "goOut_any": "Bate com qualquer canastra",
+    "goOut_none": "Bate sem canastra",
+    "jokers": "Com jokers",
+    "noJokers": "Sem jokers",
+    "oneMorto": "1 morto por dupla",
+    "bothMortos": "Pode pegar 2 mortos",
+    "morto": "Morto {points}",
+    "royal": "Real e ás a ás",
+    "vulnerable": "Mínimo de 75",
+    "firstRefusal": "Troca a primeira carta",
+    "stockEnds": "Fim do monte encerra"
   }
 }

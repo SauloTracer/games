@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { isHiddenGame } from "@/lib/hidden-games";
 import { absoluteUrl, htmlLang, locales, ogLocale, SITE_URL, type Language } from "@/lib/i18n";
 
@@ -846,6 +846,11 @@ export function buildPageMetadata(page: PageKey, language: Language): Metadata {
   };
 }
 
+/** Dados do aplicativo instalável em cada idioma (app/manifests/[file]/route.ts). */
+export function manifestPath(language: Language) {
+  return `/manifests/${language}.webmanifest`;
+}
+
 /** Metadata comum a todas as páginas de um idioma (definida no layout raiz). */
 export function buildBaseMetadata(language: Language): Metadata {
   const home = pageText.home[language];
@@ -857,6 +862,15 @@ export function buildBaseMetadata(language: Language): Metadata {
     authors: [{ name: "Puzzled" }],
     creator: "Puzzled",
     publisher: "Puzzled",
+    manifest: manifestPath(language),
+    icons: {
+      icon: [
+        { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
+        { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      ],
+      apple: "/icons/apple-touch-icon.png",
+    },
+    appleWebApp: { capable: true, title: "Puzzled", statusBarStyle: "default" },
     openGraph: {
       title: home.ogTitle ?? home.title,
       description: home.ogDescription ?? home.description,
@@ -874,3 +888,11 @@ export function buildBaseMetadata(language: Language): Metadata {
     },
   };
 }
+
+/** viewportFit "cover" faz valer os env(safe-area-inset-*) da barra inferior no aplicativo do iPhone. */
+export const baseViewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#FFFFFF",
+};

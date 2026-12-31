@@ -44,6 +44,23 @@
     "reviewBoard": "Revisar tablero",
     "settings": "Ajustes"
   },
+  "install": {
+    "action": "Instalar app",
+    "short": "Instalar",
+    "cardTitle": "Puzzled en tu móvil",
+    "cardBody": "Ábrelo como una app y juega incluso sin internet.",
+    "guideTitle": "Instalar Puzzled",
+    "ios": {
+      "step1": "Toca Compartir. En las versiones nuevas de Safari está dentro del botón de tres puntos.",
+      "step2": "Elige \"Añadir a pantalla de inicio\".",
+      "step3": "Toca \"Añadir\". Puzzled aparece junto a tus aplicaciones."
+    },
+    "android": {
+      "step1": "Abre el menú del navegador.",
+      "step2": "Elige \"Instalar\" o \"Añadir a pantalla de inicio\".",
+      "step3": "Confirma. Puzzled aparece junto a tus aplicaciones."
+    }
+  },
   "home": {
     "title": "Juegos clásicos para mantener la mente ágil.",
     "description": "Más de 20 juegos de lógica y de reflejos en un solo lugar, con guías de estrategia para que juegues cada vez mejor.",
@@ -295,7 +312,8 @@
         "items": [
           "el idioma elegido en el selector del sitio;",
           "los ajustes de cada juego (dificultad, tamaño del tablero, sonido y similares);",
-          "partidas en curso, récords, rankings locales y el último resultado."
+          "partidas en curso, récords, rankings locales y el último resultado;",
+          "si instalas Puzzled como aplicación, una copia de los juegos, para jugar sin internet."
         ],
         "note": "Estos datos quedan solo en el dispositivo y el navegador donde jugaste y no se envían a nuestros servidores."
       },

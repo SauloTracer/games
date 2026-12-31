@@ -1,8 +1,9 @@
 "use client";
 
 import { LocalizedLink as Link } from "@/components/localized-link";
-import { BookOpen, Ellipsis, Globe, House, LayoutGrid, X } from "lucide-react";
+import { BookOpen, Download, Ellipsis, Globe, House, LayoutGrid, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { InstallAppHost, useInstallApp } from "@/components/install-app";
 import { useLanguage, type Language } from "@/components/language-provider";
 import { PuzzleLogo } from "@/components/puzzle-logo";
 import { SiteFooter } from "@/components/site-footer";
@@ -75,6 +76,7 @@ function LanguageSelect({ id }: { id: string }) {
 
 function MoreSheet({ onClose }: { onClose: () => void }) {
   const { language, setLanguage, t } = useLanguage();
+  const { mode: installMode, install } = useInstallApp();
   const closeRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -133,6 +135,19 @@ function MoreSheet({ onClose }: { onClose: () => void }) {
               {link.label}
             </Link>
           ))}
+          {installMode !== "none" ? (
+            <button
+              type="button"
+              onClick={() => {
+                onClose();
+                void install();
+              }}
+              className="flex min-h-[48px] items-center gap-2 border-b border-line text-left text-base font-semibold text-ink"
+            >
+              <Download size={18} aria-hidden="true" />
+              {t("install.action")}
+            </button>
+          ) : null}
         </nav>
         <div className="mt-5">
           <p id="more-language" className="mb-2 flex items-center gap-2 text-sm font-semibold text-subtle">
@@ -261,6 +276,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
         <SiteFooter />
       </div>
 
+      <InstallAppHost />
       {moreOpen ? <MoreSheet onClose={() => setMoreOpen(false)} /> : null}
 
       <nav

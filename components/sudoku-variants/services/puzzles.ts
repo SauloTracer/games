@@ -1,3 +1,4 @@
+import { loadOfflinePuzzles } from "@/lib/offline-puzzles";
 import type { SudokuCage } from "@/lib/sudoku";
 import type { Difficulty } from "@/lib/types";
 import type { SudokuVariantId, VariantPuzzle } from "@/components/sudoku-variants/game/types";
@@ -10,8 +11,14 @@ type KillerEntry = [string, string, string];
  * Cada arquivo vira um pedaço separado do bundle e só é baixado quando a dificuldade é escolhida.
  */
 async function loadSet(id: SudokuVariantId, difficulty: Difficulty): Promise<Array<DiagonalEntry | KillerEntry>> {
-  const data = await import(`../data/${id}-${difficulty}.json`);
-  return (data.default ?? data) as Array<DiagonalEntry | KillerEntry>;
+  try {
+    const data = await import(`../data/${id}-${difficulty}.json`);
+    return (data.default ?? data) as Array<DiagonalEntry | KillerEntry>;
+  } catch {
+    // Sem internet: o aplicativo instalado tem o mesmo conjunto guardado.
+    const saved = await loadOfflinePuzzles();
+    return saved.variants[`${id}-${difficulty}`] as Array<DiagonalEntry | KillerEntry>;
+  }
 }
 
 /** "11:0,1;7:2,11" → [{ sum: 11, cells: [[0,0],[0,1]] }, { sum: 7, cells: [[0,2],[1,2]] }] */

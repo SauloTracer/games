@@ -42,6 +42,7 @@ import {
 import { useLanguage } from "@/components/language-provider";
 import { CellDecorLayer } from "@/components/sudoku-variants/components/cell-decor";
 import { buildDecorGrid, decorPrintMarkup, EMPTY_DECOR, type CellDecor } from "@/components/sudoku-variants/game/decor";
+import { loadOfflinePuzzles } from "@/lib/offline-puzzles";
 import type { SudokuVariantConfig, VariantPuzzle } from "@/components/sudoku-variants/game/types";
 import { formatDuration, readVariantRecords, saveVariantResult, type VariantRecords } from "@/components/sudoku-variants/services/storage";
 import { runBoardFilter } from "@/lib/sudoku-filter";
@@ -74,6 +75,18 @@ type RemotePuzzle = {
   puzzle: string;
   rating: number;
 };
+
+/** Sorteia um Sudoku no servidor; sem internet, usa os que o aplicativo instalado guardou. */
+async function fetchPuzzle(difficulty: Difficulty): Promise<string> {
+  try {
+    const response = await fetch(`/api/sudoku?difficulty=${difficulty}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(`Sudoku: ${response.status}`);
+    return ((await response.json()) as RemotePuzzle).puzzle;
+  } catch {
+    const saved = (await loadOfflinePuzzles()).sudoku[difficulty];
+    return saved[Math.floor(Math.random() * saved.length)][0];
+  }
+}
 
 type SavedGame = {
   board: Cell[][];
@@ -367,14 +380,13 @@ export function SudokuGame({ variant }: { variant?: SudokuVariantConfig } = {}) 
         return;
       }
 
-      const response = await fetch(`/api/sudoku?difficulty=${nextDifficulty}`, { cache: "no-store" });
-      if (!response.ok) {
+      const puzzle = await fetchPuzzle(nextDifficulty).catch(() => null);
+      if (!puzzle) {
         setStatus(t("sudoku.status.loadFailed"));
         return;
       }
 
-      const data = (await response.json()) as RemotePuzzle;
-      if (!loadBoardFromPuzzle(data.puzzle, nextDifficulty, nextMode)) {
+      if (!loadBoardFromPuzzle(puzzle, nextDifficulty, nextMode)) {
         return;
       }
     } finally {

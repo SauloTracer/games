@@ -229,16 +229,16 @@
   "about": {
     "title": "Acerca de Puzzled",
     "intro": "Puzzled es un sitio directo al punto para quienes disfrutan puzzles y juegos clásicos.",
-    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una deducción en Buscaminas, una jugada pensada en el Solitario o una decisión más tranquila en Bloques en caída.",
+    "introDetail": "Reunimos versiones accesibles de juegos clásicos y artículos que explican sus historias, reglas, técnicas y estrategias. La idea es usar juegos para estimular el razonamiento lógico, el foco y la concentración: con una eliminación en Sudoku, una deducción en Buscaminas, una jugada pensada en el Solitario o una decisión rápida en Snake.",
     "games": {
       "title": "Qué encuentras aquí",
       "body": "Cada juego fue elegido por combinar reglas simples con profundidad. Todos funcionan directo en el navegador, en la computadora o el celular, sin registro, y cada uno tiene un artículo sobre su historia y estrategia.",
       "items": [
         "Rompecabezas de números: Sudoku, Killer Sudoku, Sudoku Diagonal, Kakuro, Calcudoku, Binario (Takuzu) y 2048",
         "Lógica y deducción: Buscaminas, Nonograma, Código de colores, Apaga las luces, Marea de Colores, Rompecabezas deslizante y Empuja Cajas",
-        "Cartas y fichas: Buraco (contra la computadora), Blackjack (con fichas ficticias), Solitario, FreeCell, Mahjong Solitario, Juego de memoria y Póker Texas Hold'em (solo con fichas de juguete)",
+        "Cartas y fichas: Buraco (contra la computadora), Solitario, FreeCell, Mahjong Solitario y Juego de memoria",
         "Estrategia contra la computadora o entre dos: Batalla naval (contra la computadora), Reversi, Cuatro en raya y Ludo (hasta 4 personas)",
-        "Reflejos: Bloques en caída, Snake, Rompebloques, Meteoros y Rebote",
+        "Reflejos: Snake, Rompebloques, Meteoros y Rebote",
         "Sopa de letras por temas"
       ]
     },

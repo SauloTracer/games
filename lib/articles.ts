@@ -1,3 +1,5 @@
+import { isHiddenArticle } from "@/lib/hidden-games";
+
 export type Article = {
   slug: string;
   title: string;
@@ -18,7 +20,7 @@ export type Article = {
   }[];
 };
 
-export const articles: Article[] = [
+const allArticles: Article[] = [
   {
     slug: "mude-sua-vida-controlando-seus-habitos",
     title: "Mude sua Vida Controlando seus Hábitos",
@@ -1788,6 +1790,9 @@ export const articles: Article[] = [
   },
 ];
 
+/** Artigos publicados: ficam de fora os dos jogos escondidos (lib/hidden-games.ts). */
+export const articles = allArticles.filter((article) => !isHiddenArticle(article.slug));
+
 export function getArticle(slug: string) {
-  return articles.find((article) => article.slug === slug);
+  return allArticles.find((article) => article.slug === slug);
 }

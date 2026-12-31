@@ -3,6 +3,7 @@
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useLanguage } from "@/components/language-provider";
 import { PuzzleLogo } from "@/components/puzzle-logo";
+import { isHiddenGame } from "@/lib/hidden-games";
 
 export function SiteFooter() {
   const { t } = useLanguage();
@@ -60,7 +61,7 @@ export function SiteFooter() {
           {columns.map((column) => (
             <div key={column.title} className="flex flex-col gap-1">
               <span className="mb-1 font-bold text-white">{column.title}</span>
-              {column.links.map((link) => (
+              {column.links.filter((link) => !isHiddenGame(link.href)).map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}

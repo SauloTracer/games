@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AdCard } from "@/components/ad-card";
 import { useLanguage } from "@/components/language-provider";
+import { PlaygamaSlot } from "@/components/playgama-slot";
 import { pickRandomAds } from "@/lib/ads";
 import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
@@ -269,6 +270,7 @@ export function GameBody({ board, panel, below }: { board: ReactNode; panel: Rea
       <aside className="flex min-w-0 flex-col gap-4 min-[900px]:col-start-2 min-[900px]:row-span-2 min-[900px]:row-start-1">
         <div ref={panelRef} className="flex min-w-0 flex-col gap-4">
           {panel}
+          <PlaygamaSlot placement="game" />
         </div>
         {adPool.length ? (
           adPool.slice(0, adCount).map((ad) => <AdCard key={ad.id} ad={ad} />)

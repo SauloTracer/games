@@ -5,6 +5,7 @@ import {
   ActionButton,
   ActionGrid,
   BodyPortal,
+  EndGameLinks,
   GameBody,
   GameFooter,
   GameHeader,
@@ -307,9 +308,7 @@ export function MinesweeperGame() {
                 <button type="button" onClick={closeOverlay} className="min-h-12 rounded-xl border border-line-strong bg-surface px-4 py-3 font-semibold text-ink">
                   {t("minesweeper.victory.viewBoard")}
                 </button>
-                <button type="button" onClick={goToMenu} className="min-h-12 rounded-xl bg-chip px-4 py-3 font-semibold text-ink">
-                  {t("minesweeper.victory.menu")}
-                </button>
+                <EndGameLinks menuLabel={t("minesweeper.victory.menu")} onMenu={goToMenu} onSettings={openSettings} />
               </div>
             </div>
           </div>

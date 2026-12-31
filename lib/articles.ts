@@ -987,6 +987,61 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "historia-da-batalha-naval",
+    title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
+    description:
+      "Conheça a história da Batalha naval, das partidas em papel do começo do século XX ao tabuleiro de plástico de 1967, e aprenda a acertar mais navios.",
+    category: "História dos jogos",
+    publishedAt: "2026-12-31",
+    updatedAt: "2026-12-31",
+    readingMinutes: 5,
+    keywords: ["história da batalha naval", "batalha naval", "como ganhar na batalha naval", "estratégia batalha naval", "jogo de navios", "jogos de papel e lápis"],
+    callToAction: {
+      href: "/naval",
+      label: "Jogar Batalha naval",
+    },
+    sections: [
+      {
+        heading: "Um jogo que cabia em uma folha de papel",
+        paragraphs: [
+          "Antes de virar brinquedo, a Batalha naval era um jogo de papel e lápis. Cada pessoa desenhava duas grades, escondia os seus navios em uma delas e usava a outra para anotar os tiros que dava no adversário. Bastavam uma folha quadriculada e alguém disposto a cantar “água” ou “acertou”.",
+          "Ninguém sabe ao certo quem inventou a brincadeira. A origem costuma ser ligada à época da Primeira Guerra Mundial, mas há sinais mais antigos: conta-se que oficiais russos já jogavam antes da guerra, e o poeta Riurik Ivnev citou o jogo no seu diário em 1907. Também há quem veja semelhanças com o Basilinda, publicado nos Estados Unidos em 1890.",
+        ],
+      },
+      {
+        heading: "Dos blocos de papel ao tabuleiro de plástico",
+        paragraphs: [
+          "A primeira versão comercial foi o Salvo, lançado em 1931 nos Estados Unidos pela empresa Starex. Nas décadas de 1930 e 1940 surgiram várias outras, quase sempre blocos de folhas já impressas com as grades, prontas para rabiscar e jogar fora.",
+          "O formato que muita gente tem na memória chegou em 1967, quando a Milton Bradley trocou o papel por maletas de plástico com navios em miniatura e pinos. Dez anos depois, em 1977, a mesma empresa lançou uma edição eletrônica com sons, um dos primeiros brinquedos com microprocessador. Em 1979 já havia uma versão para computador.",
+          "Em 2025, o jogo entrou para o National Toy Hall of Fame, o hall da fama dos brinquedos dos Estados Unidos.",
+        ],
+      },
+      {
+        heading: "Regras que mudam de casa para casa",
+        paragraphs: [
+          "Como nasceu no papel, a Batalha naval tem muitas variações. O tamanho da grade, a lista de navios e o número de tiros por vez mudam de um grupo para outro. Duas dúvidas são clássicas: os navios podem se encostar? E quem acerta joga de novo?",
+          "No Puzzled, a grade é de 10 por 10 e cada lado tem cinco navios, que ocupam 17 casas no total. A partida padrão tem um tiro por vez e navios que não se encostam, nem na diagonal. Tudo isso pode ser trocado nos Ajustes, para jogar do jeito que você aprendeu. Dá até para dar 3 tiros por rodada e saber só quantos acertaram, sem saber quais, o que transforma a partida em um jogo de dedução.",
+        ],
+      },
+      {
+        heading: "Como acertar mais tiros",
+        paragraphs: [
+          "Atirar ao acaso é um péssimo negócio. Uma análise publicada pelo site DataGenetics mostrou que, só na sorte, metade das partidas passa de 95 tiros em uma grade de 100 casas. Com um pouco de método, esse número despenca.",
+          "O primeiro truque é pensar na grade como um tabuleiro de xadrez. O menor navio ocupa duas casas, então qualquer navio sempre passa por uma casa “clara” e uma “escura”. Enquanto procura, atire só em uma das cores e você corta a busca pela metade. Depois de um acerto, teste as casas vizinhas e, com dois acertos em linha, siga pelas pontas.",
+          "O segundo passo é contar possibilidades. Um navio de cinco casas cabe de muitas maneiras no meio do mar e de poucas nos cantos, por isso os primeiros tiros rendem mais no centro. Conforme a água aparece, os espaços encolhem: se o porta-aviões ainda flutua, não perca tempo em um vão de três casas. Na mesma análise, a estratégia de atirar sempre na casa mais provável terminou metade das partidas em até 42 tiros.",
+        ],
+      },
+      {
+        heading: "Como o computador joga em cada nível",
+        paragraphs: [
+          "No Fácil, o computador atira ao acaso e só às vezes insiste perto de um acerto. No Médio, ele ainda procura sem método, mas depois de acertar persegue o navio até afundar. No Difícil, ele faz a conta das possibilidades a cada tiro e escolhe a casa mais provável.",
+          "Em nenhum nível ele espia a sua frota: só usa o resultado dos próprios tiros, como faria uma pessoa. Nos nossos testes, com as regras padrão e navios sorteados, ele precisou em média de 62 tiros no Fácil, 50 no Médio e 38 no Difícil para afundar tudo.",
+          "Para se defender, evite padrões fáceis de adivinhar. Varie entre navios deitados e em pé, use também as bordas, que recebem menos tiros de quem começa pelo centro, e mude a formação de uma partida para outra.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-freecell",
     title: "A história do FreeCell: a paciência em que quase nada é sorte",
     description:

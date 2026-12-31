@@ -1,0 +1,135 @@
+{
+  "title": "Batalla naval",
+  "card": {
+    "description": "Esconde tu flota y hunde antes la de la computadora, en tres niveles de dificultad."
+  },
+  "menu": {
+    "subtitle": "Coloca tus cinco barcos, dispara al mar enemigo y hunde la flota de la computadora antes de que hunda la tuya.",
+    "tagline": "Hunde la flota de la computadora antes de que hunda la tuya.",
+    "play": "Jugar",
+    "resume": "Continuar partida",
+    "easyHint": "La computadora dispara al azar y muchas veces pierde el rastro del barco que tocó.",
+    "mediumHint": "La computadora busca al azar, pero persigue cada barco que toca hasta hundirlo.",
+    "hardHint": "La computadora calcula dónde es más probable que haya un barco. No espía tu flota."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "difficulty": "Dificultad",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "rules": "Reglas",
+    "rulesNote": "Los cambios en la dificultad y las reglas valen desde la próxima partida.",
+    "hitAgain": "Si aciertas, disparas otra vez",
+    "hitAgainHint": "Quien toca un barco sigue disparando hasta fallar. Vale para los dos lados y solo con 1 tiro por turno.",
+    "touching": "Los barcos pueden tocarse",
+    "touchingHint": "Sin esta opción, siempre hay agua alrededor de cada barco y se marca sola cuando se hunde.",
+    "sound": "Sonidos",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado",
+    "shots": "Tiros por turno",
+    "shots1": "1 tiro",
+    "shots3": "3 tiros",
+    "showHits": "Mostrar qué tiro acertó",
+    "showHitsHint": "Sin esta opción, solo sabes cuántos de los 3 tiros acertaron. La computadora también juega así. Solo vale con 3 tiros por turno."
+  },
+  "placing": {
+    "title": "Coloca tu flota",
+    "hint": "Arrastra un barco para moverlo y tócalo para girarlo.",
+    "blocked": "El barco no cabe ahí. Prueba otro lugar.",
+    "blockedTouching": "El barco no cabe ahí: debe haber agua entre un barco y otro.",
+    "shuffle": "Sortear",
+    "start": "Empezar batalla",
+    "shipLabel": "{ship} en {cell}. Las flechas mueven, Enter gira."
+  },
+  "hud": {
+    "level": "Nivel {difficulty}",
+    "enemySea": "Mar enemigo",
+    "ownSea": "Tu mar",
+    "turnYou": "Tu turno: dispara al mar enemigo.",
+    "turnCpu": "La computadora está apuntando…",
+    "yourShots": "Tus tiros",
+    "cpuShots": "Computadora",
+    "hits": "Aciertos: {value}",
+    "turnYouMany": "Tu turno: elige {value} casillas.",
+    "turnYouLast": "Tu turno: elige la última casilla.",
+    "hits0": "agua",
+    "hits1": "1 acierto",
+    "hitsN": "{value} aciertos"
+  },
+  "events": {
+    "human": {
+      "miss": "Disparaste a {cell}: agua.",
+      "hit": "Disparaste a {cell}: ¡tocado!",
+      "sunk": "Disparaste a {cell} y hundiste: ¡{ship}!",
+      "volley": "Disparaste a {cells}: {result}."
+    },
+    "cpu": {
+      "miss": "La computadora disparó a {cell}: agua.",
+      "hit": "La computadora disparó a {cell}: tocado.",
+      "sunk": "La computadora disparó a {cell} y hundió: {ship}.",
+      "volley": "La computadora disparó a {cells}: {result}."
+    },
+    "sunkNames": "Hundido: {ship}.",
+    "inspect": "Turno {round} ({cells}): {result}."
+  },
+  "ships": {
+    "carrier": "Portaaviones",
+    "battleship": "Acorazado",
+    "cruiser": "Crucero",
+    "submarine": "Submarino",
+    "destroyer": "Destructor"
+  },
+  "board": {
+    "enemy": "Mar enemigo",
+    "own": "Tu mar",
+    "none": "aún sin disparar",
+    "miss": "agua",
+    "hit": "tocado",
+    "clear": "agua, junto a un barco hundido",
+    "sunk": "hundido",
+    "unsure": "disparo hecho, sin saber si acertó",
+    "target": "elegida para este turno"
+  },
+  "records": {
+    "title": "Récords · {difficulty}",
+    "line": "Victorias {wins} · Derrotas {losses}",
+    "best": "Victoria más rápida: {value} tiros",
+    "noBest": "Victoria más rápida: --"
+  },
+  "result": {
+    "win": "¡Ganaste la batalla!",
+    "lose": "Ganó la computadora",
+    "summary": "Hiciste {shots} disparos y acertaste {hits}.",
+    "retry": "Jugar de nuevo",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "win": "Hundí la flota de la computadora en {shots} tiros en la Batalla naval de Puzzled, en el nivel {difficulty}. ¿Te animas?",
+    "invite": "¡Ven a jugar a la Batalla naval contra la computadora en Puzzled!",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "place": "La flota ya empieza repartida. Arrastra los barcos para moverlos, toca uno para girarlo o usa Sortear para cambiarlo todo.",
+    "shoot": "En tu turno, elige una casilla del mar enemigo. Un punto blanco es agua; un círculo rojo es tocado. Después la computadora dispara a tu mar.",
+    "sunk": "Un barco se hunde cuando todas sus casillas fueron tocadas. Los barcos no se tocan, ni en diagonal, por eso el agua alrededor de un barco hundido se marca sola. Puedes cambiar esta regla en Ajustes.",
+    "win": "Son cinco barcos: portaaviones (5 casillas), acorazado (4), crucero (3), submarino (3) y destructor (2). Gana quien hunda primero toda la flota rival.",
+    "keyboard": "Con el teclado, las flechas recorren el mar y Enter dispara. Al colocar la flota, las flechas mueven el barco elegido y Enter lo gira.",
+    "volley": "En Ajustes puedes jugar con 3 tiros por turno: elige tres casillas y los tiros salen juntos con el tercer toque. Hasta entonces, tocar otra vez una casilla cancela la elección. Si ocultas qué tiro acertó, los tiros dudosos quedan en amarillo, con el número de aciertos entre ellos; toca uno para revisar su turno. Un barco que se hunde siempre aparece."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia de la Batalla naval y cómo acertar más",
+    "newGame": "Nuevo juego",
+    "menu": "Menú",
+    "share": "Compartir",
+    "keyClick": "Clic",
+    "keyTap": "Toque"
+  }
+}

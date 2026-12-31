@@ -21,10 +21,19 @@ export const OPENING_MINIMUM = 75;
 const JOKER_START = 104;
 const DECK_SIZE = 108;
 
+/** Regras iguais nos três tipos prontos. Também completam ajustes e partidas salvos antes de elas existirem. */
+export const COMMON_RULES = {
+  bothMortos: false,
+  mortoPenalty: true,
+  mortoBonus: false,
+  mortoToStock: true,
+  firstRefusal: false,
+};
+
 export const VARIANTS: Record<BuracoVariant, Omit<BuracoRules, "target">> = {
-  open: { pile: "free", pileVisible: true, sets: "none", goOut: "clean", jokers: true, royal: true, vulnerable: true },
-  closed: { pile: "table", pileVisible: false, sets: "all", goOut: "any", jokers: true, royal: true, vulnerable: true },
-  stbl: { pile: "table", pileVisible: false, sets: "none", goOut: "clean", jokers: false, royal: true, vulnerable: false },
+  open: { ...COMMON_RULES, pile: "free", pileVisible: true, sets: "none", goOut: "clean", jokers: true, royal: true, vulnerable: true },
+  closed: { ...COMMON_RULES, pile: "table", pileVisible: false, sets: "all", goOut: "any", jokers: true, royal: true, vulnerable: true },
+  stbl: { ...COMMON_RULES, pile: "table", pileVisible: false, sets: "none", goOut: "clean", jokers: false, royal: true, vulnerable: false },
 };
 
 export function variantOf(rules: BuracoRules): BuracoVariant | null {
@@ -180,8 +189,8 @@ function deal(
     stock: deck,
     pile: [],
     melds: [[], []],
-    tookMorto: [false, false],
-    idleMorto: [null, null],
+    mortosTaken: [0, 0],
+    idleMortos: [],
     scores,
     round,
     starter,
@@ -190,6 +199,7 @@ function deal(
     opening: false,
     pileBlocked: false,
     returnBlocked: null,
+    refusable: null,
     undo: [],
     fresh: [],
     event: { type: "deal", seat: starter },
@@ -215,12 +225,14 @@ export function isVulnerable(state: BuracoState, team: Team) {
 }
 
 export function hasRequiredCanasta(state: BuracoState, team: Team) {
+  if (state.rules.goOut === "none") return true;
   return state.melds[team].some(
     (meld) => meld.cards.length >= CANASTA_SIZE && (state.rules.goOut === "any" || meld.wild < 0),
   );
 }
 
-const canTakeMorto = (state: BuracoState, team: Team) => !state.tookMorto[team] && state.mortos.length > 0;
+const canTakeMorto = (state: BuracoState, team: Team) =>
+  state.mortos.length > 0 && (state.rules.bothMortos || state.mortosTaken[team] === 0);
 
 /** A dupla pode ficar sem cartas agora, seja pegando o morto ou encerrando a rodada. */
 export const canEmptyHand = (state: BuracoState, team: Team) => canTakeMorto(state, team) || hasRequiredCanasta(state, team);
@@ -258,12 +270,11 @@ function withMelds(state: BuracoState, melds: Meld[]): [Meld[], Meld[]] {
 function takeMorto(state: BuracoState, idle: boolean): BuracoState {
   const team = teamOf(state.turn);
   const [morto, ...mortos] = state.mortos;
-  const tookMorto: [boolean, boolean] = [...state.tookMorto];
-  const idleMorto: [Seat | null, Seat | null] = [...state.idleMorto];
-  tookMorto[team] = true;
-  if (idle) idleMorto[team] = state.turn;
+  const mortosTaken: [number, number] = [...state.mortosTaken];
+  mortosTaken[team]++;
+  const idleMortos = idle ? [...state.idleMortos, state.turn] : state.idleMortos;
   // As cartas novas já foram vistas, então a vez não pode mais ser desfeita.
-  return withTurn(state, morto, { mortos, tookMorto, idleMorto, undo: [], event: { type: "morto", seat: state.turn } });
+  return withTurn(state, morto, { mortos, mortosTaken, idleMortos, undo: [], event: { type: "morto", seat: state.turn } });
 }
 
 const finish = (state: BuracoState, event: BuracoEvent): BuracoState => ({
@@ -303,8 +314,8 @@ function layCards(state: BuracoState, use: MeldUse): BuracoState | BuracoError {
 function endTurn(state: BuracoState): BuracoState {
   let { stock, mortos } = state;
   if (!stock.length) {
-    // Sem monte, um morto que ninguém pegou vira o novo monte; sem mortos, a rodada acaba.
-    if (!mortos.length) return finish(state, { type: "stockOut", seat: state.turn });
+    // Sem monte, um morto que ninguém pegou pode virar o novo monte; se não, a rodada acaba.
+    if (!mortos.length || !state.rules.mortoToStock) return finish(state, { type: "stockOut", seat: state.turn });
     [stock, ...mortos] = mortos;
   }
   return {
@@ -316,6 +327,7 @@ function endTurn(state: BuracoState): BuracoState {
     opening: false,
     pileBlocked: false,
     returnBlocked: null,
+    refusable: null,
     undo: [],
   };
 }
@@ -323,9 +335,8 @@ function endTurn(state: BuracoState): BuracoState {
 /** Marca o começo de fato da vez: vale o mínimo de descida e o morto deixa de estar parado. */
 function beginPlay(state: BuracoState): Partial<BuracoState> {
   const team = teamOf(state.turn);
-  const idleMorto: [Seat | null, Seat | null] = [...state.idleMorto];
-  if (idleMorto[team] === state.turn) idleMorto[team] = null;
-  return { phase: "play", idleMorto, opening: state.melds[team].length === 0 && isVulnerable(state, team) };
+  const idleMortos = state.idleMortos.filter((seat) => seat !== state.turn);
+  return { phase: "play", idleMortos, opening: state.melds[team].length === 0 && isVulnerable(state, team) };
 }
 
 function takePile(state: BuracoState, use: MeldUse | undefined): BuracoState | BuracoError {
@@ -359,6 +370,10 @@ export function canUndo(state: BuracoState) {
   return state.phase === "play" && last !== undefined && (last.phase === "play" || openingPending(state));
 }
 
+/** A primeira carta da rodada só pode ser recusada antes de baixar qualquer jogo. */
+export const canRefuse = (state: BuracoState) =>
+  state.phase === "play" && state.refusable !== null && state.melds[teamOf(state.turn)].length === 0 && state.stock.length > 0;
+
 /** Aplica uma jogada de quem está na vez; devolve o motivo quando ela não é permitida. */
 export function play(state: BuracoState, action: BuracoAction): BuracoState | BuracoError {
   if (action.type === "draw" || action.type === "pile") {
@@ -368,12 +383,26 @@ export function play(state: BuracoState, action: BuracoAction): BuracoState | Bu
     return withTurn(state, [...handOf(state), card], {
       ...beginPlay(state),
       stock: state.stock.slice(1),
+      // O lixo só está vazio na hora de comprar na primeira vez da rodada.
+      refusable: state.rules.firstRefusal && !state.pile.length ? card : null,
       undo: [],
       fresh: [card],
       event: { type: "draw", seat: state.turn },
     });
   }
   if (state.phase !== "play") return "phase";
+  if (action.type === "refuse") {
+    if (!canRefuse(state)) return "phase";
+    const refused = state.refusable!;
+    const card = state.stock[0];
+    return withTurn(state, [...without(handOf(state), [refused]), card], {
+      stock: state.stock.slice(1),
+      pile: [refused],
+      refusable: null,
+      fresh: [card],
+      event: { type: "refuse", seat: state.turn, card: refused },
+    });
+  }
   if (action.type === "meld") return layCards(state, action);
 
   if (action.type === "undo") {
@@ -494,11 +523,12 @@ export function roundScore(state: BuracoState, team: Team): RoundScore {
     return total + (kind ? CANASTA_POINTS[kind] : 0);
   }, 0);
   const hand = state.hands.reduce((total, held, seat) => {
-    // O morto pego e não jogado custa 100 fixos, não o valor das cartas.
-    if (teamOf(seat) !== team || state.idleMorto[team] === seat) return total;
+    // As cartas de um morto pego e não jogado não contam: ele vale como não pego.
+    if (teamOf(seat) !== team || state.idleMortos.includes(seat)) return total;
     return total - sumPoints(held);
   }, 0);
-  const morto = !state.tookMorto[team] || state.idleMorto[team] !== null ? -100 : 0;
+  const played = state.mortosTaken[team] - state.idleMortos.filter((seat) => teamOf(seat) === team).length;
+  const morto = (state.rules.mortoBonus ? played * 100 : 0) - (state.rules.mortoPenalty && played === 0 ? 100 : 0);
   const out = state.outSeat !== null && teamOf(state.outSeat) === team ? 100 : 0;
   return { cards, canastas, hand, morto, out, total: cards + canastas + hand + morto + out };
 }
@@ -524,10 +554,34 @@ export function isValidRules(value: unknown): value is BuracoRules {
     typeof rules === "object" &&
     ["free", "table", "hand"].includes(rules!.pile) &&
     ["none", "aces", "all"].includes(rules!.sets) &&
-    ["clean", "any"].includes(rules!.goOut) &&
+    ["clean", "any", "none"].includes(rules!.goOut) &&
     [0, 1500, 3000].includes(rules!.target) &&
-    [rules!.pileVisible, rules!.jokers, rules!.royal, rules!.vulnerable].every((flag) => typeof flag === "boolean")
+    [
+      rules!.pileVisible,
+      rules!.jokers,
+      rules!.royal,
+      rules!.vulnerable,
+      rules!.bothMortos,
+      rules!.mortoPenalty,
+      rules!.mortoBonus,
+      rules!.mortoToStock,
+      rules!.firstRefusal,
+    ].every((flag) => typeof flag === "boolean")
   );
+}
+
+/** Partidas salvas antes de o morto ter regras próprias guardavam só se cada dupla já o tinha pego. */
+export function upgradeState(value: unknown): unknown {
+  const old = value as { rules?: object; tookMorto?: boolean[]; idleMorto?: (Seat | null)[] } | null;
+  if (!old || typeof old !== "object" || !Array.isArray(old.tookMorto) || !Array.isArray(old.idleMorto)) return value;
+  const { tookMorto, idleMorto, ...rest } = old;
+  return {
+    ...rest,
+    rules: { ...COMMON_RULES, ...old.rules },
+    mortosTaken: tookMorto.map(Number),
+    idleMortos: idleMorto.filter((seat) => seat !== null),
+    refusable: null,
+  };
 }
 
 export function isValidState(value: unknown): value is BuracoState {
@@ -538,7 +592,9 @@ export function isValidState(value: unknown): value is BuracoState {
     if (!["draw", "play", "over"].includes(state.phase) || !Number.isInteger(state.hands[state.turn].length)) return false;
     if (state.phase === "draw" && !state.stock.length) return false;
     if (![...state.scores, state.round, state.starter].every(Number.isInteger)) return false;
-    if (![state.undo, state.fresh, state.tookMorto, state.idleMorto].every(Array.isArray) || !state.event?.type) return false;
+    if (![state.undo, state.fresh, state.mortosTaken, state.idleMortos].every(Array.isArray) || !state.event?.type) return false;
+    if (state.mortosTaken.length !== 2 || ![...state.mortosTaken, ...state.idleMortos].every(Number.isInteger)) return false;
+    if (state.refusable !== null && !Number.isInteger(state.refusable)) return false;
     const melds = state.melds.flat();
     if (!melds.every((meld) => arrangeMeld(meld.cards, state.rules, meld.kind))) return false;
     // Todas as cartas do baralho, cada uma em um só lugar.

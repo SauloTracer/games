@@ -2,6 +2,7 @@ import {
   arrangeMeld,
   CANASTA_POINTS,
   canastaKind,
+  canRefuse,
   canUndo,
   cardPoints,
   handOf,
@@ -79,7 +80,7 @@ function evaluate(state: BuracoState, seat: number, attitude: Attitude) {
     );
     value += closest * 120;
   } else value += 150;
-  if (state.tookMorto[team]) value += 90;
+  value += state.mortosTaken[team] * (state.rules.mortoBonus ? 160 : 90);
   if (state.outSeat !== null) return value + 300;
   return value + (state.event.type === "morto" ? 0 : handValue(state.hands[seat], state, attitude));
 }
@@ -111,7 +112,7 @@ function layDown(state: BuracoState, attitude: Attitude, noise: number): Plan {
 
 const emptied = (before: BuracoState, after: BuracoState) => {
   const team = teamOf(before.turn);
-  return after.phase === "over" || (after.tookMorto[team] && !before.tookMorto[team]);
+  return after.phase === "over" || after.mortosTaken[team] > before.mortosTaken[team];
 };
 
 /** Melhor descida da vez, ou null se ela começou e não tem como chegar ao mínimo. */
@@ -185,11 +186,21 @@ function chooseDraw(state: BuracoState, difficulty: BuracoDifficulty): BuracoAct
   return best;
 }
 
+/** A primeira carta comprada não entra em jogo nem combina com a mão: trocar por outra só ajuda. */
+function isDeadweight(state: BuracoState, plan: Plan) {
+  const card = state.refusable!;
+  if (isWild(card) || plan.actions.some((action) => action.type === "meld" && action.cards.includes(card))) return false;
+  const hand = handOf(state);
+  const rest = hand.filter((held) => held !== card);
+  return handValue(hand, state, PATIENT) < handValue(rest, state, PATIENT);
+}
+
 /** Próximas jogadas do computador, em ordem. Pode vir só parte da vez; é só chamar de novo. */
 export function chooseCpuActions(state: BuracoState, difficulty: BuracoDifficulty): BuracoAction[] {
   if (state.phase === "draw") return [chooseDraw(state, difficulty)];
   const plan = planMelds(state, difficulty);
   if (!plan) return canUndo(state) ? [{ type: "undo" }] : [chooseDiscard(state, difficulty)];
+  if (canRefuse(state) && isDeadweight(state, plan)) return [{ type: "refuse" }];
   if (plan.actions.length) return plan.actions;
   return [chooseDiscard(state, difficulty)];
 }

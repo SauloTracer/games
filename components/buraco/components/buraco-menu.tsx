@@ -1,6 +1,8 @@
 "use client";
 
-import { Play, RotateCcw, Settings } from "lucide-react";
+import { ChevronDown, Play, RotateCcw, Settings } from "lucide-react";
+import { useState } from "react";
+import { BuracoRulesForm, BuracoRulesSummary } from "@/components/buraco/components/buraco-rules-form";
 import { VARIANTS, variantOf } from "@/components/buraco/game/engine";
 import type { BuracoDifficulty, BuracoMode, BuracoRules, BuracoSettings, BuracoVariant, Target } from "@/components/buraco/game/types";
 import { Segmented } from "@/components/game-layout";
@@ -19,6 +21,7 @@ type BuracoMenuProps = {
 export function BuracoMenu({ settings, canResume, onFieldChange, onRulesChange, onPlay, onResume, onSettings }: BuracoMenuProps) {
   const { t } = useLanguage();
   const variant = variantOf(settings.rules);
+  const [editing, setEditing] = useState(false);
   const secondary =
     "inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-4 text-[15px] font-semibold text-ink transition hover:bg-chip";
   const primary =
@@ -55,7 +58,7 @@ export function BuracoMenu({ settings, canResume, onFieldChange, onRulesChange, 
               onClick: () => onRulesChange(VARIANTS[value]),
             }))}
           />
-          <p className="min-h-10 max-w-md text-sm text-muted">{t(`buraco.menu.${variant ?? "custom"}Hint`)}</p>
+          <p className="max-w-md text-sm text-muted sm:min-h-10">{t(`buraco.menu.${variant ?? "custom"}Hint`)}</p>
         </div>
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-4">
           <div className={row}>
@@ -83,6 +86,24 @@ export function BuracoMenu({ settings, canResume, onFieldChange, onRulesChange, 
             />
           </div>
         </div>
+      </div>
+
+      <div className="flex w-full max-w-2xl flex-col gap-3 rounded-2xl border border-line bg-ground p-3 text-left sm:p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="font-semibold text-ink">
+            {t("buraco.menu.matchRules")} · {t(`buraco.variant.${variant ?? "custom"}`)}
+          </h2>
+          <button
+            type="button"
+            aria-expanded={editing}
+            onClick={() => setEditing(!editing)}
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-line-strong bg-surface px-3.5 text-sm font-semibold text-ink hover:bg-chip"
+          >
+            {t(editing ? "buraco.menu.closeRules" : "buraco.menu.customize")}
+            <ChevronDown size={16} aria-hidden="true" className={`transition-transform ${editing ? "rotate-180" : ""}`} />
+          </button>
+        </div>
+        {editing ? <BuracoRulesForm rules={settings.rules} onChange={onRulesChange} /> : <BuracoRulesSummary rules={settings.rules} />}
       </div>
 
       <div className="grid w-full max-w-sm gap-2.5">

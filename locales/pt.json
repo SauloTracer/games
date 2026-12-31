@@ -330,6 +330,17 @@
         ]
       },
       {
+        "title": "Anúncios da Playgama",
+        "body": "O Puzzled também exibe anúncios da Playgama, uma rede de anúncios para sites de jogos. Para entregar e medir os anúncios e evitar fraudes, a Playgama e os anunciantes parceiros dela podem receber dados técnicos da visita, como endereço IP, tipo de navegador e aparelho e a página aberta, e podem usar cookies ou identificadores parecidos. Esses dados são tratados conforme a política de privacidade da Playgama.",
+        "links": [
+          {
+            "label": "Política de Privacidade da Playgama",
+            "href": "https://playgama.com/confidential"
+          }
+        ],
+        "playgama": true
+      },
+      {
         "title": "Estatísticas de acesso",
         "body": "Usamos o Vercel Web Analytics para saber, de forma agregada, quais páginas são mais visitadas, de onde vêm as visitas e em que tipo de aparelho. Essa ferramenta não usa cookies e não identifica você individualmente.",
         "links": [
@@ -374,7 +385,8 @@
   "ads": {
     "recommendation": "Recomendação",
     "close": "Fechar anúncio",
-    "affiliate": "Recomendação · afiliado"
+    "affiliate": "Recomendação · afiliado",
+    "label": "Publicidade"
   },
   "sudoku": {
     "title": "Sudoku",

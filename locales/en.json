@@ -330,6 +330,17 @@
         ]
       },
       {
+        "title": "Playgama ads",
+        "body": "Puzzled also shows ads from Playgama, an ad network for game sites. To deliver and measure ads and prevent fraud, Playgama and its advertising partners may receive technical data about your visit, such as IP address, browser and device type and the page you opened, and may use cookies or similar identifiers. This data is processed under Playgama's privacy policy.",
+        "links": [
+          {
+            "label": "Playgama Privacy Policy",
+            "href": "https://playgama.com/confidential"
+          }
+        ],
+        "playgama": true
+      },
+      {
         "title": "Visit statistics",
         "body": "We use Vercel Web Analytics to learn, in aggregate, which pages are visited most, where visits come from and on which kind of device. This tool does not use cookies and does not identify you individually.",
         "links": [
@@ -374,7 +385,8 @@
   "ads": {
     "recommendation": "Recommendation",
     "close": "Close ad",
-    "affiliate": "Recommendation · affiliate"
+    "affiliate": "Recommendation · affiliate",
+    "label": "Advertisement"
   },
   "sudoku": {
     "title": "Sudoku",

@@ -2,11 +2,13 @@
 
 import { House, Settings, Share2, X } from "lucide-react";
 import { CardFan } from "@/components/buraco/components/buraco-card";
+import { BuracoRulesSummary } from "@/components/buraco/components/buraco-rules-form";
 import { BuracoMenu } from "@/components/buraco/components/buraco-menu";
 import { BuracoSettingsPanel } from "@/components/buraco/components/buraco-settings-panel";
 import { BuracoTable } from "@/components/buraco/components/buraco-table";
 import {
   arrangeMeld,
+  canRefuse,
   hasRequiredCanasta,
   isJoker,
   isVulnerable,
@@ -89,6 +91,7 @@ export function BuracoGame() {
       const base = !state.pile.length || state.pileBlocked ? "drawStock" : rules.pile === "free" ? "drawFree" : "drawJustified";
       return [eventText(), t(`buraco.hud.${base}`)].filter(Boolean).join(" ");
     }
+    if (canRefuse(state)) return t("buraco.hud.refuse");
     if (openingPending(state)) return fill(t("buraco.hud.openingPending"), { missing: openingMissing(state) });
     if (openingMissing(state) > 0) return t("buraco.hud.opening");
     return [eventText(), t("buraco.hud.play")].filter(Boolean).join(" ");
@@ -163,6 +166,7 @@ export function BuracoGame() {
               onAddTo={game.addTo}
               onDiscard={game.discard}
               onUndo={game.undo}
+              onRefuse={game.refuse}
               onSort={() => game.updateSettingsField("sort", settings.sort === "suit" ? "rank" : "suit")}
             />
           )
@@ -193,6 +197,12 @@ export function BuracoGame() {
                     </li>
                   ))}
                 </ul>
+                <details className="text-sm text-muted">
+                  <summary className="cursor-pointer py-1.5 font-semibold text-ink">{t("buraco.menu.matchRules")}</summary>
+                  <div className="pt-1.5">
+                    <BuracoRulesSummary rules={rules} />
+                  </div>
+                </details>
               </div>
             ) : null}
 

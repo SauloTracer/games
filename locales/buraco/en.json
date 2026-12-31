@@ -12,11 +12,14 @@
     "openHint": "Free discard pile, all cards visible, no sets. You need a clean canasta to go out.",
     "closedHint": "Only the top discard is visible and you must use it to take the pile. Sets are allowed and any canasta lets you go out.",
     "stblHint": "No sets and a clean canasta to go out. Closed pile, top card must be used, and only 2s are wild.",
-    "customHint": "Custom rules from Settings.",
+    "customHint": "Rules picked by you. Tap a ready-made style to go back to it.",
     "play": "Play",
     "resume": "Resume match",
     "newGame": "Start a new match",
-    "rules": "Rules and settings"
+    "rules": "Settings",
+    "matchRules": "Match rules",
+    "customize": "Change rules",
+    "closeRules": "Close rules"
   },
   "mode": {
     "solo": "1v1",
@@ -62,7 +65,7 @@
     "goOut": "To go out you need",
     "goOut_clean": "A clean canasta",
     "goOut_any": "Any canasta",
-    "jokers": "Jokers",
+    "jokers": "Jokers as wild cards",
     "jokersHint": "Adds four jokers to the deck. The 2s are always wild.",
     "royal": "Royal and ace-to-ace canastas",
     "royalHint": "A clean 13-card run is worth 500; 14 cards, ace to ace, is worth 1000.",
@@ -72,7 +75,23 @@
     "speed": "Computer speed",
     "normal": "Normal",
     "fast": "Fast",
-    "sound": "Sounds"
+    "sound": "Sounds",
+    "preset": "Start from a ready-made style",
+    "groupPile": "Discards and drawing",
+    "groupMelds": "Melds",
+    "groupMorto": "Dead hand",
+    "groupGoOut": "Going out and points",
+    "goOut_none": "No canasta",
+    "bothMortos": "One side can take both dead hands",
+    "bothMortosHint": "Whoever runs out of cards takes another dead hand while there is one. You can only go out once they are gone.",
+    "mortoPenalty": "Lose 100 points for missing the dead hand",
+    "mortoPenaltyHint": "Also applies to a dead hand taken on a discard that nobody got to play.",
+    "mortoBonus": "Earn 100 points per dead hand taken",
+    "mortoBonusHint": "Both dead hands are worth 200.",
+    "mortoToStock": "A dead hand becomes the stock when it runs out",
+    "mortoToStockHint": "When off, the round ends with the stock.",
+    "firstRefusal": "Swap the first card",
+    "firstRefusalHint": "Whoever opens the round can discard the first card drawn and draw another."
   },
   "seat": {
     "you": "You",
@@ -115,14 +134,16 @@
     "pile": "Discards",
     "pileEmpty": "Empty",
     "hand": "Your hand",
-    "addTo": "Add the selected cards to {cards}"
+    "addTo": "Add the selected cards to {cards}",
+    "mortosTaken": "took both dead hands"
   },
   "actions": {
     "draw": "Draw a card",
     "takePile": "Take the pile",
     "meld": "Lay down",
     "discard": "Discard",
-    "undo": "Undo"
+    "undo": "Undo",
+    "refuse": "Swap card"
   },
   "hud": {
     "yourTurn": "Your turn",
@@ -133,7 +154,8 @@
     "drawJustified": "Draw from the stock, or take the pile by using its top card.",
     "play": "Select cards to lay down, or a single one to discard.",
     "opening": "Your first melds must add up to 75 points.",
-    "openingPending": "{missing} points short of the minimum. Lay down more or undo."
+    "openingPending": "{missing} points short of the minimum. Lay down more or undo.",
+    "refuse": "Keep the card you drew or swap it for another. Then lay down or discard."
   },
   "event": {
     "draw": "{name} drew from the stock.",
@@ -144,7 +166,8 @@
     "discard": "{name} discarded the {card}.",
     "morto": "{name} took the dead hand!",
     "out": "{name} went out!",
-    "stockOut": "The stock ran out."
+    "stockOut": "The stock ran out.",
+    "refuse": "{name} refused the {card} and drew another."
   },
   "you": {
     "canasta": "Canasta!",
@@ -216,7 +239,7 @@
     "line5": "Seven or more cards make a canasta: 200 points if clean, 100 if dirty. A clean 13-card run is worth 500, and ace to ace, with 14, is worth 1000.",
     "line6": "With the must-use rule, you can only take the pile if its top card goes into a meld right away. With the free rule, just take it.",
     "line7": "The first player on each side to run out of cards takes a dead hand of 11 new cards. If the last card was laid down, that player keeps playing the same turn.",
-    "line8": "After that, the round ends when someone goes out with the required canasta. Going out is worth 100, missing the dead hand costs 100, and cards left in hand are subtracted."
+    "line8": "After that, the round ends when someone goes out with the required canasta, worth 100 points. Cards left in hand are subtracted. You choose in the rules how much a dead hand costs or earns, and whether one side can take both."
   },
   "layout": {
     "games": "Games",
@@ -229,5 +252,27 @@
     "settings": "Settings",
     "share": "Share",
     "menu": "Menu"
+  },
+  "rule": {
+    "pileOpen": "Open pile",
+    "pileClosed": "Closed pile",
+    "pile_free": "Free pile",
+    "pile_table": "Must use top card (hand or table)",
+    "pile_hand": "Must use top card (hand)",
+    "sets_none": "No sets",
+    "sets_aces": "Sets of aces",
+    "sets_all": "Sets allowed",
+    "goOut_clean": "Clean canasta to go out",
+    "goOut_any": "Any canasta to go out",
+    "goOut_none": "No canasta to go out",
+    "jokers": "Jokers",
+    "noJokers": "No jokers",
+    "oneMorto": "1 dead hand per side",
+    "bothMortos": "Can take 2 dead hands",
+    "morto": "Dead hand {points}",
+    "royal": "Royal and ace to ace",
+    "vulnerable": "75 minimum",
+    "firstRefusal": "Swap first card",
+    "stockEnds": "Round ends with stock"
   }
 }

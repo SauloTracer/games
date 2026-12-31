@@ -94,7 +94,7 @@ export function useBuracoGame() {
       } else if (next.event.type === "canasta") audio.playCanasta();
       else if (next.event.type === "morto") audio.playMorto();
       else if (next.event.type === "discard") audio.playDiscard();
-      else if (next.event.type === "draw" || next.event.type === "pile") audio.playDraw();
+      else if (["draw", "pile", "refuse"].includes(next.event.type)) audio.playDraw();
       else audio.playMeld();
     },
     [record, settings.soundEnabled],
@@ -274,6 +274,7 @@ export function useBuracoGame() {
     addTo,
     discard,
     undo: () => attempt({ type: "undo" }),
+    refuse: () => attempt({ type: "refuse" }),
     startGame,
     startNextRound,
     resumeGame,

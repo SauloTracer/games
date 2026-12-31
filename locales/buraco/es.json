@@ -12,11 +12,14 @@
     "openHint": "Pozo libre y todo a la vista, sin tríos. Para salir, la canasta debe ser limpia.",
     "closedHint": "Solo se ve la carta de arriba del pozo y hay que usarla para tomarlo. Valen los tríos y cualquier canasta sirve para salir.",
     "stblHint": "Sin tríos y con salida limpia. El pozo es cerrado, hay que usar la carta de arriba, y solo los 2 son comodines.",
-    "customHint": "Reglas personalizadas en Ajustes.",
+    "customHint": "Reglas elegidas por ti. Toca un tipo listo para volver a él.",
     "play": "Jugar",
     "resume": "Continuar partida",
     "newGame": "Empezar otra partida",
-    "rules": "Reglas y ajustes"
+    "rules": "Ajustes",
+    "matchRules": "Reglas de la partida",
+    "customize": "Cambiar reglas",
+    "closeRules": "Cerrar reglas"
   },
   "mode": {
     "solo": "1 vs. 1",
@@ -62,7 +65,7 @@
     "goOut": "Para salir hace falta",
     "goOut_clean": "Una canasta limpia",
     "goOut_any": "Cualquier canasta",
-    "jokers": "Jokers",
+    "jokers": "Jokers como comodines",
     "jokersHint": "Agrega cuatro jokers a la baraja. Los 2 siempre son comodines.",
     "royal": "Canasta real y de as a as",
     "royalHint": "La limpia de 13 cartas vale 500; la de 14, de as a as, vale 1000.",
@@ -72,7 +75,23 @@
     "speed": "Velocidad de la computadora",
     "normal": "Normal",
     "fast": "Rápida",
-    "sound": "Sonidos"
+    "sound": "Sonidos",
+    "preset": "Empezar con un tipo listo",
+    "groupPile": "Pozo y robo",
+    "groupMelds": "Juegos en la mesa",
+    "groupMorto": "Muerto",
+    "groupGoOut": "Salida y puntos",
+    "goOut_none": "Ninguna canasta",
+    "bothMortos": "La misma pareja puede tomar los dos muertos",
+    "bothMortosHint": "Quien se queda sin cartas toma otro muerto mientras haya. Solo se puede salir cuando se acaban.",
+    "mortoPenalty": "Pierde 100 puntos si no toma el muerto",
+    "mortoPenaltyHint": "También vale para el muerto tomado al descartar que nadie llegó a jugar.",
+    "mortoBonus": "Gana 100 puntos por muerto tomado",
+    "mortoBonusHint": "Con los dos muertos, son 200.",
+    "mortoToStock": "El muerto pasa a ser mazo cuando el mazo se acaba",
+    "mortoToStockHint": "Si está apagado, la ronda termina con el mazo.",
+    "firstRefusal": "Cambiar la primera carta",
+    "firstRefusalHint": "Quien abre la ronda puede enviar al pozo la primera carta robada y robar otra."
   },
   "seat": {
     "you": "Tú",
@@ -115,14 +134,16 @@
     "pile": "Pozo",
     "pileEmpty": "Vacío",
     "hand": "Tu mano",
-    "addTo": "Agregar las cartas marcadas a {cards}"
+    "addTo": "Agregar las cartas marcadas a {cards}",
+    "mortosTaken": "tomó los 2 muertos"
   },
   "actions": {
     "draw": "Robar del mazo",
     "takePile": "Tomar el pozo",
     "meld": "Bajar",
     "discard": "Descartar",
-    "undo": "Deshacer"
+    "undo": "Deshacer",
+    "refuse": "Cambiar carta"
   },
   "hud": {
     "yourTurn": "Tu turno",
@@ -133,7 +154,8 @@
     "drawJustified": "Roba del mazo o toma el pozo usando la carta de arriba.",
     "play": "Marca cartas para bajar o una sola para descartar.",
     "opening": "Tu primera bajada debe sumar 75 puntos.",
-    "openingPending": "Faltan {missing} puntos para el mínimo. Baja más o deshaz."
+    "openingPending": "Faltan {missing} puntos para el mínimo. Baja más o deshaz.",
+    "refuse": "Quédate con la carta robada o cámbiala por otra. Después, baja o descarta."
   },
   "event": {
     "draw": "{name} robó del mazo.",
@@ -144,7 +166,8 @@
     "discard": "{name} descartó {card}.",
     "morto": "¡{name} tomó el muerto!",
     "out": "¡{name} salió!",
-    "stockOut": "Se acabó el mazo."
+    "stockOut": "Se acabó el mazo.",
+    "refuse": "{name} rechazó {card} y robó otra."
   },
   "you": {
     "canasta": "¡Canasta!",
@@ -216,7 +239,7 @@
     "line5": "Siete cartas o más hacen una canasta: 200 puntos la limpia, 100 la sucia. La limpia de 13 cartas vale 500 y la de as a as, con 14, vale 1000.",
     "line6": "Con pozo justificado, solo puedes tomarlo si la carta de arriba entra enseguida en un juego. Con pozo libre, basta con querer.",
     "line7": "El primero de cada lado que se queda sin cartas toma el muerto, con 11 cartas nuevas. Si bajó la última carta, sigue jugando en el mismo turno.",
-    "line8": "Después del muerto, la ronda termina cuando alguien sale con la canasta exigida. Salir vale 100, no tomar el muerto cuesta 100 y las cartas en la mano se descuentan."
+    "line8": "Después del muerto, la ronda termina cuando alguien sale con la canasta exigida, lo que vale 100 puntos. Las cartas en la mano se descuentan. Cuánto resta o suma el muerto, y si se pueden tomar los dos, lo eliges en las reglas."
   },
   "layout": {
     "games": "Juegos",
@@ -229,5 +252,27 @@
     "settings": "Ajustes",
     "share": "Compartir",
     "menu": "Menú"
+  },
+  "rule": {
+    "pileOpen": "Pozo abierto",
+    "pileClosed": "Pozo cerrado",
+    "pile_free": "Pozo libre",
+    "pile_table": "Justificado (mano o mesa)",
+    "pile_hand": "Justificado (solo mano)",
+    "sets_none": "Sin tríos",
+    "sets_aces": "Tríos de ases",
+    "sets_all": "Con tríos",
+    "goOut_clean": "Sale con limpia",
+    "goOut_any": "Sale con cualquier canasta",
+    "goOut_none": "Sale sin canasta",
+    "jokers": "Con jokers",
+    "noJokers": "Sin jokers",
+    "oneMorto": "1 muerto por pareja",
+    "bothMortos": "Puede tomar 2 muertos",
+    "morto": "Muerto {points}",
+    "royal": "Real y as a as",
+    "vulnerable": "Mínimo de 75",
+    "firstRefusal": "Cambia la primera carta",
+    "stockEnds": "El fin del mazo cierra"
   }
 }

@@ -1,4 +1,4 @@
-import { isValidRules, isValidState, matchWinner, VARIANTS } from "@/components/buraco/game/engine";
+import { COMMON_RULES, isValidRules, isValidState, matchWinner, upgradeState, VARIANTS } from "@/components/buraco/game/engine";
 import type { BuracoRecord, BuracoSettings, BuracoState } from "@/components/buraco/game/types";
 
 const SETTINGS_KEY = "buraco-settings";
@@ -41,7 +41,8 @@ function write(key: string, value: unknown) {
 export function loadBuracoSettings(): BuracoSettings {
   const saved = (read(SETTINGS_KEY) ?? {}) as Partial<BuracoSettings>;
   const merged = { ...defaultBuracoSettings, ...saved };
-  return { ...merged, rules: isValidRules(saved.rules) ? saved.rules : defaultBuracoSettings.rules };
+  const rules = { ...COMMON_RULES, ...saved.rules };
+  return { ...merged, rules: isValidRules(rules) ? rules : defaultBuracoSettings.rules };
 }
 
 export const saveBuracoSettings = (settings: BuracoSettings) => write(SETTINGS_KEY, settings);
@@ -54,7 +55,7 @@ export const saveBuracoRecord = (record: BuracoRecord) => write(RECORD_KEY, reco
 
 /** Partida em andamento: são várias rodadas, então ela sobrevive a fechar a página. */
 export function loadBuracoGame(): BuracoState | null {
-  const saved = read(SAVE_KEY);
+  const saved = upgradeState(read(SAVE_KEY));
   return isValidState(saved) ? saved : null;
 }
 

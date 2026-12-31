@@ -1,9 +1,9 @@
 "use client";
 
-import { ArrowDownToLine, ArrowDownUp, Layers, Trash2, Undo2 } from "lucide-react";
+import { ArrowDownToLine, ArrowDownUp, Layers, RefreshCw, Trash2, Undo2 } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { BuracoCard, CARD_RATIO, CardBack, CardFan } from "@/components/buraco/components/buraco-card";
-import { canastaKind, canUndo, roundScore, sortHand, teamOf } from "@/components/buraco/game/engine";
+import { canastaKind, canRefuse, canUndo, roundScore, sortHand, teamOf } from "@/components/buraco/game/engine";
 import type { BuracoSort, BuracoState, Card, Meld, Seat, Team } from "@/components/buraco/game/types";
 import { useLanguage } from "@/components/language-provider";
 
@@ -24,6 +24,7 @@ type BuracoTableProps = {
   onAddTo: (meld: number) => void;
   onDiscard: () => void;
   onUndo: () => void;
+  onRefuse: () => void;
   onSort: () => void;
 };
 
@@ -69,7 +70,7 @@ export function BuracoTable(props: BuracoTableProps) {
           <p className="tabular-nums">
             {t("buraco.table.points").replace("{value}", String(score.cards + score.canastas))}
             {" · "}
-            {t(state.tookMorto[team] ? "buraco.table.mortoTaken" : "buraco.table.mortoPending")}
+            {t(`buraco.table.${["mortoPending", "mortoTaken", "mortosTaken"][state.mortosTaken[team]]}`)}
           </p>
         </div>
         <div className="mt-2 flex flex-wrap items-start gap-x-2.5 gap-y-2" style={{ minHeight: meldWidth * CARD_RATIO }}>
@@ -228,13 +229,17 @@ export function BuracoTable(props: BuracoTableProps) {
                 icon={<Trash2 size={18} />}
                 label={t("buraco.actions.discard")}
               />
-              <TableButton
-                primary={false}
-                onClick={props.onUndo}
-                disabled={!playing || !canUndo(state)}
-                icon={<Undo2 size={18} />}
-                label={t("buraco.actions.undo")}
-              />
+              {playing && canRefuse(state) ? (
+                <TableButton primary={false} onClick={props.onRefuse} icon={<RefreshCw size={18} />} label={t("buraco.actions.refuse")} />
+              ) : (
+                <TableButton
+                  primary={false}
+                  onClick={props.onUndo}
+                  disabled={!playing || !canUndo(state)}
+                  icon={<Undo2 size={18} />}
+                  label={t("buraco.actions.undo")}
+                />
+              )}
             </>
           )}
         </div>
@@ -419,7 +424,7 @@ function TableButton({
       }`}
       style={{ touchAction: "manipulation" }}
     >
-      <span aria-hidden="true" className="shrink-0">
+      <span aria-hidden="true" className="shrink-0 max-[359px]:hidden">
         {icon}
       </span>
       {label}

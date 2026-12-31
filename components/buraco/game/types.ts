@@ -22,7 +22,7 @@ export type PileRule = "free" | "table" | "hand";
 /** Trincas permitidas: nenhuma, só de ás ou de qualquer valor. */
 export type SetsRule = "none" | "aces" | "all";
 /** Canastra exigida para bater e encerrar a rodada. */
-export type GoOutRule = "clean" | "any";
+export type GoOutRule = "clean" | "any" | "none";
 /** Pontos para vencer; 0 é partida de uma rodada só. */
 export type Target = 0 | 1500 | 3000;
 
@@ -32,6 +32,16 @@ export type BuracoRules = {
   pileVisible: boolean;
   sets: SetsRule;
   goOut: GoOutRule;
+  /** A mesma dupla pode pegar os dois mortos. */
+  bothMortos: boolean;
+  /** Terminar a rodada sem ter jogado com um morto custa 100 pontos. */
+  mortoPenalty: boolean;
+  /** Cada morto pego e jogado soma 100 pontos. */
+  mortoBonus: boolean;
+  /** Quando o monte acaba, um morto que ninguém pegou vira o novo monte. */
+  mortoToStock: boolean;
+  /** Quem abre a rodada pode recusar a primeira carta e comprar outra. */
+  firstRefusal: boolean;
   /** Quatro curingões além dos 2. */
   jokers: boolean;
   /** Canastra real (500) e de ás a ás (1000). */
@@ -52,6 +62,7 @@ export type Meld = {
 export type BuracoEvent =
   | { type: "deal"; seat: Seat }
   | { type: "draw"; seat: Seat }
+  | { type: "refuse"; seat: Seat; card: Card }
   | { type: "pile"; seat: Seat; count: number }
   | { type: "meld"; seat: Seat }
   | { type: "add"; seat: Seat }
@@ -73,9 +84,10 @@ export type BuracoState = {
   pile: Card[];
   mortos: Card[][];
   melds: [Meld[], Meld[]];
-  tookMorto: [boolean, boolean];
-  /** Quem pegou o morto na batida indireta e ainda não jogou com ele. */
-  idleMorto: [Seat | null, Seat | null];
+  /** Quantos mortos cada dupla já pegou. */
+  mortosTaken: [number, number];
+  /** Quem pegou um morto na batida indireta e ainda não jogou com ele. */
+  idleMortos: Seat[];
   scores: [number, number];
   round: number;
   starter: Seat;
@@ -87,6 +99,8 @@ export type BuracoState = {
   pileBlocked: boolean;
   /** Carta única do lixo que acabou de ser pega e não pode voltar direto para ele. */
   returnBlocked: Card | null;
+  /** Primeira carta da rodada, que quem abriu ainda pode recusar. */
+  refusable: Card | null;
   undo: TurnSnapshot[];
   /** Cartas compradas ou baixadas na vez mais recente, para destacar na tela. */
   fresh: Card[];
@@ -100,6 +114,7 @@ export type MeldUse = { cards: Card[]; meld?: number };
 
 export type BuracoAction =
   | { type: "draw" }
+  | { type: "refuse" }
   | { type: "pile"; use?: MeldUse }
   | ({ type: "meld" } & MeldUse)
   | { type: "discard"; card: Card }

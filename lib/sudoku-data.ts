@@ -22,3 +22,13 @@ export function getRandomPuzzle(difficulty: Difficulty) {
     rating: sample[1],
   };
 }
+
+/** Os primeiros `count` de cada dificuldade (os conjuntos já vêm embaralhados). */
+export function samplePuzzles(count: number) {
+  return {
+    easy: puzzlesByDifficulty.easy.slice(0, count),
+    medium: puzzlesByDifficulty.medium.slice(0, count),
+    hard: puzzlesByDifficulty.hard.slice(0, count),
+    expert: puzzlesByDifficulty.expert.slice(0, count),
+  };
+}

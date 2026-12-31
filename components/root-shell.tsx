@@ -9,6 +9,10 @@ import "@/app/globals.css";
 /** Conta do Google AdSense (a mesma do ads.txt). */
 export const ADSENSE_CLIENT = "ca-pub-8041117169271031";
 
+/** Vai no <head>: o evento pode disparar antes de o React carregar, e só dispara uma vez. */
+const INSTALL_PROMPT_SCRIPT =
+  'addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__puzzledInstallPrompt=e;dispatchEvent(new Event("puzzled-install"))})';
+
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
   weight: ["600", "800"],
@@ -32,6 +36,7 @@ export function RootShell({ language, children }: { language: Language; children
   return (
     <html lang={htmlLang[language]} className={`${display.variable} ${sans.variable}`}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: INSTALL_PROMPT_SCRIPT }} />
         {/* Verificação do site e anúncios automáticos do AdSense. Script puro (não next/script),
             porque o AdSense não aceita o atributo data-nscript que o next/script adiciona. */}
         <meta name="google-adsense-account" content={ADSENSE_CLIENT} />

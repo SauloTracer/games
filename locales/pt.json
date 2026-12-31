@@ -43,6 +43,23 @@
     "kakuro": "Kakuro",
     "reviewBoard": "Revisar tabuleiro"
   },
+  "install": {
+    "action": "Instalar app",
+    "short": "Instalar",
+    "cardTitle": "Puzzled no seu celular",
+    "cardBody": "Abra como aplicativo e jogue até sem internet.",
+    "guideTitle": "Instalar o Puzzled",
+    "ios": {
+      "step1": "Toque em Compartilhar. No Safari mais novo, ele fica dentro do botão com três pontos.",
+      "step2": "Escolha \"Adicionar à Tela de Início\".",
+      "step3": "Toque em \"Adicionar\". O Puzzled aparece junto dos seus aplicativos."
+    },
+    "android": {
+      "step1": "Abra o menu do navegador.",
+      "step2": "Escolha \"Instalar\" ou \"Adicionar à tela inicial\".",
+      "step3": "Confirme. O Puzzled aparece junto dos seus aplicativos."
+    }
+  },
   "home": {
     "title": "Jogos clássicos para manter a mente afiada.",
     "description": "Mais de 20 jogos de lógica e de reflexo em um só lugar, com guias de estratégia para você jogar cada vez melhor.",
@@ -281,7 +298,7 @@
   "privacy": {
     "title": "Política de Privacidade",
     "description": "Esta página explica quais dados o Puzzled (puzzled.com.br) usa, por que usa, quem mais pode receber esses dados (como o Google, que exibe anúncios no site) e como você pode controlá-los.",
-    "updated": "Última atualização: 18 de dezembro de 2026",
+    "updated": "Última atualização: 31 de dezembro de 2026",
     "contactLink": "Falar sobre privacidade",
     "sections": [
       {
@@ -294,7 +311,8 @@
         "items": [
           "idioma escolhido no seletor do site;",
           "ajustes de cada jogo (dificuldade, tamanho do tabuleiro, som e similares);",
-          "partidas em andamento, recordes, rankings locais e o último resultado."
+          "partidas em andamento, recordes, rankings locais e o último resultado;",
+          "se você instalar o Puzzled como aplicativo, uma cópia dos jogos, para jogar sem internet."
         ],
         "note": "Esses dados ficam só no dispositivo e no navegador onde você jogou e não são enviados para os nossos servidores."
       },

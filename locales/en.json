@@ -43,6 +43,23 @@
     "kakuro": "Kakuro",
     "reviewBoard": "Review board"
   },
+  "install": {
+    "action": "Install app",
+    "short": "Install",
+    "cardTitle": "Puzzled on your phone",
+    "cardBody": "Open it like an app and play even offline.",
+    "guideTitle": "Install Puzzled",
+    "ios": {
+      "step1": "Tap Share. In newer Safari versions, it is inside the three-dot button.",
+      "step2": "Choose \"Add to Home Screen\".",
+      "step3": "Tap \"Add\". Puzzled shows up next to your apps."
+    },
+    "android": {
+      "step1": "Open the browser menu.",
+      "step2": "Choose \"Install\" or \"Add to Home screen\".",
+      "step3": "Confirm. Puzzled shows up next to your apps."
+    }
+  },
   "home": {
     "title": "Classic games to keep your mind sharp.",
     "description": "Over 20 logic and reflex games under one roof, with strategy guides to help you play better every time.",
@@ -281,7 +298,7 @@
   "privacy": {
     "title": "Privacy Policy",
     "description": "This page explains what data Puzzled (puzzled.com.br) uses, why, who else may receive it (such as Google, which serves ads on the site) and how you can control it.",
-    "updated": "Last updated: December 18, 2026",
+    "updated": "Last updated: December 31, 2026",
     "contactLink": "Contact us about privacy",
     "sections": [
       {
@@ -294,7 +311,8 @@
         "items": [
           "the language chosen in the site selector;",
           "each game's settings (difficulty, board size, sound and similar);",
-          "games in progress, best scores, local rankings and the latest result."
+          "games in progress, best scores, local rankings and the latest result;",
+          "if you install Puzzled as an app, a copy of the games, so you can play offline."
         ],
         "note": "This data stays only on the device and browser where you played and is not sent to our servers."
       },

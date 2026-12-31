@@ -1,11 +1,14 @@
 "use client";
 
+import { Download } from "lucide-react";
 import { LocalizedLink as Link } from "@/components/localized-link";
+import { useInstallApp } from "@/components/install-app";
 import { useLanguage } from "@/components/language-provider";
 import { PuzzleLogo } from "@/components/puzzle-logo";
 
 export function SiteFooter() {
   const { t } = useLanguage();
+  const { mode: installMode, install } = useInstallApp();
 
   const columns = [
     {
@@ -53,6 +56,16 @@ export function SiteFooter() {
             <span className="font-display text-2xl font-extrabold tracking-[0.02em]">PUZZLED</span>
           </Link>
           <p className="text-sm leading-relaxed">{t("chrome.tagline")}</p>
+          {installMode !== "none" ? (
+            <button
+              type="button"
+              onClick={() => void install()}
+              className="inline-flex h-11 items-center gap-2 self-start rounded-[10px] border border-white/30 px-4 text-sm font-semibold text-white transition hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
+            >
+              <Download size={16} aria-hidden="true" />
+              {t("install.action")}
+            </button>
+          ) : null}
         </div>
 
         <nav aria-label={t("chrome.footerNav")} className="flex flex-wrap gap-12 text-sm">

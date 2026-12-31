@@ -49,18 +49,13 @@ export function SlideThumb() {
 }
 
 export function TetrisThumb() {
-  const tiles = (cells: Array<[number, number]>, fill: string, ink: string) =>
-    cells.map(([x, y]) => (
-      <g key={`${x}-${y}`}>
-        <rect x={x} y={y} width="20" height="20" rx="6" fill={fill} />
-        <circle cx={x + 10} cy={y + 10} r="3" fill={ink} stroke="none" />
-      </g>
-    ));
+  const squares = (cells: Array<[number, number]>) =>
+    cells.map(([x, y]) => <rect key={`${x}-${y}`} x={x} y={y} width="20" height="20" />);
   return (
     <svg aria-hidden="true" className={svgClass} width="120" height="110" viewBox="0 0 120 110" stroke="#0B2A3A" strokeWidth="2.5">
-      {tiles([[10, 80], [30, 80], [50, 80], [30, 60]], "#FFE27A", "#0B2A3A")}
-      {tiles([[70, 80], [90, 80], [90, 60], [90, 40]], "#FFFFFF", "#0B2A3A")}
-      {tiles([[40, 10], [60, 10], [40, 30], [60, 30]], "#16233F", "#FFFFFF")}
+      <g fill="#FFE27A">{squares([[10, 80], [30, 80], [50, 80], [30, 60]])}</g>
+      <g fill="#FFFFFF">{squares([[70, 80], [90, 80], [90, 60], [90, 40]])}</g>
+      <g fill="#16233F">{squares([[40, 10], [60, 10], [40, 30], [60, 30]])}</g>
     </svg>
   );
 }

@@ -2,6 +2,7 @@
 
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { useLanguage } from "@/components/language-provider";
+import { PlaygamaSlot } from "@/components/playgama-slot";
 import type { Article } from "@/lib/articles";
 import { getArticlePresentation, getLocalizedHabitArticle } from "@/lib/article-presentation";
 
@@ -148,6 +149,7 @@ export function ArticlePageContent({ article }: { article: Article }) {
           {presentation.callToActionLabel}
         </Link>
       </footer>
+      <PlaygamaSlot placement="content" className="mt-10" />
     </article>
   );
 }

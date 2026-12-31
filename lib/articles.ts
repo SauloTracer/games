@@ -332,38 +332,38 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "historia-do-tetris",
-    title: "A história do Tetris: peças, pressão e uma ideia que encaixou no mundo",
+    slug: "historia-dos-jogos-de-blocos-em-queda",
+    title: "A história dos jogos de blocos em queda: peças, pressão e uma ideia que encaixou no mundo",
     description:
-      "Conheça a origem do Tetris, por que os tetrominós funcionam tão bem e como o jogo virou um dos símbolos mais duradouros da cultura dos games.",
+      "Conheça a origem dos jogos de blocos em queda, por que os tetrominós funcionam tão bem e como o gênero virou um dos símbolos mais duradouros da cultura dos games.",
     category: "História dos jogos",
     publishedAt: "2026-04-09",
-    updatedAt: "2026-04-09",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["história do tetris", "tetrominós", "jogos clássicos", "puzzle de ação", "arcade"],
+    keywords: ["jogos de blocos em queda", "tetrominós", "jogos clássicos", "puzzle de ação", "arcade"],
     callToAction: {
-      href: "/tetris",
-      label: "Jogar Tetris",
+      href: "/falling-blocks",
+      label: "Jogar Blocos em queda",
     },
     sections: [
       {
         heading: "A força dos tetrominós",
         paragraphs: [
-          "Tetris é construído com tetrominós, formas feitas por quatro quadrados conectados. Elas caem em uma matriz, podem ser movidas e rotacionadas, e desaparecem quando completam linhas. A regra cabe em uma frase; a pressão nasce porque o jogo não espera o jogador terminar de pensar.",
+          "O jogo é construído com tetrominós, formas geométricas feitas por quatro quadrados conectados. Elas caem em uma matriz, podem ser movidas e rotacionadas, e desaparecem quando completam linhas. A regra cabe em uma frase; a pressão nasce porque o jogo não espera o jogador terminar de pensar.",
           "O brilho do design está no conflito entre geometria e tempo. Uma peça ruim pode virar oportunidade se preparar uma cavidade correta. Uma peça esperada pode chegar tarde demais. A pontuação recompensa limpar linhas, mas a sobrevivência exige manter o poço organizado.",
         ],
       },
       {
         heading: "De experimento a fenômeno",
         paragraphs: [
-          "Criado nos anos 1980, Tetris circulou por computadores, arcades, consoles e portáteis. Sua identidade não dependia de personagens ou cenários; bastavam peças caindo, uma grade e a vontade imediata de consertar o espaço vazio.",
+          "O gênero nasceu nos anos 1980 e circulou por computadores, arcades, consoles e portáteis. Sua identidade não dependia de personagens ou cenários; bastavam peças caindo, uma grade e a vontade imediata de consertar o espaço vazio.",
           "Essa portabilidade ajudou o jogo a cruzar fronteiras técnicas e culturais. Mesmo com variações de regras, velocidade, rotação e pontuação, a experiência central continua reconhecível: organizar o caos antes que ele alcance o topo.",
         ],
       },
       {
         heading: "O que aprender jogando",
         paragraphs: [
-          "Tetris treina antecipação. A fila de próximas peças permite planejar; o hold permite guardar uma peça crítica; o hard drop troca margem de erro por velocidade. Quanto maior o nível, mais o jogador precisa decidir com antecedência.",
+          "Encaixar blocos em queda treina antecipação. A fila de próximas peças permite planejar; o hold permite guardar uma peça crítica; o hard drop troca margem de erro por velocidade. Quanto maior o nível, mais o jogador precisa decidir com antecedência.",
           "Na versão do Puzzled, o objetivo é manter esse ciclo legível: mover, rotacionar, limpar linhas, observar a próxima peça e recuperar a estrutura depois de um erro. Uma partida curta já mostra por que o jogo permanece intenso depois de décadas.",
         ],
       },
@@ -507,32 +507,32 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "historia-do-ligue-4",
-    title: "A história do Ligue 4: quatro peças em linha e um jogo que a matemática resolveu",
+    slug: "historia-do-quatro-em-linha",
+    title: "A história do Quatro em linha: quatro peças em linha e um jogo que a matemática resolveu",
     description:
-      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Ligue 4 e as ideias de estratégia que fazem diferença em cada partida.",
+      "De brinquedo de tabuleiro dos anos 1970 a jogo resolvido por computador: conheça a origem do Quatro em linha e as ideias de estratégia que fazem diferença em cada partida.",
     category: "História dos jogos",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-31",
     readingMinutes: 6,
-    keywords: ["história do ligue 4", "ligue 4", "estratégia ligue 4", "quatro em linha", "jogo resolvido"],
+    keywords: ["história do quatro em linha", "quatro em linha", "estratégia quatro em linha", "jogo resolvido"],
     callToAction: {
-      href: "/ligue4",
-      label: "Jogar Ligue 4",
+      href: "/four-in-a-row",
+      label: "Jogar Quatro em linha",
     },
     sections: [
       {
         heading: "Uma ideia antiga em uma grade vertical",
         paragraphs: [
-          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Ligue 4 pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
+          "Jogos de alinhar peças são muito antigos: o jogo da velha, o gomoku e várias brincadeiras de tabuleiro pedem que o jogador forme uma linha antes do adversário. O Quatro em linha pega essa ideia e acrescenta uma regra simples que muda tudo: a grade fica em pé, e cada peça cai até a casa livre mais baixa da coluna escolhida.",
           "Essa gravidade reduz as escolhas a sete colunas por jogada, mas cria um problema novo. Não basta ver onde você quer jogar; é preciso pensar em qual casa ficará disponível depois. Uma jogada inocente pode abrir, logo acima, exatamente a casa de que o adversário precisava.",
         ],
       },
       {
         heading: "Do brinquedo de 1974 aos computadores",
         paragraphs: [
-          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes diferentes. Em português, o jogo ficou conhecido como Ligue 4, Lig 4 ou simplesmente quatro em linha; em espanhol, é o Cuatro en raya.",
-          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Ligue 4 é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
+          "A versão moderna, com 7 colunas, 6 linhas e peças de duas cores, foi lançada como brinquedo em 1974 e se espalhou pelo mundo com nomes comerciais diferentes. O nome descritivo é o mesmo em várias línguas: quatro em linha em português, four in a row em inglês e cuatro en raya em espanhol.",
+          "Em 1988, o jogo ganhou um capítulo curioso na história da computação. James D. Allen e Victor Allis, trabalhando de forma independente com poucas semanas de diferença, mostraram que o Quatro em linha é um jogo resolvido: com jogadas perfeitas, quem começa sempre consegue vencer, desde que a primeira peça vá para a coluna do meio. Começar em outra coluna permite ao adversário empatar ou até ganhar.",
           "Isso não tira a graça do jogo. Saber que existe uma vitória perfeita é bem diferente de encontrá-la no meio da partida, quando o tabuleiro tem trilhões de posições possíveis e cada peça mexe com várias linhas ao mesmo tempo.",
         ],
       },
@@ -546,7 +546,7 @@ export const articles: Article[] = [
       {
         heading: "Ameaças, ameaças duplas e a casa de baixo",
         paragraphs: [
-          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Ligue 4 é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
+          "Uma ameaça é uma linha com três peças suas e uma casa vazia. Se essa casa já estiver disponível, o adversário precisa bloquear na hora. A jogada mais forte do Quatro em linha é criar duas ameaças ao mesmo tempo: o adversário só consegue bloquear uma, e a outra vira vitória.",
           "Igualmente importante é olhar para baixo. Se o adversário tem uma ameaça esperando em uma casa que ainda está no ar, nunca jogue na casa logo abaixo dela, porque você estaria entregando o apoio da peça vencedora. Muitas partidas são decididas assim: o tabuleiro vai enchendo, e alguém é obrigado a jogar justamente embaixo da ameaça do outro.",
         ],
       },

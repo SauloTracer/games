@@ -1,5 +1,5 @@
 import { absoluteUrl, htmlLang, SITE_URL, type Language } from "@/lib/i18n";
-import { getPageText } from "@/lib/page-meta";
+import { getPageText, pagePaths } from "@/lib/page-meta";
 
 /**
  * Peças compartilhadas pelas páginas em components/pages/*. Cada página fica em um arquivo
@@ -15,12 +15,12 @@ const gameNames: Record<"sudoku" | "snake" | "slide" | "tetris" | "boxes" | "mem
   "sudoku-diagonal": { pt: "Sudoku Diagonal", en: "Diagonal Sudoku", es: "Sudoku Diagonal" },
   snake: { pt: "Snake", en: "Snake", es: "Snake" },
   slide: { pt: "Racha Cuca | Slide Puzzle", en: "Sliding Puzzle", es: "Rompecabezas deslizante" },
-  tetris: { pt: "Tetris", en: "Tetris", es: "Tetris" },
+  tetris: { pt: "Blocos em queda", en: "Falling Blocks", es: "Bloques en caída" },
   boxes: { pt: "Empurra Caixas", en: "Box Pusher", es: "Empuja Cajas" },
   memory: { pt: "Jogo da memória", en: "Memory Game", es: "Juego de memoria" },
   "2048": { pt: "2048", en: "2048", es: "2048" },
   wordsearch: { pt: "Caça-palavras", en: "Word Search", es: "Sopa de letras" },
-  ligue4: { pt: "Ligue 4", en: "Four in a Row", es: "Cuatro en raya" },
+  ligue4: { pt: "Quatro em linha", en: "Four in a Row", es: "Cuatro en raya" },
   minesweeper: { pt: "Campo minado", en: "Minesweeper", es: "Buscaminas" },
   paddle: { pt: "Rebatida", en: "Paddle Rally", es: "Rebote" },
   senha: { pt: "Senha", en: "Color Code", es: "Código de colores" },
@@ -51,7 +51,7 @@ export function GameJsonLd({ game, language }: { game: keyof typeof gameNames; l
         "@type": "Game",
         name: gameNames[game][language],
         description: getPageText(game, language).description,
-        url: absoluteUrl(`/${game}`, language),
+        url: absoluteUrl(pagePaths[game], language),
         inLanguage: htmlLang[language],
         applicationCategory: "Game",
         operatingSystem: "All",

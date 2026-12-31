@@ -114,7 +114,7 @@ export function ContinueStrip() {
           </Link>
         ) : null}
         {progress.tetris ? (
-          <Link href="/tetris" className={itemClass}>
+          <Link href="/falling-blocks" className={itemClass}>
             <Dot className="bg-tetris" />
             {fill(t("home.continueTetris"), { score: number(progress.tetris) })}
           </Link>

@@ -1,5 +1,6 @@
 import type { TetrisRankingEntry, TetrisSettings } from "@/components/tetris/game/types";
 
+// As chaves mantêm o nome antigo do jogo para não perder os recordes já salvos.
 const SETTINGS_KEY = "tetris-settings";
 const HIGH_SCORE_KEY = "tetris-high-score";
 const RANKING_KEY = "tetris-ranking";

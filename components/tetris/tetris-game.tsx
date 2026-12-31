@@ -20,7 +20,8 @@ import { TetrisCanvas } from "@/components/tetris/components/tetris-canvas";
 import { TetrisHud, TetrisQueue, TetrisRanking } from "@/components/tetris/components/tetris-hud";
 import { TetrisMenu } from "@/components/tetris/components/tetris-menu";
 import { TetrisSettingsPanel } from "@/components/tetris/components/tetris-settings-panel";
-import { getPieceMatrix, TETROMINO_COLORS } from "@/components/tetris/game/tetrominos";
+import { BlockTile } from "@/components/tetris/components/block-tile";
+import { getPieceMatrix } from "@/components/tetris/game/tetrominos";
 import type { TetrominoType } from "@/components/tetris/game/types";
 import { useTetrisGame } from "@/components/tetris/hooks/use-tetris-game";
 
@@ -57,15 +58,10 @@ function CompactPiece({
           const row = Math.floor(index / width);
           const column = index % width;
           const filled = matrix[minRow + row]?.[minColumn + column] === 1;
-          return (
-            <span
-              key={index}
-              className="h-2.5 w-2.5 rounded-[0.2rem]"
-              style={{
-                background: filled ? TETROMINO_COLORS[type] : "rgba(255,255,255,0.04)",
-                opacity: filled ? 1 : 0.25,
-              }}
-            />
+          return filled ? (
+            <BlockTile key={index} type={type} className="h-2.5 w-2.5" />
+          ) : (
+            <span key={index} className="h-2.5 w-2.5" />
           );
         })}
       </div>

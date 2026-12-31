@@ -1,7 +1,7 @@
 import type { CellState, NonogramPuzzle, NonogramSize } from "@/components/nonogram/game/types";
 
 /**
- * Lógica do Nonograma (Picross).
+ * Lógica do Nonograma.
  *
  * Os puzzles são gerados a partir de uma semente: sorteamos uma figura e só aceitamos as que
  * um resolvedor linha a linha consegue completar sozinho. Isso garante solução única e que

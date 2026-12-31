@@ -214,7 +214,7 @@ export function FloodGame() {
           </PanelCard>
         }
         below={
-          <GameFooter ns="flood" articleSlug="historia-do-flood-it">
+          <GameFooter ns="flood" articleSlug="historia-dos-jogos-de-inundar-cores">
             <HowToRow
               keys={
                 <>

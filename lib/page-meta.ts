@@ -149,9 +149,9 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   slide: {
     pt: {
-      title: "Racha Cuca online | Slide Puzzle grátis | Puzzled",
+      title: "Quebra-cabeça deslizante online | Jogo grátis | Puzzled",
       description:
-        "Jogue Racha Cuca online grátis. Deslize peças numeradas, organize o tabuleiro em ordem crescente e tente concluir o Slide Puzzle em menos movimentos.",
+        "Jogue Quebra-cabeça deslizante online grátis. Deslize peças numeradas, organize o tabuleiro em ordem crescente e tente concluir em menos movimentos.",
       ogDescription: "Um quebra-cabeça deslizante de números para treinar ordem, espaço, planejamento e tempo.",
     },
     en: {
@@ -369,22 +369,22 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   lights: {
     pt: {
-      title: "Apague as luzes online | Lights Out grátis | Puzzled",
+      title: "Apague as luzes online | Puzzle de lógica grátis | Puzzled",
       description:
         "Jogue Apague as luzes online grátis. Toque em uma casa para inverter ela e as vizinhas, apague todas as luzes e tente resolver no menor número de toques.",
-      ogDescription: "O clássico Lights Out no navegador: toda fase tem solução, com dica, recordes e tabuleiros de 3x3 a 7x7.",
+      ogDescription: "O clássico das luzes no navegador: toda fase tem solução, com dica, recordes e tabuleiros de 3x3 a 7x7.",
     },
     en: {
-      title: "Online Lights Out | Free logic puzzle | Puzzled",
+      title: "Turn Off the Lights online | Free logic puzzle | Puzzled",
       description:
-        "Play Lights Out online for free. Tap a cell to flip it and its neighbors, switch every light off and try to finish in the fewest taps.",
-      ogDescription: "The classic Lights Out in your browser: every level is solvable, with hints, records and boards from 3x3 to 7x7.",
+        "Play Turn Off the Lights online for free. Tap a cell to flip it and its neighbors, switch every light off and try to finish in the fewest taps.",
+      ogDescription: "The classic light puzzle in your browser: every level is solvable, with hints, records and boards from 3x3 to 7x7.",
     },
     es: {
-      title: "Apaga las luces online | Lights Out gratis | Puzzled",
+      title: "Apaga las luces online | Puzzle de lógica gratis | Puzzled",
       description:
         "Juega Apaga las luces online gratis. Toca una casilla para invertirla junto con sus vecinas, apaga todas las luces e intenta terminar con la menor cantidad de toques.",
-      ogDescription: "El clásico Lights Out en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
+      ogDescription: "El clásico de las luces en el navegador: todos los niveles tienen solución, con pistas, récords y tableros de 3x3 a 7x7.",
     },
   },
   solitaire: {
@@ -409,21 +409,21 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
   },
   nonogram: {
     pt: {
-      title: "Nonograma online grátis | Picross | Puzzled",
+      title: "Nonograma online grátis | Jogo de lógica | Puzzled",
       description:
-        "Jogue Nonograma (Picross) online grátis. Use as pistas de linhas e colunas para pintar as casas certas e revelar a figura, em tabuleiros 5x5, 10x10 e 15x15 e com desafio do dia.",
+        "Jogue Nonograma online grátis. Use as pistas de linhas e colunas para pintar as casas certas e revelar a figura, em tabuleiros 5x5, 10x10 e 15x15 e com desafio do dia.",
       ogDescription: "Puzzles de lógica com solução única: pinte as casas certas e revele a figura escondida.",
     },
     en: {
-      title: "Free online Nonogram | Picross | Puzzled",
+      title: "Free online Nonogram | Logic puzzle | Puzzled",
       description:
-        "Play Nonogram (Picross) online for free. Use the row and column clues to fill the right cells and reveal the picture, on 5x5, 10x10 and 15x15 boards with a daily challenge.",
+        "Play Nonogram online for free. Use the row and column clues to fill the right cells and reveal the picture, on 5x5, 10x10 and 15x15 boards with a daily challenge.",
       ogDescription: "Logic puzzles with a unique solution: fill the right cells and reveal the hidden picture.",
     },
     es: {
-      title: "Nonograma online gratis | Picross | Puzzled",
+      title: "Nonograma online gratis | Juego de lógica | Puzzled",
       description:
-        "Juega Nonograma (Picross) online gratis. Usa las pistas de filas y columnas para pintar las casillas correctas y revelar la figura, en tableros de 5x5, 10x10 y 15x15 y con desafío del día.",
+        "Juega Nonograma online gratis. Usa las pistas de filas y columnas para pintar las casillas correctas y revelar la figura, en tableros de 5x5, 10x10 y 15x15 y con desafío del día.",
       ogDescription: "Puzzles de lógica con solución única: pinta las casillas correctas y revela la figura escondida.",
     },
   },
@@ -747,12 +747,12 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
 
 /** Palavras-chave em português (as páginas já existiam assim). */
 const ptKeywords: Partial<Record<PageKey, string[]>> = {
-  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "racha cuca", "slide puzzle", "blocos em queda", "tutoriais de sudoku"],
+  home: ["Puzzled", "jogos online", "sudoku online", "snake online", "quebra-cabeça deslizante", "blocos em queda", "tutoriais de sudoku"],
   sudoku: ["sudoku", "free sudoku online", "math game", "numbers game", "organize os números", "técnicas de sudoku"],
   "killer-sudoku": ["killer sudoku", "killer sudoku online", "sudoku de soma", "sudoku com gaiolas", "regra dos 45"],
   "sudoku-diagonal": ["sudoku diagonal", "sudoku x", "sudoku diagonal online", "variante de sudoku"],
   snake: ["play snake", "jogo da cobra", "jogo da cobrinha", "serpente", "jogue snake gratis", "snake online gratis"],
-  slide: ["Racha Cuca", "puzzle", "slide", "numbers game", "organize os números", "quebra-cabeça deslizante"],
+  slide: ["quebra-cabeça deslizante", "slide puzzle", "jogo dos números", "organize os números", "puzzle de peças"],
   tetris: ["blocos em queda", "jogo de blocos", "jogo de encaixar peças", "puzzle de ação", "jogos clássicos"],
   boxes: ["sokoban online", "empurra caixas", "jogo de empurrar caixas", "puzzle de lógica", "sokoban grátis"],
   memory: ["jogo da memória", "jogo da memória online", "jogo de pares", "memória", "concentração", "jogo de cartas"],
@@ -763,13 +763,13 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   paddle: ["jogo de raquete", "jogo de pingue-pongue", "tênis de mesa online", "jogo para 2 jogadores", "jogos clássicos de fliperama"],
   senha: ["jogo da senha", "senha de cores", "adivinhar cores", "jogo de dedução", "jogo de lógica online"],
   takuzu: ["takuzu", "binário", "binairo", "jogo binário", "puzzle de 0 e 1", "jogos de lógica"],
-  lights: ["apague as luzes", "lights out", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
+  lights: ["apague as luzes", "jogo de lógica", "puzzle de luzes", "quebra-cabeça online"],
   solitaire: ["paciência", "paciência online", "jogo de cartas", "klondike", "solitaire", "paciência grátis"],
-  nonogram: ["nonograma", "picross", "nonograma online", "griddlers", "jogo de lógica", "pintar por números"],
+  nonogram: ["nonograma", "nonograma online", "jogo de lógica", "pintar por números"],
   reversi: ["reversi online", "jogar reversi", "jogo de tabuleiro", "jogo contra o computador", "jogo para 2 jogadores"],
   calcudoku: ["calcudoku", "calcudoku online", "puzzle de contas", "jogo de matemática", "quebra-cabeça de lógica"],
   meteoros: ["jogo de nave", "jogo de asteroides", "meteoros online", "nave espacial", "jogo de tiro no espaço", "arcade online"],
-  flood: ["maré de cores", "flood it", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
+  flood: ["maré de cores", "jogo de inundar", "jogo de cores", "puzzle de cores", "jogo de lógica"],
   breakout: ["quebra-blocos", "quebra tijolos", "breakout online", "jogo de tijolinhos", "jogo da raquete e bolinha", "jogos de arcade"],
   kakuro: ["kakuro", "kakuro online", "cross sums", "palavras cruzadas de números", "jogo de lógica", "somas"],
   buraco: ["buraco", "buraco online", "jogar buraco", "buraco grátis", "buraco contra o computador", "buraco fechado", "buraco aberto", "canastra", "jogo de cartas"],
@@ -778,7 +778,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
-  about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "racha cuca", "tutoriais de sudoku", "estratégia"],
+  about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],
 };
 
 export function getPageText(page: PageKey, language: Language) {

@@ -3,41 +3,53 @@
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/components/language-provider";
 import { getGhostPiece, TETRIS_COLUMNS, TETRIS_ROWS } from "@/components/tetris/game/engine";
-import { TETROMINO_COLORS } from "@/components/tetris/game/tetrominos";
-import type { GameInstance, PlayerBoardState, ThemeMode } from "@/components/tetris/game/types";
+import { TETROMINO_COLORS, TETROMINO_SYMBOLS, TILE_INK } from "@/components/tetris/game/tetrominos";
+import type { GameInstance, PlayerBoardState, TetrominoType, ThemeMode } from "@/components/tetris/game/types";
 
-function drawCell(context: CanvasRenderingContext2D, x: number, y: number, size: number, color: string, alpha = 1) {
+function drawCell(context: CanvasRenderingContext2D, x: number, y: number, size: number, type: TetrominoType, alpha = 1) {
   context.save();
   context.globalAlpha = alpha;
-  context.fillStyle = color;
-  context.fillRect(x + 1.5, y + 1.5, size - 3, size - 3);
-  context.fillStyle = "rgba(255,255,255,0.25)";
-  context.fillRect(x + 3.5, y + 3.5, size - 7, Math.max(5, size * 0.18));
+  context.translate(x + 1, y + 1);
+  context.scale((size - 2) / 10, (size - 2) / 10);
+  context.fillStyle = TETROMINO_COLORS[type];
+  context.beginPath();
+  context.roundRect(0, 0, 10, 10, 3);
+  context.fill();
+  context.fillStyle = TILE_INK;
+  context.fill(new Path2D(TETROMINO_SYMBOLS[type]));
+  context.restore();
+}
+
+/** Onde a peça vai cair: só um anel da cor dela em cada casa. */
+function drawLanding(context: CanvasRenderingContext2D, x: number, y: number, size: number, color: string) {
+  context.save();
+  context.globalAlpha = 0.85;
+  context.strokeStyle = color;
+  context.lineWidth = 2;
+  context.beginPath();
+  context.arc(x + size / 2, y + size / 2, size * 0.2, 0, Math.PI * 2);
+  context.stroke();
   context.restore();
 }
 
 function paintBoard(context: CanvasRenderingContext2D, board: PlayerBoardState, cellSize: number, theme: ThemeMode, showGhostPiece: boolean, gameOverLabel: string) {
-  const background = theme === "arcade-dark" ? "#020617" : "#fff7ed";
-  const gridStroke = theme === "arcade-dark" ? "rgba(255,255,255,0.07)" : "rgba(15,23,42,0.08)";
-  const emptyFill = theme === "arcade-dark" ? "#07111f" : "#fffdf8";
-  const textColor = theme === "arcade-dark" ? "rgba(255,255,255,0.88)" : "rgba(15,23,42,0.78)";
+  const dark = theme === "arcade-dark";
+  const columnFills = dark ? ["#22315A", "#1C294C"] : ["#FBF6EA", "#F3EBD8"];
+  // No tema claro, as cores das peças são suaves demais para o contorno de onde a peça cai.
+  const landingColor = (type: TetrominoType) => (dark ? TETROMINO_COLORS[type] : TILE_INK);
 
   context.clearRect(0, 0, cellSize * TETRIS_COLUMNS, cellSize * TETRIS_ROWS);
-  context.fillStyle = background;
-  context.fillRect(0, 0, cellSize * TETRIS_COLUMNS, cellSize * TETRIS_ROWS);
+  for (let column = 0; column < TETRIS_COLUMNS; column += 1) {
+    context.fillStyle = columnFills[column % 2];
+    context.fillRect(column * cellSize, 0, cellSize, cellSize * TETRIS_ROWS);
+  }
 
   for (let row = 0; row < TETRIS_ROWS; row += 1) {
+    const flashing = board.clearingRows.includes(row) ? 0.35 + 0.65 * Math.abs(Math.sin(board.clearAnimationMs / 22)) : 1;
     for (let column = 0; column < TETRIS_COLUMNS; column += 1) {
-      const x = column * cellSize;
-      const y = row * cellSize;
-      context.fillStyle = emptyFill;
-      context.fillRect(x, y, cellSize, cellSize);
-      context.strokeStyle = gridStroke;
-      context.strokeRect(x + 0.5, y + 0.5, cellSize - 1, cellSize - 1);
       const value = board.grid[row][column];
-      const flashing = board.clearingRows.includes(row) ? 0.35 + 0.65 * Math.abs(Math.sin(board.clearAnimationMs / 22)) : 1;
       if (value) {
-        drawCell(context, x, y, cellSize, TETROMINO_COLORS[value], flashing);
+        drawCell(context, column * cellSize, row * cellSize, cellSize, value, flashing);
       }
     }
   }
@@ -52,7 +64,7 @@ function paintBoard(context: CanvasRenderingContext2D, board: PlayerBoardState, 
         const x = (ghost.x + column) * cellSize;
         const y = (ghost.y + row) * cellSize;
         if (ghost.y + row >= 0) {
-          drawCell(context, x, y, cellSize, TETROMINO_COLORS[ghost.type], 0.2);
+          drawLanding(context, x, y, cellSize, landingColor(ghost.type));
         }
       });
     });
@@ -66,15 +78,15 @@ function paintBoard(context: CanvasRenderingContext2D, board: PlayerBoardState, 
       const x = (board.activePiece.x + column) * cellSize;
       const y = (board.activePiece.y + row) * cellSize;
       if (board.activePiece.y + row >= 0) {
-        drawCell(context, x, y, cellSize, TETROMINO_COLORS[board.activePiece.type]);
+        drawCell(context, x, y, cellSize, board.activePiece.type);
       }
     });
   });
 
   if (board.gameOver) {
-    context.fillStyle = "rgba(2,6,23,0.68)";
+    context.fillStyle = "rgba(22,35,63,0.78)";
     context.fillRect(0, 0, cellSize * TETRIS_COLUMNS, cellSize * TETRIS_ROWS);
-    context.fillStyle = textColor;
+    context.fillStyle = "rgba(255,255,255,0.92)";
     context.font = "700 28px 'Trebuchet MS', sans-serif";
     context.textAlign = "center";
     context.fillText(gameOverLabel, (cellSize * TETRIS_COLUMNS) / 2, (cellSize * TETRIS_ROWS) / 2);

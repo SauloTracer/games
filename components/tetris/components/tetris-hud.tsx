@@ -2,7 +2,8 @@
 
 import { Stat } from "@/components/game-layout";
 import { useLanguage } from "@/components/language-provider";
-import { getPieceMatrix, TETROMINO_COLORS } from "@/components/tetris/game/tetrominos";
+import { BlockTile } from "@/components/tetris/components/block-tile";
+import { getPieceMatrix } from "@/components/tetris/game/tetrominos";
 import type { PlayerBoardState, TetrisRankingEntry, TetrominoType } from "@/components/tetris/game/types";
 
 function MiniMatrix({ type, compact = false }: { type: TetrominoType | null; compact?: boolean }) {
@@ -10,7 +11,6 @@ function MiniMatrix({ type, compact = false }: { type: TetrominoType | null; com
     return <div className={`rounded-xl border border-dashed border-line-strong bg-chip ${compact ? "h-16" : "h-20"}`} />;
   }
 
-  const color = TETROMINO_COLORS[type];
   const matrix = getPieceMatrix(type);
   const filledCells: Array<{ row: number; column: number }> = [];
   matrix.forEach((rowValues, row) => {
@@ -31,7 +31,7 @@ function MiniMatrix({ type, compact = false }: { type: TetrominoType | null; com
   return (
     <div className={`flex items-center justify-center rounded-xl bg-ink p-3 ${compact ? "min-h-16" : "min-h-20"}`}>
       <div
-        className="grid gap-1"
+        className="grid gap-0.5"
         style={{
           gridTemplateColumns: `repeat(${width}, minmax(0, 1fr))`,
         }}
@@ -40,17 +40,8 @@ function MiniMatrix({ type, compact = false }: { type: TetrominoType | null; com
           const row = Math.floor(index / width);
           const column = index % width;
           const filled = matrix[minRow + row]?.[minColumn + column] === 1;
-          return (
-            <span
-              key={index}
-              className={`rounded-[0.35rem] ${compact ? "h-4 w-4" : "h-5 w-5"}`}
-              style={{
-                background: filled ? color : "rgba(255,255,255,0.05)",
-                opacity: filled ? 1 : 0.3,
-                boxShadow: filled ? "inset 0 2px 0 rgba(255,255,255,0.3)" : "none",
-              }}
-            />
-          );
+          const size = compact ? "h-4 w-4" : "h-5 w-5";
+          return filled ? <BlockTile key={index} type={type} className={size} /> : <span key={index} className={size} />;
         })}
       </div>
     </div>

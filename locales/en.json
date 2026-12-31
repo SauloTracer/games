@@ -35,7 +35,7 @@
     "2048": "2048",
     "wordsearch": "Word Search",
     "minesweeper": "Minesweeper",
-    "lights": "Lights Out",
+    "lights": "Turn Off the Lights",
     "solitaire": "Solitaire",
     "nonogram": "Nonogram",
     "reversi": "Reversi",
@@ -106,7 +106,7 @@
     "paddleDescription": "Return the ball, beat the computer or challenge a friend on the same device.",
     "playSenha": "Color Code",
     "senhaDescription": "Crack the secret color combination using the clues from each guess.",
-    "playLights": "Lights Out",
+    "playLights": "Turn Off the Lights",
     "lightsDescription": "Tap to flip the neighboring lights and leave the whole board dark.",
     "playSolitaire": "Solitaire",
     "solitaireDescription": "The card classic: build the four piles from Ace to King, by dragging or tapping.",
@@ -234,7 +234,7 @@
       "body": "Each game was chosen because it combines simple rules with depth. They all run right in the browser, on a computer or a phone, with no sign-up, and each one has an article about its history and strategy.",
       "items": [
         "Number puzzles: Sudoku, Killer Sudoku, Diagonal Sudoku, Kakuro, Calcudoku, Binary Puzzle (Takuzu) and 2048",
-        "Logic and deduction: Minesweeper, Nonogram, Color Code, Lights Out, Color Tide, Sliding Puzzle and Box Pusher",
+        "Logic and deduction: Minesweeper, Nonogram, Color Code, Turn Off the Lights, Color Tide, Sliding Puzzle and Box Pusher",
         "Cards and tiles: Buraco (against the computer), Blackjack (play chips only), Solitaire, FreeCell, Mahjong Solitaire, Memory Game and Texas Hold'em Poker (play chips only)",
         "Strategy against the computer or a friend: Reversi, Four in a Row and Ludo (up to 4 people)",
         "Reflex: Falling Blocks, Snake, Brick Breaker, Meteors and Paddle Rally",
@@ -1457,7 +1457,7 @@
     }
   },
   "lights": {
-    "title": "Lights Out",
+    "title": "Turn Off the Lights",
     "menu": {
       "subtitle": "Each tap flips the cell and its four neighbors.\nSwitch off every light on the board in as few taps as possible!",
       "tagline": "Switch off every light in as few taps as possible.",
@@ -1491,7 +1491,7 @@
       "line3": "Tapping the same cell twice undoes it, and the order of taps does not change the result. A hint marks one cell of the shortest solution, but games with hints do not count for records."
     },
     "victory": {
-      "title": "Lights out!",
+      "title": "All dark!",
       "perfect": "Perfect solution: you used the fewest taps possible.",
       "description": "You switched off every light. This level can be solved in {par} taps.",
       "hintsUsed": "Hints used: {count} (not counted for records)",
@@ -1509,7 +1509,7 @@
       "nextStep": "Next step",
       "minutes": "{count} min",
       "readArticle": "Read the article",
-      "nextStepTitle": "The history and strategy of Lights Out",
+      "nextStepTitle": "The history and strategy of Turn Off the Lights",
       "time": "Time",
       "moves": "Taps",
       "lit": "Lit",

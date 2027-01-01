@@ -6,6 +6,9 @@
   "menu": {
     "subtitle": "Tire suas peças da base, dê a volta no tabuleiro e chegue ao centro antes dos outros. Joguem em até 4 pessoas no mesmo aparelho ou completem a mesa com o computador.",
     "people": "Quantas pessoas vão jogar?",
+    "name": "Nome",
+    "nameLabel": "Nome de quem joga com {color}",
+    "seatLabel": "Quem joga com {color}",
     "needPlayers": "Escolha pelo menos uma pessoa e dois participantes no total.",
     "play": "Jogar",
     "resume": "Continuar partida",
@@ -53,6 +56,7 @@
     "sameDevice": "No mesmo aparelho",
     "yourTurn": "Sua vez",
     "turnOf": "Vez do {color}",
+    "turnOfName": "Vez de {color}",
     "roll": "Toque no dado para jogar.",
     "rolling": "Rolando o dado…",
     "choose": "Saiu {dice}. Escolha uma peça.",
@@ -85,6 +89,7 @@
     "win": "Venci o computador no Ludo do Puzzled. Quer tentar?",
     "loss": "O computador me venceu no Ludo do Puzzled. Quer tentar?",
     "local": "O {color} venceu nossa partida de Ludo no Puzzled!",
+    "localName": "{color} venceu nossa partida de Ludo no Puzzled!",
     "copied": "Texto copiado. Agora é só colar onde quiser compartilhar."
   },
   "help": {

@@ -47,6 +47,8 @@ export type LudoState = {
 
 export type LudoSettings = {
   seats: LudoSeat[];
+  /** Nome de quem joga com cada cor; vazio usa o nome da cor. */
+  names: string[];
   difficulty: LudoDifficulty;
   rules: LudoRules;
   speed: LudoSpeed;

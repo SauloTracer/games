@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Analytics } from "@vercel/analytics/next";
-import { Bricolage_Grotesque, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { LanguageProvider } from "@/components/language-provider";
 import { SiteChrome } from "@/components/site-chrome";
 import { htmlLang, type Language } from "@/lib/i18n";
@@ -13,16 +13,20 @@ export const ADSENSE_CLIENT = "ca-pub-8041117169271031";
 const INSTALL_PROMPT_SCRIPT =
   'addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__puzzledInstallPrompt=e;dispatchEvent(new Event("puzzled-install"))})';
 
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  weight: ["600", "800"],
+// As fontes ficam no repositório (Google Fonts, licença OFL). Com next/font/google o build baixava
+// os arquivos e quebrava quando o Google devolvia endereços sem extensão (/l/font?kit=...).
+const display = localFont({
+  src: [
+    { path: "./fonts/bricolage-grotesque-latin.woff2", weight: "600" },
+    { path: "./fonts/bricolage-grotesque-latin.woff2", weight: "800" },
+  ],
   display: "swap",
   variable: "--font-display",
 });
 
-const sans = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const sans = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "400 700",
   display: "swap",
   variable: "--font-sans",
 });

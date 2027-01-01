@@ -5,18 +5,21 @@ import { Segmented } from "@/components/game-layout";
 import { useLanguage } from "@/components/language-provider";
 import { LUDO_COLORS, LudoPieceIcon } from "@/components/ludo/components/ludo-piece";
 import { COLORS } from "@/components/ludo/game/engine";
+import { MAX_NAME_LENGTH } from "@/components/ludo/services/storage";
 import type { LudoColor, LudoDifficulty, LudoSeat } from "@/components/ludo/game/types";
 
 const SEATS: LudoSeat[] = ["human", "cpu", "empty"];
 
 type LudoMenuProps = {
   seats: LudoSeat[];
+  names: string[];
   difficulty: LudoDifficulty;
   canStart: boolean;
   canResume: boolean;
   colorName: (color: LudoColor) => string;
   onPeopleChange: (people: number) => void;
   onSeatChange: (color: LudoColor, seat: LudoSeat) => void;
+  onNameChange: (color: LudoColor, name: string) => void;
   onDifficultyChange: (difficulty: LudoDifficulty) => void;
   onPlay: () => void;
   onResume: () => void;
@@ -25,12 +28,14 @@ type LudoMenuProps = {
 
 export function LudoMenu({
   seats,
+  names,
   difficulty,
   canStart,
   canResume,
   colorName,
   onPeopleChange,
   onSeatChange,
+  onNameChange,
   onDifficultyChange,
   onPlay,
   onResume,
@@ -60,16 +65,34 @@ export function LudoMenu({
         />
         <div className="grid w-full grid-cols-2 gap-2">
           {COLORS.map((color) => (
-            <label
+            <div
               key={color}
               className="flex min-w-0 flex-col gap-1.5 rounded-xl border-2 p-2.5 text-left"
               style={{ borderColor: LUDO_COLORS[color].fill, order: [0, 1, 3, 2][color] }}
             >
-              <span className="flex items-center gap-2 text-sm font-bold text-ink">
+              <div className="flex h-10 items-center gap-2 text-sm font-bold text-ink">
                 <LudoPieceIcon color={color} />
-                {colorName(color)}
-              </span>
+                {seats[color] === "human" ? (
+                  <input
+                    type="text"
+                    value={names[color]}
+                    onChange={(event) => onNameChange(color, event.target.value)}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter") event.currentTarget.blur();
+                    }}
+                    maxLength={MAX_NAME_LENGTH}
+                    placeholder={t("ludo.menu.name")}
+                    aria-label={t("ludo.menu.nameLabel").replace("{color}", colorName(color))}
+                    autoComplete="off"
+                    enterKeyHint="done"
+                    className="h-10 w-full min-w-0 rounded-lg border border-line-strong bg-surface px-2 text-base font-semibold text-ink placeholder:font-normal placeholder:text-subtle"
+                  />
+                ) : (
+                  colorName(color)
+                )}
+              </div>
               <select
+                aria-label={t("ludo.menu.seatLabel").replace("{color}", colorName(color))}
                 value={seats[color]}
                 onChange={(event) => onSeatChange(color, event.target.value as LudoSeat)}
                 className="h-11 w-full min-w-0 rounded-lg border border-line-strong bg-surface px-2 text-base font-semibold text-ink"
@@ -80,7 +103,7 @@ export function LudoMenu({
                   </option>
                 ))}
               </select>
-            </label>
+            </div>
           ))}
         </div>
         {seats.includes("cpu") ? (

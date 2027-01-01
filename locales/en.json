@@ -311,7 +311,7 @@
         "body": "The games use your browser's local storage (localStorage) to keep simple things, without creating an account or profile:",
         "items": [
           "the language chosen in the site selector;",
-          "each game's settings (difficulty, board size, sound and similar);",
+          "each game's settings (difficulty, board size, sound, player names and similar);",
           "games in progress, best scores, local rankings and the latest result;",
           "if you install Puzzled as an app, a copy of the games, so you can play offline."
         ],

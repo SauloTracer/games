@@ -311,7 +311,7 @@
         "body": "Os jogos usam o armazenamento local do navegador (localStorage) para guardar coisas simples, sem criar conta nem perfil:",
         "items": [
           "idioma escolhido no seletor do site;",
-          "ajustes de cada jogo (dificuldade, tamanho do tabuleiro, som e similares);",
+          "ajustes de cada jogo (dificuldade, tamanho do tabuleiro, som, nomes de jogadores e similares);",
           "partidas em andamento, recordes, rankings locais e o último resultado;",
           "se você instalar o Puzzled como aplicativo, uma cópia dos jogos, para jogar sem internet."
         ],

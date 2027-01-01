@@ -254,6 +254,10 @@ export function useLudoGame() {
     setSettings((current) => ({ ...current, seats: current.seats.map((old, index) => (index === color ? seat : old)) }));
   }, []);
 
+  const setName = useCallback((color: LudoColor, name: string) => {
+    setSettings((current) => ({ ...current, names: current.names.map((old, index) => (index === color ? name : old)) }));
+  }, []);
+
   const setPeople = useCallback((people: number) => {
     setSettings((current) => ({ ...current, seats: seatsForPeople(people) }));
   }, []);
@@ -308,6 +312,7 @@ export function useLudoGame() {
     updateSettingsField,
     updateRule,
     setSeat,
+    setName,
     setPeople,
     shareResult,
   };

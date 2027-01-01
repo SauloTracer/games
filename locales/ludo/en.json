@@ -6,6 +6,9 @@
   "menu": {
     "subtitle": "Get your pieces out of the base, go around the board and reach the center before everyone else. Play with up to 4 people on the same device, or let the computer fill the table.",
     "people": "How many people are playing?",
+    "name": "Name",
+    "nameLabel": "Name of the {color} player",
+    "seatLabel": "Who plays {color}",
     "needPlayers": "Choose at least one person and two players in total.",
     "play": "Play",
     "resume": "Continue game",
@@ -53,6 +56,7 @@
     "sameDevice": "Same device",
     "yourTurn": "Your turn",
     "turnOf": "{color}'s turn",
+    "turnOfName": "{color}'s turn",
     "roll": "Tap the die to roll.",
     "rolling": "Rolling the die…",
     "choose": "You rolled {dice}. Choose a piece.",
@@ -85,6 +89,7 @@
     "win": "I beat the computer at Ludo on Puzzled. Want to try?",
     "loss": "The computer beat me at Ludo on Puzzled. Want to try?",
     "local": "{color} won our Ludo game on Puzzled!",
+    "localName": "{color} won our Ludo game on Puzzled!",
     "copied": "Text copied. Paste it wherever you want to share."
   },
   "help": {

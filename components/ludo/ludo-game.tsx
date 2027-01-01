@@ -39,6 +39,9 @@ export function LudoGame() {
 
   const colorName = (color: LudoColor) => t(`ludo.colors.${color}`);
   const soloHuman = (state?.seats ?? settings.seats).filter((seat) => seat === "human").length === 1;
+  /** Nome digitado para a cor, ou "" quando não há (ou quando quem joga é o computador). */
+  const customName = (color: LudoColor) => (state?.seats[color] === "human" ? settings.names[color].trim() : "");
+  const playerName = (color: LudoColor) => customName(color) || colorName(color);
   const isYou = (color: LudoColor) => soloHuman && state?.seats[color] === "human";
   const over = state?.phase === "over";
   const winner = over ? state.ranking[0] : undefined;
@@ -60,18 +63,18 @@ export function LudoGame() {
   }, [canRoll, roll]);
 
   const winText = (color: LudoColor) =>
-    isYou(color) ? t("ludo.result.youWin") : fill(t("ludo.result.wins"), { color: colorName(color) });
+    isYou(color) ? t("ludo.result.youWin") : fill(t("ludo.result.wins"), { color: playerName(color) });
 
   const turnTitle = () => {
     if (!state) return "";
     if (winner !== undefined) return winText(winner);
-    return isYou(state.turn) ? t("ludo.hud.yourTurn") : fill(t("ludo.hud.turnOf"), { color: colorName(state.turn) });
+    return isYou(state.turn) ? t("ludo.hud.yourTurn") : fill(t(customName(state.turn) ? "ludo.hud.turnOfName" : "ludo.hud.turnOf"), { color: playerName(state.turn) });
   };
 
   const eventText = () => {
     const event = state?.event;
     if (!event) return "";
-    const values = { color: colorName(event.color), victim: "victim" in event ? colorName(event.victim) : "" };
+    const values = { color: playerName(event.color), victim: "victim" in event ? playerName(event.victim) : "" };
     return fill(t(`ludo.event.${event.type}`), values);
   };
 
@@ -90,7 +93,7 @@ export function LudoGame() {
         ? t("ludo.share.invite")
         : soloHuman
           ? t(isYou(winner) ? "ludo.share.win" : "ludo.share.loss")
-          : fill(t("ludo.share.local"), { color: colorName(winner) });
+          : fill(t(customName(winner) ? "ludo.share.localName" : "ludo.share.local"), { color: playerName(winner) });
     void game.shareResult(text, t("ludo.share.copied"));
   };
 
@@ -118,12 +121,14 @@ export function LudoGame() {
           ) : screen === "menu" || !state || !shownPieces ? (
             <LudoMenu
               seats={settings.seats}
+              names={settings.names}
               difficulty={settings.difficulty}
               canStart={game.canStart}
               canResume={game.canResume}
               colorName={colorName}
               onPeopleChange={game.setPeople}
               onSeatChange={game.setSeat}
+              onNameChange={game.setName}
               onDifficultyChange={(value) => game.updateSettingsField("difficulty", value)}
               onPlay={game.startGame}
               onResume={game.resumeGame}
@@ -184,9 +189,14 @@ export function LudoGame() {
                       >
                         <LudoPieceIcon color={color} />
                         <span className="min-w-0 flex-1 text-sm font-bold leading-tight text-ink">
-                          {colorName(color)}
+                          <span className="block break-words">{playerName(color)}</span>
                           <span className="block text-xs font-medium text-muted">
-                            {isYou(color) ? t("ludo.panel.you") : t(`ludo.seat.${state.seats[color]}`)}
+                            {[
+                              customName(color) ? colorName(color) : "",
+                              isYou(color) ? t("ludo.panel.you") : customName(color) ? "" : t(`ludo.seat.${state.seats[color]}`),
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}
                           </span>
                         </span>
                         <span className="text-right text-sm font-bold tabular-nums text-ink">
@@ -283,7 +293,7 @@ export function LudoGame() {
                     <li key={color} className="flex items-center gap-3 rounded-xl bg-chip px-4 py-2.5 font-semibold text-ink">
                       <span className="tabular-nums">{fill(t("ludo.panel.place"), { n: index + 1 })}</span>
                       <LudoPieceIcon color={color} />
-                      {colorName(color)}
+                      <span className="min-w-0 break-words">{playerName(color)}</span>
                     </li>
                   ))}
                 </ol>

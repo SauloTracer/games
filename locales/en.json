@@ -42,6 +42,8 @@
     "flood": "Color Tide",
     "kakuro": "Kakuro",
     "reviewBoard": "Review board",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen",
     "settings": "Settings"
   },
   "install": {

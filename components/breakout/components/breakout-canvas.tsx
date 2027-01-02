@@ -11,6 +11,7 @@ import {
   POWER_UP_SIZE,
 } from "@/components/breakout/game/engine";
 import type { Brick, BreakoutSession, PowerUpKind } from "@/components/breakout/game/types";
+import { useGameFullscreen } from "@/components/game-layout";
 
 export const POWER_UP_STYLE: Record<PowerUpKind, { color: string; glyph: string }> = {
   wide: { color: "#38BDF8", glyph: "↔" },
@@ -162,7 +163,12 @@ const MOBILE_HEADER = 60;
 const MOBILE_BOTTOM_NAV = 76;
 
 /** Altura máxima do tabuleiro para caber inteiro na tela. */
-function availableHeight() {
+function availableHeight(fullscreen: boolean) {
+  if (fullscreen) {
+    // Em pé, deixa embaixo o começo do painel (sair e placar).
+    const portrait = window.matchMedia("(orientation: portrait)").matches;
+    return window.innerHeight - (portrait ? 150 : 24);
+  }
   if (window.matchMedia(COMPACT_QUERY).matches) {
     // Tira o cabeçalho, a barra de baixo e o padding/borda do cartão do tabuleiro.
     return window.innerHeight - MOBILE_HEADER - MOBILE_BOTTOM_NAV - 36;
@@ -191,6 +197,7 @@ export function BreakoutCanvas({ sessionRef, labels, active, onMove, onLaunch, c
   const activeRef = useRef(active);
   const pressRef = useRef<{ x: number; y: number; time: number } | null>(null);
   const [width, setWidth] = useState(300);
+  const { active: fullscreen } = useGameFullscreen();
   labelsRef.current = labels;
   activeRef.current = active;
 
@@ -199,13 +206,19 @@ export function BreakoutCanvas({ sessionRef, labels, active, onMove, onLaunch, c
     if (!element) {
       return;
     }
-    const observer = new ResizeObserver(([entry]) => {
-      const maxByHeight = (availableHeight() * FIELD_WIDTH) / FIELD_HEIGHT;
-      setWidth(Math.floor(Math.max(200, Math.min(entry.contentRect.width, maxByHeight, 540))));
-    });
+    const update = () => {
+      const maxByHeight = (availableHeight(fullscreen) * FIELD_WIDTH) / FIELD_HEIGHT;
+      setWidth(Math.floor(Math.max(200, Math.min(element.clientWidth, maxByHeight, 540))));
+    };
+    const observer = new ResizeObserver(update);
     observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
+    // As barras do navegador somem ao entrar em tela cheia e só a altura muda.
+    window.addEventListener("resize", update);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", update);
+    };
+  }, [fullscreen]);
 
   // No celular, centraliza o tabuleiro entre o cabeçalho e a barra de baixo ao começar,
   // para a raquete não ficar escondida atrás da navegação.

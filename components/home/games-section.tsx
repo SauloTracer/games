@@ -15,6 +15,7 @@ import { LogicGridThumb } from "@/components/logic-grid/components/logic-grid-th
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
 import { BottlesThumb } from "@/components/bottles/components/bottles-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
+import { PopcornThumb } from "@/components/popcorn/components/popcorn-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
 import { SecretWordThumb } from "@/components/secret-word/components/secret-word-thumb";
@@ -76,6 +77,7 @@ const ALL_GAMES: Game[] = [
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", tags: ["board", "logic", "twoPlayers"], Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
   { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", tags: ["numbers", "logic"], Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
   { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", tags: ["arcade", "reflex", "quick"], Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },
+  { id: "popcorn", href: "/popcorn", nameKey: "popcorn.title", descriptionKey: "popcorn.card.description", tags: ["arcade", "reflex", "quick"], Thumb: PopcornThumb, thumbClass: "bg-popcorn-soft", tagClass: "sm:bg-popcorn-soft sm:text-popcorn-ink" },
   { id: "flood", href: "/flood", nameKey: "home.playFlood", descriptionKey: "home.floodDescription", tags: ["visual", "logic", "quick"], Thumb: FloodThumb, thumbClass: "bg-flood", tagClass: "sm:bg-flood-soft sm:text-flood-ink" },
   { id: "breakout", href: "/breakout", nameKey: "home.playBreakout", descriptionKey: "home.breakoutDescription", tags: ["arcade", "reflex"], Thumb: BreakoutThumb, thumbClass: "bg-breakout", tagClass: "sm:bg-breakout-soft sm:text-breakout-ink" },
   { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", tags: ["numbers", "logic"], Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },

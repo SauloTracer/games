@@ -40,6 +40,7 @@ export const allPagePaths = {
   secretWord: "/secret-word",
   "logic-grid": "/logic-grid",
   crossword: "/crossword",
+  popcorn: "/popcorn",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -658,6 +659,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Vierte los líquidos hasta que cada botella tenga un solo color. Todos los niveles tienen solución.",
     },
   },
+  popcorn: {
+    pt: {
+      title: "Tatu Pipoca | Jogo de labirinto grátis online | Puzzled",
+      description:
+        "Jogue Tatu Pipoca online grátis. Plante milho, estoure o feno em pipoca, drible as pragas da roça e ache o milho dourado em 12 fases, no celular ou no computador.",
+      ogDescription: "Um tatu, uma roça e muito milho para estourar: 12 fases de labirinto, reflexo e planejamento.",
+    },
+    en: {
+      title: "Popadillo | Free online maze game | Puzzled",
+      description:
+        "Play Popadillo online for free. Plant corn, pop the hay open, dodge the farm pests and find the golden corn across 12 stages, on your phone or computer.",
+      ogDescription: "An armadillo, a farm and a lot of corn to pop: 12 maze stages of reflexes and planning.",
+    },
+    es: {
+      title: "Popadillo | Juego de laberinto gratis online | Puzzled",
+      description:
+        "Juega a Popadillo online gratis. Planta maíz, revienta el heno en palomitas, esquiva las plagas y encuentra el maíz dorado en 12 fases, en el celular o la computadora.",
+      ogDescription: "Un armadillo, una granja y mucho maíz por reventar: 12 fases de laberinto, reflejos y planificación.",
+    },
+  },
   naval: {
     pt: {
       title: "Batalha naval online grátis | Contra o computador | Puzzled",
@@ -892,6 +913,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   secretWord: ["palavra secreta", "jogo de adivinhar palavras", "jogo da palavra do dia", "adivinhe a palavra", "jogo de palavras", "jogo de 5 letras"],
   "logic-grid": ["problemas de lógica", "problema de lógica online", "jogo de lógica com dicas", "tabela de lógica", "teste de Einstein", "logic grid", "passatempo de lógica"],
   crossword: ["palavras cruzadas", "palavras cruzadas online", "cruzadas grátis", "cruzadinha", "palavras cruzadas em português", "jogo de palavras"],
+  popcorn: ["tatu pipoca", "jogo do tatu", "jogo de labirinto", "jogo de pipoca", "jogo de fases online", "jogo de ação grátis"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

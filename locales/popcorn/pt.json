@@ -1,0 +1,98 @@
+{
+  "title": "Tatu Pipoca",
+  "card": {
+    "description": "Plante milho, estoure o feno em pipoca e leve o tatu de volta para a toca."
+  },
+  "menu": {
+    "subtitle": "O milho dourado da roça sumiu no meio do feno. Plante espigas, espere estourar, ache todas as douradas e volte para a toca.",
+    "tagline": "Estoure o feno, ache o milho dourado e volte para a toca.",
+    "best": "Recorde: {score} pontos",
+    "play": "Jogar",
+    "continue": "Jogar a fase {stage}",
+    "stages": "Fases",
+    "stage": "Jogar a fase {stage}",
+    "stageLocked": "Fase {stage}, ainda bloqueada"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "difficulty": "Dificuldade",
+    "easy": "Fácil",
+    "normal": "Normal",
+    "hard": "Difícil",
+    "easyHint": "5 vidas e pragas mais lentas.",
+    "normalHint": "3 vidas e pragas no ritmo normal.",
+    "hardHint": "2 vidas, pragas mais rápidas e gralhas insistentes.",
+    "volume": "Volume",
+    "mute": "Sem som"
+  },
+  "controls": {
+    "pad": "Direcional",
+    "plant": "Plantar",
+    "roll": "Rolar"
+  },
+  "pause": {
+    "title": "Jogo pausado",
+    "description": "O milho espera por você.",
+    "resume": "Continuar"
+  },
+  "end": {
+    "clearTitle": "Fase {stage} completa!",
+    "clearText": "Bônus de tempo: {bonus}. Total: {score} pontos.",
+    "next": "Próxima fase",
+    "finishedTitle": "Colheita completa!",
+    "finishedText": "Você passou por todas as fases e fez {score} pontos.",
+    "again": "Jogar desde a fase 1",
+    "overTitle": "Fim de jogo",
+    "newRecord": "Novo recorde!",
+    "overText": "Você chegou à fase {stage} com {score} pontos.",
+    "retry": "Tentar a fase de novo",
+    "menu": "Ir ao menu"
+  },
+  "items": {
+    "title": "O que tem no feno",
+    "gold": "Milho dourado",
+    "goldText": "junte todos para abrir a toca.",
+    "butter": "Manteiga",
+    "butterText": "o estouro vai uma casa mais longe.",
+    "cob": "Espiga extra",
+    "cobText": "plante mais uma ao mesmo tempo.",
+    "pepper": "Pimenta",
+    "pepperText": "o tatu anda mais rápido.",
+    "heart": "Coração",
+    "heartText": "uma vida a mais, até 5."
+  },
+  "share": {
+    "message": "Fiz {score} pontos no Tatu Pipoca, no Puzzled! 🍿",
+    "copied": "Texto copiado. Cole onde quiser compartilhar."
+  },
+  "help": {
+    "goal": "Ache todos os milhos dourados escondidos no feno. Com o último, a toca abre: chegue até ela para passar de fase. Quanto mais rápido, maior o bônus.",
+    "space": "Espaço",
+    "desktop": "Setas ou WASD andam, Espaço planta uma espiga, Shift ou X rola e P pausa.",
+    "mobile": "Deslize o dedo no direcional para andar e use os botões Plantar e Rolar.",
+    "burst": "A espiga estoura em pouco mais de 2 segundos e joga pipoca quente em linha reta nas quatro direções. O feno segura o estouro, a árvore bloqueia e a lagoa deixa a pipoca passar por cima. Uma espiga atingida estoura junto.",
+    "roll": "Ao rolar, o tatu segue reto até bater em algo, e nada o machuca no caminho. Depois, espere 4 segundos para rolar de novo.",
+    "pests": "Pragas atingidas pelo estouro comem até cair no sono. Formigas correm atrás da pipoca no chão, então ela serve de isca. Caracóis precisam de dois estouros, e gralhas voam por cima de tudo. Pegar pipoca vale 10 pontos, até 60 pipocas por fase."
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "Por que o milho estoura, e como jogar melhor o Tatu Pipoca",
+    "stageTag": "Fase {stage}",
+    "boardLabel": "Campo do jogo: o tatu entre árvores, lagoas e fardos de feno",
+    "score": "Pontos",
+    "best": "Recorde",
+    "lives": "Vidas",
+    "reach": "Alcance",
+    "cobs": "Espigas",
+    "pause": "Pausar",
+    "share": "Compartilhar",
+    "menu": "Menu",
+    "restart": "Recomeçar fase"
+  }
+}

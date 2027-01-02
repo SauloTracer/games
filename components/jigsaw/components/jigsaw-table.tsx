@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Image as ImageIcon, Lightbulb, Maximize2, Minimize2, Package, PackagePlus, Pencil, Scan, Undo2, ZoomIn, ZoomOut } from "lucide-react";
-import { BodyPortal } from "@/components/game-layout";
+import { BodyPortal, useGameFullscreen } from "@/components/game-layout";
 import { useLanguage } from "@/components/language-provider";
 import { JigsawBoard, type JigsawBoardHandle } from "@/components/jigsaw/components/jigsaw-board";
 import { JigsawBoxDialog, type BoxDialogMode } from "@/components/jigsaw/components/jigsaw-box-dialog";
@@ -50,7 +50,10 @@ export function JigsawTable({ state, assets, guide, title, onPlace, onDrop, onSt
   const [overBox, setOverBox] = useState<string | null>(null);
   const [hint, setHint] = useState<number | null>(null);
   const [preview, setPreview] = useState(false);
-  const [expanded, setExpanded] = useState(false);
+  const [expandedState, setExpanded] = useState(false);
+  // Com a tela cheia da página (celular) ligada, a mesa não abre a própria tela inteira por cima.
+  const { active: pageFullscreen } = useGameFullscreen();
+  const expanded = expandedState && !pageFullscreen;
   const boardRef = useRef<JigsawBoardHandle | null>(null);
   const ghostRef = useRef<HTMLCanvasElement | null>(null);
   const ghostPieceRef = useRef<number | null>(null);
@@ -254,16 +257,18 @@ export function JigsawTable({ state, assets, guide, title, onPlace, onDrop, onSt
           <Undo2 size={18} aria-hidden="true" />
           <span className="max-sm:hidden">{t("jigsaw.table.collectShort")}</span>
         </button>
-        <button
-          type="button"
-          onClick={() => setExpanded((value) => !value)}
-          aria-pressed={expanded}
-          aria-label={expanded ? t("jigsaw.table.shrink") : t("jigsaw.table.expand")}
-          title={expanded ? t("jigsaw.table.shrink") : t("jigsaw.table.expand")}
-          className={`${toolClass} ml-auto`}
-        >
-          {expanded ? <Minimize2 size={18} aria-hidden="true" /> : <Maximize2 size={18} aria-hidden="true" />}
-        </button>
+        {pageFullscreen ? null : (
+          <button
+            type="button"
+            onClick={() => setExpanded((value) => !value)}
+            aria-pressed={expanded}
+            aria-label={expanded ? t("jigsaw.table.shrink") : t("jigsaw.table.expand")}
+            title={expanded ? t("jigsaw.table.shrink") : t("jigsaw.table.expand")}
+            className={`${toolClass} ml-auto`}
+          >
+            {expanded ? <Minimize2 size={18} aria-hidden="true" /> : <Maximize2 size={18} aria-hidden="true" />}
+          </button>
+        )}
       </div>
 
       <div className={`relative ${expanded ? "min-h-0 flex-1" : ""}`}>

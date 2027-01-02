@@ -233,7 +233,9 @@ export function BottlesBoard({
 
   const columns = bottles.length <= 5 ? bottles.length : Math.ceil(bottles.length / 2);
   const rows = bottles.length <= 5 ? [0] : [0, columns];
-  const width = `min(66px, calc((100% - ${(columns - 1) * GAP}px) / ${columns}))`;
+  // Em duas fileiras, a altura da tela também limita: os botões precisam caber embaixo, acima do menu do celular.
+  const byHeight = rows.length > 1 ? "max(34px, calc((100svh - 370px) / 6.6))" : "66px";
+  const width = `min(66px, ${byHeight}, calc((100% - ${(columns - 1) * GAP}px) / ${columns}))`;
 
   return (
     <div ref={boardRef} role="group" aria-label={label} className="relative isolate flex w-full scroll-mt-16 flex-col gap-9 pb-2 pt-8 sm:gap-12 sm:pt-12">

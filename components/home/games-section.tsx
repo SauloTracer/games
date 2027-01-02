@@ -11,6 +11,7 @@ import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { FreecellThumb } from "@/components/freecell/components/freecell-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
+import { ClefThumb } from "@/components/clef/components/clef-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
@@ -24,7 +25,7 @@ import { DiagonalSudokuThumb, KillerSudokuThumb } from "@/components/sudoku-vari
 import { isHiddenGame } from "@/lib/hidden-games";
 
 // A game can carry several tags. The first one is the main category shown on its card.
-type Tag = "logic" | "reflex" | "numbers" | "words" | "cards" | "board" | "arcade" | "visual" | "twoPlayers" | "daily" | "quick";
+type Tag = "logic" | "reflex" | "numbers" | "words" | "cards" | "board" | "arcade" | "music" | "visual" | "twoPlayers" | "daily" | "quick";
 type Filter = "all" | "favorites" | Tag;
 
 const FAVORITES_KEY = "puzzled-favorite-games";
@@ -53,6 +54,7 @@ const ALL_GAMES: Game[] = [
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", tags: ["words", "logic"], Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
   { id: "ligue4", href: "/four-in-a-row", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
   { id: "ludo", href: "/ludo", nameKey: "ludo.title", descriptionKey: "ludo.card.description", tags: ["board", "twoPlayers"], Thumb: LudoThumb, thumbClass: "bg-ludo", tagClass: "sm:bg-ludo-soft sm:text-ludo-ink" },
+  { id: "clef", href: "/lost-clef", nameKey: "clef.title", descriptionKey: "clef.card.description", tags: ["music", "visual"], Thumb: ClefThumb, thumbClass: "bg-clef", tagClass: "sm:bg-clef-soft sm:text-clef-ink" },
   { id: "naval", href: "/naval", nameKey: "naval.title", descriptionKey: "naval.card.description", tags: ["board", "logic", "quick"], Thumb: NavalThumb, thumbClass: "bg-naval", tagClass: "sm:bg-naval-soft sm:text-naval-ink" },
   { id: "poker", href: "/poker", nameKey: "poker.title", descriptionKey: "poker.card.description", tags: ["cards", "logic"], Thumb: PokerThumb, thumbClass: "bg-poker", tagClass: "sm:bg-poker-soft sm:text-poker-ink" },
   { id: "minesweeper", href: "/minesweeper", nameKey: "home.playMinesweeper", descriptionKey: "home.minesweeperDescription", tags: ["visual", "logic", "quick"], Thumb: MinesweeperThumb, thumbClass: "bg-minesweeper", tagClass: "sm:bg-minesweeper-soft sm:text-minesweeper-ink" },
@@ -84,13 +86,14 @@ const TAG_LABEL: Record<Tag, string> = {
   cards: "home.filterCards",
   board: "home.filterBoard",
   arcade: "home.filterArcade",
+  music: "home.filterMusic",
   visual: "home.filterVisual",
   twoPlayers: "home.filterTwoPlayers",
   daily: "home.filterDaily",
   quick: "home.filterQuick",
 };
 
-const FILTER_ORDER: Filter[] = ["all", "favorites", "logic", "reflex", "numbers", "words", "cards", "board", "arcade", "visual", "twoPlayers", "daily", "quick"];
+const FILTER_ORDER: Filter[] = ["all", "favorites", "logic", "reflex", "numbers", "words", "cards", "board", "arcade", "music", "visual", "twoPlayers", "daily", "quick"];
 
 const FILTER_LABEL = (filter: Filter) =>
   filter === "all" ? "home.filterAll" : filter === "favorites" ? "home.filterFavorites" : TAG_LABEL[filter];

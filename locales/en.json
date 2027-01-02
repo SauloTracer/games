@@ -97,6 +97,7 @@
     "filterCards": "Cards & tiles",
     "filterBoard": "Board",
     "filterArcade": "Arcade",
+    "filterMusic": "Music",
     "filterVisual": "Visual",
     "filterTwoPlayers": "2 players",
     "filterDaily": "Daily challenge",
@@ -256,7 +257,8 @@
         "Cards and tiles: Buraco (against the computer), Solitaire, FreeCell, Mahjong Solitaire and Memory Game",
         "Strategy against the computer or a friend: Sea Battle (against the computer), Reversi, Four in a Row and Ludo (up to 4 people)",
         "Reflex: Snake, Brick Breaker, Meteors and Paddle Rally",
-        "Themed Word Search"
+        "Themed Word Search",
+        "Music: The Lost Clef, an adventure that teaches you to read sheet music"
       ]
     },
     "purpose": {

@@ -97,6 +97,7 @@
     "filterCards": "Cartas y fichas",
     "filterBoard": "Tablero",
     "filterArcade": "Arcade",
+    "filterMusic": "Música",
     "filterVisual": "Visuales",
     "filterTwoPlayers": "2 jugadores",
     "filterDaily": "Desafío diario",
@@ -256,7 +257,8 @@
         "Cartas y fichas: Buraco (contra la computadora), Solitario, FreeCell, Mahjong Solitario y Juego de memoria",
         "Estrategia contra la computadora o entre dos: Batalla naval (contra la computadora), Reversi, Cuatro en raya y Ludo (hasta 4 personas)",
         "Reflejos: Snake, Rompebloques, Meteoros y Rebote",
-        "Sopa de letras por temas"
+        "Sopa de letras por temas",
+        "Música: La Clave Perdida, una aventura para aprender a leer partituras"
       ]
     },
     "purpose": {

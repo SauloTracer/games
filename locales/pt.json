@@ -97,6 +97,7 @@
     "filterCards": "Cartas e peças",
     "filterBoard": "Tabuleiro",
     "filterArcade": "Arcade",
+    "filterMusic": "Música",
     "filterVisual": "Visuais",
     "filterTwoPlayers": "2 jogadores",
     "filterDaily": "Desafio diário",
@@ -256,7 +257,8 @@
         "Cartas e peças: Buraco (contra o computador), Paciência, FreeCell, Mahjong Paciência e Jogo da memória",
         "Estratégia contra o computador ou a dois: Batalha naval (contra o computador), Reversi, Quatro em linha e Ludo (até 4 pessoas)",
         "Reflexo: Snake, Quebra-blocos, Meteoros e Rebatida",
-        "Caça-palavras por tema"
+        "Caça-palavras por tema",
+        "Música: A Clave Perdida, uma aventura para aprender a ler partitura"
       ]
     },
     "purpose": {

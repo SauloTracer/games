@@ -39,6 +39,7 @@ export const allPagePaths = {
   bottles: "/bottles",
   secretWord: "/secret-word",
   "logic-grid": "/logic-grid",
+  crossword: "/crossword",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -717,6 +718,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Lee las pistas, marca sí o no en la tabla y resuélvelo solo con deducción. Solución única, sin adivinar.",
     },
   },
+  crossword: {
+    pt: {
+      title: "Palavras cruzadas online grátis | Puzzled",
+      description:
+        "Faça palavras cruzadas online grátis, em português, no computador ou no celular. Cruzadas novas a cada partida, três níveis de dificuldade e desafio do dia.",
+      ogDescription: "Cruzadas novas a cada partida, em três níveis, com desafio do dia e ajuda quando você travar.",
+    },
+    en: {
+      title: "Free online Crossword | Puzzled",
+      description:
+        "Solve crosswords online for free on your computer or phone. A new crossword every game, three difficulty levels and a daily challenge, no sign-up.",
+      ogDescription: "A new crossword every game, in three levels, with a daily challenge and help when you get stuck.",
+    },
+    es: {
+      title: "Crucigrama online gratis | Puzzled",
+      description:
+        "Resuelve crucigramas online gratis en español, en la computadora o el celular. Un crucigrama nuevo en cada partida, tres niveles de dificultad y desafío del día.",
+      ogDescription: "Un crucigrama nuevo en cada partida, en tres niveles, con desafío del día y ayuda cuando te trabes.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -870,6 +891,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
   secretWord: ["palavra secreta", "jogo de adivinhar palavras", "jogo da palavra do dia", "adivinhe a palavra", "jogo de palavras", "jogo de 5 letras"],
   "logic-grid": ["problemas de lógica", "problema de lógica online", "jogo de lógica com dicas", "tabela de lógica", "teste de Einstein", "logic grid", "passatempo de lógica"],
+  crossword: ["palavras cruzadas", "palavras cruzadas online", "cruzadas grátis", "cruzadinha", "palavras cruzadas em português", "jogo de palavras"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

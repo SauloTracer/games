@@ -1,0 +1,96 @@
+{
+  "title": "Crucigrama",
+  "card": {
+    "description": "Lee las pistas y completa la cuadrícula. Un crucigrama nuevo en cada partida, en tres niveles."
+  },
+  "menu": {
+    "subtitle": "Lee las pistas, descubre las palabras y usa los cruces para llegar a las más difíciles. Cada partida arma un crucigrama nuevo.",
+    "tagline": "Descubre las palabras con las pistas y los cruces.",
+    "play": "Nuevo crucigrama",
+    "continue": "Continuar partida",
+    "daily": "Desafío del día",
+    "dailyDone": "Desafío del día ✓",
+    "generating": "Armando…",
+    "bestTime": "Mejor tiempo {value}",
+    "solved": "Resueltos: {count}"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  "settings": {
+    "back": "Volver",
+    "showErrors": "Mostrar letras equivocadas al instante",
+    "showErrorsHint": "Marca en rojo cada letra equivocada mientras escribes. Si está apagado, usa el botón Revisar cuando quieras.",
+    "sound": "Sonidos",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "board": {
+    "grid": "Cuadrícula del crucigrama",
+    "cell": "Fila {row}, columna {col}: {value}",
+    "empty": "vacía",
+    "across": "Horizontales",
+    "down": "Verticales",
+    "letters": "{count} letras",
+    "previous": "Pista anterior",
+    "next": "Pista siguiente",
+    "keyboard": "Teclado de letras",
+    "erase": "Borrar",
+    "acrossOne": "horizontal",
+    "downOne": "vertical"
+  },
+  "status": {
+    "wrong": "{count} letras equivocadas, marcadas en rojo.",
+    "wrongOne": "1 letra equivocada, marcada en rojo.",
+    "checkedOk": "Ningún error hasta aquí.",
+    "full": "La cuadrícula está llena, pero hay {count} letras equivocadas. Usa Revisar para ver cuáles.",
+    "fullOne": "La cuadrícula está llena, pero hay 1 letra equivocada. Usa Revisar para ver cuál.",
+    "copied": "Texto copiado. Pégalo donde quieras."
+  },
+  "help": {
+    "goal": "Cada número de la cuadrícula es el comienzo de una palabra, horizontal o vertical. Lee la pista, cuenta las letras y complétala. Donde dos palabras se cruzan, la letra es la misma.",
+    "accents": "Escribe sin tildes: CORAZÓN entra como CORAZON. La Ñ sí es una letra aparte.",
+    "touch": "Toca una casilla para elegir la palabra. Toca de nuevo la misma casilla para cambiar entre horizontal y vertical. Las flechas junto a la pista llevan a la siguiente palabra por completar.",
+    "keys": "Escribe las letras directamente. Las flechas recorren la cuadrícula, Enter va a la siguiente palabra por completar y Espacio cambia entre horizontal y vertical.",
+    "space": "Espacio",
+    "aids": "¿Te trabaste? Revisar marca las letras equivocadas. Letra y Palabra revelan la respuesta, pero la partida deja de contar para el mejor tiempo."
+  },
+  "victory": {
+    "title": "¡Crucigrama completo!",
+    "description": "Todas las palabras están en su lugar.",
+    "daily": "Resolviste el desafío del día. Vuelve mañana para otro.",
+    "time": "Tiempo {value}",
+    "revealed": "Letras reveladas: {count}",
+    "noHelp": "¡Sin revelar letras!",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "message": "Completé un crucigrama de nivel {difficulty} en Puzzled en {time}. ¿Puedes hacerlo en menos tiempo?",
+    "daily": "Completé el crucigrama del día en Puzzled en {time}. Hoy es igual para todos: ¡inténtalo!",
+    "invite": "Ven a resolver crucigramas en Puzzled."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia de los crucigramas y cómo resolverlos más rápido",
+    "time": "Tiempo",
+    "words": "Palabras",
+    "difficulty": "Dificultad",
+    "check": "Revisar",
+    "checkTitle": "Marcar las letras equivocadas",
+    "letter": "Letra",
+    "letterTitle": "Revelar la letra de la casilla elegida",
+    "word": "Palabra",
+    "wordTitle": "Revelar la palabra entera",
+    "settings": "Ajustes",
+    "share": "Compartir",
+    "menu": "Menú",
+    "newGame": "Nuevo crucigrama"
+  }
+}

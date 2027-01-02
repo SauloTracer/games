@@ -35,6 +35,7 @@ export function SiteFooter() {
         { href: "/buraco", label: t("buraco.title") },
         { href: "/blackjack", label: t("blackjack.title") },
         { href: "/freecell", label: t("freecell.title") },
+        { href: "/crossword", label: t("crossword.title") },
         { href: "/naval", label: t("naval.title") },
         { href: "/bottles", label: t("bottles.title") },
         { href: "/secret-word", label: t("secretWord.title") },

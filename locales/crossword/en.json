@@ -1,0 +1,96 @@
+{
+  "title": "Crossword",
+  "card": {
+    "description": "Read the clues and fill the grid. A new crossword every game, in three levels."
+  },
+  "menu": {
+    "subtitle": "Read the clues, work out the words and use the crossings to reach the harder ones. Every game builds a new crossword.",
+    "tagline": "Find the words from the clues and the crossings.",
+    "play": "New crossword",
+    "continue": "Continue game",
+    "daily": "Daily challenge",
+    "dailyDone": "Daily challenge ✓",
+    "generating": "Building…",
+    "bestTime": "Best time {value}",
+    "solved": "Solved: {count}"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "settings": {
+    "back": "Back",
+    "showErrors": "Show wrong letters right away",
+    "showErrorsHint": "Marks each wrong letter in red as you type. When off, use the Check button whenever you like.",
+    "sound": "Sounds",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "board": {
+    "grid": "Crossword grid",
+    "cell": "Row {row}, column {col}: {value}",
+    "empty": "empty",
+    "across": "Across",
+    "down": "Down",
+    "letters": "{count} letters",
+    "previous": "Previous clue",
+    "next": "Next clue",
+    "keyboard": "Letter keyboard",
+    "erase": "Erase",
+    "acrossOne": "across",
+    "downOne": "down"
+  },
+  "status": {
+    "wrong": "{count} wrong letters, marked in red.",
+    "wrongOne": "1 wrong letter, marked in red.",
+    "checkedOk": "No mistakes so far.",
+    "full": "The grid is full, but {count} letters are wrong. Use Check to see which.",
+    "fullOne": "The grid is full, but 1 letter is wrong. Use Check to see which.",
+    "copied": "Text copied. Paste it anywhere."
+  },
+  "help": {
+    "goal": "Each number in the grid starts a word, across or down. Read the clue, count the letters and fill it in. Where two words cross, they share the letter.",
+    "accents": "Every answer is a single word, with no spaces or hyphens.",
+    "touch": "Tap a square to choose a word. Tap the same square again to switch between across and down. The arrows beside the clue take you to the next unfinished word.",
+    "keys": "Just type the letters. Arrow keys move around the grid, Enter goes to the next unfinished word and Space switches between across and down.",
+    "space": "Space",
+    "aids": "Stuck? Check marks the wrong letters. Letter and Word reveal the answer, but the game no longer counts for your best time."
+  },
+  "victory": {
+    "title": "Crossword complete!",
+    "description": "Every word is in place.",
+    "daily": "You solved today's challenge. Come back tomorrow for another.",
+    "time": "Time {value}",
+    "revealed": "Letters revealed: {count}",
+    "noHelp": "No letters revealed!",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "message": "I finished a crossword ({difficulty}) on Puzzled in {time}. Can you beat that?",
+    "daily": "I finished today's crossword on Puzzled in {time}. It is the same for everyone today, so give it a try!",
+    "invite": "Come solve crosswords on Puzzled."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of crosswords and how to solve them faster",
+    "time": "Time",
+    "words": "Words",
+    "difficulty": "Difficulty",
+    "check": "Check",
+    "checkTitle": "Mark the wrong letters",
+    "letter": "Letter",
+    "letterTitle": "Reveal the letter in the selected square",
+    "word": "Word",
+    "wordTitle": "Reveal the whole word",
+    "settings": "Settings",
+    "share": "Share",
+    "menu": "Menu",
+    "newGame": "New crossword"
+  }
+}

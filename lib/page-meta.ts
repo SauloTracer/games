@@ -37,6 +37,7 @@ export const allPagePaths = {
   freecell: "/freecell",
   naval: "/naval",
   bottles: "/bottles",
+  secretWord: "/secret-word",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -675,6 +676,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
     },
   },
+  secretWord: {
+    pt: {
+      title: "Palavra secreta online grátis | Adivinhe a palavra | Puzzled",
+      description:
+        "Jogue Palavra secreta online grátis: descubra a palavra de 4, 5 ou 6 letras em até 7 tentativas. Desafio do dia e partidas sem limite, sem cadastro.",
+      ogDescription: "Descubra a palavra escondida em até 7 tentativas. Tem desafio do dia e partidas sem limite.",
+    },
+    en: {
+      title: "Free online Secret Word | Guess the word | Puzzled",
+      description:
+        "Play Secret Word online for free: find the 4, 5 or 6 letter word in up to 7 tries. A daily challenge and unlimited games, no sign-up needed.",
+      ogDescription: "Find the hidden word in up to 7 tries. Daily challenge and unlimited games.",
+    },
+    es: {
+      title: "Palabra secreta online gratis | Adivina la palabra | Puzzled",
+      description:
+        "Juega a Palabra secreta online gratis: descubre la palabra de 4, 5 o 6 letras en hasta 7 intentos. Desafío del día y partidas sin límite, sin registro.",
+      ogDescription: "Descubre la palabra escondida en hasta 7 intentos. Con desafío del día y partidas sin límite.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -826,6 +847,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   bottles: ["garrafas coloridas", "jogo das garrafas", "jogo de separar cores", "jogo de organizar líquidos", "separar líquidos por cor", "jogo de garrafas online", "jogo de lógica"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
+  secretWord: ["palavra secreta", "jogo de adivinhar palavras", "jogo da palavra do dia", "adivinhe a palavra", "jogo de palavras", "jogo de 5 letras"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

@@ -1,0 +1,31 @@
+Word lists used by the "Palavra secreta" game (scripts/build-word-lists.mjs).
+
+pt.json
+  Derived from VERO (Verificador Ortográfico Livre), version 3.2,
+  Copyright (C) 2006-2013 Raimundo Santos Moura and contributors,
+  offered under the LGPL v3 and the Mozilla Public License.
+  Used here under the Mozilla Public License 2.0: https://mozilla.org/MPL/2.0/
+  Changes: inflected forms expanded, accents removed, only 4 to 6 letter words kept.
+  Source: https://github.com/wooorm/dictionaries (package dictionary-pt)
+
+en.json and es.json
+  Derived from an-array-of-english-words and an-array-of-spanish-words,
+  Copyright (c) Zeke Sikelianos, MIT License, built from the Letterpress word list
+  (https://github.com/lorenbrichter/Words).
+  Changes: accents removed, only 4 to 6 letter words kept.
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this
+  software and associated documentation files (the "Software"), to deal in the Software
+  without restriction, including without limitation the rights to use, copy, modify, merge,
+  publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons
+  to whom the Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+  PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+  FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+  OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+  DEALINGS IN THE SOFTWARE.

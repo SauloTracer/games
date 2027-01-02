@@ -1,0 +1,88 @@
+{
+  "title": "Secret Word",
+  "card": {
+    "description": "Find the hidden word in up to 7 tries, with a new one every day."
+  },
+  "letters": "{length} letters",
+  "dailyTag": "Daily challenge",
+  "board": "Tries",
+  "keyboard": "Keyboard",
+  "erase": "Delete",
+  "submit": "Check",
+  "hint": "Hint",
+  "attempts": "Tries",
+  "streak": "Streak",
+  "newGame": "New word",
+  "answerWas": "The word was",
+  "marks": {
+    "right": "in the right place",
+    "moved": "in another place",
+    "absent": "not in the word"
+  },
+  "notice": {
+    "short": "Fill in the whole word before checking.",
+    "unknown": "I don't know that word. Try another one.",
+    "repeated": "You already tried that word.",
+    "hint": "Hint: letter {position} is {letter}."
+  },
+  "menu": {
+    "subtitle": "There is a hidden word. Make a guess, see which letters you got and reach it within 7 tries.",
+    "length": "How many letters?",
+    "play": "Play",
+    "resume": "Resume {length}-letter word",
+    "daily": "Daily challenge",
+    "dailyResume": "Resume the daily challenge",
+    "dailyDone": "See today's challenge"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "sound": "Sounds",
+    "alphabetical": "Keyboard in alphabetical order",
+    "anyLetters": "Accept any combination of letters",
+    "anyLettersHint": "When off, the game only accepts words found in the dictionary."
+  },
+  "records": {
+    "title": "Records · {length} letters",
+    "wins": "Wins {wins} of {played}",
+    "streak": "Current streak {value}",
+    "bestStreak": "Best streak {value}",
+    "bestAttempts": "Fewest tries {value}"
+  },
+  "help": {
+    "goal": "Type a word and check it. Each letter shows how close you got, and you have {attempts} tries.",
+    "right": "Blue circle: the letter is in the right place.",
+    "moved": "Orange square: the letter is in the word, in another place.",
+    "absent": "Faded letter: it is not in the word.",
+    "accents": "The same letter can appear more than once.",
+    "hint": "Hint reveals one letter in its right place, once per word. The win counts, but not towards your fewest tries record.",
+    "keyboard": "On a computer, just type on your keyboard."
+  },
+  "result": {
+    "won": "You found it!",
+    "lost": "Not this time",
+    "wonText": "It took you {attempts} tries.",
+    "wonFirst": "On the first try! What a guess.",
+    "daily": "There will be another daily word tomorrow.",
+    "again": "Play another word",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "action": "Share result",
+    "copied": "Result copied",
+    "free": "Secret Word, {length} letters: {score}",
+    "daily": "Secret Word of the day {date}: {score}",
+    "hint": "(with a hint)"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of word guessing games and how to guess better",
+    "menu": "Menu",
+    "share": "Share"
+  }
+}

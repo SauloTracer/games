@@ -1043,6 +1043,53 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-dos-jogos-de-adivinhar-palavras",
+    title: "A história dos jogos de adivinhar palavras: do papel à palavra do dia",
+    description:
+      "Do Jotto de 1955 aos programas de TV e à palavra do dia no celular: conheça a história dos jogos de adivinhar palavras e aprenda a acertar em menos tentativas.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["jogo de adivinhar palavras", "palavra secreta", "história dos jogos de palavras", "como acertar a palavra do dia", "melhor primeira palavra", "jogo de 5 letras"],
+    callToAction: {
+      href: "/secret-word",
+      label: "Jogar Palavra secreta",
+    },
+    sections: [
+      {
+        heading: "Duas pessoas, duas palavras e um lápis",
+        paragraphs: [
+          "Muito antes dos celulares, já se jogava assim: cada pessoa escrevia em segredo uma palavra de cinco letras e as duas se revezavam nos palpites. Essa é a base do Jotto, criado em 1955 pelo americano Morton M. Rosenfeld.",
+          "A resposta a cada palpite era um número: quantas letras ele tinha em comum com a palavra escondida, sem dizer quais nem onde. Descobrir o resto dependia de riscar o alfabeto em uma folha e cruzar os palpites anteriores.",
+        ],
+      },
+      {
+        heading: "As letras ganham cor na televisão",
+        paragraphs: [
+          "Em 1987, o programa de TV Lingo estreou nos Estados Unidos com duplas tentando descobrir palavras de cinco letras em cinco chances. A novidade estava na resposta: as letras certas acendiam em uma cor e as que estavam fora de lugar, em outra.",
+          "A Holanda ganhou a sua versão em 1989, e ela ficou no ar até 2014. A dica letra por letra deixou o jogo mais rápido e bem mais fácil de acompanhar de casa.",
+        ],
+      },
+      {
+        heading: "A palavra do dia",
+        paragraphs: [
+          "No começo da década de 2020, esse tipo de jogo virou hábito no celular. A receita era uma única palavra por dia, igual para todo mundo, e um resumo em símbolos para comparar com os amigos sem estragar a surpresa.",
+          "No Puzzled, a Palavra secreta tem o desafio do dia e também partidas sem limite, com 4, 5 ou 6 letras e 7 tentativas. As respostas foram escolhidas entre palavras conhecidas, para ninguém perder por causa de um termo que nunca viu.",
+        ],
+      },
+      {
+        heading: "Como acertar em menos tentativas",
+        paragraphs: [
+          "Comece por uma palavra com letras comuns e sem repetição. Em português, A, E, O, S e R aparecem muito, então palavras como SERIA ou AREIO dizem bastante logo de cara. Se a primeira não ajudar, use na segunda letras totalmente novas.",
+          "Depois, pense em posição. Muitas palavras em português terminam em A, E ou O, e certos encontros são frequentes, como LH, NH, CH, BR e TR. Uma letra laranja diz duas coisas: que ela existe e que não fica ali.",
+          "Cuidado com as famílias de palavras parecidas, como GATO, MATO, PATO e RATO. Trocar só a primeira letra gasta uma tentativa por opção. Muitas vezes vale mais escrever outra palavra que junte várias dessas letras e elimine quase todas de uma vez.",
+          "Por fim, lembre que uma letra pode se repetir. Se as pistas parecem não levar a nenhuma palavra, teste essa possibilidade antes de gastar a Dica.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:

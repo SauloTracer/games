@@ -37,6 +37,7 @@ export function SiteFooter() {
         { href: "/freecell", label: t("freecell.title") },
         { href: "/naval", label: t("naval.title") },
         { href: "/bottles", label: t("bottles.title") },
+        { href: "/secret-word", label: t("secretWord.title") },
       ],
     },
     {

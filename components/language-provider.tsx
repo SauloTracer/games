@@ -26,6 +26,9 @@ import ludoPt from "@/locales/ludo/pt.json";
 import navalEn from "@/locales/naval/en.json";
 import navalEs from "@/locales/naval/es.json";
 import navalPt from "@/locales/naval/pt.json";
+import popcornEn from "@/locales/popcorn/en.json";
+import popcornEs from "@/locales/popcorn/es.json";
+import popcornPt from "@/locales/popcorn/pt.json";
 import pokerEn from "@/locales/poker/en.json";
 import pokerEs from "@/locales/poker/es.json";
 import pokerPt from "@/locales/poker/pt.json";
@@ -34,7 +37,7 @@ import { localizePath, splitLocale, type Language } from "@/lib/i18n";
 export type { Language } from "@/lib/i18n";
 
 // Jogos com textos em arquivo próprio (locales/<jogo>/) entram como mais um namespace.
-type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En; ludo: typeof ludoEn; poker: typeof pokerEn; buraco: typeof buracoEn; blackjack: typeof blackjackEn; freecell: typeof freecellEn; naval: typeof navalEn };
+type Messages = typeof en & { memory: typeof memoryPt; ligue4: typeof ligue4En; ludo: typeof ludoEn; poker: typeof pokerEn; buraco: typeof buracoEn; blackjack: typeof blackjackEn; freecell: typeof freecellEn; naval: typeof navalEn; popcorn: typeof popcornEn };
 
 type LanguageContextValue = {
   language: Language;
@@ -48,9 +51,9 @@ type LanguageContextValue = {
 
 const STORAGE_KEY = "puzzled-language";
 const dictionaries: Record<Language, Messages> = {
-  en: { ...en, memory: memoryEn, ligue4: ligue4En, ludo: ludoEn, poker: pokerEn, buraco: buracoEn, blackjack: blackjackEn, freecell: freecellEn, naval: navalEn },
-  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt, ludo: ludoPt, poker: pokerPt, buraco: buracoPt, blackjack: blackjackPt, freecell: freecellPt, naval: navalPt },
-  es: { ...es, memory: memoryEs, ligue4: ligue4Es, ludo: ludoEs, poker: pokerEs, buraco: buracoEs, blackjack: blackjackEs, freecell: freecellEs, naval: navalEs },
+  en: { ...en, memory: memoryEn, ligue4: ligue4En, ludo: ludoEn, poker: pokerEn, buraco: buracoEn, blackjack: blackjackEn, freecell: freecellEn, naval: navalEn, popcorn: popcornEn },
+  pt: { ...pt, memory: memoryPt, ligue4: ligue4Pt, ludo: ludoPt, poker: pokerPt, buraco: buracoPt, blackjack: blackjackPt, freecell: freecellPt, naval: navalPt, popcorn: popcornPt },
+  es: { ...es, memory: memoryEs, ligue4: ligue4Es, ludo: ludoEs, poker: pokerEs, buraco: buracoEs, blackjack: blackjackEs, freecell: freecellEs, naval: navalEs, popcorn: popcornEs },
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);

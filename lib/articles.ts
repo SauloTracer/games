@@ -989,6 +989,48 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "tatu-pipoca-por-que-o-milho-estoura",
+    title: "Por que o milho estoura? A ciência da pipoca e as táticas do Tatu Pipoca",
+    description:
+      "Entenda o que faz o milho virar pipoca, conheça o tatu que se fecha em uma bola e aprenda táticas para passar de fase no Tatu Pipoca.",
+    category: "Outros",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["tatu pipoca", "por que a pipoca estoura", "história da pipoca", "tatu-bola", "jogo de labirinto", "estratégia"],
+    callToAction: {
+      href: "/popcorn",
+      label: "Jogar Tatu Pipoca",
+    },
+    sections: [
+      {
+        heading: "Uma panela de pressão do tamanho de um grão",
+        paragraphs: [
+          "O grão de milho de pipoca tem uma casca dura e, por dentro, amido com um pouco de água. No calor, essa água vira vapor e não tem por onde sair. A pressão sobe e o amido amolece, até que, perto dos 180 °C, a casca se rompe. O amido se expande de uma vez, esfria no ar e vira a espuma branca que a gente come.",
+          "É por isso que um grão rachado quase nunca estoura: o vapor escapa antes da hora. Os outros tipos de milho também costumam falhar, porque a casca deles não segura tanta pressão.",
+          "A pipoca é antiga. Em 2012, pesquisadores descreveram sabugos e palhas encontrados no litoral norte do Peru, com até cerca de 6.700 anos, e sinais de que parte daquele milho era comida como pipoca.",
+        ],
+      },
+      {
+        heading: "O tatu que vira bola",
+        paragraphs: [
+          "Nem todo tatu se enrola por completo. Quem faz isso são os tatus-bola, do gênero Tolypeutes: eles encaixam a cabeça e o rabo e fecham a carapaça em uma esfera. Uma das espécies, o Tolypeutes tricinctus, só existe no Brasil e é ameaçada de extinção.",
+          "Na natureza, a bola serve para se proteger, não para correr. Rolar pela roça em alta velocidade é uma liberdade que tomamos no jogo.",
+        ],
+      },
+      {
+        heading: "Táticas para o Tatu Pipoca",
+        paragraphs: [
+          "Antes de plantar, escolha a saída. A pipoca quente voa em linha reta, então basta virar uma esquina para ficar a salvo. Se não houver esquina perto, não plante ali.",
+          "Guarde a rolagem para emergências. Enquanto rola, o tatu não se machuca, nem com a pipoca quente. Mas a proteção acaba quando ele bate em algo, e é preciso esperar 4 segundos para usar de novo.",
+          "Use a pipoca como isca. As formigas mudam de caminho para comer o que ficou no chão. Deixe um rastro longe de você, ou plante outra espiga perto dele.",
+          "Aproveite as lagoas. Ninguém anda sobre a água, só as gralhas voam, mas a pipoca passa por cima. Dá para abrir o feno da outra margem sem chegar perto das pragas.",
+          "Por fim, repare onde fica a toca logo no começo. Ela só abre com o último milho dourado, e o bônus de tempo diminui a cada segundo. Abrir o caminho até ela antes do fim poupa uma boa caminhada.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:

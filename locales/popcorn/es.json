@@ -1,0 +1,98 @@
+{
+  "title": "Popadillo",
+  "card": {
+    "description": "Planta maíz, revienta el heno en palomitas y lleva al armadillo a su madriguera."
+  },
+  "menu": {
+    "subtitle": "El maíz dorado de la granja se perdió entre el heno. Planta mazorcas, espera a que revienten, encuentra todas las doradas y vuelve a la madriguera.",
+    "tagline": "Revienta el heno, encuentra el maíz dorado y vuelve a la madriguera.",
+    "best": "Récord: {score} puntos",
+    "play": "Jugar",
+    "continue": "Jugar la fase {stage}",
+    "stages": "Fases",
+    "stage": "Jugar la fase {stage}",
+    "stageLocked": "Fase {stage}, todavía bloqueada"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "difficulty": "Dificultad",
+    "easy": "Fácil",
+    "normal": "Normal",
+    "hard": "Difícil",
+    "easyHint": "5 vidas y plagas más lentas.",
+    "normalHint": "3 vidas y plagas a ritmo normal.",
+    "hardHint": "2 vidas, plagas más rápidas y urracas insistentes.",
+    "volume": "Volumen",
+    "mute": "Sin sonido"
+  },
+  "controls": {
+    "pad": "Cruceta",
+    "plant": "Plantar",
+    "roll": "Rodar"
+  },
+  "pause": {
+    "title": "Juego en pausa",
+    "description": "El maíz te espera.",
+    "resume": "Continuar"
+  },
+  "end": {
+    "clearTitle": "¡Fase {stage} completa!",
+    "clearText": "Bono de tiempo: {bonus}. Total: {score} puntos.",
+    "next": "Siguiente fase",
+    "finishedTitle": "¡Cosecha completa!",
+    "finishedText": "Pasaste todas las fases e hiciste {score} puntos.",
+    "again": "Jugar desde la fase 1",
+    "overTitle": "Fin del juego",
+    "newRecord": "¡Nuevo récord!",
+    "overText": "Llegaste a la fase {stage} con {score} puntos.",
+    "retry": "Reintentar la fase",
+    "menu": "Ir al menú"
+  },
+  "items": {
+    "title": "Qué esconde el heno",
+    "gold": "Maíz dorado",
+    "goldText": "júntalos todos para abrir la madriguera.",
+    "butter": "Mantequilla",
+    "butterText": "el estallido llega una casilla más lejos.",
+    "cob": "Mazorca extra",
+    "cobText": "planta una más al mismo tiempo.",
+    "pepper": "Chile",
+    "pepperText": "el armadillo va más rápido.",
+    "heart": "Corazón",
+    "heartText": "una vida más, hasta 5."
+  },
+  "share": {
+    "message": "¡Hice {score} puntos en Popadillo, en Puzzled! 🍿",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "goal": "Encuentra todo el maíz dorado escondido en el heno. Con el último se abre la madriguera: llega hasta ella para pasar de fase. Cuanto más rápido, mayor el bono.",
+    "space": "Espacio",
+    "desktop": "Las flechas o WASD mueven, Espacio planta una mazorca, Shift o X rueda y P pausa.",
+    "mobile": "Desliza el dedo en la cruceta para moverte y usa los botones Plantar y Rodar.",
+    "burst": "La mazorca revienta en poco más de 2 segundos y lanza palomitas calientes en línea recta en las cuatro direcciones. El heno frena el estallido, el árbol lo bloquea y la laguna deja pasar las palomitas por encima. Una mazorca alcanzada también revienta.",
+    "roll": "Al rodar, el armadillo sigue recto hasta chocar con algo, y nada lo lastima en el camino. Después, espera 4 segundos para volver a rodar.",
+    "pests": "Las plagas alcanzadas por el estallido comen hasta quedarse dormidas. Las hormigas corren tras las palomitas del suelo, así que sirven de cebo. Los caracoles necesitan dos estallidos y las urracas vuelan sobre todo. Cada palomita vale 10 puntos, hasta 60 por fase."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "Por qué revienta el maíz y cómo jugar mejor a Popadillo",
+    "stageTag": "Fase {stage}",
+    "boardLabel": "Campo de juego: el armadillo entre árboles, lagunas y fardos de heno",
+    "score": "Puntos",
+    "best": "Récord",
+    "lives": "Vidas",
+    "reach": "Alcance",
+    "cobs": "Mazorcas",
+    "pause": "Pausar",
+    "share": "Compartir",
+    "menu": "Menú",
+    "restart": "Reiniciar fase"
+  }
+}

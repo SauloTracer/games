@@ -36,6 +36,7 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  popcorn: "/popcorn",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -634,6 +635,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  popcorn: {
+    pt: {
+      title: "Tatu Pipoca | Jogo de labirinto grátis online | Puzzled",
+      description:
+        "Jogue Tatu Pipoca online grátis. Plante milho, estoure o feno em pipoca, drible as pragas da roça e ache o milho dourado em 12 fases, no celular ou no computador.",
+      ogDescription: "Um tatu, uma roça e muito milho para estourar: 12 fases de labirinto, reflexo e planejamento.",
+    },
+    en: {
+      title: "Popadillo | Free online maze game | Puzzled",
+      description:
+        "Play Popadillo online for free. Plant corn, pop the hay open, dodge the farm pests and find the golden corn across 12 stages, on your phone or computer.",
+      ogDescription: "An armadillo, a farm and a lot of corn to pop: 12 maze stages of reflexes and planning.",
+    },
+    es: {
+      title: "Popadillo | Juego de laberinto gratis online | Puzzled",
+      description:
+        "Juega a Popadillo online gratis. Planta maíz, revienta el heno en palomitas, esquiva las plagas y encuentra el maíz dorado en 12 fases, en el celular o la computadora.",
+      ogDescription: "Un armadillo, una granja y mucho maíz por reventar: 12 fases de laberinto, reflejos y planificación.",
+    },
+  },
   naval: {
     pt: {
       title: "Batalha naval online grátis | Contra o computador | Puzzled",
@@ -804,6 +825,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
+  popcorn: ["tatu pipoca", "jogo do tatu", "jogo de labirinto", "jogo de pipoca", "jogo de fases online", "jogo de ação grátis"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

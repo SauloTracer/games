@@ -10,6 +10,7 @@ import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { FreecellThumb } from "@/components/freecell/components/freecell-thumb";
+import { LogicGridThumb } from "@/components/logic-grid/components/logic-grid-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
@@ -65,6 +66,7 @@ const ALL_GAMES: Game[] = [
   { id: "buraco", href: "/buraco", nameKey: "buraco.title", descriptionKey: "buraco.card.description", tags: ["cards", "logic"], Thumb: BuracoThumb, thumbClass: "bg-buraco", tagClass: "sm:bg-buraco-soft sm:text-buraco-ink" },
   { id: "blackjack", href: "/blackjack", nameKey: "blackjack.title", descriptionKey: "blackjack.card.description", tags: ["cards", "logic", "quick"], Thumb: BlackjackThumb, thumbClass: "bg-blackjack", tagClass: "sm:bg-blackjack-soft sm:text-blackjack-ink" },
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", tags: ["visual", "logic", "daily"], Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
+  { id: "logic-grid", href: "/logic-grid", nameKey: "logicGrid.title", descriptionKey: "logicGrid.card.description", tags: ["logic", "daily"], Thumb: LogicGridThumb, thumbClass: "bg-logicGrid", tagClass: "sm:bg-logicGrid-soft sm:text-logicGrid-ink" },
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", tags: ["board", "logic", "twoPlayers"], Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
   { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", tags: ["numbers", "logic"], Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
   { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", tags: ["arcade", "reflex", "quick"], Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },

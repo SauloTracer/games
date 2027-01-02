@@ -989,6 +989,60 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-dos-problemas-de-logica",
+    title: "A história dos problemas de lógica: da zebra misteriosa à tabela de sim ou não",
+    description:
+      "Conheça a origem dos problemas de lógica com tabela e dicas, a lenda do teste de Einstein, e aprenda um método para resolver qualquer um sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["problemas de lógica", "como resolver problemas de lógica", "teste de Einstein", "enigma da zebra", "tabela de lógica", "jogo de lógica com dicas"],
+    callToAction: {
+      href: "/logic-grid",
+      label: "Jogar Problema de lógica",
+    },
+    sections: [
+      {
+        heading: "Um mistério sem detetive",
+        paragraphs: [
+          "Cinco pessoas, cinco bichos, cinco horários e um punhado de frases soltas. Nenhuma frase conta a história inteira, mas todas juntas só permitem uma resposta. Essa é a receita dos problemas de lógica: descobrir quem combina com o quê a partir de dicas que, sozinhas, parecem dizer muito pouco.",
+          "O formato não pede conta nem conhecimento prévio. Tudo o que você precisa saber está escrito nas dicas, e o trabalho é cruzar uma com a outra até que não sobre dúvida.",
+        ],
+      },
+      {
+        heading: "Lewis Carroll e a lógica como brincadeira",
+        paragraphs: [
+          "A ideia de transformar lógica em passatempo é antiga. Um dos nomes mais conhecidos dessa história é Lewis Carroll, o autor de Alice no País das Maravilhas, que também era professor de matemática em Oxford. Nos anos 1880 ele publicou The Game of Logic, um livro que ensinava a tirar conclusões de frases curiosas usando um diagrama e fichas coloridas.",
+          "O jogo de Carroll não era igual aos problemas de hoje, mas já trazia o essencial: frases de um lado, um quadro do outro e a conclusão aparecendo à medida que as casas são marcadas.",
+        ],
+      },
+      {
+        heading: "Quem é o dono da zebra?",
+        paragraphs: [
+          "O problema mais famoso do gênero saiu na revista Life International em dezembro de 1962. Ele descrevia cinco casas de cores diferentes, com moradores de nacionalidades, bichos, bebidas e cigarros diferentes, e terminava com duas perguntas: quem bebe água? Quem é o dono da zebra?",
+          "Com o tempo, o enigma ganhou versões e uma lenda: a de que Albert Einstein o teria inventado quando jovem e que só 2% das pessoas conseguiriam resolvê-lo. Por isso ele também é chamado de teste de Einstein. Não há evidência de que a história seja verdadeira, e os 2% também não têm fonte conhecida. Com paciência e uma tabela, muito mais gente chega à resposta.",
+        ],
+      },
+      {
+        heading: "Por que usar uma tabela",
+        paragraphs: [
+          "A tabela cruza todas as categorias, duas a duas. Cada casa responde a uma pergunta de sim ou não: Ana adotou o gato? Quem adotou o gato chegou às 9h? Com isso, nada precisa ficar na memória, e uma informação negativa, que parece inútil quando lida, passa a ocupar um lugar e a fechar caminhos.",
+          "O formato virou presença constante em revistas de passatempos, inclusive no Brasil, porque funciona bem no papel: basta uma folha, um lápis e um pouco de silêncio.",
+        ],
+      },
+      {
+        heading: "Um método para resolver sem chutar",
+        paragraphs: [
+          "Comece pelas dicas diretas, as que dizem que alguém fez ou não fez alguma coisa. Depois passe às comparações. Se Bruno chegou antes de quem adotou o coelho, Bruno não chegou no último horário e o dono do coelho não chegou no primeiro. De quebra, você descobre que são duas pessoas diferentes, então Bruno não adotou o coelho.",
+          "A cada ✓, marque X no resto da linha e da coluna daquele bloco. Quando uma linha tem só uma casa livre, ela é sim. Em seguida, transfira o que você sabe: se Ana adotou o gato, tudo o que vale para Ana vale para o gato, e o que está descartado para um está descartado para o outro. É aqui que a maioria das pessoas trava, porque a informação já está na tabela, só que em outro bloco.",
+          "Nos problemas difíceis, compare duas linhas inteiras. Se Carla só pode ter chegado às 8h ou às 9h, e quem escolheu a coleira azul só pode ter chegado às 10h ou às 11h, Carla não escolheu a coleira azul. E releia as dicas de tempos em tempos: uma frase que não ajudava no começo pode resolver tudo depois de algumas marcas.",
+          "No Puzzled, cada problema é conferido por um programa que só usa esse tipo de dedução. Se ele chega ao fim, a solução é única e dá para encontrá-la sem chute. Quando travar, o botão Ajuda marca o próximo passo e explica o motivo.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:

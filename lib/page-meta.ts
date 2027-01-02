@@ -36,6 +36,7 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  "logic-grid": "/logic-grid",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -654,6 +655,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
     },
   },
+  "logic-grid": {
+    pt: {
+      title: "Problemas de lógica online grátis | Tabela com dicas | Puzzled",
+      description:
+        "Resolva problemas de lógica online grátis. Leia as dicas, marque sim ou não na tabela e descubra o que combina com cada pessoa, em três níveis e com desafio do dia.",
+      ogDescription: "Leia as dicas, marque sim ou não na tabela e descubra tudo só com dedução. Solução única, sem chute.",
+    },
+    en: {
+      title: "Free online Logic Grid puzzles | Clues and deduction | Puzzled",
+      description:
+        "Solve logic grid puzzles online for free. Read the clues, mark yes or no on the grid and work out what belongs to each person, at three levels and with a daily challenge.",
+      ogDescription: "Read the clues, mark yes or no on the grid and solve it with deduction alone. One solution, no guessing.",
+    },
+    es: {
+      title: "Problemas de lógica online gratis | Tabla con pistas | Puzzled",
+      description:
+        "Resuelve problemas de lógica online gratis. Lee las pistas, marca sí o no en la tabla y descubre qué corresponde a cada persona, en tres niveles y con desafío del día.",
+      ogDescription: "Lee las pistas, marca sí o no en la tabla y resuélvelo solo con deducción. Solución única, sin adivinar.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -804,6 +825,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
+  "logic-grid": ["problemas de lógica", "problema de lógica online", "jogo de lógica com dicas", "tabela de lógica", "teste de Einstein", "logic grid", "passatempo de lógica"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

@@ -1294,6 +1294,59 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-do-quebra-cabeca",
+    title: "A história do quebra-cabeça: de mapas cortados a obras de arte",
+    description:
+      "Como um mapa colado em madeira virou um dos passatempos mais queridos do mundo, e as técnicas de quem monta bem: bordas, cores e caixas por tema.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["história do quebra-cabeça", "quebra-cabeça", "como montar quebra-cabeça", "john spilsbury", "quebra-cabeça de arte"],
+    callToAction: {
+      href: "/jigsaw",
+      label: "Montar uma obra de arte",
+    },
+    sections: [
+      {
+        heading: "Tudo começou com mapas",
+        paragraphs: [
+          "Por volta de 1760, o cartógrafo londrino John Spilsbury colava mapas em placas de madeira e os recortava seguindo as fronteiras dos países. As crianças aprendiam geografia ao remontar o mundo. Ele costuma ser lembrado como o primeiro a vender quebra-cabeças, mas a ideia já circulava: a educadora Jeanne-Marie Leprince de Beaumont usava mapas de madeira em suas aulas na mesma época.",
+          "Lady Charlotte Finch, responsável pela educação dos filhos do rei George III, também ensinava com esses mapas cortados. Eram peças caras, feitas à mão, para famílias ricas.",
+        ],
+      },
+      {
+        heading: "Da madeira ao papelão",
+        paragraphs: [
+          "Em inglês, o jogo se chama jigsaw puzzle por causa de uma serra, a jigsaw. O nome começou a ser ligado aos quebra-cabeças por volta de 1880, quando as peças eram cortadas com serras finas de recorte.",
+          "As peças de papelão já existiam no século XIX, mas demoraram a vencer a madeira: os fabricantes achavam que pareciam de baixa qualidade, e a madeira dava mais lucro. Alguns quebra-cabeças de madeira traziam peças em forma de bichos e objetos, conhecidas como whimsies.",
+        ],
+      },
+      {
+        heading: "Um passatempo para tempos difíceis",
+        paragraphs: [
+          "Na crise dos anos 1930, o quebra-cabeça virou febre nos Estados Unidos. Era barato, durava várias noites e podia ser desmontado e passado adiante. Empresas chegaram a distribuir quebra-cabeças como propaganda. Décadas depois, na pandemia de Covid-19, a procura disparou de novo.",
+          "Hoje existe até campeonato mundial. O primeiro aconteceu em 2019, em Valladolid, na Espanha. Em 2023, o vencedor individual, Alejandro Clemente León, montou 500 peças em pouco menos de 38 minutos.",
+        ],
+      },
+      {
+        heading: "Como montar mais rápido",
+        paragraphs: [
+          "Comece pelas bordas. As peças com lado reto são poucas e formam a moldura, que dá referência para todo o resto. No nosso jogo, o filtro Bordas mostra só elas.",
+          "Depois, separe por cor e por tema. Em A Noite Estrelada, por exemplo, vale ter uma caixa para o céu, outra para o cipreste e outra para a vila. Com menos peças à vista, a certa aparece mais depressa. Monte primeiro as partes com desenho marcante, como um rosto ou a lua, e deixe os fundos lisos para o fim.",
+          "Nas áreas de uma cor só, olhe para o formato e para a direção das pinceladas. E não tenha pressa: montar um pedaço solto fora da moldura e levá-lo inteiro para o lugar também vale.",
+        ],
+      },
+      {
+        heading: "Por que obras de arte",
+        paragraphs: [
+          "Montar um quadro é um jeito de olhar para ele com calma. Ao procurar o lugar de uma peça, você repara nas pinceladas de Van Gogh, nos pontinhos de Seurat e nos detalhes que passam batido em uma visita rápida ao museu.",
+          "As obras do nosso jogo estão em domínio público, ou seja, pertencem a todo mundo. Há clássicos do mundo todo, da Mona Lisa à Grande Onda de Hokusai, e também o brasileiro Independência ou Morte, de Pedro Américo.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-freecell",
     title: "A história do FreeCell: a paciência em que quase nada é sorte",
     description:

@@ -54,6 +54,7 @@ const config: Config = {
         logicGrid: { DEFAULT: "#F2DE3A", soft: "#FDF8D0", ink: "#574A00" },
         crossword: { DEFAULT: "#F2DC4E", soft: "#FCF6D0", ink: "#5C4D00" },
         popcorn: { DEFAULT: "#5F7A34", soft: "#EAF1DC", ink: "#34451A" },
+        jigsaw: { DEFAULT: "#C79A3B", soft: "#F8EED8", ink: "#5C4210" },
         mahjong: { DEFAULT: "#A78BFA", soft: "#EFE9FE", ink: "#4C2A93" },
       },
       fontFamily: {

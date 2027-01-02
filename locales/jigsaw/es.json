@@ -1,0 +1,147 @@
+{
+  "title": "Rompecabezas de Arte",
+  "card": {
+    "description": "Arma obras famosas pieza por pieza. Separa por borde, por color y en cajas con el nombre que quieras."
+  },
+  "menu": {
+    "subtitle": "Elige una obra, decide cuántas piezas quieres y arma a tu ritmo. Separa las piezas por borde o por color y guarda cada parte del cuadro en una caja con nombre.",
+    "gallery": "Elige la obra",
+    "pieces": "Cuántas piezas",
+    "best": "Mejor tiempo: {value}",
+    "none": "--",
+    "play": "Armar",
+    "continue": "Continuar ({pieces} piezas, {percent}%)",
+    "restart": "Empezar de cero con {count} piezas",
+    "loading": "Cortando las piezas…",
+    "done": "Ya armada"
+  },
+  "settings": {
+    "back": "Volver",
+    "guide": "Mostrar la obra muy clara en el fondo del cuadro",
+    "guideHint": "Desactívalo para un reto mayor.",
+    "sound": "Sonidos",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "table": {
+    "board": "Mesa con el rompecabezas {title}",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "fit": "Ver el cuadro completo",
+    "preview": "Ver la obra terminada",
+    "previewShort": "Obra",
+    "hint": "Pista: muestra dónde va una pieza",
+    "hintShort": "Pista",
+    "collect": "Recoger las piezas sueltas de la mesa",
+    "collectShort": "Recoger",
+    "expand": "Usar toda la pantalla",
+    "shrink": "Salir de pantalla completa"
+  },
+  "tray": {
+    "title": "Piezas guardadas",
+    "loose": "Sin caja",
+    "piece": "Pieza {n}",
+    "borderPiece": "Pieza {n}, de borde",
+    "empty": "No quedan piezas sin caja. Mira tus cajas o la mesa.",
+    "emptyBox": "Caja vacía. Arrastra piezas hasta su nombre, o selecciona algunas y toca Guardar.",
+    "noMatch": "Ninguna pieza de esta caja coincide con los filtros.",
+    "selectAll": "Seleccionar todas ({count})",
+    "store": "Guardar {count}",
+    "spread": "Poner en la mesa",
+    "clear": "Limpiar",
+    "help": "Toca las piezas para seleccionarlas o arrástralas a la mesa."
+  },
+  "filter": {
+    "shape": "Filtrar por forma",
+    "all": "Todas",
+    "border": "Bordes",
+    "inner": "Centro",
+    "color": "Filtrar por color"
+  },
+  "colors": {
+    "red": "Rojo",
+    "orange": "Naranja",
+    "yellow": "Amarillo",
+    "green": "Verde",
+    "blue": "Azul",
+    "purple": "Morado",
+    "pink": "Rosa",
+    "brown": "Marrón",
+    "beige": "Beige",
+    "white": "Blanco",
+    "gray": "Gris",
+    "black": "Negro"
+  },
+  "box": {
+    "new": "Nueva caja",
+    "edit": "Editar caja",
+    "storeTitle": "Guardar piezas",
+    "orNew": "O crea una caja nueva",
+    "name": "Nombre de la caja",
+    "placeholder": "Ej.: Cielo, Rostro, Flores",
+    "create": "Crear",
+    "save": "Guardar",
+    "remove": "Deshacer esta caja",
+    "removeHint": "Sus piezas vuelven a Sin caja.",
+    "full": "Ya tienes {count} cajas, el máximo. Deshaz una para crear otra."
+  },
+  "status": {
+    "loadError": "No se pudo cargar la imagen. Revisa tu conexión e inténtalo de nuevo.",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "keyDrag": "Arrastra",
+    "keyWheel": "Rueda del ratón",
+    "keyTouch": "Tira hacia arriba",
+    "mouse": "Arrastra una pieza de la bandeja a la mesa. Usa la rueda del ratón para acercar y arrastra el fondo de la mesa para moverte.",
+    "touch": "Desliza la bandeja hacia los lados y tira de una pieza hacia arriba para llevarla a la mesa. Usa dos dedos para acercar. El botón de arriba a la derecha abre la pantalla completa.",
+    "filters": "Empieza por los bordes: el filtro muestra solo las piezas con un lado recto. Los colores salen de la propia obra, y puedes marcar más de uno.",
+    "boxes": "Crea cajas con el nombre que quieras, como Cielo o Rostro. Arrastra una pieza hasta el nombre de la caja, o selecciona varias y toca Guardar.",
+    "groups": "Las piezas vecinas se unen en cualquier lugar de la mesa y pasan a moverse juntas. En su sitio dentro del cuadro, quedan fijas.",
+    "credits": "Todas las obras son de dominio público. Las imágenes vienen de Wikimedia Commons."
+  },
+  "victory": {
+    "title": "¡Cuadro completo!",
+    "record": "¡Tu mejor tiempo con esta obra!",
+    "another": "Armar otra obra",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "message": "Armé \"{title}\" con {count} piezas en {time} en Puzzled. ¿Lo intentas?",
+    "invite": "¡Ven a armar el rompecabezas de \"{title}\" en Puzzled!"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia del rompecabezas y cómo armarlo más rápido",
+    "time": "Tiempo",
+    "placed": "En su sitio",
+    "artwork": "Obra",
+    "piecesTag": "{count} piezas",
+    "share": "Compartir",
+    "menu": "Menú",
+    "autosave": "El progreso de cada obra queda guardado en este dispositivo."
+  },
+  "artworks": {
+    "mona-lisa": "La Gioconda",
+    "starry-night": "La noche estrellada",
+    "the-scream": "El grito",
+    "great-wave": "La gran ola de Kanagawa",
+    "pearl-earring": "La joven de la perla",
+    "the-kiss": "El beso",
+    "birth-of-venus": "El nacimiento de Venus",
+    "cafe-terrace": "Terraza de café por la noche",
+    "independencia": "Independencia o muerte",
+    "grande-jatte": "Tarde de domingo en la isla de la Grande Jatte",
+    "impression-sunrise": "Impresión, sol naciente",
+    "creation-of-adam": "La creación de Adán",
+    "moulin-galette": "Baile en el Moulin de la Galette",
+    "hunters-snow": "Los cazadores en la nieve",
+    "wanderer": "El caminante sobre el mar de nubes",
+    "las-meninas": "Las meninas"
+  }
+}

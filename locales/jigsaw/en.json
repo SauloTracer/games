@@ -1,0 +1,147 @@
+{
+  "title": "Art Jigsaw Puzzle",
+  "card": {
+    "description": "Put famous paintings together piece by piece. Sort by edge, by color and into boxes you name yourself."
+  },
+  "menu": {
+    "subtitle": "Pick an artwork, choose how many pieces you want and take your time. Sort the pieces by edge or color and keep each part of the painting in a named box.",
+    "gallery": "Choose the artwork",
+    "pieces": "How many pieces",
+    "best": "Best time: {value}",
+    "none": "--",
+    "play": "Start",
+    "continue": "Continue ({pieces} pieces, {percent}%)",
+    "restart": "Start over with {count} pieces",
+    "loading": "Cutting the pieces…",
+    "done": "Completed before"
+  },
+  "settings": {
+    "back": "Back",
+    "guide": "Show a faint copy of the artwork inside the frame",
+    "guideHint": "Turn it off for a bigger challenge.",
+    "sound": "Sounds",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "table": {
+    "board": "Table with the puzzle {title}",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fit": "See the whole frame",
+    "preview": "See the finished artwork",
+    "previewShort": "Artwork",
+    "hint": "Hint: shows where a piece goes",
+    "hintShort": "Hint",
+    "collect": "Collect loose pieces from the table",
+    "collectShort": "Collect",
+    "expand": "Use the whole screen",
+    "shrink": "Leave full screen"
+  },
+  "tray": {
+    "title": "Stored pieces",
+    "loose": "Unsorted",
+    "piece": "Piece {n}",
+    "borderPiece": "Piece {n}, edge",
+    "empty": "No unsorted pieces left. Check your boxes or the table.",
+    "emptyBox": "Empty box. Drag pieces onto its name, or select a few and tap Store.",
+    "noMatch": "No piece in this box matches the filters.",
+    "selectAll": "Select all ({count})",
+    "store": "Store {count}",
+    "spread": "Put on the table",
+    "clear": "Clear",
+    "help": "Tap pieces to select them or drag them to the table."
+  },
+  "filter": {
+    "shape": "Filter by shape",
+    "all": "All",
+    "border": "Edges",
+    "inner": "Middle",
+    "color": "Filter by color"
+  },
+  "colors": {
+    "red": "Red",
+    "orange": "Orange",
+    "yellow": "Yellow",
+    "green": "Green",
+    "blue": "Blue",
+    "purple": "Purple",
+    "pink": "Pink",
+    "brown": "Brown",
+    "beige": "Beige",
+    "white": "White",
+    "gray": "Gray",
+    "black": "Black"
+  },
+  "box": {
+    "new": "New box",
+    "edit": "Edit box",
+    "storeTitle": "Store pieces",
+    "orNew": "Or create a new box",
+    "name": "Box name",
+    "placeholder": "E.g. Sky, Face, Flowers",
+    "create": "Create",
+    "save": "Save",
+    "remove": "Remove this box",
+    "removeHint": "Its pieces go back to Unsorted.",
+    "full": "You already have {count} boxes, the maximum. Remove one to create another."
+  },
+  "status": {
+    "loadError": "The image could not be loaded. Check your connection and try again.",
+    "copied": "Text copied. Paste it wherever you want to share."
+  },
+  "help": {
+    "keyDrag": "Drag",
+    "keyWheel": "Mouse wheel",
+    "keyTouch": "Pull up",
+    "mouse": "Drag a piece from the tray to the table. Use the mouse wheel to zoom and drag the background to move around.",
+    "touch": "Swipe the tray sideways and pull a piece up to take it to the table. Use two fingers to zoom. The button at the top right opens full screen.",
+    "filters": "Start with the edges: the filter shows only pieces with a straight side. The colors come from the artwork itself, and you can pick more than one.",
+    "boxes": "Create boxes with any name you like, such as Sky or Face. Drag a piece onto the box name, or select several and tap Store.",
+    "groups": "Neighboring pieces join anywhere on the table and then move together. Once in the right place inside the frame, they stay put.",
+    "credits": "All artworks are in the public domain. The images come from Wikimedia Commons."
+  },
+  "victory": {
+    "title": "Picture complete!",
+    "record": "Your best time with this artwork!",
+    "another": "Choose another artwork",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "message": "I finished \"{title}\" with {count} pieces in {time} on Puzzled. Want to try?",
+    "invite": "Come and put \"{title}\" together on Puzzled!"
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of jigsaw puzzles and how to solve them faster",
+    "time": "Time",
+    "placed": "In place",
+    "artwork": "Artwork",
+    "piecesTag": "{count} pieces",
+    "share": "Share",
+    "menu": "Menu",
+    "autosave": "Your progress on each artwork is saved on this device."
+  },
+  "artworks": {
+    "mona-lisa": "Mona Lisa",
+    "starry-night": "The Starry Night",
+    "the-scream": "The Scream",
+    "great-wave": "The Great Wave off Kanagawa",
+    "pearl-earring": "Girl with a Pearl Earring",
+    "the-kiss": "The Kiss",
+    "birth-of-venus": "The Birth of Venus",
+    "cafe-terrace": "Café Terrace at Night",
+    "independencia": "Independence or Death",
+    "grande-jatte": "A Sunday on La Grande Jatte",
+    "impression-sunrise": "Impression, Sunrise",
+    "creation-of-adam": "The Creation of Adam",
+    "moulin-galette": "Dance at Le Moulin de la Galette",
+    "hunters-snow": "The Hunters in the Snow",
+    "wanderer": "Wanderer above the Sea of Fog",
+    "las-meninas": "Las Meninas"
+  }
+}

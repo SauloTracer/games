@@ -41,6 +41,7 @@ export function SiteFooter() {
         { href: "/secret-word", label: t("secretWord.title") },
         { href: "/logic-grid", label: t("logicGrid.title") },
         { href: "/popcorn", label: t("popcorn.title") },
+        { href: "/jigsaw", label: t("jigsaw.title") },
       ],
     },
     {

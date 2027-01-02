@@ -19,7 +19,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "bottles" | "secretWord" | "logicGrid" | "crossword" | "popcorn" | "killerSudoku" | "diagonalSudoku";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "bottles" | "secretWord" | "logicGrid" | "crossword" | "popcorn" | "jigsaw" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -58,6 +58,7 @@ const accentTag: Record<GameNamespace, string> = {
   logicGrid: "bg-logicGrid text-ink",
   crossword: "bg-crossword text-ink",
   popcorn: "bg-popcorn text-white",
+  jigsaw: "bg-jigsaw text-ink",
 };
 
 const FullscreenContext = createContext<Fullscreen>({ active: false, enter: () => {}, exit: () => {} });
@@ -190,6 +191,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     logicGrid: "bg-logicGrid-soft text-logicGrid-ink",
     crossword: "bg-crossword-soft text-crossword-ink",
     popcorn: "bg-popcorn-soft text-popcorn-ink",
+    jigsaw: "bg-jigsaw-soft text-jigsaw-ink",
   };
   return (
     <span

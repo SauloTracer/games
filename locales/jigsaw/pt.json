@@ -1,0 +1,147 @@
+{
+  "title": "Quebra-cabeça de Arte",
+  "card": {
+    "description": "Monte obras famosas peça por peça. Separe por borda, por cor e em caixas com o nome que você quiser."
+  },
+  "menu": {
+    "subtitle": "Escolha uma obra, defina quantas peças quer e monte no seu ritmo. Separe as peças por borda ou por cor e guarde cada parte do quadro em uma caixa com nome.",
+    "gallery": "Escolha a obra",
+    "pieces": "Quantas peças",
+    "best": "Melhor tempo: {value}",
+    "none": "--",
+    "play": "Montar",
+    "continue": "Continuar ({pieces} peças, {percent}%)",
+    "restart": "Começar do zero com {count} peças",
+    "loading": "Cortando as peças…",
+    "done": "Já montada"
+  },
+  "settings": {
+    "back": "Voltar",
+    "guide": "Mostrar a obra bem clara no fundo do quadro",
+    "guideHint": "Desligue para um desafio maior.",
+    "sound": "Sons",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado"
+  },
+  "table": {
+    "board": "Mesa com o quebra-cabeça {title}",
+    "zoomIn": "Aproximar",
+    "zoomOut": "Afastar",
+    "fit": "Ver o quadro inteiro",
+    "preview": "Ver a obra pronta",
+    "previewShort": "Obra",
+    "hint": "Dica: mostra onde vai uma peça",
+    "hintShort": "Dica",
+    "collect": "Recolher as peças soltas da mesa",
+    "collectShort": "Recolher",
+    "expand": "Usar a tela inteira",
+    "shrink": "Sair da tela inteira"
+  },
+  "tray": {
+    "title": "Peças guardadas",
+    "loose": "Sem caixa",
+    "piece": "Peça {n}",
+    "borderPiece": "Peça {n}, de borda",
+    "empty": "Nenhuma peça sem caixa. Veja as suas caixas ou a mesa.",
+    "emptyBox": "Caixa vazia. Arraste peças até o nome dela, ou selecione algumas e toque em Guardar.",
+    "noMatch": "Nenhuma peça desta caixa combina com os filtros.",
+    "selectAll": "Selecionar todas ({count})",
+    "store": "Guardar {count}",
+    "spread": "Pôr na mesa",
+    "clear": "Limpar",
+    "help": "Toque nas peças para selecionar ou arraste até a mesa."
+  },
+  "filter": {
+    "shape": "Filtrar por formato",
+    "all": "Todas",
+    "border": "Bordas",
+    "inner": "Meio",
+    "color": "Filtrar por cor"
+  },
+  "colors": {
+    "red": "Vermelho",
+    "orange": "Laranja",
+    "yellow": "Amarelo",
+    "green": "Verde",
+    "blue": "Azul",
+    "purple": "Roxo",
+    "pink": "Rosa",
+    "brown": "Marrom",
+    "beige": "Bege",
+    "white": "Branco",
+    "gray": "Cinza",
+    "black": "Preto"
+  },
+  "box": {
+    "new": "Nova caixa",
+    "edit": "Editar caixa",
+    "storeTitle": "Guardar peças",
+    "orNew": "Ou crie uma caixa nova",
+    "name": "Nome da caixa",
+    "placeholder": "Ex.: Céu, Rosto, Flores",
+    "create": "Criar",
+    "save": "Salvar",
+    "remove": "Desfazer esta caixa",
+    "removeHint": "As peças dela voltam para Sem caixa.",
+    "full": "Você já tem {count} caixas, o máximo. Desfaça uma para criar outra."
+  },
+  "status": {
+    "loadError": "Não deu para carregar a imagem. Confira a internet e tente de novo.",
+    "copied": "Texto copiado. Cole onde quiser compartilhar."
+  },
+  "help": {
+    "keyDrag": "Arraste",
+    "keyWheel": "Roda do mouse",
+    "keyTouch": "Puxe para cima",
+    "mouse": "Arraste uma peça da bandeja até a mesa. Use a roda do mouse para aproximar e arraste o fundo da mesa para andar por ela.",
+    "touch": "Deslize a bandeja para os lados e puxe uma peça para cima para levá-la à mesa. Use dois dedos para aproximar. O botão no canto superior direito abre a tela inteira.",
+    "filters": "Comece pelas bordas: o filtro mostra só as peças com lado reto. As cores são tiradas da própria obra, e dá para marcar mais de uma.",
+    "boxes": "Crie caixas com o nome que quiser, como Céu ou Rosto. Arraste uma peça até o nome da caixa, ou selecione várias e toque em Guardar.",
+    "groups": "Peças vizinhas se juntam em qualquer lugar da mesa e passam a andar juntas. No lugar certo do quadro, elas ficam presas.",
+    "credits": "Todas as obras estão em domínio público. As imagens vêm do Wikimedia Commons."
+  },
+  "victory": {
+    "title": "Quadro completo!",
+    "record": "Seu melhor tempo com esta obra!",
+    "another": "Montar outra obra",
+    "menu": "Voltar ao menu"
+  },
+  "share": {
+    "message": "Montei \"{title}\" com {count} peças em {time} no Puzzled. Quer tentar?",
+    "invite": "Venha montar o quebra-cabeça de \"{title}\" no Puzzled!"
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história do quebra-cabeça e como montar mais rápido",
+    "time": "Tempo",
+    "placed": "No lugar",
+    "artwork": "Obra",
+    "piecesTag": "{count} peças",
+    "share": "Compartilhar",
+    "menu": "Menu",
+    "autosave": "O progresso de cada obra fica salvo neste aparelho."
+  },
+  "artworks": {
+    "mona-lisa": "Mona Lisa",
+    "starry-night": "A Noite Estrelada",
+    "the-scream": "O Grito",
+    "great-wave": "A Grande Onda de Kanagawa",
+    "pearl-earring": "Moça com Brinco de Pérola",
+    "the-kiss": "O Beijo",
+    "birth-of-venus": "O Nascimento de Vênus",
+    "cafe-terrace": "Terraço do Café à Noite",
+    "independencia": "Independência ou Morte",
+    "grande-jatte": "Uma Tarde de Domingo na Ilha de Grande Jatte",
+    "impression-sunrise": "Impressão, Nascer do Sol",
+    "creation-of-adam": "A Criação de Adão",
+    "moulin-galette": "Baile no Moulin de la Galette",
+    "hunters-snow": "Caçadores na Neve",
+    "wanderer": "Caminhante sobre o Mar de Névoa",
+    "las-meninas": "As Meninas"
+  }
+}

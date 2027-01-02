@@ -51,6 +51,7 @@ const config: Config = {
         secretWord: { DEFAULT: "#C2410C", soft: "#FDE8DC", ink: "#6B2408" },
         naval: { DEFAULT: "#2A6592", soft: "#DFEBF5", ink: "#10304B" },
         bottles: { DEFAULT: "#B93F94", soft: "#FAE4F3", ink: "#6B1A53" },
+        logicGrid: { DEFAULT: "#F2DE3A", soft: "#FDF8D0", ink: "#574A00" },
         mahjong: { DEFAULT: "#A78BFA", soft: "#EFE9FE", ink: "#4C2A93" },
       },
       fontFamily: {

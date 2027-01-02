@@ -38,6 +38,7 @@ export function SiteFooter() {
         { href: "/naval", label: t("naval.title") },
         { href: "/bottles", label: t("bottles.title") },
         { href: "/secret-word", label: t("secretWord.title") },
+        { href: "/logic-grid", label: t("logicGrid.title") },
       ],
     },
     {

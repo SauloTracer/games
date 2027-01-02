@@ -19,7 +19,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "bottles" | "secretWord" | "killerSudoku" | "diagonalSudoku";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "bottles" | "secretWord" | "logicGrid" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -55,6 +55,7 @@ const accentTag: Record<GameNamespace, string> = {
   naval: "bg-naval text-white",
   bottles: "bg-bottles text-white",
   secretWord: "bg-secretWord text-white",
+  logicGrid: "bg-logicGrid text-ink",
 };
 
 const FullscreenContext = createContext<Fullscreen>({ active: false, enter: () => {}, exit: () => {} });
@@ -184,6 +185,7 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     naval: "bg-naval-soft text-naval-ink",
     bottles: "bg-bottles-soft text-bottles-ink",
     secretWord: "bg-secretWord-soft text-secretWord-ink",
+    logicGrid: "bg-logicGrid-soft text-logicGrid-ink",
   };
   return (
     <span

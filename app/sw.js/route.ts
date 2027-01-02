@@ -14,7 +14,7 @@ export function GET() {
     pages: Object.fromEntries(
       locales.map((language) => [language, Object.values(pagePaths).map((path) => localizePath(path, language))]),
     ),
-    offline: [OFFLINE_PUZZLES_PATH],
+    offline: [OFFLINE_PUZZLES_PATH, ...locales.map((language) => `/words/${language}.json`)],
   };
   const source = readFileSync(join(process.cwd(), "pwa/sw.js"), "utf8");
 

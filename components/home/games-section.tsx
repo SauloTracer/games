@@ -14,6 +14,7 @@ import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
+import { SecretWordThumb } from "@/components/secret-word/components/secret-word-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
 import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
 import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
@@ -51,6 +52,7 @@ const ALL_GAMES: Game[] = [
   { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", tags: ["cards", "logic", "quick"], Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
   { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", tags: ["numbers", "logic"], Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", tags: ["words", "logic"], Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
+  { id: "secret-word", href: "/secret-word", nameKey: "secretWord.title", descriptionKey: "secretWord.card.description", tags: ["words", "logic", "daily", "quick"], Thumb: SecretWordThumb, thumbClass: "bg-secretWord", tagClass: "sm:bg-secretWord-soft sm:text-secretWord-ink" },
   { id: "ligue4", href: "/four-in-a-row", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
   { id: "ludo", href: "/ludo", nameKey: "ludo.title", descriptionKey: "ludo.card.description", tags: ["board", "twoPlayers"], Thumb: LudoThumb, thumbClass: "bg-ludo", tagClass: "sm:bg-ludo-soft sm:text-ludo-ink" },
   { id: "naval", href: "/naval", nameKey: "naval.title", descriptionKey: "naval.card.description", tags: ["board", "logic", "quick"], Thumb: NavalThumb, thumbClass: "bg-naval", tagClass: "sm:bg-naval-soft sm:text-naval-ink" },

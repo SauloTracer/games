@@ -10,6 +10,7 @@ import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
 import { FreecellThumb } from "@/components/freecell/components/freecell-thumb";
+import { JigsawThumb } from "@/components/jigsaw/components/jigsaw-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
@@ -45,6 +46,7 @@ const ALL_GAMES: Game[] = [
   { id: "killer-sudoku", href: "/killer-sudoku", nameKey: "killerSudoku.title", descriptionKey: "killerSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: KillerSudokuThumb, thumbClass: "bg-killerSudoku", tagClass: "sm:bg-killerSudoku-soft sm:text-killerSudoku-ink" },
   { id: "sudoku-diagonal", href: "/sudoku-diagonal", nameKey: "diagonalSudoku.title", descriptionKey: "diagonalSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: DiagonalSudokuThumb, thumbClass: "bg-diagonalSudoku", tagClass: "sm:bg-diagonalSudoku-soft sm:text-diagonalSudoku-ink" },
   { id: "snake", href: "/snake", nameKey: "home.playSnake", descriptionKey: "home.snakeDescription", tags: ["arcade", "reflex", "quick"], Thumb: SnakeThumb, thumbClass: "bg-snake", tagClass: "sm:bg-snake-soft sm:text-snake-ink" },
+  { id: "jigsaw", href: "/jigsaw", nameKey: "jigsaw.title", descriptionKey: "jigsaw.card.description", tags: ["visual"], Thumb: JigsawThumb, thumbClass: "bg-jigsaw", tagClass: "sm:bg-jigsaw-soft sm:text-jigsaw-ink" },
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", tags: ["visual", "logic", "quick"], Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
   { id: "tetris", href: "/falling-blocks", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", tags: ["arcade", "reflex"], Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", tags: ["visual", "logic"], Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },

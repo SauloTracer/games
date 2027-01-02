@@ -36,6 +36,7 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  jigsaw: "/jigsaw",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -654,6 +655,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
     },
   },
+  jigsaw: {
+    pt: {
+      title: "Quebra-cabeça online de obras de arte grátis | Puzzled",
+      description:
+        "Monte a Mona Lisa, A Noite Estrelada, O Grito e outras obras em um quebra-cabeça online grátis. Separe as peças por borda, por cor e em caixas com nome.",
+      ogDescription: "Obras famosas em quebra-cabeça, de 24 a 240 peças, com caixas para separar as peças do seu jeito.",
+    },
+    en: {
+      title: "Free online art jigsaw puzzles | Puzzled",
+      description:
+        "Put the Mona Lisa, The Starry Night, The Scream and more together in a free online jigsaw puzzle. Sort pieces by edge, by color and into boxes you name.",
+      ogDescription: "Famous paintings as jigsaw puzzles, from 24 to 240 pieces, with boxes to sort the pieces your way.",
+    },
+    es: {
+      title: "Rompecabezas online de obras de arte gratis | Puzzled",
+      description:
+        "Arma La Gioconda, La noche estrellada, El grito y otras obras en un rompecabezas online gratis. Separa las piezas por borde, por color y en cajas con nombre.",
+      ogDescription: "Obras famosas en rompecabezas, de 24 a 240 piezas, con cajas para separar las piezas a tu manera.",
+    },
+  },
   freecell: {
     pt: {
       title: "FreeCell online grátis | Toda partida tem solução | Puzzled",
@@ -804,6 +825,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
+  jigsaw: ["quebra-cabeça", "quebra-cabeça online", "quebra-cabeça de arte", "quebra-cabeça de quadros famosos", "mona lisa", "a noite estrelada", "o grito"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],

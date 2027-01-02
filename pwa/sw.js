@@ -1,5 +1,5 @@
 /* Service worker do aplicativo instalado. Servido por app/sw.js/route.ts, que coloca antes deste
- * arquivo a linha `const CONFIG = { version, pages, offline }`.
+ * arquivo a linha `const CONFIG = { version, pages, offline, images }`.
  *
  * Só é registrado quando o site está instalado (components/install-app.tsx). Quem só visita o
  * site no navegador não passa por aqui.
@@ -11,6 +11,8 @@
 const PAGES = "puzzled-pages";
 const ASSETS = "puzzled-assets";
 const DATA = "puzzled-data";
+/** Imagens dos jogos. Uma imagem que mudar precisa de um nome novo: a guardada nunca é baixada de novo. */
+const IMAGES = "puzzled-images";
 const NETWORK_TIMEOUT = 4000;
 const PARALLEL_PAGES = 4;
 
@@ -62,6 +64,10 @@ async function prune() {
   for (const request of await assets.keys()) {
     if (!used.has(assetKey(request.url))) await assets.delete(request);
   }
+  const images = await caches.open(IMAGES);
+  for (const request of await images.keys()) {
+    if (!CONFIG.images.includes(new URL(request.url).pathname)) await images.delete(request);
+  }
 }
 
 const downloads = new Map();
@@ -100,6 +106,14 @@ async function runDownload(language) {
       }
     }),
   );
+  const images = await caches.open(IMAGES);
+  for (const path of CONFIG.images) {
+    try {
+      await storeAsset(images, keyFor(path));
+    } catch {
+      failed += 1;
+    }
+  }
   // Se algo falhou, a próxima abertura do aplicativo tenta de novo.
   if (failed) return;
   await data.put(marker, new Response(CONFIG.version));
@@ -142,6 +156,11 @@ async function handleAsset(event) {
   return saved ?? fetch(event.request);
 }
 
+async function handleImage(event, path) {
+  const saved = await (await caches.open(IMAGES)).match(keyFor(path));
+  return saved ?? fetch(event.request);
+}
+
 async function handleData(event, path) {
   try {
     return await fetch(event.request);
@@ -169,5 +188,6 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate") event.respondWith(handlePage(event, pagePath(url)));
   else if (url.pathname.startsWith("/_next/static/")) event.respondWith(handleAsset(event));
+  else if (CONFIG.images.includes(url.pathname)) event.respondWith(handleImage(event, url.pathname));
   else if (CONFIG.offline.includes(url.pathname)) event.respondWith(handleData(event, url.pathname));
 });

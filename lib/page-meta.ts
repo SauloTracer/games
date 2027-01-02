@@ -36,6 +36,7 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  bottles: "/bottles",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -634,6 +635,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  bottles: {
+    pt: {
+      title: "Garrafas Coloridas online grátis | Separe os líquidos | Puzzled",
+      description:
+        "Jogue Garrafas Coloridas online grátis: despeje os líquidos até cada garrafa ficar com uma cor só. Quatro dificuldades, fases sem fim e sempre com solução.",
+      ogDescription: "Despeje os líquidos até cada garrafa ficar com uma cor só. Toda fase tem solução.",
+    },
+    en: {
+      title: "Color Bottles online for free | Sort the liquids | Puzzled",
+      description:
+        "Play Color Bottles online for free: pour the liquids until every bottle holds a single color. Four difficulties and endless levels, all of them solvable.",
+      ogDescription: "Pour the liquids until every bottle holds a single color. Every level can be solved.",
+    },
+    es: {
+      title: "Botellas de Colores online gratis | Separa los líquidos | Puzzled",
+      description:
+        "Juega a Botellas de Colores online gratis: vierte los líquidos hasta que cada botella tenga un solo color. Cuatro dificultades, niveles sin fin y siempre con solución.",
+      ogDescription: "Vierte los líquidos hasta que cada botella tenga un solo color. Todos los niveles tienen solución.",
+    },
+  },
   naval: {
     pt: {
       title: "Batalha naval online grátis | Contra o computador | Puzzled",
@@ -803,6 +824,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  bottles: ["garrafas coloridas", "jogo das garrafas", "jogo de separar cores", "jogo de organizar líquidos", "separar líquidos por cor", "jogo de garrafas online", "jogo de lógica"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],

@@ -1,0 +1,105 @@
+{
+  "title": "Color Bottles",
+  "card": {
+    "description": "Pour the liquids until every bottle holds a single color. Every level can be solved."
+  },
+  "layout": {
+    "breadcrumb": "Breadcrumb",
+    "games": "Games",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "nextStepTitle": "Where color sorting games came from, and how to avoid getting stuck",
+    "readArticle": "Read article"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "expert": "Expert",
+    "detail": "{count} colors"
+  },
+  "menu": {
+    "subtitle": "Pour liquid from one bottle to another until each holds a single color. The levels never run out, and every one can be solved.",
+    "tagline": "Get every bottle down to a single color.",
+    "play": "Play {level}",
+    "resume": "Continue {difficulty} · Level {level}",
+    "previous": "Previous level",
+    "following": "Next level",
+    "unsolved": "Not solved yet"
+  },
+  "settings": {
+    "back": "Back",
+    "difficulty": "Difficulty",
+    "difficultyNote": "Each difficulty has its own levels and keeps its own progress.",
+    "sound": "Sounds",
+    "animations": "Animations",
+    "symbols": "Show symbols on the colors",
+    "symbolsHint": "Each color gets a symbol, for anyone who has trouble telling colors apart."
+  },
+  "hud": {
+    "level": "Level {level}",
+    "colors": "{count} colors",
+    "moves": "Moves",
+    "time": "Time"
+  },
+  "records": {
+    "best": "Your best: {count} moves",
+    "none": "No record yet",
+    "solved": "Levels solved: {count}"
+  },
+  "board": {
+    "label": "Bottles",
+    "bottle": "Bottle {number}",
+    "empty": "empty",
+    "complete": "done, {color}"
+  },
+  "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "purple",
+    "orange",
+    "pink",
+    "cyan",
+    "brown",
+    "lime",
+    "gray",
+    "beige"
+  ],
+  "actions": {
+    "undo": "Undo",
+    "hint": "Hint",
+    "extra": "+ Bottle",
+    "extraTitle": "Add an empty bottle (once per level, no record)",
+    "restart": "Restart",
+    "menu": "Menu"
+  },
+  "hint": {
+    "move": "Pour bottle {from} into bottle {to}.",
+    "undoOne": "I found no solution from here. Undo 1 move.",
+    "undoMany": "I found no solution from here. Undo {count} moves.",
+    "stuck": "No useful moves left. Undo, restart or add a bottle.",
+    "stuckNoExtra": "No useful moves left. Undo or restart."
+  },
+  "victory": {
+    "title": "All sorted!",
+    "newRecord": "New best for this level.",
+    "extra": "Solved with the extra bottle, so it doesn't count as a record.",
+    "moves": "{count} moves",
+    "next": "Next level",
+    "retry": "Play this level again",
+    "share": "Share"
+  },
+  "share": {
+    "message": "I solved level {level} ({difficulty}) of Color Bottles in {count} moves. Can you do it in fewer?",
+    "copied": "Result copied."
+  },
+  "help": {
+    "line1": "Tap a bottle to pick it and another one to pour. You can only pour into an empty bottle or onto the same color, and only until it is full.",
+    "line2": "The level ends when each color is all in one bottle. Finished bottles get a cork.",
+    "line3": "Stuck? Undo as many moves as you like, ask for a hint or add an empty bottle, once per level.",
+    "keys": "Tab moves between bottles and Enter picks one. U undoes and H shows a hint."
+  }
+}

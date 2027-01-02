@@ -2,6 +2,7 @@
 
 import { LocalizedLink as Link } from "@/components/localized-link";
 import { ChevronRight, Play } from "lucide-react";
+import { ShareSiteButton } from "@/components/home/share-site";
 import { useLanguage } from "@/components/language-provider";
 
 // Puzzle fixo usado apenas como prévia visual do tabuleiro.
@@ -50,20 +51,21 @@ export function HomeHero() {
         <p className="max-w-[520px] text-base leading-relaxed text-muted md:text-[19px] md:leading-[1.6]">
           {t("home.description")}
         </p>
-        <div className="hidden flex-wrap gap-3 sm:flex">
+        <div className="flex flex-wrap gap-3">
           <Link
             href="/sudoku?desafio=1"
-            className="inline-flex h-[52px] items-center gap-2 rounded-xl bg-sudoku px-6 text-base font-bold text-ink transition hover:brightness-95"
+            className="hidden h-[52px] items-center gap-2 rounded-xl bg-sudoku px-6 text-base font-bold text-ink transition hover:brightness-95 sm:inline-flex"
           >
             <Play aria-hidden="true" className="h-[18px] w-[18px] fill-current" />
             {t("home.ctaPrimary")}
           </Link>
           <a
             href="#jogos"
-            className="inline-flex h-[52px] items-center rounded-xl border-[1.5px] border-ink px-6 text-base font-bold text-ink transition hover:bg-chip"
+            className="hidden h-[52px] items-center rounded-xl border-[1.5px] border-ink px-6 text-base font-bold text-ink transition hover:bg-chip sm:inline-flex"
           >
             {t("home.ctaSecondary")}
           </a>
+          <ShareSiteButton />
         </div>
       </div>
 

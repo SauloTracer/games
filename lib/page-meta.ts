@@ -823,6 +823,9 @@ export function languageAlternates(path: string) {
   return languages;
 }
 
+/** Imagem da prévia do link no WhatsApp e nas redes. O openGraph de cada página substitui o do layout, então precisa repeti-la. */
+const shareImage = { url: `${SITE_URL}/icon.jpeg`, width: 1080, height: 1080 };
+
 export function buildPageMetadata(page: PageKey, language: Language): Metadata {
   const text = pageText[page][language];
   const path = allPagePaths[page];
@@ -842,6 +845,7 @@ export function buildPageMetadata(page: PageKey, language: Language): Metadata {
       siteName: "Puzzled",
       locale: ogLocale[language],
       type: "website",
+      images: [shareImage],
     },
   };
 }
@@ -878,13 +882,13 @@ export function buildBaseMetadata(language: Language): Metadata {
       siteName: "Puzzled",
       locale: ogLocale[language],
       type: "website",
-      images: [{ url: `${SITE_URL}/icon.jpeg`, width: 1200, height: 1200 }],
+      images: [shareImage],
     },
     twitter: {
       card: "summary_large_image",
       title: home.ogTitle ?? home.title,
       description: home.ogDescription ?? home.description,
-      images: [`${SITE_URL}/icon.jpeg`],
+      images: [shareImage.url],
     },
   };
 }

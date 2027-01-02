@@ -1044,6 +1044,59 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-das-palavras-cruzadas",
+    title: "A história das palavras cruzadas e como resolver mais rápido",
+    description:
+      "De um passatempo de Natal em um jornal de Nova York às bancas do Brasil: conheça a origem das palavras cruzadas e aprenda técnicas para completar a grade.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["história das palavras cruzadas", "palavras cruzadas", "como resolver palavras cruzadas", "cruzadinha", "Arthur Wynne"],
+    callToAction: {
+      href: "/crossword",
+      label: "Fazer palavras cruzadas",
+    },
+    sections: [
+      {
+        heading: "Um passatempo de dezembro",
+        paragraphs: [
+          "Em 21 de dezembro de 1913, o jornal New York World publicou na seção de diversões um passatempo novo. O autor era Arthur Wynne, jornalista nascido em Liverpool, na Inglaterra. A grade tinha a forma de um losango, com um vazio no meio, e cada palavra vinha com uma dica.",
+          "Wynne chamou o jogo de Word-Cross. Pouco depois, os dois termos apareceram trocados no jornal, e a forma invertida, cross-word, acabou ficando. Em português, o nome virou palavras cruzadas.",
+        ],
+      },
+      {
+        heading: "A febre dos anos 1920",
+        paragraphs: [
+          "Por alguns anos, as cruzadas foram uma atração de um jornal só. Isso mudou em 1924, quando a editora Simon & Schuster, que estava começando, lançou o primeiro livro só de palavras cruzadas. O sucesso foi enorme, e o passatempo se espalhou pelos Estados Unidos e por outros países.",
+          "Nem todo mundo gostou. Ainda em 1924, o New York Times publicou um texto que tratava as cruzadas como um desperdício de tempo. O jornal só mudou de ideia em 15 de fevereiro de 1942, quando publicou a primeira cruzada própria. Hoje ela é uma das mais conhecidas do mundo.",
+        ],
+      },
+      {
+        heading: "As cruzadas no Brasil",
+        paragraphs: [
+          "No Brasil, o jornal carioca A Noite costuma ser citado como o primeiro a publicar palavras cruzadas, em 1925. Nas décadas seguintes, elas ganharam revistas próprias, vendidas em bancas de todo o país, e entraram na rotina de salas de espera, viagens de ônibus e tardes de domingo.",
+          "Por aqui também se popularizou um formato em que a dica fica dentro da própria grade, em uma casa pequena com uma seta. No formato tradicional, que é o usado no Puzzled, as casas são numeradas e as dicas ficam em duas listas: horizontais e verticais.",
+        ],
+      },
+      {
+        heading: "Como resolver mais rápido",
+        paragraphs: [
+          "Comece pelas certezas. Passe por todas as dicas uma vez e preencha só as que você sabe na hora. Cada resposta certa entrega letras para as palavras que cruzam com ela, e uma dica que parecia impossível fica fácil com duas ou três letras no lugar.",
+          "Leia a dica com atenção à forma. Se ela está no plural, a resposta também deve estar. Se pede um verbo, a resposta é um verbo. Quando a dica traz um \"ou\", ela dá dois sentidos da mesma palavra: manga é fruta e também é parte da camisa.",
+          "Conte as letras antes de escrever e desconfie das respostas que não combinam com os cruzamentos. Se três palavras em volta não encaixam, o erro provavelmente está na que passa pelo meio. E, se travar, faça uma pausa: é comum a palavra aparecer assim que você para de procurar.",
+        ],
+      },
+      {
+        heading: "Como funcionam as cruzadas do Puzzled",
+        paragraphs: [
+          "Cada partida monta uma grade nova com palavras e dicas escritas para o site. O nível fácil usa palavras do dia a dia em uma grade de até 9 por 9. O médio vai até 11 por 11 e mistura conhecimentos gerais. O difícil chega a 13 por 13 e pede mais de geografia, história, ciência e arte.",
+          "As respostas entram sem acento e sem cedilha. O desafio do dia é o mesmo para todo mundo que joga no mesmo idioma, então dá para comparar o tempo com os amigos.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-do-freecell",
     title: "A história do FreeCell: a paciência em que quase nada é sorte",
     description:

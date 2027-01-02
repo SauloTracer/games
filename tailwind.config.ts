@@ -49,6 +49,7 @@ const config: Config = {
         blackjack: { DEFAULT: "#1E6B45", soft: "#DDF0E5", ink: "#0E452B" },
         freecell: { DEFAULT: "#8C5A3C", soft: "#F3E6DC", ink: "#51301B" },
         naval: { DEFAULT: "#2A6592", soft: "#DFEBF5", ink: "#10304B" },
+        crossword: { DEFAULT: "#F2DC4E", soft: "#FCF6D0", ink: "#5C4D00" },
         mahjong: { DEFAULT: "#A78BFA", soft: "#EFE9FE", ink: "#4C2A93" },
       },
       fontFamily: {

@@ -1,0 +1,635 @@
+{
+  "title": "The Lost Clef",
+  "card": {
+    "description": "An adventure that teaches you to read sheet music: walk, cast spells and open doors by playing the keyboard."
+  },
+  "names": {
+    "solfege": [
+      "Do",
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol",
+      "La",
+      "Ti"
+    ],
+    "letters": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "A",
+      "B"
+    ]
+  },
+  "menu": {
+    "tagline": "Silence has erased the scores of Pentaria. Read the notes, play the keyboard and bring the music back.",
+    "play": "Start",
+    "continue": "Continue {level}",
+    "next": "Play {level}",
+    "songbook": "Songbook",
+    "pages": "The Conductor's diary",
+    "settings": "Settings",
+    "locked": "locked",
+    "levelLabel": "Level {level}, {stars} of 3 stars",
+    "levelNew": "Level {level}, not played yet",
+    "levelLocked": "Level {level}, locked",
+    "teaches": "Teaches: {what}"
+  },
+  "regions": {
+    "village": {
+      "name": "Middle C Village",
+      "teaches": "treble clef, C to G"
+    },
+    "forest": {
+      "name": "Forest of Spaces",
+      "teaches": "A up to high F, and rhythm"
+    },
+    "mine": {
+      "name": "Bass Clef Mine",
+      "teaches": "bass clef"
+    },
+    "peaks": {
+      "name": "Ledger Line Peaks",
+      "teaches": "ledger lines"
+    },
+    "tower": {
+      "name": "Tower of Accidentals",
+      "teaches": "sharps and flats"
+    },
+    "hall": {
+      "name": "Hall of Silence",
+      "teaches": "both clefs together"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "mode": "Mode",
+    "adventure": "Adventure",
+    "adventureHint": "Mistakes dim the lantern and creatures attack against the clock.",
+    "calm": "Stroll",
+    "calmHint": "No flame to lose and no clock. Good for beginners and children.",
+    "names": "Note names",
+    "solfege": "Do Re Mi",
+    "letters": "C D E",
+    "keys": "Names on the keys",
+    "keysHint": "Turn this off once you know where each note is.",
+    "sound": "Sound",
+    "unlock": "I can already read music",
+    "unlockHint": "Opens every region at once.",
+    "midi": "MIDI keyboard",
+    "midiHint": "Plug in a keyboard or digital piano over USB and play on it. Notes must be in the octave written on the staff.",
+    "midiConnect": "Connect",
+    "midiOn": "{count} connected",
+    "midiNone": "No keyboard found. Plug in the cable and wait a moment.",
+    "midiFail": "The browser did not allow the MIDI keyboard.",
+    "midiUnsupported": "This browser does not support MIDI keyboards. Try Chrome or Edge on a computer."
+  },
+  "hud": {
+    "flame": "Flame: {value} of {max}",
+    "streak": "{count} in a row",
+    "region": "{level} · {region}",
+    "calm": "Stroll"
+  },
+  "talk": {
+    "next": "Continue",
+    "skip": "Skip",
+    "diapa": "Diapa",
+    "mina": "Mina",
+    "silence": "Silence",
+    "page": "The Conductor's diary"
+  },
+  "lesson": {
+    "title": "New note",
+    "play": "Play {note} on the keyboard.",
+    "skip": "I know this one",
+    "line": "It sits on line {n}, counting from the bottom.",
+    "space": "It sits in space {n}, counting from the bottom.",
+    "below": "It sits just below the staff.",
+    "above": "It sits just above the staff.",
+    "ledgerBelow": "It sits on a ledger line below the staff.",
+    "ledgerAbove": "It sits on ledger line {n} above the staff.",
+    "ledgerOver": "It sits just above ledger line {n}.",
+    "gclef": "The treble clef curls around this line, which is why it is also called the G clef.",
+    "fclef": "The two dots of the bass clef hug this line, which is why it is also called the F clef.",
+    "sharp": "The sharp (♯) raises the note to the next key, here a black one.",
+    "flat": "The flat (♭) lowers the note to the previous key, here a black one."
+  },
+  "walk": {
+    "prompt": "Play the note on the path you want to take."
+  },
+  "challenge": {
+    "door": "Musical door",
+    "doorHint": "The lock is a song. Play the notes in order, at your own pace.",
+    "bridge": "Broken bridge",
+    "bridgeHint": "Each right note puts a plank in place.",
+    "finale": "The last score",
+    "finaleHint": "The first half is in the bass clef and the second in the treble clef. At the end there is a place for Silence.",
+    "listen": "Listen",
+    "back": "Back",
+    "progress": "{done} of {total} notes"
+  },
+  "rhythm": {
+    "title": "Stopped clock",
+    "hint": "Wait for the count of 4, then press any key at the start of each note. Stay quiet on the rests.",
+    "start": "Start",
+    "again": "Try again",
+    "tap": "Tap here",
+    "counting": "Get ready…",
+    "playing": "Now!",
+    "passed": "The gears are turning!",
+    "failed": "You got {hits} of {total}. Close: try counting out loud.",
+    "extra": "There were extra taps. Tap only at the start of each note.",
+    "skip": "Move on anyway",
+    "done": "Cross",
+    "legend": "Quarter note: 1 beat · Half note: 2 beats · Eighth note: half a beat"
+  },
+  "battle": {
+    "cast": "Choose a spell and play its sequence.",
+    "defend": "Counterattack! Play each note to block it.",
+    "hp": "{enemy} health: {value} of {max}",
+    "shielded": "Shield up",
+    "back": "Retreat",
+    "enemies": {
+      "blot": "Blot",
+      "echo": "Echo",
+      "creak": "Creak",
+      "silence": "Silence"
+    },
+    "spells": {
+      "lumen": "Lumen",
+      "lullaby": "Lullaby",
+      "shield": "Shield",
+      "thunder": "Thunder"
+    },
+    "effects": {
+      "lumen": "1 damage",
+      "lullaby": "relights 2 flames",
+      "shield": "absorbs the next mistake",
+      "thunder": "3 damage"
+    },
+    "last": {
+      "hit": "Lumen hit!",
+      "thunder": "Thunder struck hard!",
+      "heal": "Lullaby relit the lantern.",
+      "shield": "The Shield is ready.",
+      "fizzle": "The spell fizzled.",
+      "blocked": "Blocked!",
+      "hurt": "The note got past your guard.",
+      "saved": "The Shield took the blow."
+    }
+  },
+  "feedback": {
+    "right": "Yes, {note}!",
+    "wrongWalk": "You played {played}. No path has that note.",
+    "octave": "It is {played}, but in another octave. Check whether the note sits higher or lower on the staff.",
+    "wrong": "You played {played}. The note on the staff is {expected}.",
+    "late": "Time is up: it was {expected}."
+  },
+  "faint": {
+    "title": "The lantern went out",
+    "text": "Diapa takes you back to the last campfire. Everything you opened stays open.",
+    "button": "Light it again",
+    "calm": "Continue without losing flame"
+  },
+  "won": {
+    "title": "{level} complete!",
+    "region": "Color is back in this place.",
+    "accuracy": "Accuracy",
+    "streak": "Best streak",
+    "page": "Diary page",
+    "pageFound": "Found",
+    "pageMissing": "Still hidden",
+    "next": "Next level",
+    "again": "Play again",
+    "menu": "Back to the map",
+    "stars": "{count} of 3 stars"
+  },
+  "songbook": {
+    "title": "Songbook",
+    "empty": "Every musical door you open keeps its song here.",
+    "practice": "Practice",
+    "listen": "Listen",
+    "stop": "Stop",
+    "back": "Back",
+    "restart": "Start over",
+    "finished": "Song complete!",
+    "hint": "Play the notes in order. Mistakes cost nothing here."
+  },
+  "songs": {
+    "mary": "Mary Had a Little Lamb",
+    "ode": "Ode to Joy (Beethoven)",
+    "twinkle": "Twinkle, Twinkle, Little Star",
+    "jacques": "Frère Jacques",
+    "saints": "When the Saints Go Marching In",
+    "jingle": "Jingle Bells (Pierpont)",
+    "susanna": "Oh! Susanna (Foster)",
+    "amazing": "Amazing Grace",
+    "joy": "Joy to the World",
+    "elise": "Für Elise (Beethoven)",
+    "minuet": "Minuet in F (Petzold)",
+    "canonBass": "Canon: the bass (Pachelbel)",
+    "canon": "Canon: the violins (Pachelbel)",
+    "finale": "Ode to Joy, with a rest"
+  },
+  "pages": {
+    "title": "The Conductor's diary",
+    "empty": "There is a hidden page in every level, almost always off the main path.",
+    "count": "{count} of {total} pages",
+    "back": "Back"
+  },
+  "mastery": {
+    "title": "Your notes",
+    "strong": "solid",
+    "weak": "needs practice",
+    "new": "new",
+    "hint": "The notes you miss most show up more often.",
+    "treble": "Treble clef",
+    "bass": "Bass clef"
+  },
+  "panel": {
+    "accuracy": "Accuracy",
+    "stars": "Stars",
+    "hint": "Hint",
+    "hintTitle": "Lights up the right key. Your streak starts over.",
+    "menu": "Map",
+    "settings": "Settings",
+    "sound": "Sound",
+    "share": "Share",
+    "restart": "Restart",
+    "shareText": "I'm learning to read sheet music in The Lost Clef on Puzzled: {stars} stars so far. Want to try?",
+    "copied": "Text copied. Paste it wherever you want to share.",
+    "piano": "Keyboard"
+  },
+  "staffLabel": "Staff with {count} notes",
+  "sceneLabel": "Map of level {level}. Paths: {paths}.",
+  "dirs": {
+    "up": "up",
+    "right": "right",
+    "down": "down",
+    "left": "left"
+  },
+  "tiles": {
+    "D": "musical door",
+    "B": "bridge",
+    "M": "clock",
+    "C": "creature",
+    "X": "Silence",
+    "F": "campfire",
+    "N": "someone",
+    "P": "diary page",
+    "E": "exit"
+  },
+  "stories": {
+    "1-1": {
+      "intro": [
+        [
+          "diapa",
+          "Mina! Wake up. The village scores have gone blank, and the bridges fell with them."
+        ],
+        [
+          "mina",
+          "Without a score, nothing moves in Pentaria. And I haven't even finished learning to read."
+        ],
+        [
+          "diapa",
+          "Then we learn on the way. Every path has a note. Read it, play it on your travel keyboard, and the path lets you through."
+        ],
+        [
+          "diapa",
+          "I'm a firefly with a single note, A. The rest is up to you."
+        ]
+      ],
+      "npc": [
+        [
+          "Mrs. Breve",
+          "My door only opens with the song about the little lamb, and I've forgotten how it goes."
+        ],
+        [
+          "Mrs. Breve",
+          "But the lock remembers. It's written right there. Read from left to right, no rush."
+        ]
+      ],
+      "page": "Today I heard a mistake in the village choir. Just one, a small one. I erased the note. It's better this way."
+    },
+    "1-2": {
+      "intro": [
+        [
+          "diapa",
+          "Careful. Where the ink was erased in a hurry, Blots were left behind."
+        ],
+        [
+          "mina",
+          "Do they bite?"
+        ],
+        [
+          "diapa",
+          "They get in the way. Show them a well-read sequence and they fall apart."
+        ]
+      ],
+      "npc": [
+        [
+          "Mr. Measure",
+          "The Conductor came by with an eraser in his hand. He said he wanted perfect music."
+        ],
+        [
+          "Mr. Measure",
+          "To beat a Blot, play the whole spell. If it strikes back, play the note it throws at you."
+        ]
+      ],
+      "page": "Erased twelve more notes. The copyists complained. I erased the copyists from the guest list."
+    },
+    "2-1": {
+      "intro": [
+        [
+          "diapa",
+          "The Forest of Spaces! Here the notes live between the lines and climb to the treetops."
+        ],
+        [
+          "mina",
+          "And that stopped clock in the middle of the path?"
+        ],
+        [
+          "diapa",
+          "It doesn't care about pitch, only time. Count to four and play when each note begins."
+        ]
+      ],
+      "npc": [
+        [
+          "Fermata the Owl",
+          "A filled note with a stem lasts one beat. A hollow one with a stem lasts two. Hold your hurry, child."
+        ],
+        [
+          "Fermata the Owl",
+          "Your new spell, Lullaby, relights the lantern. Use it before you need it."
+        ]
+      ],
+      "page": "The owls sing a little late. I asked them for silence, just until I fix the beat."
+    },
+    "2-2": {
+      "intro": [
+        [
+          "mina",
+          "The trees are repeating a song. One starts, another follows."
+        ],
+        [
+          "diapa",
+          "It's a round. Echoes love those: they steal the last note they hear."
+        ],
+        [
+          "diapa",
+          "Read a little ahead of what you play. It's every copyist's trick."
+        ]
+      ],
+      "npc": [
+        [
+          "Brother Jacques",
+          "I overslept. I was the one who rang the morning bells."
+        ],
+        [
+          "Brother Jacques",
+          "Two notes joined by a bar are eighth notes: both fit in a single beat."
+        ]
+      ],
+      "page": "A song with two beginnings confuses me. I left only one. Then none."
+    },
+    "3-1": {
+      "intro": [
+        [
+          "diapa",
+          "It's dark down here, and the clef has changed. This is the bass clef, for low notes."
+        ],
+        [
+          "mina",
+          "The same lines, but with other names?"
+        ],
+        [
+          "diapa",
+          "Right. Find the line between the clef's two dots: that's F. Count from there."
+        ]
+      ],
+      "npc": [
+        [
+          "Master Drone",
+          "There are two ways here: the bridge or the clock. Pick the one you read better."
+        ],
+        [
+          "Master Drone",
+          "And keep this: the Shield spell absorbs your next mistake. It helps a lot in the tunnels."
+        ]
+      ],
+      "page": "I went down the mine to erase the low notes. Nobody notices them, I thought. The ground began to shake."
+    },
+    "3-2": {
+      "intro": [
+        [
+          "mina",
+          "The deeper we go, the lower it gets."
+        ],
+        [
+          "diapa",
+          "There in the second space is low C. One octave up is Middle C, where it all began."
+        ]
+      ],
+      "npc": [
+        [
+          "Master Drone",
+          "When the Conductor erased the low notes, the ceiling gave way. Music needs a floor."
+        ],
+        [
+          "Master Drone",
+          "The quarter rest looks like a crooked lightning bolt. It lasts one beat, just like the note, only silent."
+        ]
+      ],
+      "page": "Without the low notes, the melody floats and runs away. Maybe I need to erase the melody too."
+    },
+    "4-1": {
+      "intro": [
+        [
+          "mina",
+          "We're out of lines. And the notes keep climbing!"
+        ],
+        [
+          "diapa",
+          "That's why copyists invented ledger lines: little bits of line for notes that outgrow the staff."
+        ],
+        [
+          "diapa",
+          "And take Thunder. It's long, but it's worth three."
+        ]
+      ],
+      "npc": [
+        [
+          "Soprana the Climber",
+          "The climb starts here: the note just above the fifth line is G."
+        ],
+        [
+          "Soprana the Climber",
+          "A dotted note lasts half as long again. For a quarter note, a beat and a half. Count calmly."
+        ]
+      ],
+      "page": "I climbed to where the notes are so thin they barely exist. Erasing those was easy. It was sad."
+    },
+    "4-2": {
+      "intro": [
+        [
+          "diapa",
+          "Up there is high C, on the second ledger line."
+        ],
+        [
+          "mina",
+          "Can you see the whole kingdom from there?"
+        ],
+        [
+          "diapa",
+          "You can. And you can see where it has gone gray."
+        ]
+      ],
+      "npc": [
+        [
+          "Soprana the Climber",
+          "This door's song goes down the whole staircase, from high C to the C below, step by step."
+        ],
+        [
+          "Soprana the Climber",
+          "Don't read note by note. See the direction and follow the stairs."
+        ]
+      ],
+      "page": "From the peak I saw Pentaria, blank. Perfect. No one was singing. Why was no one singing?"
+    },
+    "5-1": {
+      "intro": [
+        [
+          "mina",
+          "This whole tower is crooked. The stairs have half steps."
+        ],
+        [
+          "diapa",
+          "Those are semitones. A sharp takes the note half a step up, almost always to a black key."
+        ],
+        [
+          "diapa",
+          "The sign lasts until the end of the measure. A natural undoes it."
+        ]
+      ],
+      "npc": [
+        [
+          "Elise",
+          "Someone wrote me a piece of music, and the door kept it."
+        ],
+        [
+          "Elise",
+          "It sways between two neighboring notes before it falls. Watch for the sharp and the natural."
+        ]
+      ],
+      "page": "With accidentals, music stumbles on purpose. I never understood on purpose. I erased them all."
+    },
+    "5-2": {
+      "intro": [
+        [
+          "diapa",
+          "Now the flats, which pull a note half a step down."
+        ],
+        [
+          "mina",
+          "So A flat and G sharp are the same key?"
+        ],
+        [
+          "diapa",
+          "The same key with two names. It depends on where you come from."
+        ]
+      ],
+      "npc": [
+        [
+          "Anna",
+          "I've danced this minuet all my life. One, two, three. One, two, three."
+        ],
+        [
+          "Anna",
+          "The Conductor used to dance too, before he was afraid of missing a step."
+        ]
+      ],
+      "page": "I did the math: with no notes, there are no mistakes. I finished. The paper is alive and will not answer me."
+    },
+    "6-1": {
+      "intro": [
+        [
+          "mina",
+          "It's just a concert hall. Empty."
+        ],
+        [
+          "diapa",
+          "Both clefs meet here, the low hand and the high hand. Look at the clef before you read the note."
+        ],
+        [
+          "mina",
+          "And Silence?"
+        ],
+        [
+          "diapa",
+          "Waiting. I think it always was."
+        ]
+      ],
+      "npc": [
+        [
+          "The Conductor",
+          "I only wanted nothing to go wrong."
+        ],
+        [
+          "The Conductor",
+          "Now I can't even write the first note. You make mistakes and keep going. How do you do that?"
+        ],
+        [
+          "mina",
+          "I play the next one."
+        ]
+      ],
+      "page": "Last page. If anyone reads this: I was wrong. It's the first true thing I've written in years."
+    }
+  },
+  "ending": [
+    [
+      "silence",
+      "…"
+    ],
+    [
+      "mina",
+      "You're not the end of the music. You're the part where it breathes."
+    ],
+    [
+      "diapa",
+      "In the last measure there is a sign: the rest. It's a place written just for you."
+    ],
+    [
+      "silence",
+      "A place… for me?"
+    ],
+    [
+      "mina",
+      "Every score needs one. Stay."
+    ],
+    [
+      "diapa",
+      "And color returned to the five lands of Pentaria. With notes, with mistakes and with rests."
+    ]
+  ],
+  "help": {
+    "walk": "Each path around Mina shows a note. Play that note on the keyboard to walk there. The notes change with every step.",
+    "keys": "On a computer, use the mouse or the letters written on the keys. On a phone, tap the on-screen keyboard. You can also connect a MIDI keyboard in Settings.",
+    "doors": "Doors ask for part of a well-known song, bridges ask for a sequence, and clocks ask for rhythm.",
+    "battle": "Against a creature, choose a spell and play its notes in order. Then block the notes it throws.",
+    "flame": "Each mistake dims part of the lantern. Eight right notes in a row relight a part, and campfires fill it again. In Stroll mode the flame never goes out.",
+    "hint": "Stuck? Hint lights up the right key. After two misses in a row it lights up by itself."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "How to read sheet music: staff, clefs and rhythm"
+  }
+}

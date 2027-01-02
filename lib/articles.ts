@@ -989,6 +989,65 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "como-ler-partitura",
+    title: "Como ler partitura: a pauta, as claves e o ritmo",
+    description:
+      "Um guia curto para começar a ler partitura: como a pauta funciona, para que servem as claves de Sol e de Fá, quanto dura cada nota e como treinar a leitura.",
+    category: "Outros",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["como ler partitura", "aprender a ler partitura", "clave de sol", "clave de fá", "valor das notas", "sustenido e bemol", "história da partitura"],
+    callToAction: {
+      href: "/lost-clef",
+      label: "Jogar A Clave Perdida",
+    },
+    sections: [
+      {
+        heading: "A pauta é uma escada",
+        paragraphs: [
+          "A pauta tem cinco linhas e quatro espaços, contados de baixo para cima. Cada linha e cada espaço guarda uma nota, e a ordem é sempre a mesma: Dó, Ré, Mi, Fá, Sol, Lá, Si e de novo Dó. Subir um degrau na pauta é andar uma tecla branca para a direita no piano.",
+          "Por isso, ler não é decorar todos os lugares. Basta conhecer alguns pontos fixos e contar a partir deles. Com a prática, a conta desaparece e o olho reconhece a nota de relance.",
+        ],
+      },
+      {
+        heading: "Para que servem as claves",
+        paragraphs: [
+          "A clave diz qual é o ponto fixo. A clave de Sol se enrola na segunda linha, e essa linha passa a ser o Sol. Os dois pontos da clave de Fá ficam em volta da quarta linha, e essa linha passa a ser o Fá. No piano, a clave de Sol costuma ficar com a mão direita, mais aguda, e a de Fá com a esquerda, mais grave.",
+          "Entre as duas está o Dó central. Ele fica uma linha suplementar abaixo da pauta de Sol e uma acima da pauta de Fá. É a mesma tecla, escrita de dois jeitos.",
+        ],
+      },
+      {
+        heading: "Quanto dura cada nota",
+        paragraphs: [
+          "A altura na pauta diz qual nota tocar; o desenho diz por quanto tempo. Quando a semínima vale um tempo, a mínima vale dois, a semibreve vale quatro e a colcheia vale meio. Um ponto ao lado da nota aumenta a duração pela metade: a semínima pontuada vale um tempo e meio.",
+          "As pausas seguem a mesma lógica, só que em silêncio. Elas fazem parte da música: contar uma pausa direito é tão importante quanto acertar uma nota.",
+        ],
+      },
+      {
+        heading: "Sustenidos, bemóis e bequadros",
+        paragraphs: [
+          "O sustenido (♯) sobe a nota meio tom e o bemol (♭) desce meio tom. No piano, isso quase sempre leva a uma tecla preta. Como cada preta fica entre duas brancas, ela tem dois nomes: Sol sustenido e Lá bemol são a mesma tecla.",
+          "Um acidente escrito ao lado da nota vale até o fim do compasso, na mesma altura. Para cancelar antes disso, usa-se o bequadro (♮).",
+        ],
+      },
+      {
+        heading: "De onde veio tudo isso",
+        paragraphs: [
+          "No século XI, o monge italiano Guido d’Arezzo ajudou a firmar a escrita em linhas, com quatro delas em vez de cinco, para que os cantores aprendessem uma melodia sem precisar ouvi-la antes. Ele também deu nome às notas usando o começo de cada verso de um hino a São João: Ut, Ré, Mi, Fá, Sol e Lá.",
+          "O Si veio depois, e costuma ser explicado pelas iniciais de São João em latim, Sancte Iohannes. O Ut, difícil de cantar, acabou trocado por Dó, mudança geralmente atribuída ao músico Giovanni Battista Doni, no século XVII.",
+        ],
+      },
+      {
+        heading: "Como treinar",
+        paragraphs: [
+          "Poucos minutos por dia rendem mais do que uma hora por semana. Comece com cinco notas, acrescente uma ou duas de cada vez e só acelere quando parar de contar linhas. Depois, leia em grupos: repare se a melodia sobe, desce, anda por degraus ou salta.",
+          "Foi essa ordem que usamos em A Clave Perdida. Cada região apresenta poucas notas novas, e as que você mais erra voltam mais vezes. As portas trazem trechos de músicas conhecidas, para você conferir de ouvido se leu certo.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:

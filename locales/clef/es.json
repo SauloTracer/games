@@ -1,0 +1,635 @@
+{
+  "title": "La Clave Perdida",
+  "card": {
+    "description": "Una aventura para aprender a leer partituras: camina, lanza hechizos y abre puertas tocando el teclado."
+  },
+  "names": {
+    "solfege": [
+      "Do",
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol",
+      "La",
+      "Si"
+    ],
+    "letters": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "A",
+      "B"
+    ]
+  },
+  "menu": {
+    "tagline": "El Silencio borró las partituras de Pentaria. Lee las notas, toca el teclado y trae la música de vuelta.",
+    "play": "Empezar",
+    "continue": "Continuar {level}",
+    "next": "Jugar {level}",
+    "songbook": "Cancionero",
+    "pages": "Diario del Director",
+    "settings": "Ajustes",
+    "locked": "cerrada",
+    "levelLabel": "Nivel {level}, {stars} de 3 estrellas",
+    "levelNew": "Nivel {level}, aún sin jugar",
+    "levelLocked": "Nivel {level}, cerrado",
+    "teaches": "Enseña: {what}"
+  },
+  "regions": {
+    "village": {
+      "name": "Villa del Do Central",
+      "teaches": "clave de Sol, de Do a Sol"
+    },
+    "forest": {
+      "name": "Bosque de los Espacios",
+      "teaches": "de La a Fa agudo, y el ritmo"
+    },
+    "mine": {
+      "name": "Mina de la Clave de Fa",
+      "teaches": "clave de Fa"
+    },
+    "peaks": {
+      "name": "Picos Adicionales",
+      "teaches": "líneas adicionales"
+    },
+    "tower": {
+      "name": "Torre de las Alteraciones",
+      "teaches": "sostenidos y bemoles"
+    },
+    "hall": {
+      "name": "Sala del Silencio",
+      "teaches": "las dos claves juntas"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "mode": "Modo",
+    "adventure": "Aventura",
+    "adventureHint": "Los errores apagan el farol y las criaturas atacan contra el reloj.",
+    "calm": "Paseo",
+    "calmHint": "Sin perder llama y sin reloj. Bueno para empezar o para niños.",
+    "names": "Nombre de las notas",
+    "solfege": "Do Re Mi",
+    "letters": "C D E",
+    "keys": "Nombres en las teclas",
+    "keysHint": "Desactívalo cuando ya sepas dónde está cada nota.",
+    "sound": "Sonido",
+    "unlock": "Ya sé leer partituras",
+    "unlockHint": "Abre todas las regiones de una vez.",
+    "midi": "Teclado MIDI",
+    "midiHint": "Conecta un teclado o piano digital por USB y juega en él. Las notas deben ser de la octava escrita en el pentagrama.",
+    "midiConnect": "Conectar",
+    "midiOn": "{count} conectado(s)",
+    "midiNone": "No se encontró ningún teclado. Conecta el cable y espera un momento.",
+    "midiFail": "El navegador no permitió usar el teclado MIDI.",
+    "midiUnsupported": "Este navegador no acepta teclados MIDI. Prueba Chrome o Edge en la computadora."
+  },
+  "hud": {
+    "flame": "Llama: {value} de {max}",
+    "streak": "{count} seguidas",
+    "region": "{level} · {region}",
+    "calm": "Paseo"
+  },
+  "talk": {
+    "next": "Continuar",
+    "skip": "Saltar",
+    "diapa": "Diapa",
+    "mina": "Mina",
+    "silence": "Silencio",
+    "page": "Diario del Director"
+  },
+  "lesson": {
+    "title": "Nota nueva",
+    "play": "Toca {note} en el teclado.",
+    "skip": "Ya la conozco",
+    "line": "Está en la línea {n}, contando desde abajo.",
+    "space": "Está en el espacio {n}, contando desde abajo.",
+    "below": "Está justo debajo del pentagrama.",
+    "above": "Está justo encima del pentagrama.",
+    "ledgerBelow": "Está en una línea adicional debajo del pentagrama.",
+    "ledgerAbove": "Está en la línea adicional {n} encima del pentagrama.",
+    "ledgerOver": "Está justo encima de la línea adicional {n}.",
+    "gclef": "La clave de Sol se enrolla en esta línea, y por eso lleva ese nombre.",
+    "fclef": "Los dos puntos de la clave de Fa abrazan esta línea.",
+    "sharp": "El sostenido (♯) sube la nota a la tecla siguiente, aquí una negra.",
+    "flat": "El bemol (♭) baja la nota a la tecla anterior, aquí una negra."
+  },
+  "walk": {
+    "prompt": "Toca la nota del camino que quieres seguir."
+  },
+  "challenge": {
+    "door": "Puerta musical",
+    "doorHint": "El candado es una canción. Toca las notas en orden, a tu ritmo.",
+    "bridge": "Puente deshecho",
+    "bridgeHint": "Cada nota correcta pone una tabla en su lugar.",
+    "finale": "La última partitura",
+    "finaleHint": "La primera parte está en clave de Fa y la segunda en clave de Sol. Al final hay un lugar para el Silencio.",
+    "listen": "Escuchar",
+    "back": "Volver",
+    "progress": "{done} de {total} notas"
+  },
+  "rhythm": {
+    "title": "Reloj detenido",
+    "hint": "Espera la cuenta de 4 y pulsa cualquier tecla al comienzo de cada nota. En los silencios, no toques.",
+    "start": "Empezar",
+    "again": "Intentar de nuevo",
+    "tap": "Toca aquí",
+    "counting": "Prepárate…",
+    "playing": "¡Ahora!",
+    "passed": "¡Los engranajes giran!",
+    "failed": "Acertaste {hits} de {total}. Faltó poco: prueba a contar en voz alta.",
+    "extra": "Hubo toques de más. Toca solo al comienzo de cada nota.",
+    "skip": "Seguir de todos modos",
+    "done": "Cruzar",
+    "legend": "Negra: 1 tiempo · Blanca: 2 tiempos · Corchea: medio tiempo"
+  },
+  "battle": {
+    "cast": "Elige un hechizo y toca su secuencia.",
+    "defend": "¡Contraataque! Toca cada nota para bloquearla.",
+    "hp": "Vida de {enemy}: {value} de {max}",
+    "shielded": "Escudo activo",
+    "back": "Retroceder",
+    "enemies": {
+      "blot": "Borrón",
+      "echo": "Eco",
+      "creak": "Crujido",
+      "silence": "El Silencio"
+    },
+    "spells": {
+      "lumen": "Lumen",
+      "lullaby": "Nana",
+      "shield": "Escudo",
+      "thunder": "Trueno"
+    },
+    "effects": {
+      "lumen": "1 de daño",
+      "lullaby": "enciende 2 llamas",
+      "shield": "absorbe el próximo error",
+      "thunder": "3 de daño"
+    },
+    "last": {
+      "hit": "¡Lumen acertó!",
+      "thunder": "¡El Trueno dio de lleno!",
+      "heal": "La Nana reavivó el farol.",
+      "shield": "El Escudo está listo.",
+      "fizzle": "El hechizo se deshizo.",
+      "blocked": "¡Bloqueaste!",
+      "hurt": "La nota pasó tu defensa.",
+      "saved": "El Escudo paró el golpe."
+    }
+  },
+  "feedback": {
+    "right": "¡Eso, {note}!",
+    "wrongWalk": "Tocaste {played}. Ningún camino tiene esa nota.",
+    "octave": "Es {played}, pero a otra altura. Fíjate si la nota está más arriba o más abajo en el pentagrama.",
+    "wrong": "Tocaste {played}. La nota del pentagrama es {expected}.",
+    "late": "Se acabó el tiempo: era {expected}."
+  },
+  "faint": {
+    "title": "El farol se apagó",
+    "text": "Diapa te lleva de vuelta a la última fogata. Todo lo que abriste sigue abierto.",
+    "button": "Encender de nuevo",
+    "calm": "Continuar sin perder llama"
+  },
+  "won": {
+    "title": "¡{level} completado!",
+    "region": "El color volvió a este lugar.",
+    "accuracy": "Precisión",
+    "streak": "Mejor racha",
+    "page": "Página del diario",
+    "pageFound": "Encontrada",
+    "pageMissing": "Aún escondida",
+    "next": "Siguiente nivel",
+    "again": "Jugar de nuevo",
+    "menu": "Volver al mapa",
+    "stars": "{count} de 3 estrellas"
+  },
+  "songbook": {
+    "title": "Cancionero",
+    "empty": "Cada puerta musical que abras guarda aquí su canción.",
+    "practice": "Practicar",
+    "listen": "Escuchar",
+    "stop": "Parar",
+    "back": "Volver",
+    "restart": "Empezar de nuevo",
+    "finished": "¡Canción completa!",
+    "hint": "Toca las notas en orden. Aquí los errores no cuestan nada."
+  },
+  "songs": {
+    "mary": "Mary tenía un corderito",
+    "ode": "Oda a la Alegría (Beethoven)",
+    "twinkle": "Estrellita, ¿dónde estás?",
+    "jacques": "Frère Jacques (Martinillo)",
+    "saints": "When the Saints Go Marching In",
+    "jingle": "Jingle Bells (Pierpont)",
+    "susanna": "Oh! Susanna (Foster)",
+    "amazing": "Amazing Grace",
+    "joy": "Joy to the World",
+    "elise": "Para Elisa (Beethoven)",
+    "minuet": "Minueto en Fa (Petzold)",
+    "canonBass": "Canon: el bajo (Pachelbel)",
+    "canon": "Canon: los violines (Pachelbel)",
+    "finale": "Oda a la Alegría, con silencio"
+  },
+  "pages": {
+    "title": "Diario del Director",
+    "empty": "Hay una página escondida en cada nivel, casi siempre fuera del camino principal.",
+    "count": "{count} de {total} páginas",
+    "back": "Volver"
+  },
+  "mastery": {
+    "title": "Tus notas",
+    "strong": "firme",
+    "weak": "por practicar",
+    "new": "nueva",
+    "hint": "Las notas que más fallas aparecen más veces.",
+    "treble": "Clave de Sol",
+    "bass": "Clave de Fa"
+  },
+  "panel": {
+    "accuracy": "Precisión",
+    "stars": "Estrellas",
+    "hint": "Pista",
+    "hintTitle": "Enciende la tecla correcta. La racha vuelve a empezar.",
+    "menu": "Mapa",
+    "settings": "Ajustes",
+    "sound": "Sonido",
+    "share": "Compartir",
+    "restart": "Reiniciar",
+    "shareText": "Estoy aprendiendo a leer partituras en La Clave Perdida, en Puzzled: {stars} estrellas hasta ahora. ¿Te animas?",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo.",
+    "piano": "Teclado"
+  },
+  "staffLabel": "Pentagrama con {count} notas",
+  "sceneLabel": "Mapa del nivel {level}. Caminos: {paths}.",
+  "dirs": {
+    "up": "arriba",
+    "right": "derecha",
+    "down": "abajo",
+    "left": "izquierda"
+  },
+  "tiles": {
+    "D": "puerta musical",
+    "B": "puente",
+    "M": "reloj",
+    "C": "criatura",
+    "X": "el Silencio",
+    "F": "fogata",
+    "N": "alguien",
+    "P": "página del diario",
+    "E": "salida"
+  },
+  "stories": {
+    "1-1": {
+      "intro": [
+        [
+          "diapa",
+          "¡Mina! Despierta. Las partituras de la villa quedaron en blanco, y los puentes cayeron con ellas."
+        ],
+        [
+          "mina",
+          "Sin partitura, nada se mueve en Pentaria. Y yo ni siquiera terminé de aprender a leer."
+        ],
+        [
+          "diapa",
+          "Entonces aprendemos andando. Cada camino tiene una nota. La lees, la tocas en tu teclado de viaje y el camino te deja pasar."
+        ],
+        [
+          "diapa",
+          "Yo soy una luciérnaga de una sola nota, el La. El resto es cosa tuya."
+        ]
+      ],
+      "npc": [
+        [
+          "Doña Breve",
+          "Mi puerta solo se abre con la canción del corderito, y olvidé cómo era."
+        ],
+        [
+          "Doña Breve",
+          "Pero el candado la recuerda. Está escrita ahí. Lee de izquierda a derecha, sin prisa."
+        ]
+      ],
+      "page": "Hoy oí un error en el coro de la villa. Uno solo, pequeño. Borré la nota. Quedó mejor así."
+    },
+    "1-2": {
+      "intro": [
+        [
+          "diapa",
+          "Cuidado. Donde la tinta se borró con prisa quedaron Borrones."
+        ],
+        [
+          "mina",
+          "¿Muerden?"
+        ],
+        [
+          "diapa",
+          "Estorban. Muéstrales una secuencia bien leída y se deshacen."
+        ]
+      ],
+      "npc": [
+        [
+          "Don Compás",
+          "El Director pasó por aquí con la goma en la mano. Dijo que quería la música perfecta."
+        ],
+        [
+          "Don Compás",
+          "Para vencer a un Borrón, toca el hechizo entero. Si contraataca, toca la nota que te lance."
+        ]
+      ],
+      "page": "Borré doce notas más. Los copistas se quejaron. Borré a los copistas de la lista de invitados."
+    },
+    "2-1": {
+      "intro": [
+        [
+          "diapa",
+          "¡El Bosque de los Espacios! Aquí las notas viven entre las líneas y suben hasta las copas."
+        ],
+        [
+          "mina",
+          "¿Y ese reloj detenido en medio del camino?"
+        ],
+        [
+          "diapa",
+          "No le importa la altura, solo el tiempo. Cuenta hasta cuatro y toca cuando empieza cada nota."
+        ]
+      ],
+      "npc": [
+        [
+          "Búho Calderón",
+          "Una nota rellena con plica vale un tiempo. Una hueca con plica vale dos. Sin prisa, niña."
+        ],
+        [
+          "Búho Calderón",
+          "Tu nuevo hechizo, la Nana, reaviva el farol. Úsalo antes de necesitarlo."
+        ]
+      ],
+      "page": "Los búhos cantan un poco tarde. Les pedí silencio, solo hasta que arregle el compás."
+    },
+    "2-2": {
+      "intro": [
+        [
+          "mina",
+          "Los árboles repiten una canción. Uno empieza y otro lo sigue."
+        ],
+        [
+          "diapa",
+          "Es un canon. A los Ecos les encanta: roban la última nota que oyen."
+        ],
+        [
+          "diapa",
+          "Lee un poco por delante de lo que tocas. Es el truco de todo copista."
+        ]
+      ],
+      "npc": [
+        [
+          "Fray Santiago",
+          "Me quedé dormido. Era yo quien tocaba las campanas de la mañana."
+        ],
+        [
+          "Fray Santiago",
+          "Dos notas unidas por una barra son corcheas: caben las dos en un solo tiempo."
+        ]
+      ],
+      "page": "Una canción con dos comienzos me confunde. Dejé solo uno. Después, ninguno."
+    },
+    "3-1": {
+      "intro": [
+        [
+          "diapa",
+          "Está oscuro aquí abajo, y la clave cambió. Esta es la clave de Fa, la de las notas graves."
+        ],
+        [
+          "mina",
+          "¿Las mismas líneas, pero con otros nombres?"
+        ],
+        [
+          "diapa",
+          "Eso. Busca la línea entre los dos puntos de la clave: es el Fa. Cuenta desde ahí."
+        ]
+      ],
+      "npc": [
+        [
+          "Maestro Bordón",
+          "Aquí hay dos caminos: el puente o el reloj. Elige el que leas mejor."
+        ],
+        [
+          "Maestro Bordón",
+          "Y guarda esto: el hechizo Escudo absorbe el próximo error. En los túneles ayuda mucho."
+        ]
+      ],
+      "page": "Bajé a la mina a borrar los graves. Nadie se fija en ellos, pensé. El suelo empezó a temblar."
+    },
+    "3-2": {
+      "intro": [
+        [
+          "mina",
+          "Cuanto más hondo, más grave."
+        ],
+        [
+          "diapa",
+          "Ahí, en el segundo espacio, está el Do grave. Una octava más arriba está el Do Central, donde todo empezó."
+        ]
+      ],
+      "npc": [
+        [
+          "Maestro Bordón",
+          "Cuando el Director borró los graves, el techo cedió. La música necesita suelo."
+        ],
+        [
+          "Maestro Bordón",
+          "El silencio de negra parece un rayo torcido. Vale un tiempo, igual que la nota, pero callado."
+        ]
+      ],
+      "page": "Sin los graves, la melodía flota y se escapa. Quizá tenga que borrar también la melodía."
+    },
+    "4-1": {
+      "intro": [
+        [
+          "mina",
+          "Se acabaron las líneas. ¡Y las notas siguen subiendo!"
+        ],
+        [
+          "diapa",
+          "Por eso los copistas inventaron las líneas adicionales: pedacitos de línea para las notas que se salen del pentagrama."
+        ],
+        [
+          "diapa",
+          "Y lleva el Trueno. Es largo, pero vale por tres."
+        ]
+      ],
+      "npc": [
+        [
+          "Alpinista Soprana",
+          "La subida empieza aquí: la nota justo encima de la quinta línea es el Sol."
+        ],
+        [
+          "Alpinista Soprana",
+          "Una nota con puntillo dura la mitad más. En la negra, un tiempo y medio. Cuenta con calma."
+        ]
+      ],
+      "page": "Subí hasta donde las notas son tan finas que casi no existen. Borrarlas fue fácil. Fue triste."
+    },
+    "4-2": {
+      "intro": [
+        [
+          "diapa",
+          "Allá arriba está el Do agudo, sobre la segunda línea adicional."
+        ],
+        [
+          "mina",
+          "¿Desde allí se ve todo el reino?"
+        ],
+        [
+          "diapa",
+          "Sí. Y se ve dónde se volvió gris."
+        ]
+      ],
+      "npc": [
+        [
+          "Alpinista Soprana",
+          "La canción de esta puerta baja toda la escalera, del Do agudo al Do de abajo, peldaño a peldaño."
+        ],
+        [
+          "Alpinista Soprana",
+          "No leas nota por nota. Mira la dirección y sigue la escalera."
+        ]
+      ],
+      "page": "Desde la cima vi Pentaria en blanco. Perfecta. Nadie cantaba. ¿Por qué nadie cantaba?"
+    },
+    "5-1": {
+      "intro": [
+        [
+          "mina",
+          "Esta torre está toda torcida. Las escaleras tienen medios peldaños."
+        ],
+        [
+          "diapa",
+          "Son los semitonos. El sostenido lleva la nota medio peldaño arriba, casi siempre a una tecla negra."
+        ],
+        [
+          "diapa",
+          "El signo vale hasta el final del compás. Un becuadro lo deshace."
+        ]
+      ],
+      "npc": [
+        [
+          "Elisa",
+          "Alguien me escribió una música, y la puerta se quedó con ella."
+        ],
+        [
+          "Elisa",
+          "Se balancea entre dos notas vecinas antes de bajar. Fíjate en el sostenido y en el becuadro."
+        ]
+      ],
+      "page": "Con las alteraciones, la música tropieza a propósito. Nunca entendí a propósito. Las borré todas."
+    },
+    "5-2": {
+      "intro": [
+        [
+          "diapa",
+          "Ahora los bemoles, que bajan la nota medio peldaño."
+        ],
+        [
+          "mina",
+          "¿Entonces La bemol y Sol sostenido son la misma tecla?"
+        ],
+        [
+          "diapa",
+          "La misma tecla con dos nombres. Depende de dónde vengas."
+        ]
+      ],
+      "npc": [
+        [
+          "Ana",
+          "Bailé este minueto toda la vida. Un, dos, tres. Un, dos, tres."
+        ],
+        [
+          "Ana",
+          "El Director también bailaba, antes de tener miedo de equivocar el paso."
+        ]
+      ],
+      "page": "Hice las cuentas: si no hay notas, no hay errores. Terminé. El papel está vivo y no me responde."
+    },
+    "6-1": {
+      "intro": [
+        [
+          "mina",
+          "Es solo una sala de conciertos. Vacía."
+        ],
+        [
+          "diapa",
+          "Las dos claves se encuentran aquí: la mano grave y la aguda. Mira la clave antes de leer la nota."
+        ],
+        [
+          "mina",
+          "¿Y él? ¿El Silencio?"
+        ],
+        [
+          "diapa",
+          "Está esperando. Creo que siempre lo estuvo."
+        ]
+      ],
+      "npc": [
+        [
+          "El Director",
+          "Solo quería que nada saliera mal."
+        ],
+        [
+          "El Director",
+          "Ahora no puedo escribir ni la primera nota. Tú te equivocas y aun así sigues. ¿Cómo lo haces?"
+        ],
+        [
+          "mina",
+          "Toco la siguiente."
+        ]
+      ],
+      "page": "Última página. Si alguien lee esto: me equivoqué. Es lo primero verdadero que escribo en años."
+    }
+  },
+  "ending": [
+    [
+      "silence",
+      "…"
+    ],
+    [
+      "mina",
+      "No eres el final de la música. Eres la parte en que respira."
+    ],
+    [
+      "diapa",
+      "En el último compás hay un signo de silencio. Es un lugar escrito solo para él."
+    ],
+    [
+      "silence",
+      "¿Un lugar… para mí?"
+    ],
+    [
+      "mina",
+      "Toda partitura necesita uno. Quédate."
+    ],
+    [
+      "diapa",
+      "Y el color volvió a las cinco tierras de Pentaria. Con notas, con errores y con silencios."
+    ]
+  ],
+  "help": {
+    "walk": "Cada camino alrededor de Mina muestra una nota. Toca esa nota en el teclado para caminar hasta allí. Las notas cambian a cada paso.",
+    "keys": "En la computadora, usa el ratón o las letras escritas en las teclas. En el celular, toca el teclado de la pantalla. También puedes conectar un teclado MIDI en Ajustes.",
+    "doors": "Las puertas piden un fragmento de una canción conocida, los puentes piden una secuencia y los relojes piden ritmo.",
+    "battle": "Contra una criatura, elige un hechizo y toca sus notas en orden. Después bloquea las notas que te lance.",
+    "flame": "Cada error apaga una parte del farol. Ocho aciertos seguidos encienden una parte, y las fogatas lo llenan de nuevo. En el modo Paseo, la llama no se apaga.",
+    "hint": "¿Te trabaste? La Pista enciende la tecla correcta. Después de dos errores seguidos, se enciende sola."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Próximo paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "Cómo leer partituras: el pentagrama, las claves y el ritmo"
+  }
+}

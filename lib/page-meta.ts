@@ -36,6 +36,7 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  clef: "/lost-clef",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -634,6 +635,26 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  clef: {
+    pt: {
+      title: "A Clave Perdida | Jogo para aprender a ler partitura | Puzzled",
+      description:
+        "Aprenda a ler partitura jogando: ande, lance feitiços e abra portas tocando as notas em um teclado na tela. Clave de Sol, clave de Fá, ritmo e acidentes, grátis.",
+      ogDescription: "Uma aventura em que você anda, lança feitiços e abre portas lendo a pauta e tocando o teclado.",
+    },
+    en: {
+      title: "The Lost Clef | A game to learn to read sheet music | Puzzled",
+      description:
+        "Learn to read sheet music by playing: walk, cast spells and open doors by playing notes on an on-screen keyboard. Treble clef, bass clef, rhythm and accidentals, free.",
+      ogDescription: "An adventure where you walk, cast spells and open doors by reading the staff and playing the keyboard.",
+    },
+    es: {
+      title: "La Clave Perdida | Juego para aprender a leer partituras | Puzzled",
+      description:
+        "Aprende a leer partituras jugando: camina, lanza hechizos y abre puertas tocando notas en un teclado en pantalla. Clave de Sol, clave de Fa, ritmo y alteraciones, gratis.",
+      ogDescription: "Una aventura en la que caminas, lanzas hechizos y abres puertas leyendo el pentagrama y tocando el teclado.",
+    },
+  },
   naval: {
     pt: {
       title: "Batalha naval online grátis | Contra o computador | Puzzled",
@@ -803,6 +824,7 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  clef: ["ler partitura", "aprender a ler partitura", "jogo de música", "jogo de piano", "clave de sol", "clave de fá", "notas na pauta", "teoria musical para iniciantes"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],

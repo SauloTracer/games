@@ -1013,7 +1013,7 @@ const allArticles: Article[] = [
       {
         heading: "Lewis Carroll e a lógica como brincadeira",
         paragraphs: [
-          "A ideia de transformar lógica em passatempo é antiga. Um dos nomes mais conhecidos dessa história é Lewis Carroll, o autor de Alice no País das Maravilhas, que também era professor de matemática em Oxford. Nos anos 1880 ele publicou The Game of Logic, um livro que ensinava a tirar conclusões de frases curiosas usando um diagrama e fichas coloridas.",
+          "A ideia de transformar lógica em passatempo é antiga. Um dos nomes mais conhecidos dessa história é Lewis Carroll, o autor de Alice no País das Maravilhas, que também era matemático e deu aulas em Oxford por 25 anos. Em 1886 ele lançou The Game of Logic, um livro que ensinava a tirar conclusões de frases curiosas usando um diagrama e fichas de duas cores.",
           "O jogo de Carroll não era igual aos problemas de hoje, mas já trazia o essencial: frases de um lado, um quadro do outro e a conclusão aparecendo à medida que as casas são marcadas.",
         ],
       },
@@ -1021,14 +1021,14 @@ const allArticles: Article[] = [
         heading: "Quem é o dono da zebra?",
         paragraphs: [
           "O problema mais famoso do gênero saiu na revista Life International em dezembro de 1962. Ele descrevia cinco casas de cores diferentes, com moradores de nacionalidades, bichos, bebidas e cigarros diferentes, e terminava com duas perguntas: quem bebe água? Quem é o dono da zebra?",
-          "Com o tempo, o enigma ganhou versões e uma lenda: a de que Albert Einstein o teria inventado quando jovem e que só 2% das pessoas conseguiriam resolvê-lo. Por isso ele também é chamado de teste de Einstein. Não há evidência de que a história seja verdadeira, e os 2% também não têm fonte conhecida. Com paciência e uma tabela, muito mais gente chega à resposta.",
+          "Com o tempo, o enigma ganhou versões e uma lenda: a de que Albert Einstein o teria inventado quando criança e que só 2% das pessoas conseguiriam resolvê-lo. Por isso ele também é chamado de teste de Einstein. Não há evidência de que a história seja verdadeira. Com paciência e uma tabela, muito mais gente chega à resposta.",
         ],
       },
       {
         heading: "Por que usar uma tabela",
         paragraphs: [
           "A tabela cruza todas as categorias, duas a duas. Cada casa responde a uma pergunta de sim ou não: Ana adotou o gato? Quem adotou o gato chegou às 9h? Com isso, nada precisa ficar na memória, e uma informação negativa, que parece inútil quando lida, passa a ocupar um lugar e a fechar caminhos.",
-          "O formato virou presença constante em revistas de passatempos, inclusive no Brasil, porque funciona bem no papel: basta uma folha, um lápis e um pouco de silêncio.",
+          "O formato aparece em muitas revistas de passatempos e funciona bem no papel: basta uma folha, um lápis e um pouco de silêncio.",
         ],
       },
       {

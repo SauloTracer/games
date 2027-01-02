@@ -989,6 +989,60 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-dos-jogos-de-separar-cores",
+    title: "Jogos de separar cores: das garrafas no celular à matemática",
+    description:
+      "Como surgiram os jogos de separar líquidos por cor, o que os matemáticos descobriram sobre eles e as estratégias para não ficar sem garrafa vazia.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["garrafas coloridas", "jogo das garrafas", "jogo de separar cores", "separar líquidos por cor", "como ganhar no jogo das garrafas", "jogo de lógica"],
+    callToAction: {
+      href: "/bottles",
+      label: "Jogar Garrafas Coloridas",
+    },
+    sections: [
+      {
+        heading: "Um clássico que nasceu no celular",
+        paragraphs: [
+          "Muitos jogos de lógica têm séculos de história. Este não: o jogo das garrafas coloridas ficou conhecido pelos aplicativos de celular. Pesquisadores japoneses que estudaram o assunto procuraram a origem e contam que o primeiro aplicativo que encontraram foi lançado em janeiro de 2020, pela empresa IEC Global. Depois vieram muitos outros, de vários criadores.",
+          "Há duas versões parecidas. Em uma, os tubos guardam bolinhas, e cada jogada move uma bolinha. Na outra, as garrafas guardam líquido, e as porções da mesma cor que estão juntas descem de uma vez. O objetivo é o mesmo: deixar cada recipiente com uma cor só.",
+        ],
+      },
+      {
+        heading: "Regras de uma frase, decisões difíceis",
+        paragraphs: [
+          "A regra inteira cabe em uma frase: você só pode despejar em uma garrafa vazia ou sobre a mesma cor, e só enquanto houver espaço. Cada garrafa funciona como uma pilha de pratos, em que só o de cima está ao alcance. O que interessa quase sempre está embaixo de outra coisa.",
+          "No Puzzled, cada garrafa guarda quatro porções e cada fase começa com duas garrafas vazias. O que muda de um nível para outro é a quantidade de cores: até 5 no Fácil, 7 no Médio, 9 no Difícil e 12 no Especialista.",
+        ],
+      },
+      {
+        heading: "O que a matemática descobriu",
+        paragraphs: [
+          "Em 2022, um grupo de dez pesquisadores, entre eles Takehiro Ito e Ryuhei Uehara, apresentou um estudo sobre esses jogos. A primeira descoberta é curiosa: bolinhas e líquidos são equivalentes. Se uma posição tem solução em uma das versões, também tem na outra.",
+          "A segunda explica por que o jogo prende tanto. Os autores provaram que decidir se uma posição qualquer tem solução é um problema NP-completo, a mesma família de problemas difíceis do Sudoku em tamanhos grandes. Ninguém conhece um método que seja rápido em todos os casos quando o número de garrafas cresce.",
+          "Felizmente, as fases de tamanho normal não assustam um computador. No Puzzled, cada fase é sorteada a partir do seu número, e o jogo só a aceita depois de encontrar uma solução. Por isso a fase 20 do Médio é igual para todo mundo, e você pode desafiar alguém a resolvê-la em menos jogadas.",
+        ],
+      },
+      {
+        heading: "Estratégia: a garrafa vazia vale ouro",
+        paragraphs: [
+          "O erro mais comum é ocupar as duas garrafas vazias logo no começo. Antes de usar uma delas, procure todas as jogadas que juntam cores sem gastar espaço. Cada garrafa vazia é uma vaga de manobra, e sem vaga o jogo trava.",
+          "Quando precisar abrir uma garrafa vazia, escolha a cor que mais aparece no topo das outras. Assim, a garrafa aberta recebe várias porções em seguida e tem chance de ficar pronta logo. Abrir uma garrafa para uma cor cujas outras porções estão no fundo prende a vaga por muito tempo.",
+          "Olhe também para o fundo. Uma garrafa com as duas porções de baixo da mesma cor já está meio pronta, e vale mais a pena limpar o que está em cima do que esvaziá-la. Já uma garrafa com poucas porções é boa candidata a voltar a ficar vazia.",
+        ],
+      },
+      {
+        heading: "Ficou sem saída?",
+        paragraphs: [
+          "Acontece até com quem joga bem, porque o aperto costuma nascer de uma jogada feita bem antes. Use o Desfazer sem culpa e volte ao ponto em que ainda havia uma garrafa vazia. A Dica ajuda nisso: se não encontra solução a partir da posição atual, ela diz quantas jogadas desfazer.",
+          "Se preferir seguir em frente, acrescente uma garrafa vazia. Ela pode ser usada uma vez por fase e quase sempre resolve o aperto, mas a fase não entra nos recordes. Para melhorar uma marca, jogue de novo a mesma fase: como as cores começam sempre no mesmo lugar, dá para planejar um caminho mais curto.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:

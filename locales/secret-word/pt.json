@@ -1,0 +1,88 @@
+{
+  "title": "Palavra secreta",
+  "card": {
+    "description": "Descubra a palavra escondida em até 7 tentativas, com uma nova todo dia."
+  },
+  "letters": "{length} letras",
+  "dailyTag": "Desafio do dia",
+  "board": "Tentativas",
+  "keyboard": "Teclado",
+  "erase": "Apagar",
+  "submit": "Conferir",
+  "hint": "Dica",
+  "attempts": "Tentativas",
+  "streak": "Sequência",
+  "newGame": "Nova palavra",
+  "answerWas": "A palavra era",
+  "marks": {
+    "right": "no lugar certo",
+    "moved": "em outro lugar",
+    "absent": "fora da palavra"
+  },
+  "notice": {
+    "short": "Complete a palavra antes de conferir.",
+    "unknown": "Não conheço essa palavra. Tente outra.",
+    "repeated": "Você já tentou essa palavra.",
+    "hint": "Dica: a letra {position} é {letter}."
+  },
+  "menu": {
+    "subtitle": "Há uma palavra escondida. Dê um palpite, veja quais letras acertou e chegue até ela em 7 tentativas.",
+    "length": "Quantas letras?",
+    "play": "Jogar",
+    "resume": "Continuar palavra de {length} letras",
+    "daily": "Desafio do dia",
+    "dailyResume": "Continuar o desafio do dia",
+    "dailyDone": "Ver o desafio de hoje"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Voltar",
+    "sound": "Sons",
+    "alphabetical": "Teclado em ordem alfabética",
+    "anyLetters": "Aceitar qualquer combinação de letras",
+    "anyLettersHint": "Desligado, o jogo só aceita palavras que estão no dicionário."
+  },
+  "records": {
+    "title": "Recordes · {length} letras",
+    "wins": "Vitórias {wins} de {played}",
+    "streak": "Sequência atual {value}",
+    "bestStreak": "Maior sequência {value}",
+    "bestAttempts": "Menos tentativas {value}"
+  },
+  "help": {
+    "goal": "Escreva uma palavra e confira. Cada letra mostra o quanto você chegou perto, e você tem {attempts} tentativas.",
+    "right": "Círculo azul: a letra está no lugar certo.",
+    "moved": "Quadro laranja: a letra existe, mas em outro lugar.",
+    "absent": "Letra apagada: não está na palavra.",
+    "accents": "Não precisa de acento nem de cedilha: AÇÃO se escreve ACAO. A mesma letra pode aparecer mais de uma vez.",
+    "hint": "A Dica revela uma letra no lugar certo, uma vez por palavra. A vitória conta, mas não entra no recorde de menos tentativas.",
+    "keyboard": "No computador, digite direto no teclado."
+  },
+  "result": {
+    "won": "Você descobriu!",
+    "lost": "Não foi dessa vez",
+    "wonText": "Foram {attempts} tentativas.",
+    "wonFirst": "De primeira! Que palpite.",
+    "daily": "Amanhã tem outra palavra do dia.",
+    "again": "Jogar outra palavra",
+    "menu": "Voltar ao menu"
+  },
+  "share": {
+    "action": "Compartilhar resultado",
+    "copied": "Resultado copiado",
+    "free": "Palavra secreta, {length} letras: {score}",
+    "daily": "Palavra secreta do dia {date}: {score}",
+    "hint": "(com dica)"
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história dos jogos de adivinhar palavras e como acertar mais",
+    "menu": "Menu",
+    "share": "Compartilhar"
+  }
+}

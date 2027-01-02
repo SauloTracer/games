@@ -1,0 +1,110 @@
+{
+  "title": "Problema de lógica",
+  "card": {
+    "description": "Lee las pistas, marca sí o no en la tabla y descubre qué corresponde a cada persona."
+  },
+  "levels": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  "levelHints": {
+    "easy": "3 categorías de 4",
+    "medium": "4 categorías de 4",
+    "hard": "4 categorías de 5"
+  },
+  "menu": {
+    "subtitle": "¿Quién adoptó el gato? ¿Quién llegó primero?\nLee las pistas, marca sí o no en la tabla y descubre qué corresponde a cada persona. Cada problema tiene una sola solución y se resuelve sin adivinar.",
+    "tagline": "Lee las pistas y marca sí o no hasta descubrirlo todo.",
+    "play": "Nuevo problema",
+    "continue": "Continuar partida",
+    "daily": "Desafío del día",
+    "dailyDone": "Desafío del día ✓",
+    "share": "Compartir resultado",
+    "bestTime": "Mejor tiempo {value}",
+    "solved": "Resueltos {value}"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "level": "Dificultad",
+    "levelNote": "El cambio vale a partir del próximo problema. El desafío del día siempre es medio.",
+    "autoCross": "Al marcar ✓, llenar con X el resto de la fila y la columna",
+    "showMistakes": "Mostrar los errores al momento",
+    "sound": "Sonidos",
+    "soundOn": "Sonido activado",
+    "soundOff": "Sonido desactivado"
+  },
+  "board": {
+    "label": "Tabla del problema",
+    "people": "Persona",
+    "goal": "Descubre qué corresponde a cada persona: {categories}.",
+    "view": "Cómo ver la tabla",
+    "parts": "Por partes",
+    "whole": "Tabla entera",
+    "pairs": "Parte de la tabla",
+    "done": "completa",
+    "yes": "Sí",
+    "no": "No",
+    "empty": "sin marca"
+  },
+  "clues": {
+    "title": "Pistas",
+    "help": "Toca una pista para tachar las que ya usaste."
+  },
+  "hint": {
+    "yes": "{x} y {y}: sí.",
+    "no": "{x} y {y}: no.",
+    "fix": "Una marca estaba mal y se corrigió.",
+    "clue": "Lo dice la pista {n}, junto con lo que ya está marcado.",
+    "taken": "Uno de los dos ya tiene pareja en esta parte de la tabla.",
+    "single": "Es la única opción que queda.",
+    "link": "{x} y {y} son de la misma persona, así que lo que vale para uno vale para el otro.",
+    "clash": "Ninguna opción de “{category}” sirve para los dos a la vez."
+  },
+  "check": {
+    "ok": "Ningún error hasta ahora.",
+    "one": "Hay 1 marca equivocada, en rojo en la tabla.",
+    "many": "Hay {count} marcas equivocadas, en rojo en la tabla.",
+    "full": "La tabla está completa, pero algo está mal. Toca Revisar para ver dónde."
+  },
+  "victory": {
+    "title": "¡Problema resuelto!",
+    "description": "Descubriste qué corresponde a cada persona.",
+    "dailyDescription": "Resolviste el desafío del día. Vuelve mañana para uno nuevo.",
+    "time": "Tiempo {value}",
+    "hints": "Ayudas usadas {value}",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "result": "Resolví un Problema de lógica en el nivel {level} en {time} en Puzzled. ¿Te animas?",
+    "invite": "¡Ven a resolver Problemas de lógica en Puzzled!",
+    "copied": "Texto copiado. Pégalo donde quieras compartirlo."
+  },
+  "help": {
+    "goal": "A cada persona le corresponde exactamente un elemento de cada categoría, y nada se repite. La tabla cruza todas las categorías de dos en dos. Usa las pistas para descubrir qué es sí y qué es no.",
+    "keyTap": "Clic o toque",
+    "marks": "El primer toque marca X (no), el segundo marca ✓ (sí) y el tercero borra. El botón derecho del ratón marca ✓ directamente.",
+    "cross": "Cruza la información: si Ana adoptó el gato y quien adoptó el gato llegó a las 9 h, entonces Ana llegó a las 9 h. Ganas cuando los ✓ unen a cada persona con todo lo suyo, aunque la tabla no esté llena.",
+    "tools": "Ayuda marca el siguiente paso y explica el motivo, pero la partida deja de contar para el récord. Revisar muestra en rojo lo que esté mal.",
+    "keyboard": "Teclado: las flechas recorren la tabla, Espacio cambia la marca y Ctrl+Z deshace."
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia de los problemas de lógica y cómo resolverlos",
+    "time": "Tiempo",
+    "hintsUsed": "Ayudas",
+    "records": "Récords",
+    "menu": "Menú",
+    "undo": "Deshacer",
+    "hint": "Ayuda",
+    "check": "Revisar",
+    "clear": "Limpiar",
+    "share": "Enviar"
+  }
+}

@@ -42,6 +42,8 @@
     "flood": "Marea de Colores",
     "kakuro": "Kakuro",
     "reviewBoard": "Revisar tablero",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
     "settings": "Ajustes"
   },
   "install": {
@@ -77,6 +79,10 @@
     "badge": "Gratis · sin registro · directo en el navegador",
     "ctaPrimary": "Jugar el Sudoku del día",
     "ctaSecondary": "Ver todos los juegos",
+    "share": "Compartir",
+    "shareText": "Descubre Puzzled: juegos clásicos gratis, directo en el navegador.",
+    "shareCopied": "Enlace copiado",
+    "shareFailed": "No se pudo copiar. La dirección es",
     "dailyKicker": "Desafío del día",
     "dailyGame": "Sudoku · Medio",
     "dailyBoardLabel": "Vista previa del tablero de Sudoku",
@@ -252,11 +258,12 @@
       "body": "Cada juego fue elegido por combinar reglas simples con profundidad. Todos funcionan directo en el navegador, en la computadora o el celular, sin registro, y cada uno tiene un artículo sobre su historia y estrategia.",
       "items": [
         "Rompecabezas de números: Sudoku, Killer Sudoku, Sudoku Diagonal, Kakuro, Calcudoku, Binario (Takuzu) y 2048",
-        "Lógica y deducción: Buscaminas, Nonograma, Código de colores, Apaga las luces, Marea de Colores, Rompecabezas deslizante y Empuja Cajas",
+        "Lógica y deducción: Buscaminas, Nonograma, Problema de lógica, Código de colores, Apaga las luces, Marea de Colores, Botellas de Colores, Rompecabezas deslizante y Empuja Cajas",
+        "Rompecabezas de Arte: obras famosas de 24 a 240 piezas",
         "Cartas y fichas: Buraco (contra la computadora), Solitario, FreeCell, Mahjong Solitario y Juego de memoria",
         "Estrategia contra la computadora o entre dos: Batalla naval (contra la computadora), Reversi, Cuatro en raya y Ludo (hasta 4 personas)",
-        "Reflejos: Snake, Rompebloques, Meteoros y Rebote",
-        "Sopa de letras por temas"
+        "Reflejos: Snake, Rompebloques, Meteoros, Rebote y Popadillo",
+        "Palabras: Palabra secreta, Crucigrama y Sopa de letras por temas"
       ]
     },
     "purpose": {

@@ -9,11 +9,17 @@ import { MemoryThumb } from "@/components/memory/components/memory-thumb";
 import { Game2048Thumb } from "@/components/2048/components/game-2048-thumb";
 import { Ligue4Thumb } from "@/components/ligue4/components/ligue4-thumb";
 import { BlackjackThumb } from "@/components/blackjack/components/blackjack-thumb";
+import { CrosswordThumb } from "@/components/crossword/components/crossword-thumb";
 import { FreecellThumb } from "@/components/freecell/components/freecell-thumb";
+import { LogicGridThumb } from "@/components/logic-grid/components/logic-grid-thumb";
+import { JigsawThumb } from "@/components/jigsaw/components/jigsaw-thumb";
 import { LudoThumb } from "@/components/ludo/components/ludo-thumb";
+import { BottlesThumb } from "@/components/bottles/components/bottles-thumb";
 import { NavalThumb } from "@/components/naval/components/naval-thumb";
+import { PopcornThumb } from "@/components/popcorn/components/popcorn-thumb";
 import { PokerThumb } from "@/components/poker/components/poker-thumb";
 import { PaddleThumb } from "@/components/paddle/components/paddle-thumb";
+import { SecretWordThumb } from "@/components/secret-word/components/secret-word-thumb";
 import { SenhaThumb } from "@/components/senha/components/senha-thumb";
 import { TakuzuThumb } from "@/components/takuzu/components/takuzu-thumb";
 import { ReversiThumb } from "@/components/reversi/components/reversi-thumb";
@@ -45,12 +51,16 @@ const ALL_GAMES: Game[] = [
   { id: "killer-sudoku", href: "/killer-sudoku", nameKey: "killerSudoku.title", descriptionKey: "killerSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: KillerSudokuThumb, thumbClass: "bg-killerSudoku", tagClass: "sm:bg-killerSudoku-soft sm:text-killerSudoku-ink" },
   { id: "sudoku-diagonal", href: "/sudoku-diagonal", nameKey: "diagonalSudoku.title", descriptionKey: "diagonalSudoku.homeDescription", tags: ["numbers", "logic"], Thumb: DiagonalSudokuThumb, thumbClass: "bg-diagonalSudoku", tagClass: "sm:bg-diagonalSudoku-soft sm:text-diagonalSudoku-ink" },
   { id: "snake", href: "/snake", nameKey: "home.playSnake", descriptionKey: "home.snakeDescription", tags: ["arcade", "reflex", "quick"], Thumb: SnakeThumb, thumbClass: "bg-snake", tagClass: "sm:bg-snake-soft sm:text-snake-ink" },
+  { id: "jigsaw", href: "/jigsaw", nameKey: "jigsaw.title", descriptionKey: "jigsaw.card.description", tags: ["visual"], Thumb: JigsawThumb, thumbClass: "bg-jigsaw", tagClass: "sm:bg-jigsaw-soft sm:text-jigsaw-ink" },
   { id: "slide", href: "/slide", nameKey: "home.playSlide", descriptionKey: "home.slideDescription", tags: ["visual", "logic", "quick"], Thumb: SlideThumb, thumbClass: "bg-slide", tagClass: "sm:bg-slide-soft sm:text-slide-ink" },
   { id: "tetris", href: "/falling-blocks", nameKey: "home.playTetris", descriptionKey: "home.tetrisDescription", tags: ["arcade", "reflex"], Thumb: TetrisThumb, thumbClass: "bg-tetris", tagClass: "sm:bg-tetris-soft sm:text-tetris-ink" },
   { id: "boxes", href: "/boxes", nameKey: "home.playBoxes", descriptionKey: "home.boxesDescription", tags: ["visual", "logic"], Thumb: BoxesThumb, thumbClass: "bg-boxes", tagClass: "sm:bg-boxes-soft sm:text-boxes-ink" },
+  { id: "bottles", href: "/bottles", nameKey: "bottles.title", descriptionKey: "bottles.card.description", tags: ["visual", "logic", "quick"], Thumb: BottlesThumb, thumbClass: "bg-bottles", tagClass: "sm:bg-bottles-soft sm:text-bottles-ink" },
   { id: "memory", href: "/memory", nameKey: "memory.title", descriptionKey: "memory.card.description", tags: ["cards", "logic", "quick"], Thumb: MemoryThumb, thumbClass: "bg-memory", tagClass: "sm:bg-memory-soft sm:text-memory-ink" },
   { id: "2048", href: "/2048", nameKey: "home.play2048", descriptionKey: "home.game2048Description", tags: ["numbers", "logic"], Thumb: Game2048Thumb, thumbClass: "bg-game2048", tagClass: "sm:bg-game2048-soft sm:text-game2048-ink" },
   { id: "wordsearch", href: "/wordsearch", nameKey: "home.playWordsearch", descriptionKey: "home.wordsearchDescription", tags: ["words", "logic"], Thumb: WordsearchThumb, thumbClass: "bg-wordsearch", tagClass: "sm:bg-wordsearch-soft sm:text-wordsearch-ink" },
+  { id: "secret-word", href: "/secret-word", nameKey: "secretWord.title", descriptionKey: "secretWord.card.description", tags: ["words", "logic", "daily", "quick"], Thumb: SecretWordThumb, thumbClass: "bg-secretWord", tagClass: "sm:bg-secretWord-soft sm:text-secretWord-ink" },
+  { id: "crossword", href: "/crossword", nameKey: "crossword.title", descriptionKey: "crossword.card.description", tags: ["words", "logic", "daily"], Thumb: CrosswordThumb, thumbClass: "bg-crossword", tagClass: "sm:bg-crossword-soft sm:text-crossword-ink" },
   { id: "ligue4", href: "/four-in-a-row", nameKey: "ligue4.title", descriptionKey: "ligue4.card.description", tags: ["board", "logic", "twoPlayers", "quick"], Thumb: Ligue4Thumb, thumbClass: "bg-ligue4", tagClass: "sm:bg-ligue4-soft sm:text-ligue4-ink" },
   { id: "ludo", href: "/ludo", nameKey: "ludo.title", descriptionKey: "ludo.card.description", tags: ["board", "twoPlayers"], Thumb: LudoThumb, thumbClass: "bg-ludo", tagClass: "sm:bg-ludo-soft sm:text-ludo-ink" },
   { id: "naval", href: "/naval", nameKey: "naval.title", descriptionKey: "naval.card.description", tags: ["board", "logic", "quick"], Thumb: NavalThumb, thumbClass: "bg-naval", tagClass: "sm:bg-naval-soft sm:text-naval-ink" },
@@ -65,9 +75,11 @@ const ALL_GAMES: Game[] = [
   { id: "buraco", href: "/buraco", nameKey: "buraco.title", descriptionKey: "buraco.card.description", tags: ["cards", "logic"], Thumb: BuracoThumb, thumbClass: "bg-buraco", tagClass: "sm:bg-buraco-soft sm:text-buraco-ink" },
   { id: "blackjack", href: "/blackjack", nameKey: "blackjack.title", descriptionKey: "blackjack.card.description", tags: ["cards", "logic", "quick"], Thumb: BlackjackThumb, thumbClass: "bg-blackjack", tagClass: "sm:bg-blackjack-soft sm:text-blackjack-ink" },
   { id: "nonogram", href: "/nonogram", nameKey: "home.playNonogram", descriptionKey: "home.nonogramDescription", tags: ["visual", "logic", "daily"], Thumb: NonogramThumb, thumbClass: "bg-nonogram", tagClass: "sm:bg-nonogram-soft sm:text-nonogram-ink" },
+  { id: "logic-grid", href: "/logic-grid", nameKey: "logicGrid.title", descriptionKey: "logicGrid.card.description", tags: ["logic", "daily"], Thumb: LogicGridThumb, thumbClass: "bg-logicGrid", tagClass: "sm:bg-logicGrid-soft sm:text-logicGrid-ink" },
   { id: "reversi", href: "/reversi", nameKey: "home.playReversi", descriptionKey: "home.reversiDescription", tags: ["board", "logic", "twoPlayers"], Thumb: ReversiThumb, thumbClass: "bg-reversi", tagClass: "sm:bg-reversi-soft sm:text-reversi-ink" },
   { id: "calcudoku", href: "/calcudoku", nameKey: "home.playCalcudoku", descriptionKey: "home.calcudokuDescription", tags: ["numbers", "logic"], Thumb: CalcudokuThumb, thumbClass: "bg-calcudoku", tagClass: "sm:bg-calcudoku-soft sm:text-calcudoku-ink" },
   { id: "meteoros", href: "/meteoros", nameKey: "meteoros.title", descriptionKey: "meteoros.homeDescription", tags: ["arcade", "reflex", "quick"], Thumb: MeteorosThumb, thumbClass: "bg-meteoros", tagClass: "sm:bg-meteoros-soft sm:text-meteoros-ink" },
+  { id: "popcorn", href: "/popcorn", nameKey: "popcorn.title", descriptionKey: "popcorn.card.description", tags: ["arcade", "reflex", "quick"], Thumb: PopcornThumb, thumbClass: "bg-popcorn-soft", tagClass: "sm:bg-popcorn-soft sm:text-popcorn-ink" },
   { id: "flood", href: "/flood", nameKey: "home.playFlood", descriptionKey: "home.floodDescription", tags: ["visual", "logic", "quick"], Thumb: FloodThumb, thumbClass: "bg-flood", tagClass: "sm:bg-flood-soft sm:text-flood-ink" },
   { id: "breakout", href: "/breakout", nameKey: "home.playBreakout", descriptionKey: "home.breakoutDescription", tags: ["arcade", "reflex"], Thumb: BreakoutThumb, thumbClass: "bg-breakout", tagClass: "sm:bg-breakout-soft sm:text-breakout-ink" },
   { id: "kakuro", href: "/kakuro", nameKey: "kakuro.title", descriptionKey: "kakuro.homeDescription", tags: ["numbers", "logic"], Thumb: KakuroThumb, thumbClass: "bg-kakuro", tagClass: "sm:bg-kakuro-soft sm:text-kakuro-ink" },

@@ -1,0 +1,110 @@
+{
+  "title": "Logic Grid",
+  "card": {
+    "description": "Read the clues, mark yes or no on the grid and work out what belongs to each person."
+  },
+  "levels": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "levelHints": {
+    "easy": "3 categories of 4",
+    "medium": "4 categories of 4",
+    "hard": "4 categories of 5"
+  },
+  "menu": {
+    "subtitle": "Who adopted the cat? Who arrived first?\nRead the clues, mark yes or no on the grid and work out what belongs to each person. Every puzzle has a single solution and never needs guessing.",
+    "tagline": "Read the clues and mark yes or no until it all fits.",
+    "play": "New puzzle",
+    "continue": "Continue game",
+    "daily": "Daily challenge",
+    "dailyDone": "Daily challenge ✓",
+    "share": "Share result",
+    "bestTime": "Best time {value}",
+    "solved": "Solved {value}"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "level": "Difficulty",
+    "levelNote": "Changes apply from the next puzzle. The daily challenge is always medium.",
+    "autoCross": "When I mark ✓, fill the rest of the row and column with X",
+    "showMistakes": "Show mistakes right away",
+    "sound": "Sounds",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
+  },
+  "board": {
+    "label": "Puzzle grid",
+    "people": "Person",
+    "goal": "Work out what belongs to each person: {categories}.",
+    "view": "Grid view",
+    "parts": "In parts",
+    "whole": "Whole grid",
+    "pairs": "Part of the grid",
+    "done": "complete",
+    "yes": "Yes",
+    "no": "No",
+    "empty": "no mark"
+  },
+  "clues": {
+    "title": "Clues",
+    "help": "Tap a clue to cross out the ones you have used."
+  },
+  "hint": {
+    "yes": "{x} and {y}: yes.",
+    "no": "{x} and {y}: no.",
+    "fix": "One mark was wrong and has been fixed.",
+    "clue": "Clue {n} says so, together with what is already marked.",
+    "taken": "One of them already has a match in this part of the grid.",
+    "single": "It is the only option left.",
+    "link": "{x} and {y} belong to the same person, so what is true for one is true for the other.",
+    "clash": "No “{category}” option works for both at once."
+  },
+  "check": {
+    "ok": "No mistakes so far.",
+    "one": "There is 1 wrong mark, shown in red on the grid.",
+    "many": "There are {count} wrong marks, shown in red on the grid.",
+    "full": "The grid is complete, but something is wrong. Tap Check to see where."
+  },
+  "victory": {
+    "title": "Puzzle solved!",
+    "description": "You worked out what belongs to each person.",
+    "dailyDescription": "You solved today's challenge. Come back tomorrow for a new one.",
+    "time": "Time {value}",
+    "hints": "Hints used {value}",
+    "menu": "Back to menu"
+  },
+  "share": {
+    "result": "I solved a Logic Grid puzzle on {level} in {time} on Puzzled. Want to try?",
+    "invite": "Come and solve Logic Grid puzzles on Puzzled!",
+    "copied": "Text copied. Paste it wherever you want to share it."
+  },
+  "help": {
+    "goal": "Each person matches exactly one item in every category, and nothing repeats. The grid crosses every pair of categories. Use the clues to work out what is a yes and what is a no.",
+    "keyTap": "Click or tap",
+    "marks": "The first tap marks X (no), the second marks ✓ (yes) and the third clears. Right-click to mark ✓ straight away.",
+    "cross": "Combine what you know: if Ana adopted the cat, and whoever adopted the cat arrived at 9 am, then Ana arrived at 9 am. You win once the ✓ marks link each person to everything that is theirs, even if the grid is not full.",
+    "tools": "Hint marks the next step and explains why, but the game no longer counts for records. Check shows anything wrong in red.",
+    "keyboard": "Keyboard: arrows move around the grid, Space changes the mark and Ctrl+Z undoes."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "The history of logic grid puzzles and how to solve them",
+    "time": "Time",
+    "hintsUsed": "Hints",
+    "records": "Records",
+    "menu": "Menu",
+    "undo": "Undo",
+    "hint": "Hint",
+    "check": "Check",
+    "clear": "Clear",
+    "share": "Share"
+  }
+}

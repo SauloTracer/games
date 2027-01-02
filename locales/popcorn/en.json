@@ -1,0 +1,98 @@
+{
+  "title": "Popadillo",
+  "card": {
+    "description": "Plant corn, pop the hay open and get the armadillo back to its burrow."
+  },
+  "menu": {
+    "subtitle": "The farm's golden corn is lost in the hay. Plant cobs, wait for the pop, find every golden one and get back to the burrow.",
+    "tagline": "Pop the hay, find the golden corn and get back to the burrow.",
+    "best": "Best: {score} points",
+    "play": "Play",
+    "continue": "Play stage {stage}",
+    "stages": "Stages",
+    "stage": "Play stage {stage}",
+    "stageLocked": "Stage {stage}, still locked"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "difficulty": "Difficulty",
+    "easy": "Easy",
+    "normal": "Normal",
+    "hard": "Hard",
+    "easyHint": "5 lives and slower pests.",
+    "normalHint": "3 lives and pests at normal speed.",
+    "hardHint": "2 lives, faster pests and stubborn jays.",
+    "volume": "Volume",
+    "mute": "Mute"
+  },
+  "controls": {
+    "pad": "Direction pad",
+    "plant": "Plant",
+    "roll": "Roll"
+  },
+  "pause": {
+    "title": "Game paused",
+    "description": "The corn will wait for you.",
+    "resume": "Resume"
+  },
+  "end": {
+    "clearTitle": "Stage {stage} complete!",
+    "clearText": "Time bonus: {bonus}. Total: {score} points.",
+    "next": "Next stage",
+    "finishedTitle": "Harvest complete!",
+    "finishedText": "You cleared every stage and scored {score} points.",
+    "again": "Play from stage 1",
+    "overTitle": "Game over",
+    "newRecord": "New record!",
+    "overText": "You reached stage {stage} with {score} points.",
+    "retry": "Retry this stage",
+    "menu": "Main menu"
+  },
+  "items": {
+    "title": "What the hay hides",
+    "gold": "Golden corn",
+    "goldText": "collect them all to open the burrow.",
+    "butter": "Butter",
+    "butterText": "pops reach one square further.",
+    "cob": "Extra cob",
+    "cobText": "plant one more at the same time.",
+    "pepper": "Pepper",
+    "pepperText": "the armadillo moves faster.",
+    "heart": "Heart",
+    "heartText": "one more life, up to 5."
+  },
+  "share": {
+    "message": "I scored {score} points in Popadillo on Puzzled! 🍿",
+    "copied": "Text copied. Paste it wherever you want to share it."
+  },
+  "help": {
+    "goal": "Find all the golden corn hidden in the hay. The last one opens the burrow: reach it to clear the stage. The faster you are, the bigger the bonus.",
+    "space": "Space",
+    "desktop": "Arrow keys or WASD move, Space plants a cob, Shift or X rolls and P pauses.",
+    "mobile": "Slide your finger on the pad to move, and use the Plant and Roll buttons.",
+    "burst": "A cob pops after a little over 2 seconds and throws hot popcorn in straight lines in all four directions. Hay absorbs the pop, trees block it, and ponds let popcorn fly over. A cob that gets hit pops too.",
+    "roll": "When rolling, the armadillo goes straight until it bumps into something, and nothing can hurt it on the way. Then wait 4 seconds to roll again.",
+    "pests": "Pests hit by a pop eat until they fall asleep. Ants run after popcorn on the ground, so you can use it as bait. Snails need two pops, and jays fly over everything. Picking up popcorn is worth 10 points, for up to 60 pieces per stage."
+  },
+  "layout": {
+    "games": "Games",
+    "breadcrumb": "Breadcrumb",
+    "howToPlay": "How to play",
+    "nextStep": "Next step",
+    "minutes": "{count} min",
+    "readArticle": "Read the article",
+    "nextStepTitle": "Why corn pops, and how to play Popadillo better",
+    "stageTag": "Stage {stage}",
+    "boardLabel": "Game field: the armadillo among trees, ponds and hay bales",
+    "score": "Score",
+    "best": "Best",
+    "lives": "Lives",
+    "reach": "Reach",
+    "cobs": "Cobs",
+    "pause": "Pause",
+    "share": "Share",
+    "menu": "Menu",
+    "restart": "Restart stage"
+  }
+}

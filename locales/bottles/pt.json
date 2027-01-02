@@ -1,0 +1,105 @@
+{
+  "title": "Garrafas Coloridas",
+  "card": {
+    "description": "Despeje os líquidos até cada garrafa ficar com uma cor só. Toda fase tem solução."
+  },
+  "layout": {
+    "breadcrumb": "Navegação estrutural",
+    "games": "Jogos",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "nextStepTitle": "Como surgiram os jogos de separar cores, e como não ficar sem saída",
+    "readArticle": "Ler artigo"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "expert": "Especialista",
+    "detail": "{count} cores"
+  },
+  "menu": {
+    "subtitle": "Despeje o líquido de uma garrafa na outra até cada uma ficar com uma cor só. As fases nunca acabam, e todas têm solução.",
+    "tagline": "Deixe cada garrafa com uma cor só.",
+    "play": "Jogar {level}",
+    "resume": "Continuar {difficulty} · Fase {level}",
+    "previous": "Fase anterior",
+    "following": "Próxima fase",
+    "unsolved": "Ainda não concluída"
+  },
+  "settings": {
+    "back": "Voltar",
+    "difficulty": "Dificuldade",
+    "difficultyNote": "Cada dificuldade tem as suas próprias fases e guarda o seu progresso.",
+    "sound": "Sons",
+    "animations": "Animações",
+    "symbols": "Mostrar símbolos nas cores",
+    "symbolsHint": "Cada cor ganha um símbolo, para quem tem dificuldade em diferenciar as cores."
+  },
+  "hud": {
+    "level": "Fase {level}",
+    "colors": "{count} cores",
+    "moves": "Jogadas",
+    "time": "Tempo"
+  },
+  "records": {
+    "best": "Seu recorde: {count} jogadas",
+    "none": "Ainda sem recorde",
+    "solved": "Fases concluídas: {count}"
+  },
+  "board": {
+    "label": "Garrafas",
+    "bottle": "Garrafa {number}",
+    "empty": "vazia",
+    "complete": "pronta, {color}"
+  },
+  "colors": [
+    "vermelho",
+    "azul",
+    "amarelo",
+    "verde",
+    "roxo",
+    "laranja",
+    "rosa",
+    "ciano",
+    "marrom",
+    "verde-limão",
+    "cinza",
+    "bege"
+  ],
+  "actions": {
+    "undo": "Desfazer",
+    "hint": "Dica",
+    "extra": "+ Garrafa",
+    "extraTitle": "Acrescentar uma garrafa vazia (uma vez por fase, sem valer recorde)",
+    "restart": "Recomeçar",
+    "menu": "Menu"
+  },
+  "hint": {
+    "move": "Despeje a garrafa {from} na garrafa {to}.",
+    "undoOne": "Não achei solução a partir daqui. Desfaça 1 jogada.",
+    "undoMany": "Não achei solução a partir daqui. Desfaça {count} jogadas.",
+    "stuck": "Acabaram as jogadas úteis. Desfaça, recomece ou acrescente uma garrafa.",
+    "stuckNoExtra": "Acabaram as jogadas úteis. Desfaça ou recomece."
+  },
+  "victory": {
+    "title": "Tudo separado!",
+    "newRecord": "Novo recorde nesta fase.",
+    "extra": "Fase concluída com a garrafa extra, sem valer recorde.",
+    "moves": "{count} jogadas",
+    "next": "Próxima fase",
+    "retry": "Jogar esta fase de novo",
+    "share": "Compartilhar"
+  },
+  "share": {
+    "message": "Resolvi a fase {level} ({difficulty}) das Garrafas Coloridas em {count} jogadas. Consegue em menos?",
+    "copied": "Resultado copiado."
+  },
+  "help": {
+    "line1": "Toque em uma garrafa para escolher e em outra para despejar. Só dá para despejar em uma garrafa vazia ou sobre a mesma cor, e só até encher.",
+    "line2": "A fase termina quando cada cor está inteira em uma garrafa. As garrafas prontas ganham uma rolha.",
+    "line3": "Ficou sem saída? Desfaça quantas jogadas quiser, peça uma dica ou acrescente uma garrafa vazia, uma vez por fase.",
+    "keys": "Tab passa de uma garrafa para outra e Enter escolhe. U desfaz e H mostra uma dica."
+  }
+}

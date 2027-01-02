@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { ARTWORK_FILES } from "@/components/jigsaw/game/artworks";
 import { locales, localizePath } from "@/lib/i18n";
 import { OFFLINE_PUZZLES_PATH } from "@/lib/offline-puzzles";
 import { pagePaths } from "@/lib/page-meta";
@@ -14,7 +15,8 @@ export function GET() {
     pages: Object.fromEntries(
       locales.map((language) => [language, Object.values(pagePaths).map((path) => localizePath(path, language))]),
     ),
-    offline: [OFFLINE_PUZZLES_PATH],
+    offline: [OFFLINE_PUZZLES_PATH, ...locales.map((language) => `/words/${language}.json`)],
+    images: ARTWORK_FILES,
   };
   const source = readFileSync(join(process.cwd(), "pwa/sw.js"), "utf8");
 

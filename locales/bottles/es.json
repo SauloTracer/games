@@ -1,0 +1,105 @@
+{
+  "title": "Botellas de Colores",
+  "card": {
+    "description": "Vierte los líquidos hasta que cada botella tenga un solo color. Todos los niveles tienen solución."
+  },
+  "layout": {
+    "breadcrumb": "Ruta de navegación",
+    "games": "Juegos",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "nextStepTitle": "Cómo surgieron los juegos de separar colores, y cómo no quedarse sin salida",
+    "readArticle": "Leer artículo"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "expert": "Experto",
+    "detail": "{count} colores"
+  },
+  "menu": {
+    "subtitle": "Vierte el líquido de una botella en otra hasta que cada una tenga un solo color. Los niveles nunca se acaban, y todos tienen solución.",
+    "tagline": "Deja cada botella con un solo color.",
+    "play": "Jugar {level}",
+    "resume": "Continuar {difficulty} · Nivel {level}",
+    "previous": "Nivel anterior",
+    "following": "Nivel siguiente",
+    "unsolved": "Aún sin resolver"
+  },
+  "settings": {
+    "back": "Volver",
+    "difficulty": "Dificultad",
+    "difficultyNote": "Cada dificultad tiene sus propios niveles y guarda su progreso.",
+    "sound": "Sonidos",
+    "animations": "Animaciones",
+    "symbols": "Mostrar símbolos en los colores",
+    "symbolsHint": "Cada color recibe un símbolo, para quienes tienen dificultad para distinguir los colores."
+  },
+  "hud": {
+    "level": "Nivel {level}",
+    "colors": "{count} colores",
+    "moves": "Jugadas",
+    "time": "Tiempo"
+  },
+  "records": {
+    "best": "Tu récord: {count} jugadas",
+    "none": "Aún sin récord",
+    "solved": "Niveles resueltos: {count}"
+  },
+  "board": {
+    "label": "Botellas",
+    "bottle": "Botella {number}",
+    "empty": "vacía",
+    "complete": "lista, {color}"
+  },
+  "colors": [
+    "rojo",
+    "azul",
+    "amarillo",
+    "verde",
+    "morado",
+    "naranja",
+    "rosa",
+    "cian",
+    "marrón",
+    "verde lima",
+    "gris",
+    "beige"
+  ],
+  "actions": {
+    "undo": "Deshacer",
+    "hint": "Pista",
+    "extra": "+ Botella",
+    "extraTitle": "Agregar una botella vacía (una vez por nivel, sin contar como récord)",
+    "restart": "Reiniciar",
+    "menu": "Menú"
+  },
+  "hint": {
+    "move": "Vierte la botella {from} en la botella {to}.",
+    "undoOne": "No encontré solución desde aquí. Deshaz 1 jugada.",
+    "undoMany": "No encontré solución desde aquí. Deshaz {count} jugadas.",
+    "stuck": "No quedan jugadas útiles. Deshaz, reinicia o agrega una botella.",
+    "stuckNoExtra": "No quedan jugadas útiles. Deshaz o reinicia."
+  },
+  "victory": {
+    "title": "¡Todo separado!",
+    "newRecord": "Nuevo récord en este nivel.",
+    "extra": "Nivel resuelto con la botella extra, sin contar como récord.",
+    "moves": "{count} jugadas",
+    "next": "Siguiente nivel",
+    "retry": "Jugar este nivel otra vez",
+    "share": "Compartir"
+  },
+  "share": {
+    "message": "Resolví el nivel {level} ({difficulty}) de Botellas de Colores en {count} jugadas. ¿Puedes hacerlo en menos?",
+    "copied": "Resultado copiado."
+  },
+  "help": {
+    "line1": "Toca una botella para elegirla y otra para verter. Solo puedes verter en una botella vacía o sobre el mismo color, y solo hasta llenarla.",
+    "line2": "El nivel termina cuando cada color está entero en una botella. Las botellas listas reciben un corcho.",
+    "line3": "¿Sin salida? Deshaz todas las jugadas que quieras, pide una pista o agrega una botella vacía, una vez por nivel.",
+    "keys": "Tab pasa de una botella a otra y Enter elige. U deshace y H muestra una pista."
+  }
+}

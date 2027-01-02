@@ -1,12 +1,13 @@
 "use client";
 
 import { LocalizedLink as Link } from "@/components/localized-link";
-import { ArrowRight, CircleHelp, Settings } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { ArrowRight, CircleHelp, Maximize, Minimize, Settings } from "lucide-react";
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AdCard } from "@/components/ad-card";
 import { useLanguage } from "@/components/language-provider";
 import { PlaygamaSlot } from "@/components/playgama-slot";
+import { useFullscreen, type Fullscreen } from "@/components/use-fullscreen";
 import { pickRandomAds } from "@/lib/ads";
 import { getArticle } from "@/lib/articles";
 import type { AdItem } from "@/lib/types";
@@ -18,7 +19,7 @@ import type { AdItem } from "@/lib/types";
  * `ns` é o namespace de i18n do jogo ("sudoku", "snake", "slide", "tetris"); cada um tem
  * um objeto `layout` com os textos destas peças.
  */
-export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "killerSudoku" | "diagonalSudoku";
+export type GameNamespace = "sudoku" | "snake" | "slide" | "tetris" | "boxes" | "memory" | "2048" | "wordsearch" | "ligue4" | "minesweeper" | "paddle" | "senha" | "takuzu" | "lights" | "solitaire" | "nonogram" | "reversi" | "calcudoku" | "meteoros" | "flood" | "breakout" | "kakuro" | "mahjong" | "ludo" | "poker" | "buraco" | "blackjack" | "freecell" | "naval" | "bottles" | "secretWord" | "logicGrid" | "crossword" | "popcorn" | "jigsaw" | "killerSudoku" | "diagonalSudoku";
 
 const accentTag: Record<GameNamespace, string> = {
   sudoku: "bg-sudoku text-ink",
@@ -52,10 +53,28 @@ const accentTag: Record<GameNamespace, string> = {
   blackjack: "bg-blackjack text-white",
   freecell: "bg-freecell text-white",
   naval: "bg-naval text-white",
+  bottles: "bg-bottles text-white",
+  secretWord: "bg-secretWord text-white",
+  logicGrid: "bg-logicGrid text-ink",
+  crossword: "bg-crossword text-ink",
+  popcorn: "bg-popcorn text-white",
+  jigsaw: "bg-jigsaw text-ink",
 };
 
+const FullscreenContext = createContext<Fullscreen>({ active: false, enter: () => {}, exit: () => {} });
+
+/** Estado do modo tela cheia da página de jogo (ligado pelo botão do GameHeader, desenhado pelo GameBody). */
+export function useGameFullscreen() {
+  return useContext(FullscreenContext);
+}
+
 export function GamePage({ children }: { children: ReactNode }) {
-  return <div className="flex w-full flex-col gap-4 pb-16 pt-1 min-[900px]:gap-7 min-[900px]:pt-2">{children}</div>;
+  const fullscreen = useFullscreen();
+  return (
+    <FullscreenContext.Provider value={fullscreen}>
+      <div className="flex w-full flex-col gap-4 pb-16 pt-1 min-[900px]:gap-7 min-[900px]:pt-2">{children}</div>
+    </FullscreenContext.Provider>
+  );
 }
 
 /**
@@ -74,6 +93,7 @@ export function BodyPortal({ children }: { children: ReactNode }) {
 
 export function GameHeader({ ns, title, children }: { ns: GameNamespace; title: string; children?: ReactNode }) {
   const { t } = useLanguage();
+  const { enter } = useGameFullscreen();
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
@@ -89,7 +109,18 @@ export function GameHeader({ ns, title, children }: { ns: GameNamespace; title: 
           {title}
         </h1>
       </div>
-      {children ? <div className="flex flex-wrap items-center gap-2">{children}</div> : null}
+      <div className="flex flex-wrap items-center gap-2">
+        {children}
+        {/* Só em telas de toque, onde deslizar o dedo no jogo pode rolar a página. */}
+        <button
+          type="button"
+          onClick={enter}
+          className="hidden h-11 items-center gap-2 rounded-lg border border-line-strong bg-surface px-3 text-[13px] font-semibold text-ink [@media(pointer:coarse)]:inline-flex"
+        >
+          <Maximize size={18} aria-hidden="true" />
+          {t("chrome.fullscreen")}
+        </button>
+      </div>
     </div>
   );
 }
@@ -155,6 +186,12 @@ export function GameTag({ ns, children, muted = false }: { ns: GameNamespace; ch
     blackjack: "bg-blackjack-soft text-blackjack-ink",
     freecell: "bg-freecell-soft text-freecell-ink",
     naval: "bg-naval-soft text-naval-ink",
+    bottles: "bg-bottles-soft text-bottles-ink",
+    secretWord: "bg-secretWord-soft text-secretWord-ink",
+    logicGrid: "bg-logicGrid-soft text-logicGrid-ink",
+    crossword: "bg-crossword-soft text-crossword-ink",
+    popcorn: "bg-popcorn-soft text-popcorn-ink",
+    jigsaw: "bg-jigsaw-soft text-jigsaw-ink",
   };
   return (
     <span
@@ -176,6 +213,27 @@ const AD_CARD_HEIGHT = 98;
 /** Tempo em que a contagem acompanha o layout se acomodando (fontes, tabuleiro carregado). */
 const AD_SETTLE_MS = 2500;
 
+// Em pé: tabuleiro em cima e painel embaixo. Deitado: lado a lado, com a largura do tabuleiro
+// limitada à altura da tela para os tabuleiros quadrados caberem inteiros.
+const FULL_GRID =
+  "fixed inset-0 z-[45] flex flex-col bg-ground pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] landscape:flex-row";
+const FULL_BOARD =
+  "relative flex min-w-0 max-h-[calc(100%-130px)] shrink-0 justify-center overflow-y-auto overflow-x-hidden overscroll-contain border-b border-line bg-surface p-2 landscape:max-h-none landscape:px-[max(8px,calc((100vw-300px-100dvh)/2))] landscape:flex-1 landscape:border-b-0 landscape:border-r";
+const FULL_PANEL =
+  "flex min-h-0 min-w-0 flex-1 flex-col gap-2 pt-2 landscape:w-[300px] landscape:flex-none";
+
+/** O toque começou num controle deslizante ou dentro de algo que tem o que rolar? */
+function canScrollFrom(target: EventTarget | null, root: HTMLElement) {
+  for (let el = target instanceof Element ? target : null; el; el = el.parentElement) {
+    if (el instanceof HTMLInputElement) return true;
+    const { overflowX, overflowY } = window.getComputedStyle(el);
+    if (/auto|scroll/.test(overflowY) && el.scrollHeight > el.clientHeight) return true;
+    if (/auto|scroll/.test(overflowX) && el.scrollWidth > el.clientWidth) return true;
+    if (el === root) return false;
+  }
+  return false;
+}
+
 /**
  * Corpo da página de jogo.
  * - Lado a lado (≥900px): à esquerda o tabuleiro e, embaixo dele, `below` (instruções etc.);
@@ -186,9 +244,16 @@ const AD_SETTLE_MS = 2500;
  * A quantidade de recomendações só é recalculada enquanto a página se acomoda e quando a
  * janela muda de tamanho — nunca por mudanças do jogo — para os cartões não aparecerem ou
  * sumirem no meio de uma partida. O espaço do primeiro cartão é reservado desde o SSR.
+ *
+ * Em tela cheia o mesmo bloco cobre a página inteira, sem anúncios nem `below`: o tabuleiro
+ * fica parado e só o painel rola, dentro do próprio espaço. Os elementos são os mesmos nos
+ * dois modos, para o jogo não perder o estado ao entrar ou sair.
  */
 export function GameBody({ board, panel, below }: { board: ReactNode; panel: ReactNode; below?: ReactNode }) {
+  const { t } = useLanguage();
+  const { active: full, exit } = useGameFullscreen();
   const gridRef = useRef<HTMLDivElement | null>(null);
+  const exitRef = useRef<HTMLButtonElement | null>(null);
   const boardRef = useRef<HTMLDivElement | null>(null);
   const belowRef = useRef<HTMLDivElement | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
@@ -254,27 +319,52 @@ export function GameBody({ board, panel, below }: { board: ReactNode; panel: Rea
     };
   }, [adPool]);
 
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!full || !grid) return;
+    exitRef.current?.focus({ preventScroll: true });
+    const onTouchMove = (event: TouchEvent) => {
+      if (event.touches.length === 1 && event.cancelable && !canScrollFrom(event.target, grid)) {
+        event.preventDefault();
+      }
+    };
+    grid.addEventListener("touchmove", onTouchMove, { passive: false });
+    return () => grid.removeEventListener("touchmove", onTouchMove);
+  }, [full]);
+
   return (
     // Ordem no DOM (e no celular): tabuleiro, painel, below. Lado a lado, o painel ocupa as
     // duas linhas da coluna direita e a segunda linha (1fr) absorve a sobra, então `below`
     // fica colado embaixo do tabuleiro.
     <div
       ref={gridRef}
-      className="grid grid-cols-1 items-start gap-4 min-[900px]:grid-cols-[minmax(0,1fr)_300px] min-[900px]:grid-rows-[auto_1fr] min-[900px]:gap-7"
+      data-fullscreen={full ? "" : undefined}
+      className={full ? FULL_GRID : "grid grid-cols-1 items-start gap-4 min-[900px]:grid-cols-[minmax(0,1fr)_300px] min-[900px]:grid-rows-[auto_1fr] min-[900px]:gap-7"}
     >
       <div
         ref={boardRef}
-        className="relative flex min-w-0 justify-center rounded-[20px] border border-line bg-surface p-3 sm:p-6 min-[900px]:col-start-1 min-[900px]:row-start-1"
+        className={full ? FULL_BOARD : "relative flex min-w-0 justify-center rounded-[20px] border border-line bg-surface p-3 sm:p-6 min-[900px]:col-start-1 min-[900px]:row-start-1"}
       >
         {board}
       </div>
 
-      <aside className="flex min-w-0 flex-col gap-4 min-[900px]:col-start-2 min-[900px]:row-span-2 min-[900px]:row-start-1">
-        <div ref={panelRef} className="flex min-w-0 flex-col gap-4">
+      <aside className={full ? FULL_PANEL : "flex min-w-0 flex-col gap-4 min-[900px]:col-start-2 min-[900px]:row-span-2 min-[900px]:row-start-1"}>
+        {full ? (
+          <button
+            ref={exitRef}
+            type="button"
+            onClick={exit}
+            className="mx-3 inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-4 text-sm font-semibold text-ink"
+          >
+            <Minimize size={18} aria-hidden="true" />
+            {t("chrome.exitFullscreen")}
+          </button>
+        ) : null}
+        <div ref={panelRef} className={`flex min-w-0 flex-col gap-4 ${full ? "min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 pb-3 [&>*]:shrink-0" : ""}`}>
           {panel}
-          <PlaygamaSlot placement="game" />
+          {full ? null : <PlaygamaSlot placement="game" />}
         </div>
-        {adPool.length ? (
+        {full ? null : adPool.length ? (
           adPool.slice(0, adCount).map((ad) => <AdCard key={ad.id} ad={ad} />)
         ) : (
           // Reserva o espaço do primeiro cartão até o sorteio, para nada pular de lugar.
@@ -282,7 +372,7 @@ export function GameBody({ board, panel, below }: { board: ReactNode; panel: Rea
         )}
       </aside>
 
-      {below ? (
+      {below && !full ? (
         <div ref={belowRef} className="flex min-w-0 flex-col gap-7 min-[900px]:col-start-1 min-[900px]:row-start-2">
           {below}
         </div>

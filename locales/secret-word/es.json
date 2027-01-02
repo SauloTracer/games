@@ -1,0 +1,88 @@
+{
+  "title": "Palabra secreta",
+  "card": {
+    "description": "Descubre la palabra escondida en hasta 7 intentos, con una nueva cada día."
+  },
+  "letters": "{length} letras",
+  "dailyTag": "Desafío del día",
+  "board": "Intentos",
+  "keyboard": "Teclado",
+  "erase": "Borrar",
+  "submit": "Comprobar",
+  "hint": "Pista",
+  "attempts": "Intentos",
+  "streak": "Racha",
+  "newGame": "Nueva palabra",
+  "answerWas": "La palabra era",
+  "marks": {
+    "right": "en el lugar correcto",
+    "moved": "en otro lugar",
+    "absent": "no está en la palabra"
+  },
+  "notice": {
+    "short": "Completa la palabra antes de comprobar.",
+    "unknown": "No conozco esa palabra. Prueba otra.",
+    "repeated": "Ya probaste esa palabra.",
+    "hint": "Pista: la letra {position} es {letter}."
+  },
+  "menu": {
+    "subtitle": "Hay una palabra escondida. Prueba una, mira qué letras acertaste y llega a ella en 7 intentos.",
+    "length": "¿Cuántas letras?",
+    "play": "Jugar",
+    "resume": "Continuar palabra de {length} letras",
+    "daily": "Desafío del día",
+    "dailyResume": "Continuar el desafío del día",
+    "dailyDone": "Ver el desafío de hoy"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "back": "Volver",
+    "sound": "Sonidos",
+    "alphabetical": "Teclado en orden alfabético",
+    "anyLetters": "Aceptar cualquier combinación de letras",
+    "anyLettersHint": "Desactivado, el juego solo acepta palabras que están en el diccionario."
+  },
+  "records": {
+    "title": "Récords · {length} letras",
+    "wins": "Victorias {wins} de {played}",
+    "streak": "Racha actual {value}",
+    "bestStreak": "Mejor racha {value}",
+    "bestAttempts": "Menos intentos {value}"
+  },
+  "help": {
+    "goal": "Escribe una palabra y compruébala. Cada letra muestra qué tan cerca estás, y tienes {attempts} intentos.",
+    "right": "Círculo azul: la letra está en el lugar correcto.",
+    "moved": "Cuadro naranja: la letra existe, pero en otro lugar.",
+    "absent": "Letra apagada: no está en la palabra.",
+    "accents": "No hacen falta tildes: CAFÉ se escribe CAFE. La Ñ sí cuenta como otra letra. La misma letra puede aparecer más de una vez.",
+    "hint": "La Pista revela una letra en su lugar, una vez por palabra. La victoria cuenta, pero no entra en el récord de menos intentos.",
+    "keyboard": "En la computadora, escribe directamente con el teclado."
+  },
+  "result": {
+    "won": "¡La descubriste!",
+    "lost": "Esta vez no",
+    "wonText": "Fueron {attempts} intentos.",
+    "wonFirst": "¡A la primera! Qué intuición.",
+    "daily": "Mañana habrá otra palabra del día.",
+    "again": "Jugar otra palabra",
+    "menu": "Volver al menú"
+  },
+  "share": {
+    "action": "Compartir resultado",
+    "copied": "Resultado copiado",
+    "free": "Palabra secreta, {length} letras: {score}",
+    "daily": "Palabra secreta del día {date}: {score}",
+    "hint": "(con pista)"
+  },
+  "layout": {
+    "games": "Juegos",
+    "breadcrumb": "Ruta de navegación",
+    "howToPlay": "Cómo jugar",
+    "nextStep": "Siguiente paso",
+    "minutes": "{count} min",
+    "readArticle": "Leer el artículo",
+    "nextStepTitle": "La historia de los juegos de adivinar palabras y cómo acertar más",
+    "menu": "Menú",
+    "share": "Compartir"
+  }
+}

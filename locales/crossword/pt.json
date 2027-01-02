@@ -1,0 +1,96 @@
+{
+  "title": "Palavras cruzadas",
+  "card": {
+    "description": "Leia as dicas e complete a grade. Cruzadas novas a cada partida, em três níveis."
+  },
+  "menu": {
+    "subtitle": "Leia as dicas, descubra as palavras e use os cruzamentos para chegar às mais difíceis. Cada partida monta uma cruzada nova.",
+    "tagline": "Descubra as palavras pelas dicas e pelos cruzamentos.",
+    "play": "Nova cruzada",
+    "continue": "Continuar partida",
+    "daily": "Desafio do dia",
+    "dailyDone": "Desafio do dia ✓",
+    "generating": "Montando…",
+    "bestTime": "Melhor tempo {value}",
+    "solved": "Resolvidas: {count}"
+  },
+  "difficulty": {
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil"
+  },
+  "settings": {
+    "back": "Voltar",
+    "showErrors": "Mostrar letras erradas na hora",
+    "showErrorsHint": "Marca em vermelho cada letra errada assim que você digita. Desligado, use o botão Conferir quando quiser.",
+    "sound": "Sons",
+    "soundOn": "Som ligado",
+    "soundOff": "Som desligado"
+  },
+  "board": {
+    "grid": "Grade das palavras cruzadas",
+    "cell": "Linha {row}, coluna {col}: {value}",
+    "empty": "vazia",
+    "across": "Horizontais",
+    "down": "Verticais",
+    "letters": "{count} letras",
+    "previous": "Dica anterior",
+    "next": "Próxima dica",
+    "keyboard": "Teclado de letras",
+    "erase": "Apagar",
+    "acrossOne": "horizontal",
+    "downOne": "vertical"
+  },
+  "status": {
+    "wrong": "{count} letras erradas, marcadas em vermelho.",
+    "wrongOne": "1 letra errada, marcada em vermelho.",
+    "checkedOk": "Nenhum erro até aqui.",
+    "full": "A grade está cheia, mas há {count} letras erradas. Use Conferir para ver quais.",
+    "fullOne": "A grade está cheia, mas há 1 letra errada. Use Conferir para ver qual.",
+    "copied": "Texto copiado. Cole onde quiser."
+  },
+  "help": {
+    "goal": "Cada número na grade é o começo de uma palavra, na horizontal ou na vertical. Leia a dica, conte as letras e preencha. Onde duas palavras se cruzam, a letra é a mesma.",
+    "accents": "Escreva sem acentos nem cedilha: CORAÇÃO entra como CORACAO.",
+    "touch": "Toque em uma casa para escolher a palavra. Toque de novo na mesma casa para trocar entre horizontal e vertical. As setas ao lado da dica levam à próxima palavra por fazer.",
+    "keys": "Digite as letras direto. As setas andam pela grade, Enter vai para a próxima palavra por fazer e Espaço troca entre horizontal e vertical.",
+    "space": "Espaço",
+    "aids": "Travou? Conferir marca as letras erradas. Letra e Palavra revelam a resposta, mas a partida deixa de valer para o melhor tempo."
+  },
+  "victory": {
+    "title": "Cruzada completa!",
+    "description": "Todas as palavras estão no lugar.",
+    "daily": "Você resolveu o desafio do dia. Volte amanhã para outro.",
+    "time": "Tempo {value}",
+    "revealed": "Letras reveladas: {count}",
+    "noHelp": "Sem revelar letras!",
+    "menu": "Voltar ao menu"
+  },
+  "share": {
+    "message": "Completei uma cruzada de nível {difficulty} no Puzzled em {time}. Consegue fazer em menos tempo?",
+    "daily": "Completei a cruzada do dia no Puzzled em {time}. Hoje ela é igual para todo mundo: tente também!",
+    "invite": "Venha fazer palavras cruzadas no Puzzled."
+  },
+  "layout": {
+    "games": "Jogos",
+    "breadcrumb": "Trilha de navegação",
+    "howToPlay": "Como jogar",
+    "nextStep": "Próximo passo",
+    "minutes": "{count} min",
+    "readArticle": "Ler o artigo",
+    "nextStepTitle": "A história das palavras cruzadas e como resolver mais rápido",
+    "time": "Tempo",
+    "words": "Palavras",
+    "difficulty": "Dificuldade",
+    "check": "Conferir",
+    "checkTitle": "Marcar as letras erradas",
+    "letter": "Letra",
+    "letterTitle": "Revelar a letra da casa escolhida",
+    "word": "Palavra",
+    "wordTitle": "Revelar a palavra inteira",
+    "settings": "Ajustes",
+    "share": "Compartilhar",
+    "menu": "Menu",
+    "newGame": "Nova cruzada"
+  }
+}

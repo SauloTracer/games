@@ -36,6 +36,12 @@ export const allPagePaths = {
   blackjack: "/blackjack",
   freecell: "/freecell",
   naval: "/naval",
+  bottles: "/bottles",
+  secretWord: "/secret-word",
+  "logic-grid": "/logic-grid",
+  crossword: "/crossword",
+  popcorn: "/popcorn",
+  jigsaw: "/jigsaw",
   articles: "/articles",
   about: "/about",
   contact: "/contact",
@@ -634,6 +640,46 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       ogDescription: "El clásico 21 contra el crupier, con fichas ficticias y una pista de estrategia básica en cada jugada.",
     },
   },
+  bottles: {
+    pt: {
+      title: "Garrafas Coloridas online grátis | Separe os líquidos | Puzzled",
+      description:
+        "Jogue Garrafas Coloridas online grátis: despeje os líquidos até cada garrafa ficar com uma cor só. Quatro dificuldades, fases sem fim e sempre com solução.",
+      ogDescription: "Despeje os líquidos até cada garrafa ficar com uma cor só. Toda fase tem solução.",
+    },
+    en: {
+      title: "Color Bottles online for free | Sort the liquids | Puzzled",
+      description:
+        "Play Color Bottles online for free: pour the liquids until every bottle holds a single color. Four difficulties and endless levels, all of them solvable.",
+      ogDescription: "Pour the liquids until every bottle holds a single color. Every level can be solved.",
+    },
+    es: {
+      title: "Botellas de Colores online gratis | Separa los líquidos | Puzzled",
+      description:
+        "Juega a Botellas de Colores online gratis: vierte los líquidos hasta que cada botella tenga un solo color. Cuatro dificultades, niveles sin fin y siempre con solución.",
+      ogDescription: "Vierte los líquidos hasta que cada botella tenga un solo color. Todos los niveles tienen solución.",
+    },
+  },
+  popcorn: {
+    pt: {
+      title: "Tatu Pipoca | Jogo de labirinto grátis online | Puzzled",
+      description:
+        "Jogue Tatu Pipoca online grátis. Plante milho, estoure o feno em pipoca, drible as pragas da roça e ache o milho dourado em 12 fases, no celular ou no computador.",
+      ogDescription: "Um tatu, uma roça e muito milho para estourar: 12 fases de labirinto, reflexo e planejamento.",
+    },
+    en: {
+      title: "Popadillo | Free online maze game | Puzzled",
+      description:
+        "Play Popadillo online for free. Plant corn, pop the hay open, dodge the farm pests and find the golden corn across 12 stages, on your phone or computer.",
+      ogDescription: "An armadillo, a farm and a lot of corn to pop: 12 maze stages of reflexes and planning.",
+    },
+    es: {
+      title: "Popadillo | Juego de laberinto gratis online | Puzzled",
+      description:
+        "Juega a Popadillo online gratis. Planta maíz, revienta el heno en palomitas, esquiva las plagas y encuentra el maíz dorado en 12 fases, en el celular o la computadora.",
+      ogDescription: "Un armadillo, una granja y mucho maíz por reventar: 12 fases de laberinto, reflejos y planificación.",
+    },
+  },
   naval: {
     pt: {
       title: "Batalha naval online grátis | Contra o computador | Puzzled",
@@ -652,6 +698,86 @@ const pageText: Record<PageKey, Record<Language, PageText>> = {
       description:
         "Juega a la Batalla naval online gratis contra la computadora, en tres niveles de dificultad. Coloca tus barcos, dispara y hunde la flota enemiga, en el celular o la computadora.",
       ogDescription: "Coloca tu flota, dispara y hunde los cinco barcos de la computadora, en tres niveles de dificultad.",
+    },
+  },
+  secretWord: {
+    pt: {
+      title: "Palavra secreta online grátis | Adivinhe a palavra | Puzzled",
+      description:
+        "Jogue Palavra secreta online grátis: descubra a palavra de 4, 5 ou 6 letras em até 7 tentativas. Desafio do dia e partidas sem limite, sem cadastro.",
+      ogDescription: "Descubra a palavra escondida em até 7 tentativas. Tem desafio do dia e partidas sem limite.",
+    },
+    en: {
+      title: "Free online Secret Word | Guess the word | Puzzled",
+      description:
+        "Play Secret Word online for free: find the 4, 5 or 6 letter word in up to 7 tries. A daily challenge and unlimited games, no sign-up needed.",
+      ogDescription: "Find the hidden word in up to 7 tries. Daily challenge and unlimited games.",
+    },
+    es: {
+      title: "Palabra secreta online gratis | Adivina la palabra | Puzzled",
+      description:
+        "Juega a Palabra secreta online gratis: descubre la palabra de 4, 5 o 6 letras en hasta 7 intentos. Desafío del día y partidas sin límite, sin registro.",
+      ogDescription: "Descubre la palabra escondida en hasta 7 intentos. Con desafío del día y partidas sin límite.",
+    },
+  },
+  "logic-grid": {
+    pt: {
+      title: "Problemas de lógica online grátis | Tabela com dicas | Puzzled",
+      description:
+        "Resolva problemas de lógica online grátis. Leia as dicas, marque sim ou não na tabela e descubra o que combina com cada pessoa, em três níveis e com desafio do dia.",
+      ogDescription: "Leia as dicas, marque sim ou não na tabela e descubra tudo só com dedução. Solução única, sem chute.",
+    },
+    en: {
+      title: "Free online Logic Grid puzzles | Clues and deduction | Puzzled",
+      description:
+        "Solve logic grid puzzles online for free. Read the clues, mark yes or no on the grid and work out what belongs to each person, at three levels and with a daily challenge.",
+      ogDescription: "Read the clues, mark yes or no on the grid and solve it with deduction alone. One solution, no guessing.",
+    },
+    es: {
+      title: "Problemas de lógica online gratis | Tabla con pistas | Puzzled",
+      description:
+        "Resuelve problemas de lógica online gratis. Lee las pistas, marca sí o no en la tabla y descubre qué corresponde a cada persona, en tres niveles y con desafío del día.",
+      ogDescription: "Lee las pistas, marca sí o no en la tabla y resuélvelo solo con deducción. Solución única, sin adivinar.",
+    },
+  },
+  crossword: {
+    pt: {
+      title: "Palavras cruzadas online grátis | Puzzled",
+      description:
+        "Faça palavras cruzadas online grátis, em português, no computador ou no celular. Cruzadas novas a cada partida, três níveis de dificuldade e desafio do dia.",
+      ogDescription: "Cruzadas novas a cada partida, em três níveis, com desafio do dia e ajuda quando você travar.",
+    },
+    en: {
+      title: "Free online Crossword | Puzzled",
+      description:
+        "Solve crosswords online for free on your computer or phone. A new crossword every game, three difficulty levels and a daily challenge, no sign-up.",
+      ogDescription: "A new crossword every game, in three levels, with a daily challenge and help when you get stuck.",
+    },
+    es: {
+      title: "Crucigrama online gratis | Puzzled",
+      description:
+        "Resuelve crucigramas online gratis en español, en la computadora o el celular. Un crucigrama nuevo en cada partida, tres niveles de dificultad y desafío del día.",
+      ogDescription: "Un crucigrama nuevo en cada partida, en tres niveles, con desafío del día y ayuda cuando te trabes.",
+    },
+  },
+  jigsaw: {
+    pt: {
+      title: "Quebra-cabeça online de obras de arte grátis | Puzzled",
+      description:
+        "Monte a Mona Lisa, A Noite Estrelada, O Grito e outras obras em um quebra-cabeça online grátis. Separe as peças por borda, por cor e em caixas com nome.",
+      ogDescription: "Obras famosas em quebra-cabeça, de 24 a 240 peças, com caixas para separar as peças do seu jeito.",
+    },
+    en: {
+      title: "Free online art jigsaw puzzles | Puzzled",
+      description:
+        "Put the Mona Lisa, The Starry Night, The Scream and more together in a free online jigsaw puzzle. Sort pieces by edge, by color and into boxes you name.",
+      ogDescription: "Famous paintings as jigsaw puzzles, from 24 to 240 pieces, with boxes to sort the pieces your way.",
+    },
+    es: {
+      title: "Rompecabezas online de obras de arte gratis | Puzzled",
+      description:
+        "Arma La Gioconda, La noche estrellada, El grito y otras obras en un rompecabezas online gratis. Separa las piezas por borde, por color y en cajas con nombre.",
+      ogDescription: "Obras famosas en rompecabezas, de 24 a 240 piezas, con cajas para separar las piezas a tu manera.",
     },
   },
   freecell: {
@@ -803,7 +929,13 @@ const ptKeywords: Partial<Record<PageKey, string[]>> = {
   poker: ["poker", "texas hold'em", "poker grátis", "poker contra o computador", "poker sem dinheiro", "jogo de cartas", "regras do poker"],
   ludo: ["ludo", "ludo online", "jogar ludo", "ludo grátis", "ludo contra o computador", "jogo para 4 jogadores", "jogo de tabuleiro"],
   blackjack: ["blackjack", "blackjack online", "jogo 21", "vinte e um", "blackjack grátis", "estratégia básica blackjack", "jogo de cartas"],
+  bottles: ["garrafas coloridas", "jogo das garrafas", "jogo de separar cores", "jogo de organizar líquidos", "separar líquidos por cor", "jogo de garrafas online", "jogo de lógica"],
   naval: ["batalha naval", "batalha naval online", "jogar batalha naval", "batalha naval grátis", "batalha naval contra o computador", "jogo de navios", "jogo de tabuleiro"],
+  secretWord: ["palavra secreta", "jogo de adivinhar palavras", "jogo da palavra do dia", "adivinhe a palavra", "jogo de palavras", "jogo de 5 letras"],
+  "logic-grid": ["problemas de lógica", "problema de lógica online", "jogo de lógica com dicas", "tabela de lógica", "teste de Einstein", "logic grid", "passatempo de lógica"],
+  crossword: ["palavras cruzadas", "palavras cruzadas online", "cruzadas grátis", "cruzadinha", "palavras cruzadas em português", "jogo de palavras"],
+  popcorn: ["tatu pipoca", "jogo do tatu", "jogo de labirinto", "jogo de pipoca", "jogo de fases online", "jogo de ação grátis"],
+  jigsaw: ["quebra-cabeça", "quebra-cabeça online", "quebra-cabeça de arte", "quebra-cabeça de quadros famosos", "mona lisa", "a noite estrelada", "o grito"],
   freecell: ["freecell", "freecell online", "freecell grátis", "paciência freecell", "jogo de cartas", "paciência com solução", "células livres"],
   mahjong: ["mahjong", "mahjong paciência", "mahjong solitaire", "jogo de pares", "jogo de peças", "jogos de lógica"],
   about: ["sobre o Puzzled", "jogos de lógica", "jogos clássicos", "sudoku", "snake", "quebra-cabeça deslizante", "tutoriais de sudoku", "estratégia"],
@@ -822,6 +954,9 @@ export function languageAlternates(path: string) {
   languages["x-default"] = absoluteUrl(path, "pt");
   return languages;
 }
+
+/** Imagem da prévia do link no WhatsApp e nas redes. O openGraph de cada página substitui o do layout, então precisa repeti-la. */
+const shareImage = { url: `${SITE_URL}/icon.jpeg`, width: 1080, height: 1080 };
 
 export function buildPageMetadata(page: PageKey, language: Language): Metadata {
   const text = pageText[page][language];
@@ -842,6 +977,7 @@ export function buildPageMetadata(page: PageKey, language: Language): Metadata {
       siteName: "Puzzled",
       locale: ogLocale[language],
       type: "website",
+      images: [shareImage],
     },
   };
 }
@@ -878,13 +1014,13 @@ export function buildBaseMetadata(language: Language): Metadata {
       siteName: "Puzzled",
       locale: ogLocale[language],
       type: "website",
-      images: [{ url: `${SITE_URL}/icon.jpeg`, width: 1200, height: 1200 }],
+      images: [shareImage],
     },
     twitter: {
       card: "summary_large_image",
       title: home.ogTitle ?? home.title,
       description: home.ogDescription ?? home.description,
-      images: [`${SITE_URL}/icon.jpeg`],
+      images: [shareImage.url],
     },
   };
 }

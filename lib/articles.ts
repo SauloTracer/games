@@ -989,6 +989,203 @@ const allArticles: Article[] = [
     ],
   },
   {
+    slug: "historia-dos-jogos-de-separar-cores",
+    title: "Jogos de separar cores: das garrafas no celular à matemática",
+    description:
+      "Como surgiram os jogos de separar líquidos por cor, o que os matemáticos descobriram sobre eles e as estratégias para não ficar sem garrafa vazia.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["garrafas coloridas", "jogo das garrafas", "jogo de separar cores", "separar líquidos por cor", "como ganhar no jogo das garrafas", "jogo de lógica"],
+    callToAction: {
+      href: "/bottles",
+      label: "Jogar Garrafas Coloridas",
+    },
+    sections: [
+      {
+        heading: "Um clássico que nasceu no celular",
+        paragraphs: [
+          "Muitos jogos de lógica têm séculos de história. Este não: o jogo das garrafas coloridas ficou conhecido pelos aplicativos de celular. Pesquisadores japoneses que estudaram o assunto procuraram a origem e contam que o primeiro aplicativo que encontraram foi lançado em janeiro de 2020, pela empresa IEC Global. Depois vieram muitos outros, de vários criadores.",
+          "Há duas versões parecidas. Em uma, os tubos guardam bolinhas, e cada jogada move uma bolinha. Na outra, as garrafas guardam líquido, e as porções da mesma cor que estão juntas descem de uma vez. O objetivo é o mesmo: deixar cada recipiente com uma cor só.",
+        ],
+      },
+      {
+        heading: "Regras de uma frase, decisões difíceis",
+        paragraphs: [
+          "A regra inteira cabe em uma frase: você só pode despejar em uma garrafa vazia ou sobre a mesma cor, e só enquanto houver espaço. Cada garrafa funciona como uma pilha de pratos, em que só o de cima está ao alcance. O que interessa quase sempre está embaixo de outra coisa.",
+          "No Puzzled, cada garrafa guarda quatro porções e cada fase começa com duas garrafas vazias. O que muda de um nível para outro é a quantidade de cores: até 5 no Fácil, 7 no Médio, 9 no Difícil e 12 no Especialista.",
+        ],
+      },
+      {
+        heading: "O que a matemática descobriu",
+        paragraphs: [
+          "Em 2022, um grupo de dez pesquisadores, entre eles Takehiro Ito e Ryuhei Uehara, apresentou um estudo sobre esses jogos. A primeira descoberta é curiosa: bolinhas e líquidos são equivalentes. Se uma posição tem solução em uma das versões, também tem na outra.",
+          "A segunda explica por que o jogo prende tanto. Os autores provaram que decidir se uma posição qualquer tem solução é um problema NP-completo, a mesma família de problemas difíceis do Sudoku em tamanhos grandes. Ninguém conhece um método que seja rápido em todos os casos quando o número de garrafas cresce.",
+          "Felizmente, as fases de tamanho normal não assustam um computador. No Puzzled, cada fase é sorteada a partir do seu número, e o jogo só a aceita depois de encontrar uma solução. Por isso a fase 20 do Médio é igual para todo mundo, e você pode desafiar alguém a resolvê-la em menos jogadas.",
+        ],
+      },
+      {
+        heading: "Estratégia: a garrafa vazia vale ouro",
+        paragraphs: [
+          "O erro mais comum é ocupar as duas garrafas vazias logo no começo. Antes de usar uma delas, procure todas as jogadas que juntam cores sem gastar espaço. Cada garrafa vazia é uma vaga de manobra, e sem vaga o jogo trava.",
+          "Quando precisar abrir uma garrafa vazia, escolha a cor que mais aparece no topo das outras. Assim, a garrafa aberta recebe várias porções em seguida e tem chance de ficar pronta logo. Abrir uma garrafa para uma cor cujas outras porções estão no fundo prende a vaga por muito tempo.",
+          "Olhe também para o fundo. Uma garrafa com as duas porções de baixo da mesma cor já está meio pronta, e vale mais a pena limpar o que está em cima do que esvaziá-la. Já uma garrafa com poucas porções é boa candidata a voltar a ficar vazia.",
+        ],
+      },
+      {
+        heading: "Ficou sem saída?",
+        paragraphs: [
+          "Acontece até com quem joga bem, porque o aperto costuma nascer de uma jogada feita bem antes. Use o Desfazer sem culpa e volte ao ponto em que ainda havia uma garrafa vazia. A Dica ajuda nisso: se não encontra solução a partir da posição atual, ela diz quantas jogadas desfazer.",
+          "Se preferir seguir em frente, acrescente uma garrafa vazia. Ela pode ser usada uma vez por fase e quase sempre resolve o aperto, mas a fase não entra nos recordes. Para melhorar uma marca, jogue de novo a mesma fase: como as cores começam sempre no mesmo lugar, dá para planejar um caminho mais curto.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-dos-jogos-de-adivinhar-palavras",
+    title: "A história dos jogos de adivinhar palavras: do papel à palavra do dia",
+    description:
+      "Do Jotto de 1955 aos programas de TV e à palavra do dia no celular: conheça a história dos jogos de adivinhar palavras e aprenda a acertar em menos tentativas.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["jogo de adivinhar palavras", "palavra secreta", "história dos jogos de palavras", "como acertar a palavra do dia", "melhor primeira palavra", "jogo de 5 letras"],
+    callToAction: {
+      href: "/secret-word",
+      label: "Jogar Palavra secreta",
+    },
+    sections: [
+      {
+        heading: "Duas pessoas, duas palavras e um lápis",
+        paragraphs: [
+          "Muito antes dos celulares, já se jogava assim: cada pessoa escrevia em segredo uma palavra de cinco letras e as duas se revezavam nos palpites. Essa é a base do Jotto, criado em 1955 pelo americano Morton M. Rosenfeld.",
+          "A resposta a cada palpite era um número: quantas letras ele tinha em comum com a palavra escondida, sem dizer quais nem onde. Descobrir o resto dependia de riscar o alfabeto em uma folha e cruzar os palpites anteriores.",
+        ],
+      },
+      {
+        heading: "As letras ganham cor na televisão",
+        paragraphs: [
+          "Em 1987, o programa de TV Lingo estreou nos Estados Unidos com duplas tentando descobrir palavras de cinco letras em cinco chances. A novidade estava na resposta: as letras certas acendiam em uma cor e as que estavam fora de lugar, em outra.",
+          "A Holanda ganhou a sua versão em 1989, e ela ficou no ar até 2014. A dica letra por letra deixou o jogo mais rápido e bem mais fácil de acompanhar de casa.",
+        ],
+      },
+      {
+        heading: "A palavra do dia",
+        paragraphs: [
+          "No começo da década de 2020, esse tipo de jogo virou hábito no celular. A receita era uma única palavra por dia, igual para todo mundo, e um resumo em símbolos para comparar com os amigos sem estragar a surpresa.",
+          "No Puzzled, a Palavra secreta tem o desafio do dia e também partidas sem limite, com 4, 5 ou 6 letras e 7 tentativas. As respostas foram escolhidas entre palavras conhecidas, para ninguém perder por causa de um termo que nunca viu.",
+        ],
+      },
+      {
+        heading: "Como acertar em menos tentativas",
+        paragraphs: [
+          "Comece por uma palavra com letras comuns e sem repetição. Em português, A, E, O, S e R aparecem muito, então palavras como SERIA ou AREIO dizem bastante logo de cara. Se a primeira não ajudar, use na segunda letras totalmente novas.",
+          "Depois, pense em posição. Muitas palavras em português terminam em A, E ou O, e certos encontros são frequentes, como LH, NH, CH, BR e TR. Uma letra laranja diz duas coisas: que ela existe e que não fica ali.",
+          "Cuidado com as famílias de palavras parecidas, como GATO, MATO, PATO e RATO. Trocar só a primeira letra gasta uma tentativa por opção. Muitas vezes vale mais escrever outra palavra que junte várias dessas letras e elimine quase todas de uma vez.",
+          "Por fim, lembre que uma letra pode se repetir. Se as pistas parecem não levar a nenhuma palavra, teste essa possibilidade antes de gastar a Dica.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-dos-problemas-de-logica",
+    title: "A história dos problemas de lógica: da zebra misteriosa à tabela de sim ou não",
+    description:
+      "Conheça a origem dos problemas de lógica com tabela e dicas, a lenda do teste de Einstein, e aprenda um método para resolver qualquer um sem chutar.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["problemas de lógica", "como resolver problemas de lógica", "teste de Einstein", "enigma da zebra", "tabela de lógica", "jogo de lógica com dicas"],
+    callToAction: {
+      href: "/logic-grid",
+      label: "Jogar Problema de lógica",
+    },
+    sections: [
+      {
+        heading: "Um mistério sem detetive",
+        paragraphs: [
+          "Cinco pessoas, cinco bichos, cinco horários e um punhado de frases soltas. Nenhuma frase conta a história inteira, mas todas juntas só permitem uma resposta. Essa é a receita dos problemas de lógica: descobrir quem combina com o quê a partir de dicas que, sozinhas, parecem dizer muito pouco.",
+          "O formato não pede conta nem conhecimento prévio. Tudo o que você precisa saber está escrito nas dicas, e o trabalho é cruzar uma com a outra até que não sobre dúvida.",
+        ],
+      },
+      {
+        heading: "Lewis Carroll e a lógica como brincadeira",
+        paragraphs: [
+          "A ideia de transformar lógica em passatempo é antiga. Um dos nomes mais conhecidos dessa história é Lewis Carroll, o autor de Alice no País das Maravilhas, que também era matemático e deu aulas em Oxford por 25 anos. Em 1886 ele lançou The Game of Logic, um livro que ensinava a tirar conclusões de frases curiosas usando um diagrama e fichas de duas cores.",
+          "O jogo de Carroll não era igual aos problemas de hoje, mas já trazia o essencial: frases de um lado, um quadro do outro e a conclusão aparecendo à medida que as casas são marcadas.",
+        ],
+      },
+      {
+        heading: "Quem é o dono da zebra?",
+        paragraphs: [
+          "O problema mais famoso do gênero saiu na revista Life International em dezembro de 1962. Ele descrevia cinco casas de cores diferentes, com moradores de nacionalidades, bichos, bebidas e cigarros diferentes, e terminava com duas perguntas: quem bebe água? Quem é o dono da zebra?",
+          "Com o tempo, o enigma ganhou versões e uma lenda: a de que Albert Einstein o teria inventado quando criança e que só 2% das pessoas conseguiriam resolvê-lo. Por isso ele também é chamado de teste de Einstein. Não há evidência de que a história seja verdadeira. Com paciência e uma tabela, muito mais gente chega à resposta.",
+        ],
+      },
+      {
+        heading: "Por que usar uma tabela",
+        paragraphs: [
+          "A tabela cruza todas as categorias, duas a duas. Cada casa responde a uma pergunta de sim ou não: Ana adotou o gato? Quem adotou o gato chegou às 9h? Com isso, nada precisa ficar na memória, e uma informação negativa, que parece inútil quando lida, passa a ocupar um lugar e a fechar caminhos.",
+          "O formato aparece em muitas revistas de passatempos e funciona bem no papel: basta uma folha, um lápis e um pouco de silêncio.",
+        ],
+      },
+      {
+        heading: "Um método para resolver sem chutar",
+        paragraphs: [
+          "Comece pelas dicas diretas, as que dizem que alguém fez ou não fez alguma coisa. Depois passe às comparações. Se Bruno chegou antes de quem adotou o coelho, Bruno não chegou no último horário e o dono do coelho não chegou no primeiro. De quebra, você descobre que são duas pessoas diferentes, então Bruno não adotou o coelho.",
+          "A cada ✓, marque X no resto da linha e da coluna daquele bloco. Quando uma linha tem só uma casa livre, ela é sim. Em seguida, transfira o que você sabe: se Ana adotou o gato, tudo o que vale para Ana vale para o gato, e o que está descartado para um está descartado para o outro. É aqui que a maioria das pessoas trava, porque a informação já está na tabela, só que em outro bloco.",
+          "Nos problemas difíceis, compare duas linhas inteiras. Se Carla só pode ter chegado às 8h ou às 9h, e quem escolheu a coleira azul só pode ter chegado às 10h ou às 11h, Carla não escolheu a coleira azul. E releia as dicas de tempos em tempos: uma frase que não ajudava no começo pode resolver tudo depois de algumas marcas.",
+          "No Puzzled, cada problema é conferido por um programa que só usa esse tipo de dedução. Se ele chega ao fim, a solução é única e dá para encontrá-la sem chute. Quando travar, o botão Ajuda marca o próximo passo e explica o motivo.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "tatu-pipoca-por-que-o-milho-estoura",
+    title: "Por que o milho estoura? A ciência da pipoca e as táticas do Tatu Pipoca",
+    description:
+      "Entenda o que faz o milho virar pipoca, conheça o tatu que se fecha em uma bola e aprenda táticas para passar de fase no Tatu Pipoca.",
+    category: "Outros",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["tatu pipoca", "por que a pipoca estoura", "história da pipoca", "tatu-bola", "jogo de labirinto", "estratégia"],
+    callToAction: {
+      href: "/popcorn",
+      label: "Jogar Tatu Pipoca",
+    },
+    sections: [
+      {
+        heading: "Uma panela de pressão do tamanho de um grão",
+        paragraphs: [
+          "O grão de milho de pipoca tem uma casca dura e, por dentro, amido com um pouco de água. No calor, essa água vira vapor e não tem por onde sair. A pressão sobe e o amido amolece, até que, perto dos 180 °C, a casca se rompe. O amido se expande de uma vez, esfria no ar e vira a espuma branca que a gente come.",
+          "É por isso que um grão rachado quase nunca estoura: o vapor escapa antes da hora. Os outros tipos de milho também costumam falhar, porque a casca deles não segura tanta pressão.",
+          "A pipoca é antiga. Em 2012, pesquisadores descreveram sabugos e palhas encontrados no litoral norte do Peru, com até cerca de 6.700 anos, e sinais de que parte daquele milho era comida como pipoca.",
+        ],
+      },
+      {
+        heading: "O tatu que vira bola",
+        paragraphs: [
+          "Nem todo tatu se enrola por completo. Quem faz isso são os tatus-bola, do gênero Tolypeutes: eles encaixam a cabeça e o rabo e fecham a carapaça em uma esfera. Uma das espécies, o Tolypeutes tricinctus, só existe no Brasil e é ameaçada de extinção.",
+          "Na natureza, a bola serve para se proteger, não para correr. Rolar pela roça em alta velocidade é uma liberdade que tomamos no jogo.",
+        ],
+      },
+      {
+        heading: "Táticas para o Tatu Pipoca",
+        paragraphs: [
+          "Antes de plantar, escolha a saída. A pipoca quente voa em linha reta, então basta virar uma esquina para ficar a salvo. Se não houver esquina perto, não plante ali.",
+          "Guarde a rolagem para emergências. Enquanto rola, o tatu não se machuca, nem com a pipoca quente. Mas a proteção acaba quando ele bate em algo, e é preciso esperar 4 segundos para usar de novo.",
+          "Use a pipoca como isca. As formigas mudam de caminho para comer o que ficou no chão. Deixe um rastro longe de você, ou plante outra espiga perto dele.",
+          "Aproveite as lagoas. Ninguém anda sobre a água, só as gralhas voam, mas a pipoca passa por cima. Dá para abrir o feno da outra margem sem chegar perto das pragas.",
+          "Por fim, repare onde fica a toca logo no começo. Ela só abre com o último milho dourado, e o bônus de tempo diminui a cada segundo. Abrir o caminho até ela antes do fim poupa uma boa caminhada.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "historia-da-batalha-naval",
     title: "A história da Batalha naval: do papel quadriculado ao cálculo de probabilidades",
     description:
@@ -1039,6 +1236,112 @@ const allArticles: Article[] = [
           "No Fácil, o computador atira ao acaso e só às vezes insiste perto de um acerto. No Médio, ele ainda procura sem método, mas depois de acertar persegue o navio até afundar. No Difícil, ele faz a conta das possibilidades a cada tiro e escolhe a casa mais provável.",
           "Em nenhum nível ele espia a sua frota: só usa o resultado dos próprios tiros, como faria uma pessoa. Nos nossos testes, com as regras padrão e navios sorteados, ele precisou em média de 62 tiros no Fácil, 50 no Médio e 38 no Difícil para afundar tudo.",
           "Para se defender, evite padrões fáceis de adivinhar. Varie entre navios deitados e em pé, use também as bordas, que recebem menos tiros de quem começa pelo centro, e mude a formação de uma partida para outra.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-das-palavras-cruzadas",
+    title: "A história das palavras cruzadas e como resolver mais rápido",
+    description:
+      "De um passatempo de Natal em um jornal de Nova York às bancas do Brasil: conheça a origem das palavras cruzadas e aprenda técnicas para completar a grade.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
+    keywords: ["história das palavras cruzadas", "palavras cruzadas", "como resolver palavras cruzadas", "cruzadinha", "Arthur Wynne"],
+    callToAction: {
+      href: "/crossword",
+      label: "Fazer palavras cruzadas",
+    },
+    sections: [
+      {
+        heading: "Um passatempo de dezembro",
+        paragraphs: [
+          "Em 21 de dezembro de 1913, o jornal New York World publicou na seção de diversões um passatempo novo. O autor era Arthur Wynne, jornalista nascido em Liverpool, na Inglaterra. A grade tinha a forma de um losango, com um vazio no meio, e cada palavra vinha com uma dica.",
+          "Wynne chamou o jogo de Word-Cross. Pouco depois, os dois termos apareceram trocados no jornal, e a forma invertida, cross-word, acabou ficando. Em português, o nome virou palavras cruzadas.",
+        ],
+      },
+      {
+        heading: "A febre dos anos 1920",
+        paragraphs: [
+          "Por alguns anos, as cruzadas foram uma atração de um jornal só. Isso mudou em 1924, quando a editora Simon & Schuster, que estava começando, lançou o primeiro livro só de palavras cruzadas. O sucesso foi enorme, e o passatempo se espalhou pelos Estados Unidos e por outros países.",
+          "Nem todo mundo gostou. Ainda em 1924, o New York Times publicou um texto que tratava as cruzadas como um desperdício de tempo. O jornal só mudou de ideia em 15 de fevereiro de 1942, quando publicou a primeira cruzada própria. Hoje ela é uma das mais conhecidas do mundo.",
+        ],
+      },
+      {
+        heading: "As cruzadas no Brasil",
+        paragraphs: [
+          "No Brasil, o jornal carioca A Noite costuma ser citado como o primeiro a publicar palavras cruzadas, em 1925. Nas décadas seguintes, elas ganharam revistas próprias, vendidas em bancas de todo o país, e entraram na rotina de salas de espera, viagens de ônibus e tardes de domingo.",
+          "Por aqui também se popularizou um formato em que a dica fica dentro da própria grade, em uma casa pequena com uma seta. No formato tradicional, que é o usado no Puzzled, as casas são numeradas e as dicas ficam em duas listas: horizontais e verticais.",
+        ],
+      },
+      {
+        heading: "Como resolver mais rápido",
+        paragraphs: [
+          "Comece pelas certezas. Passe por todas as dicas uma vez e preencha só as que você sabe na hora. Cada resposta certa entrega letras para as palavras que cruzam com ela, e uma dica que parecia impossível fica fácil com duas ou três letras no lugar.",
+          "Leia a dica com atenção à forma. Se ela está no plural, a resposta também deve estar. Se pede um verbo, a resposta é um verbo. Quando a dica traz um \"ou\", ela dá dois sentidos da mesma palavra: manga é fruta e também é parte da camisa.",
+          "Conte as letras antes de escrever e desconfie das respostas que não combinam com os cruzamentos. Se três palavras em volta não encaixam, o erro provavelmente está na que passa pelo meio. E, se travar, faça uma pausa: é comum a palavra aparecer assim que você para de procurar.",
+        ],
+      },
+      {
+        heading: "Como funcionam as cruzadas do Puzzled",
+        paragraphs: [
+          "Cada partida monta uma grade nova com palavras e dicas escritas para o site. O nível fácil usa palavras do dia a dia em uma grade de até 9 por 9. O médio vai até 11 por 11 e mistura conhecimentos gerais. O difícil chega a 13 por 13 e pede mais de geografia, história, ciência e arte.",
+          "As respostas entram sem acento e sem cedilha. O desafio do dia é o mesmo para todo mundo que joga no mesmo idioma, então dá para comparar o tempo com os amigos.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "historia-do-quebra-cabeca",
+    title: "A história do quebra-cabeça: de mapas cortados a obras de arte",
+    description:
+      "Como um mapa colado em madeira virou um dos passatempos mais queridos do mundo, e as técnicas de quem monta bem: bordas, cores e caixas por tema.",
+    category: "História dos jogos",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 4,
+    keywords: ["história do quebra-cabeça", "quebra-cabeça", "como montar quebra-cabeça", "john spilsbury", "quebra-cabeça de arte"],
+    callToAction: {
+      href: "/jigsaw",
+      label: "Montar uma obra de arte",
+    },
+    sections: [
+      {
+        heading: "Tudo começou com mapas",
+        paragraphs: [
+          "Por volta de 1760, o cartógrafo londrino John Spilsbury colava mapas em placas de madeira e os recortava seguindo as fronteiras dos países. As crianças aprendiam geografia ao remontar o mundo. Ele costuma ser lembrado como o primeiro a vender quebra-cabeças, mas a ideia já circulava: a educadora Jeanne-Marie Leprince de Beaumont usava mapas de madeira em suas aulas na mesma época.",
+          "Lady Charlotte Finch, responsável pela educação dos filhos do rei George III, também ensinava com esses mapas cortados. Eram peças caras, feitas à mão, para famílias ricas.",
+        ],
+      },
+      {
+        heading: "Da madeira ao papelão",
+        paragraphs: [
+          "Em inglês, o jogo se chama jigsaw puzzle por causa de uma serra, a jigsaw. O nome começou a ser ligado aos quebra-cabeças por volta de 1880, quando as peças eram cortadas com serras finas de recorte.",
+          "As peças de papelão já existiam no século XIX, mas demoraram a vencer a madeira: os fabricantes achavam que pareciam de baixa qualidade, e a madeira dava mais lucro. Alguns quebra-cabeças de madeira traziam peças em forma de bichos e objetos, conhecidas como whimsies.",
+        ],
+      },
+      {
+        heading: "Um passatempo para tempos difíceis",
+        paragraphs: [
+          "Na crise dos anos 1930, o quebra-cabeça virou febre nos Estados Unidos. Era barato, durava várias noites e podia ser desmontado e passado adiante. Empresas chegaram a distribuir quebra-cabeças como propaganda. Décadas depois, na pandemia de Covid-19, a procura disparou de novo.",
+          "Hoje existe até campeonato mundial. O primeiro aconteceu em 2019, em Valladolid, na Espanha. Em 2023, o vencedor individual, Alejandro Clemente León, montou 500 peças em pouco menos de 38 minutos.",
+        ],
+      },
+      {
+        heading: "Como montar mais rápido",
+        paragraphs: [
+          "Comece pelas bordas. As peças com lado reto são poucas e formam a moldura, que dá referência para todo o resto. No nosso jogo, o filtro Bordas mostra só elas.",
+          "Depois, separe por cor e por tema. Em A Noite Estrelada, por exemplo, vale ter uma caixa para o céu, outra para o cipreste e outra para a vila. Com menos peças à vista, a certa aparece mais depressa. Monte primeiro as partes com desenho marcante, como um rosto ou a lua, e deixe os fundos lisos para o fim.",
+          "Nas áreas de uma cor só, olhe para o formato e para a direção das pinceladas. E não tenha pressa: montar um pedaço solto fora da moldura e levá-lo inteiro para o lugar também vale.",
+        ],
+      },
+      {
+        heading: "Por que obras de arte",
+        paragraphs: [
+          "Montar um quadro é um jeito de olhar para ele com calma. Ao procurar o lugar de uma peça, você repara nas pinceladas de Van Gogh, nos pontinhos de Seurat e nos detalhes que passam batido em uma visita rápida ao museu.",
+          "As obras do nosso jogo estão em domínio público, ou seja, pertencem a todo mundo. Há clássicos do mundo todo, da Mona Lisa à Grande Onda de Hokusai, e também o brasileiro Independência ou Morte, de Pedro Américo.",
         ],
       },
     ],
